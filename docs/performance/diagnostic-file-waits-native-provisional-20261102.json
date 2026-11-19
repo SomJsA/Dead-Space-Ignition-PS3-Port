@@ -1,0 +1,1090 @@
+{
+  "kind": "Diagnostic-file waits separated from GPU and window-system waits",
+  "sdk_commit": "7b5636a",
+  "native_pad_oracle": "artifacts/async-file-pad-oracle-20261102-driver.log",
+  "native_pad_result": {
+    "sync_positive_reports": 56,
+    "async_positive_reports": 56,
+    "drains_between_reports": 200,
+    "sync_main_fopens": 2416,
+    "async_main_fopens": 0,
+    "async_worker_fopens": 17
+  },
+  "posix_default_regression": "artifacts/pad-file-linux-regression-20261102-driver.log",
+  "posix_cases_passed": [
+    "drains",
+    "default",
+    "ports-clear",
+    "physical",
+    "pressure-sensor",
+    "axes",
+    "always",
+    "other-inputs",
+    "no-host"
+  ],
+  "frozen_builds": [
+    "artifacts/async-file-frozen-build-20261102.json",
+    "artifacts/async-debug-memory-frozen-build-20261102.json"
+  ],
+  "runs": [
+    {
+      "game": "so",
+      "profile": "so-stress-30-g-20261102",
+      "report": "artifacts\\so-stress-30-g-20261102-measurement\\report.json",
+      "report_sha256": "a0aab063a9714bfc3579e9b010a73cd497710d426bb0e5acc1379b72091425ba",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-g-20261102-measurement-playing.json",
+      "executable_sha256": "fdc5eeb5195a8e9ba30b269afe0983bfc6497e5eacec0a0c9a9b5c225d114637",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 151,
+      "slot3_peak": 17,
+      "async_flags": {
+        "PAD_FILE_ASYNC": null,
+        "RSX_CAP_ASYNC": null,
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [],
+      "cache_final": "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=72 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=72",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-h-20261102",
+      "report": "artifacts\\so-stress-30-h-20261102-measurement\\report.json",
+      "report_sha256": "e0579a1a047403135144234018b137e377d5c85c31d1c64c8de81e84a76dfbee",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-h-20261102-measurement-playing.json",
+      "executable_sha256": "fdc5eeb5195a8e9ba30b269afe0983bfc6497e5eacec0a0c9a9b5c225d114637",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 153,
+      "slot3_peak": 17,
+      "async_flags": {
+        "PAD_FILE_ASYNC": null,
+        "RSX_CAP_ASYNC": null,
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [],
+      "cache_final": "[RSX-CACHE] shader_hit=64 shader_miss=0 shader_compile=0 pso_hit=71 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=64 pso_ram=71",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-i-20261102",
+      "report": "artifacts\\so-stress-30-i-20261102-measurement\\report.json",
+      "report_sha256": "dff8ce07f006e3e9e882f0d7892b534ffd2446a1a8f5886e819e7daf934c5116",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-i-20261102-measurement-playing.json",
+      "executable_sha256": "fdc5eeb5195a8e9ba30b269afe0983bfc6497e5eacec0a0c9a9b5c225d114637",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 147,
+      "slot3_peak": 17,
+      "async_flags": {
+        "PAD_FILE_ASYNC": null,
+        "RSX_CAP_ASYNC": null,
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [],
+      "cache_final": "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=72 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=72",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-j-20261102",
+      "report": "artifacts\\so-stress-30-j-20261102-measurement\\report.json",
+      "report_sha256": "831529794a3dcc9b9a00c89d8c58cff208013d58f94ef1d8cd9ae02c1f20e385",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-j-20261102-measurement-playing.json",
+      "executable_sha256": "fdc5eeb5195a8e9ba30b269afe0983bfc6497e5eacec0a0c9a9b5c225d114637",
+      "seconds": 30,
+      "fps_mean": 29.933333333333334,
+      "min_bucket": 28.0,
+      "gaps": [
+        {
+          "reader_elapsed": 24.081,
+          "gap_ms": 95.559,
+          "native_qpc_seconds": 288926.844406,
+          "native_elapsed": 23.98714609997114,
+          "pace_ms": 0.001,
+          "present_ms": 0.292,
+          "prior_fence_ms": 0.028,
+          "prior_title_ms": 0.0,
+          "tid": 80332,
+          "window_tid": 80332,
+          "speed": 1
+        }
+      ],
+      "samplers": 4,
+      "input_count": 144,
+      "slot3_peak": 17,
+      "async_flags": {
+        "PAD_FILE_ASYNC": null,
+        "RSX_CAP_ASYNC": null,
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [],
+      "cache_final": "[RSX-CACHE] shader_hit=64 shader_miss=0 shader_compile=0 pso_hit=71 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=64 pso_ram=71",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-k-20261102",
+      "report": "artifacts\\so-stress-30-k-20261102-measurement\\report.json",
+      "report_sha256": "9f3f71e92d27433fe10b8a4c21ec8884feea1b74698e4f74818bf7b663c3c0f1",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-k-20261102-measurement-playing.json",
+      "executable_sha256": "91665861ed1b63bbd7467d555eae43fd0d2c200fdc13b3b1ab450f31f4d60e7e",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 148,
+      "slot3_peak": 17,
+      "async_flags": {
+        "PAD_FILE_ASYNC": "1",
+        "RSX_CAP_ASYNC": "1",
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [
+        "[capture] async trigger worker ready",
+        "[cellPad] PAD_FILE async worker ready"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=64 shader_miss=0 shader_compile=0 pso_hit=71 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=64 pso_ram=71",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-l-20261102",
+      "report": "artifacts\\so-stress-30-l-20261102-measurement\\report.json",
+      "report_sha256": "ac507aeb71cd5398fd4343a4f60b7f047239e99454ed9e66de93a436d00edbf2",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-l-20261102-measurement-playing.json",
+      "executable_sha256": "91665861ed1b63bbd7467d555eae43fd0d2c200fdc13b3b1ab450f31f4d60e7e",
+      "seconds": 30,
+      "fps_mean": 27.147142857142853,
+      "min_bucket": 3.43,
+      "gaps": [
+        {
+          "reader_elapsed": 9.525,
+          "gap_ms": 174.704,
+          "native_qpc_seconds": 290358.393496,
+          "native_elapsed": 9.491289599973243,
+          "pace_ms": 21.196,
+          "present_ms": 144.164,
+          "prior_fence_ms": 0.026,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.448,
+          "gap_ms": 575.831,
+          "native_qpc_seconds": 290358.998149,
+          "native_elapsed": 10.09594259998994,
+          "pace_ms": 3.373,
+          "present_ms": 563.336,
+          "prior_fence_ms": 0.025,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.449,
+          "gap_ms": 70.703,
+          "native_qpc_seconds": 290359.068852,
+          "native_elapsed": 10.166645599994808,
+          "pace_ms": 0.0,
+          "present_ms": 21.901,
+          "prior_fence_ms": 0.033,
+          "prior_title_ms": 28.439,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.449,
+          "gap_ms": 184.81,
+          "native_qpc_seconds": 290359.253663,
+          "native_elapsed": 10.351456600008532,
+          "pace_ms": 0.0,
+          "present_ms": 0.562,
+          "prior_fence_ms": 0.021,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.449,
+          "gap_ms": 52.949,
+          "native_qpc_seconds": 290359.306612,
+          "native_elapsed": 10.404405599983875,
+          "pace_ms": 22.545,
+          "present_ms": 19.517,
+          "prior_fence_ms": 0.051,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 12.092,
+          "gap_ms": 106.366,
+          "native_qpc_seconds": 290359.452092,
+          "native_elapsed": 10.549885599990375,
+          "pace_ms": 0.0,
+          "present_ms": 0.402,
+          "prior_fence_ms": 0.026,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 12.092,
+          "gap_ms": 1299.697,
+          "native_qpc_seconds": 290360.751789,
+          "native_elapsed": 11.849582599999849,
+          "pace_ms": 26.069,
+          "present_ms": 1266.252,
+          "prior_fence_ms": 0.018,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 12.092,
+          "gap_ms": 218.643,
+          "native_qpc_seconds": 290360.970432,
+          "native_elapsed": 12.068225600000005,
+          "pace_ms": 0.0,
+          "present_ms": 0.437,
+          "prior_fence_ms": 0.023,
+          "prior_title_ms": 97.959,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 13.19,
+          "gap_ms": 51.93,
+          "native_qpc_seconds": 290361.689796,
+          "native_elapsed": 12.787589600018691,
+          "pace_ms": 23.991,
+          "present_ms": 19.327,
+          "prior_fence_ms": 0.018,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 13.19,
+          "gap_ms": 137.505,
+          "native_qpc_seconds": 290361.983006,
+          "native_elapsed": 13.080799599993043,
+          "pace_ms": 0.0,
+          "present_ms": 0.372,
+          "prior_fence_ms": 0.02,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 13.75,
+          "gap_ms": 61.101,
+          "native_qpc_seconds": 290362.453686,
+          "native_elapsed": 13.551479600020684,
+          "pace_ms": 0.0,
+          "present_ms": 0.393,
+          "prior_fence_ms": 0.014,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 13.987,
+          "gap_ms": 112.3,
+          "native_qpc_seconds": 290362.87297,
+          "native_elapsed": 13.970763600023929,
+          "pace_ms": 0.0,
+          "present_ms": 0.321,
+          "prior_fence_ms": 0.019,
+          "prior_title_ms": 14.599,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 15.417,
+          "gap_ms": 55.737,
+          "native_qpc_seconds": 290364.311889,
+          "native_elapsed": 15.40968260000227,
+          "pace_ms": 0.0,
+          "present_ms": 0.29,
+          "prior_fence_ms": 0.019,
+          "prior_title_ms": 0.0,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 27.239,
+          "gap_ms": 905.123,
+          "native_qpc_seconds": 290375.917784,
+          "native_elapsed": 27.01557759998832,
+          "pace_ms": 0.0,
+          "present_ms": 0.484,
+          "prior_fence_ms": 0.038,
+          "prior_title_ms": 3.46,
+          "tid": 97744,
+          "window_tid": 97744,
+          "speed": 1
+        }
+      ],
+      "samplers": 4,
+      "input_count": 121,
+      "slot3_peak": 18,
+      "async_flags": {
+        "PAD_FILE_ASYNC": null,
+        "RSX_CAP_ASYNC": null,
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [],
+      "cache_final": "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=72 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=72",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-m-20261102",
+      "report": "artifacts\\so-stress-30-m-20261102-measurement\\report.json",
+      "report_sha256": "a77cef2402b68311d572a4659adbef84fe79d96ab4ff3896f3f09681cef517e6",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-m-20261102-measurement-playing.json",
+      "executable_sha256": "91665861ed1b63bbd7467d555eae43fd0d2c200fdc13b3b1ab450f31f4d60e7e",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 153,
+      "slot3_peak": 17,
+      "async_flags": {
+        "PAD_FILE_ASYNC": "1",
+        "RSX_CAP_ASYNC": "1",
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [
+        "[capture] async trigger worker ready",
+        "[cellPad] PAD_FILE async worker ready"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=72 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=72",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-n-20261102",
+      "report": "artifacts\\so-stress-30-n-20261102-measurement\\report.json",
+      "report_sha256": "bbcee90e27bd42b649fbbeefb708a740855d7d799c09b48756618c15b797d62d",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-n-20261102-measurement-playing.json",
+      "executable_sha256": "f1710ff33933d4e1492e86dc8364b82639c4f97fb17bef094cac06083356077b",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 150,
+      "slot3_peak": 17,
+      "async_flags": {
+        "PAD_FILE_ASYNC": "1",
+        "RSX_CAP_ASYNC": "1",
+        "DSIGN_MEM_ASYNC": "1"
+      },
+      "async_worker_logs": [
+        "[capture] async trigger worker ready",
+        "[cellPad] PAD_FILE async worker ready"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=72 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=72",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "hc",
+      "profile": "hc-stress-30-f-20261102",
+      "report": "artifacts\\hc-stress-30-f-20261102-measurement\\report.json",
+      "report_sha256": "745bcfaddf2dc5d50313eca18c33c1e0db67052e9b93eec325115536dfb33099",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-f-20261102-measurement-playing.json",
+      "executable_sha256": "91665861ed1b63bbd7467d555eae43fd0d2c200fdc13b3b1ab450f31f4d60e7e",
+      "seconds": 20,
+      "fps_mean": 26.442777777777778,
+      "min_bucket": 0.74,
+      "gaps": [
+        {
+          "reader_elapsed": 7.536,
+          "gap_ms": 516.345,
+          "native_qpc_seconds": 290585.949674,
+          "native_elapsed": 7.480366799980402,
+          "pace_ms": 0.0,
+          "present_ms": 492.248,
+          "prior_fence_ms": 0.027,
+          "prior_title_ms": 0.0,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.089,
+          "gap_ms": 232.163,
+          "native_qpc_seconds": 290586.181838,
+          "native_elapsed": 7.712530800024979,
+          "pace_ms": 0.0,
+          "present_ms": 53.457,
+          "prior_fence_ms": 0.032,
+          "prior_title_ms": 19.041,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.089,
+          "gap_ms": 232.338,
+          "native_qpc_seconds": 290586.414176,
+          "native_elapsed": 7.944868799997494,
+          "pace_ms": 0.0,
+          "present_ms": 0.456,
+          "prior_fence_ms": 0.022,
+          "prior_title_ms": 0.0,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.438,
+          "gap_ms": 2312.259,
+          "native_qpc_seconds": 290588.726434,
+          "native_elapsed": 10.257126800017431,
+          "pace_ms": 0.0,
+          "present_ms": 0.527,
+          "prior_fence_ms": 0.029,
+          "prior_title_ms": 51.208,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 11.149,
+          "gap_ms": 177.85,
+          "native_qpc_seconds": 290589.394654,
+          "native_elapsed": 10.92534680000972,
+          "pace_ms": 0.0,
+          "present_ms": 0.537,
+          "prior_fence_ms": 0.03,
+          "prior_title_ms": 0.0,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 11.606,
+          "gap_ms": 68.268,
+          "native_qpc_seconds": 290589.73342,
+          "native_elapsed": 11.26411280001048,
+          "pace_ms": 0.0,
+          "present_ms": 0.754,
+          "prior_fence_ms": 0.021,
+          "prior_title_ms": 46.906,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 11.606,
+          "gap_ms": 130.053,
+          "native_qpc_seconds": 290589.863472,
+          "native_elapsed": 11.394164800003637,
+          "pace_ms": 0.0,
+          "present_ms": 0.512,
+          "prior_fence_ms": 0.017,
+          "prior_title_ms": 0.0,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 13.98,
+          "gap_ms": 137.2,
+          "native_qpc_seconds": 290592.345688,
+          "native_elapsed": 13.876380799978506,
+          "pace_ms": 0.0,
+          "present_ms": 0.516,
+          "prior_fence_ms": 0.021,
+          "prior_title_ms": 0.0,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 14.926,
+          "gap_ms": 65.303,
+          "native_qpc_seconds": 290593.384928,
+          "native_elapsed": 14.915620799991302,
+          "pace_ms": 0.0,
+          "present_ms": 0.25,
+          "prior_fence_ms": 0.021,
+          "prior_title_ms": 0.0,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 17.767,
+          "gap_ms": 135.045,
+          "native_qpc_seconds": 290596.209335,
+          "native_elapsed": 17.740027800027747,
+          "pace_ms": 0.001,
+          "present_ms": 0.501,
+          "prior_fence_ms": 0.042,
+          "prior_title_ms": 0.0,
+          "tid": 71972,
+          "window_tid": 71972,
+          "speed": 1
+        }
+      ],
+      "samplers": 0,
+      "input_count": 36,
+      "slot3_peak": null,
+      "async_flags": {
+        "PAD_FILE_ASYNC": "1",
+        "RSX_CAP_ASYNC": "1",
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [
+        "[capture] async trigger worker ready",
+        "[cellPad] PAD_FILE async worker ready"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=93 shader_miss=0 shader_compile=0 pso_hit=111 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=93 pso_ram=111",
+      "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "hc",
+      "profile": "hc-stress-30-g-20261102",
+      "report": "artifacts\\hc-stress-30-g-20261102-measurement\\report.json",
+      "report_sha256": "35e200e1c516a3ae6098cac76d57d808fc8ad683cc7936bb3f6e52c43c0d9357",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-g-20261102-measurement-playing.json",
+      "executable_sha256": "f1710ff33933d4e1492e86dc8364b82639c4f97fb17bef094cac06083356077b",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 78,
+      "slot3_peak": null,
+      "async_flags": {
+        "PAD_FILE_ASYNC": "1",
+        "RSX_CAP_ASYNC": "1",
+        "DSIGN_MEM_ASYNC": "1"
+      },
+      "async_worker_logs": [
+        "[capture] async trigger worker ready",
+        "[cellPad] PAD_FILE async worker ready"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=93 shader_miss=0 shader_compile=0 pso_hit=107 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=93 pso_ram=107",
+      "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "tr",
+      "profile": "tr-stress-30-t-20261102",
+      "report": "artifacts\\tr-stress-30-t-20261102-measurement\\report.json",
+      "report_sha256": "abe432bbf64ac9bce86a4171bbf2e0972e968adf29b8221d925fcf3488425fc5",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-t-20261102-measurement-playing.json",
+      "executable_sha256": "91665861ed1b63bbd7467d555eae43fd0d2c200fdc13b3b1ab450f31f4d60e7e",
+      "seconds": 30,
+      "fps_mean": 30.019999999999996,
+      "min_bucket": 29.53,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 75,
+      "slot3_peak": null,
+      "async_flags": {
+        "PAD_FILE_ASYNC": "1",
+        "RSX_CAP_ASYNC": "1",
+        "DSIGN_MEM_ASYNC": null
+      },
+      "async_worker_logs": [
+        "[capture] async trigger worker ready",
+        "[cellPad] PAD_FILE async worker ready"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=115 shader_miss=0 shader_compile=0 pso_hit=133 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=115 pso_ram=133",
+      "outcome": "Native course interval measured; stress input and requested samplers completed",
+      "profile_unchanged": null
+    },
+    {
+      "game": "tr",
+      "profile": "tr-stress-30-u-20261102",
+      "report": "artifacts\\tr-stress-30-u-20261102-measurement\\report.json",
+      "report_sha256": "53af676b86b401d2c0db6401d771ed4b45dcf4aa782e0fa78ae647e3c1e6f6a2",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-u-20261102-measurement-playing.json",
+      "executable_sha256": "f1710ff33933d4e1492e86dc8364b82639c4f97fb17bef094cac06083356077b",
+      "seconds": 30,
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "samplers": 4,
+      "input_count": 77,
+      "slot3_peak": null,
+      "async_flags": {
+        "PAD_FILE_ASYNC": "1",
+        "RSX_CAP_ASYNC": "1",
+        "DSIGN_MEM_ASYNC": "1"
+      },
+      "async_worker_logs": [
+        "[capture] async trigger worker ready",
+        "[cellPad] PAD_FILE async worker ready"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=116 shader_miss=0 shader_compile=0 pso_hit=134 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=116 pso_ram=134",
+      "outcome": "Native course interval measured; stress input and requested samplers completed",
+      "profile_unchanged": null
+    }
+  ],
+  "direct_stack_evidence": [
+    {
+      "source": "artifacts\\so-stress-30-j-unwound-gaps-20261102.json",
+      "sha256": "800640e245499e5adbb13b52a64bfd6193929f4c2aa837c1c6f4732e4805bf5a",
+      "render_tid": 80332,
+      "gaps": [
+        {
+          "gap": {
+            "reader_elapsed": 24.081,
+            "gap_ms": 95.559,
+            "native_qpc_seconds": 288926.844406,
+            "native_elapsed": 23.98714609997114,
+            "pace_ms": 0.001,
+            "present_ms": 0.292,
+            "prior_fence_ms": 0.028,
+            "prior_title_ms": 0.0,
+            "tid": 80332,
+            "window_tid": 80332,
+            "speed": 1
+          },
+          "snapshot_count": 6,
+          "top_chains": [
+            {
+              "chain": "ntdll.dll+0x161864 > KERNELBASE.dll+0x26217 > KERNELBASE.dll+0x27887 > ucrtbase.dll+0x1f31c > ucrtbase.dll+0x1fe57 > ucrtbase.dll+0x622e5 > ucrtbase.dll+0x61f76 > ucrtbase.dll+0x61c26 > render_frame@6787 > d3d12_sync@6905 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661",
+              "samples": 5
+            },
+            {
+              "chain": "ucrtbase.dll+0x315d7 > ucrtbase.dll+0x31481 > guest_fb_present@5080 > render_frame@6532 > d3d12_sync@6905 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661 > cellGcm_rsx_process_fifo@2044 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "source": "artifacts\\so-stress-30-l-unwound-gaps-20261102.json",
+      "sha256": "e2cab8af8122d2ff3dc705db2b15c913cfa72f549a77c43adebd2576d57bfd02",
+      "render_tid": 97744,
+      "gaps": [
+        {
+          "gap": {
+            "reader_elapsed": 9.525,
+            "gap_ms": 174.704,
+            "native_qpc_seconds": 290358.393496,
+            "native_elapsed": 9.491289599973243,
+            "pace_ms": 21.196,
+            "present_ms": 144.164,
+            "prior_fence_ms": 0.026,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 12,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x5824 > D3D12Core.dll+0x1645d > D3D12Core.dll+0x15eff > dxgi.dll+0xa1fcc > dxgi.dll+0x62bab > dxgi.dll+0x6362c > dxgi.dll+0x14357 > dxgi.dll+0x19f0c > dxgi.dll+0x196aa > render_frame@6835 > rsx_d3d12_backend_present@9182 > present_guest_frame@304",
+              "samples": 10
+            },
+            {
+              "chain": "ucrtbase.dll+0x315d3 > ucrtbase.dll+0x31481 > d3d12_draw_arrays@8202 > rsx_process_method@1050 > gcm_3d_method@2116 > gcm_rsx_process_fifo_unlocked@2654 > cellGcm_rsx_process_fifo@2044 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 10.448,
+            "gap_ms": 575.831,
+            "native_qpc_seconds": 290358.998149,
+            "native_elapsed": 10.09594259998994,
+            "pace_ms": 3.373,
+            "present_ms": 563.336,
+            "prior_fence_ms": 0.025,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 37,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x5824 > D3D12Core.dll+0x1645d > D3D12Core.dll+0x15eff > dxgi.dll+0xa1fcc > dxgi.dll+0x62bab > dxgi.dll+0x6362c > dxgi.dll+0x14357 > dxgi.dll+0x19f0c > dxgi.dll+0x196aa > render_frame@6835 > rsx_d3d12_backend_present@9182 > present_guest_frame@304",
+              "samples": 36
+            },
+            {
+              "chain": "ntdll.dll+0x160e44 > KERNELBASE.dll+0x1be9f > precise_host_wait@40 > guest_clock_sleep_us@130 > pace_display_frame@4756 > render_frame@6827 > rsx_d3d12_backend_present@9182 > present_guest_frame@304 > frame_clock@379 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 10.449,
+            "gap_ms": 70.703,
+            "native_qpc_seconds": 290359.068852,
+            "native_elapsed": 10.166645599994808,
+            "pace_ms": 0.0,
+            "present_ms": 21.901,
+            "prior_fence_ms": 0.033,
+            "prior_title_ms": 28.439,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 2,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x1364 > USER32.dll+0x17e6b > USER32.dll+0x19c99 > uxtheme.dll+0x67bd > uxtheme.dll+0x58f9 > uxtheme.dll+0x88d6 > uxtheme.dll+0x745e > USER32.dll+0xc53c > USER32.dll+0x152c6 > USER32.dll+0x17035 > USER32.dll+0x16450 > USER32.dll+0x5bc3b",
+              "samples": 1
+            },
+            {
+              "chain": "ntdll.dll+0x161864 > KERNELBASE.dll+0x26217 > KERNELBASE.dll+0x27887 > ucrtbase.dll+0x1f31c > ucrtbase.dll+0x1fe57 > ucrtbase.dll+0x622e5 > ucrtbase.dll+0x61f76 > ucrtbase.dll+0x61c26 > render_frame@6797 > d3d12_sync@6915 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 10.449,
+            "gap_ms": 184.81,
+            "native_qpc_seconds": 290359.253663,
+            "native_elapsed": 10.351456600008532,
+            "pace_ms": 0.0,
+            "present_ms": 0.562,
+            "prior_fence_ms": 0.021,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 10,
+          "top_chains": [
+            {
+              "chain": "ntdll.dll+0x160e44 > KERNELBASE.dll+0x1be9f > wait_for_gpu_impl@1622 > wait_for_gpu@1643 > render_frame@6602 > d3d12_sync@6915 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661 > cellGcm_rsx_process_fifo@2044 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 9
+            },
+            {
+              "chain": "nvwgf2umx.dll+0x362129 > nvwgf2umx.dll+0x6dab6d > render_frame@5957 > d3d12_sync@6915 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661 > cellGcm_rsx_process_fifo@2044 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 10.449,
+            "gap_ms": 52.949,
+            "native_qpc_seconds": 290359.306612,
+            "native_elapsed": 10.404405599983875,
+            "pace_ms": 22.545,
+            "present_ms": 19.517,
+            "prior_fence_ms": 0.051,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 3,
+          "top_chains": [
+            {
+              "chain": "ntdll.dll+0x161444 > ntdll.dll+0xd3924 > KERNELBASE.dll+0x8bb01 > frame_clock@327 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            },
+            {
+              "chain": "ntdll.dll+0x160e44 > KERNELBASE.dll+0x1be9f > precise_host_wait@40 > guest_clock_sleep_us@130 > pace_display_frame@4756 > render_frame@6827 > rsx_d3d12_backend_present@9182 > present_guest_frame@304 > frame_clock@379 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 12.092,
+            "gap_ms": 106.366,
+            "native_qpc_seconds": 290359.452092,
+            "native_elapsed": 10.549885599990375,
+            "pace_ms": 0.0,
+            "present_ms": 0.402,
+            "prior_fence_ms": 0.026,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 7,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x12e4 > USER32.dll+0x119bf > USER32.dll+0x11789 > rsx_d3d12_backend_pump_messages@9083 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 6
+            },
+            {
+              "chain": "ntdll.dll+0x161444 > ntdll.dll+0xd3924 > KERNELBASE.dll+0x8bb01 > frame_clock@327 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 12.092,
+            "gap_ms": 1299.697,
+            "native_qpc_seconds": 290360.751789,
+            "native_elapsed": 11.849582599999849,
+            "pace_ms": 26.069,
+            "present_ms": 1266.252,
+            "prior_fence_ms": 0.018,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 81,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x5824 > D3D12Core.dll+0x1645d > D3D12Core.dll+0x15eff > dxgi.dll+0xa1fcc > dxgi.dll+0x62bab > dxgi.dll+0x6362c > dxgi.dll+0x14357 > dxgi.dll+0x19f0c > dxgi.dll+0x196aa > render_frame@6835 > rsx_d3d12_backend_present@9182 > present_guest_frame@304",
+              "samples": 78
+            },
+            {
+              "chain": "ntdll.dll+0x160e44 > KERNELBASE.dll+0x1be9f > precise_host_wait@40 > guest_clock_sleep_us@130 > pace_display_frame@4756 > render_frame@6827 > rsx_d3d12_backend_present@9182 > present_guest_frame@304 > frame_clock@379 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 2
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 12.092,
+            "gap_ms": 218.643,
+            "native_qpc_seconds": 290360.970432,
+            "native_elapsed": 12.068225600000005,
+            "pace_ms": 0.0,
+            "present_ms": 0.437,
+            "prior_fence_ms": 0.023,
+            "prior_title_ms": 97.959,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 14,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x1364 > USER32.dll+0x17e6b > USER32.dll+0x19c99 > uxtheme.dll+0x67bd > uxtheme.dll+0x58f9 > uxtheme.dll+0x88d6 > uxtheme.dll+0x745e > USER32.dll+0xc53c > USER32.dll+0x152c6 > USER32.dll+0x17035 > USER32.dll+0x16450 > USER32.dll+0x5bc3b",
+              "samples": 6
+            },
+            {
+              "chain": "win32u.dll+0x12e4 > USER32.dll+0x119bf > USER32.dll+0x11789 > rsx_d3d12_backend_pump_messages@9083 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 5
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 13.19,
+            "gap_ms": 51.93,
+            "native_qpc_seconds": 290361.689796,
+            "native_elapsed": 12.787589600018691,
+            "pace_ms": 23.991,
+            "present_ms": 19.327,
+            "prior_fence_ms": 0.018,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 3,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x5824 > D3D12Core.dll+0x1645d > D3D12Core.dll+0x15eff > dxgi.dll+0xa1fcc > dxgi.dll+0x62bab > dxgi.dll+0x6362c > dxgi.dll+0x14357 > dxgi.dll+0x19f0c > dxgi.dll+0x196aa > render_frame@6835 > rsx_d3d12_backend_present@9182 > present_guest_frame@304",
+              "samples": 2
+            },
+            {
+              "chain": "ntdll.dll+0x164bd0 > nvwgf2umx.dll+0x229753 > nvwgf2umx.dll+0x22a007 > nvwgf2umx.dll+0x7e059b > nvwgf2umx.dll+0x7cfec6 > nvwgf2umx.dll+0x745cea > nvwgf2umx.dll+0x6f6968 > D3D12Core.dll+0x130f3 > D3D12Core.dll+0x12bdf > render_frame@5275 > d3d12_sync@6915 > gcm_retire_user_command@2098",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 13.19,
+            "gap_ms": 137.505,
+            "native_qpc_seconds": 290361.983006,
+            "native_elapsed": 13.080799599993043,
+            "pace_ms": 0.0,
+            "present_ms": 0.372,
+            "prior_fence_ms": 0.02,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 9,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x12e4 > USER32.dll+0x119bf > USER32.dll+0x11789 > rsx_d3d12_backend_pump_messages@9083 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 8
+            },
+            {
+              "chain": "vp_upload_tex_slot@3382 > render_frame@5739 > d3d12_sync@6915 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661 > cellGcm_rsx_process_fifo@2044 > frame_clock@332 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 13.75,
+            "gap_ms": 61.101,
+            "native_qpc_seconds": 290362.453686,
+            "native_elapsed": 13.551479600020684,
+            "pace_ms": 0.0,
+            "present_ms": 0.393,
+            "prior_fence_ms": 0.014,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 4,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x12e4 > USER32.dll+0x119bf > USER32.dll+0x11789 > rsx_d3d12_backend_pump_messages@9083 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 3
+            },
+            {
+              "chain": "ntdll.dll+0x6bafd > perf_now@621 > render_frame@5742 > d3d12_sync@6915 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661 > cellGcm_rsx_process_fifo@2044 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 13.987,
+            "gap_ms": 112.3,
+            "native_qpc_seconds": 290362.87297,
+            "native_elapsed": 13.970763600023929,
+            "pace_ms": 0.0,
+            "present_ms": 0.321,
+            "prior_fence_ms": 0.019,
+            "prior_title_ms": 14.599,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 7,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x12e4 > USER32.dll+0x119bf > USER32.dll+0x11789 > rsx_d3d12_backend_pump_messages@9083 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 3
+            },
+            {
+              "chain": "win32u.dll+0x8a64 > unmapped+0x7fffd3cb4720",
+              "samples": 2
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 15.417,
+            "gap_ms": 55.737,
+            "native_qpc_seconds": 290364.311889,
+            "native_elapsed": 15.40968260000227,
+            "pace_ms": 0.0,
+            "present_ms": 0.29,
+            "prior_fence_ms": 0.019,
+            "prior_title_ms": 0.0,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 4,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x12e4 > USER32.dll+0x119bf > USER32.dll+0x11789 > rsx_d3d12_backend_pump_messages@9083 > frame_clock@366 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 3
+            },
+            {
+              "chain": "ucrtbase.dll+0x315d3 > ucrtbase.dll+0x31481 > d3d12_draw_arrays@8157 > rsx_process_method@1050 > gcm_3d_method@2116 > gcm_rsx_process_fifo_unlocked@2654 > cellGcm_rsx_process_fifo@2044 > frame_clock@332 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        },
+        {
+          "gap": {
+            "reader_elapsed": 27.239,
+            "gap_ms": 905.123,
+            "native_qpc_seconds": 290375.917784,
+            "native_elapsed": 27.01557759998832,
+            "pace_ms": 0.0,
+            "present_ms": 0.484,
+            "prior_fence_ms": 0.038,
+            "prior_title_ms": 3.46,
+            "tid": 97744,
+            "window_tid": 97744,
+            "speed": 1
+          },
+          "snapshot_count": 59,
+          "top_chains": [
+            {
+              "chain": "win32u.dll+0x5ec4 > D3D12Core.dll+0x1678a > D3D12Core.dll+0x6f5d1 > D3D12Core.dll+0x88a35 > wait_for_gpu_impl@1608 > wait_for_gpu@1643 > render_frame@5238 > d3d12_sync@6915 > gcm_retire_user_command@2098 > gcm_rsx_process_fifo_unlocked@2661 > cellGcm_rsx_process_fifo@2044 > frame_clock@366",
+              "samples": 57
+            },
+            {
+              "chain": "ntdll.dll+0x161444 > ntdll.dll+0xd3924 > KERNELBASE.dll+0x8bb01 > frame_clock@327 > KERNEL32.DLL+0x2cd87 > ntdll.dll+0xacaec",
+              "samples": 1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "findings": [
+    "SO j95.559ms: capture marker fopen(render_frame6787), simultaneous PAD_FILE admission fopen(cellPadGetData1022); ntdll0x161864 resolves to Nt/ZwCreateFile+0x14.",
+    "Opt-in PAD_FILE_ASYNC and RSX_CAP_ASYNC keep file ACK/positive-report behavior while workers do IO; defaults stay synchronous.",
+    "DSIGN_MEM_ASYNC services read-only non-atomic snapshots on the control worker; default remains original render-poll point.",
+    "Native F171 HC g/SO n/TR u: each30sec,all30FPS/min30,no>50ms. Three short isolated windows, not full-game stability.",
+    "SO l1299.697ms: Present1266.252ms,78 render snapshots in NtGdiDdDDIPresent+0x14.",
+    "SO l905.123ms:57 snapshots in GPU synchronization near wait_for_gpu_impl1608. prior_fence does not cover every internal synchronization call.",
+    "SO l218.643ms includes USER32/uxtheme message handling; delays are not all shader compilation or interpreter cost."
+  ],
+  "limitations": [
+    "Hidden native swapchains may be affected by driver/compositor/global host activity. Foreground/manual acceptance pending.",
+    "No blanket gain inferred from one off/on pair; passing baseline g/h/i and failed async HC f are retained.",
+    "Internal file-driven tests differ from physical-controller gameplay; this directly improves diagnostic transport.",
+    "Snapshot counts include waits, not CPU-time percentages. Original273/174ms events are not retrospectively assigned a cause.",
+    "Shader importer/.rtsc parsing, all-level wins and complete image/video localization are unfinished."
+  ]
+}

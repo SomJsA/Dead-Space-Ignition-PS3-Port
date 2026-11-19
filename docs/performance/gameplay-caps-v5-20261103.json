@@ -1,0 +1,504 @@
+{
+  "date": "2026-11-03",
+  "scope": "User-requested V5 cap60/cap120 comparison, actual same frozen user executable, hidden window, 1280x720 backbuffer, 1x gameplay, one 30-second pressure interval per game/cap. No Computer Use or host input.",
+  "analysis": {
+    "kind": "User-requested three-game cap60/cap120 V5 comparison; selected stages only",
+    "trials": [
+      {
+        "profile": "hc-stress-60-u-20261103",
+        "mode": "1",
+        "max_fps": 60,
+        "stamp": "20261103-093336-530",
+        "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+        "pdb_sha256": "5eb2be1a31968585e2ae73f32cd7f4d0100ce36733a3fa724598ee8a9f69ae61",
+        "report": "artifacts\\hc-stress-60-u-20261103-measurement\\report.json",
+        "report_sha256": "4b6c23b1d000f8b35a11e11b8b955ac919c372e0b22d5dd297877add6fc2ba96",
+        "stderr_sha256": "e710fe8ca95100653697febce88ff0dd1ffcaef669a0e1e8fa01ce8a6308535f",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-u-20261103-measurement-playing.json",
+        "measurement_sha256": "64ee81cbc3dcdc7ec0210a4f4ed1f700418d94ec9b4d039a974603f0ba8e1b19",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 41.452413793103446,
+        "min_bucket_fps": 38.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 2.9883931882765102,
+        "top_cpu_threads": [
+          {
+            "tid": 66976,
+            "cpu_ms": 28156.25,
+            "average_cores": 0.9378
+          },
+          {
+            "tid": 67528,
+            "cpu_ms": 25921.875,
+            "average_cores": 0.8634
+          },
+          {
+            "tid": 21980,
+            "cpu_ms": 19562.5,
+            "average_cores": 0.6516
+          },
+          {
+            "tid": 62280,
+            "cpu_ms": 9921.875,
+            "average_cores": 0.3305
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 19718,
+          "mean_ms": 0.29818,
+          "max_ms": 2.477056,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "game": "Hardware Crack / laser rotation",
+        "max_bucket_fps": 44.0,
+        "backbuffer_dimensions": [
+          1280,
+          720
+        ],
+        "display_sample_count": 29,
+        "mean_command_batches_per_second": 123.2703448275862,
+        "native_so_clock_ratio": null,
+        "stress_inputs": 90,
+        "max_native_mobile_category3": null,
+        "max_native_total_entities": null,
+        "profile_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0"
+      },
+      {
+        "profile": "hc-stress-120-a-20261103",
+        "mode": "1",
+        "max_fps": 120,
+        "stamp": "20261103-093535-623",
+        "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+        "pdb_sha256": "5eb2be1a31968585e2ae73f32cd7f4d0100ce36733a3fa724598ee8a9f69ae61",
+        "report": "artifacts\\hc-stress-120-a-20261103-measurement\\report.json",
+        "report_sha256": "23bb82c11dc5ce0e3c9938eb4ddd885690e4e32ae7fec9ebb09fe9ee541a9149",
+        "stderr_sha256": "984f976d67d9e590a1a40aa29190c039ef4d711acfd79cc7ea97597296cde1e0",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-120-a-20261103-measurement-playing.json",
+        "measurement_sha256": "9ffbe1a901d44e213968498c9f775611a86eea007f8419bc159eccf757739ef0",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 41.55166666666667,
+        "min_bucket_fps": 38.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 3.0165966026344426,
+        "top_cpu_threads": [
+          {
+            "tid": 65572,
+            "cpu_ms": 28312.5,
+            "average_cores": 0.9393
+          },
+          {
+            "tid": 4176,
+            "cpu_ms": 26203.125,
+            "average_cores": 0.8694
+          },
+          {
+            "tid": 55128,
+            "cpu_ms": 19437.5,
+            "average_cores": 0.6449
+          },
+          {
+            "tid": 55024,
+            "cpu_ms": 10078.125,
+            "average_cores": 0.3344
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 19999,
+          "mean_ms": 0.300752,
+          "max_ms": 2.466816,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "game": "Hardware Crack / laser rotation",
+        "max_bucket_fps": 44.0,
+        "backbuffer_dimensions": [
+          1280,
+          720
+        ],
+        "display_sample_count": 30,
+        "mean_command_batches_per_second": 120.10933333333334,
+        "native_so_clock_ratio": null,
+        "stress_inputs": 86,
+        "max_native_mobile_category3": null,
+        "max_native_total_entities": null,
+        "profile_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0"
+      },
+      {
+        "profile": "so-stress-60-u-20261103",
+        "mode": "1",
+        "max_fps": 60,
+        "stamp": "20261103-093733-576",
+        "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+        "pdb_sha256": "5eb2be1a31968585e2ae73f32cd7f4d0100ce36733a3fa724598ee8a9f69ae61",
+        "report": "artifacts\\so-stress-60-u-20261103-measurement\\report.json",
+        "report_sha256": "48cf124f43a3a96c2729a02841c67402ab9ba9b63dd55df7c107f0139e213fca",
+        "stderr_sha256": "c36674fbac1dbb3c04636657cff9de3d57c4d821c2ee528d2c263371b1172c98",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-u-20261103-measurement-playing.json",
+        "measurement_sha256": "01ac8572ce02daf41b3bc1af569b1fdb329bde8b1eec799d18b5a9b5ce78b3a3",
+        "native_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 59.96666666666667,
+        "min_bucket_fps": 59.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 1.9736939269717897,
+        "top_cpu_threads": [
+          {
+            "tid": 35788,
+            "cpu_ms": 26203.125,
+            "average_cores": 0.8696
+          },
+          {
+            "tid": 45012,
+            "cpu_ms": 11875.0,
+            "average_cores": 0.3941
+          },
+          {
+            "tid": 63164,
+            "cpu_ms": 7125.0,
+            "average_cores": 0.2365
+          },
+          {
+            "tid": 47896,
+            "cpu_ms": 6796.875,
+            "average_cores": 0.2256
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 19316,
+          "mean_ms": 0.083518,
+          "max_ms": 1.099776,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "game": "System Override / deployment pressure",
+        "max_bucket_fps": 60.0,
+        "backbuffer_dimensions": [
+          1280,
+          720
+        ],
+        "display_sample_count": 30,
+        "mean_command_batches_per_second": 122.5,
+        "native_so_clock_ratio": {
+          "native_seconds": 38.166084,
+          "wall_seconds_low": 37.9520405,
+          "wall_seconds_high": 38.3505223,
+          "native_per_wall_low": 0.9951907226045783,
+          "native_per_wall_high": 1.0056398416838745,
+          "scope": "Includes setup/observations around the measurement; non-atomic read timestamps bound each clock sample."
+        },
+        "stress_inputs": 194,
+        "max_native_mobile_category3": 18,
+        "max_native_total_entities": 59,
+        "profile_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec"
+      },
+      {
+        "profile": "so-stress-120-a-20261103",
+        "mode": "1",
+        "max_fps": 120,
+        "stamp": "20261103-093911-634",
+        "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+        "pdb_sha256": "5eb2be1a31968585e2ae73f32cd7f4d0100ce36733a3fa724598ee8a9f69ae61",
+        "report": "artifacts\\so-stress-120-a-20261103-measurement\\report.json",
+        "report_sha256": "2989fd11eb384e64d35f7c5d6b6a79074e4a8d430e5259f4d31d10f8dacf8710",
+        "stderr_sha256": "a0dea9df6a4685acae8a91de0aaaed3c2e773def73588dfc85378eecf469eb15",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-120-a-20261103-measurement-playing.json",
+        "measurement_sha256": "d8071bd44e4b2b2e03e4a82211c8e1618a3b6d00ec102f0d1e28a2c460f5fca1",
+        "native_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 60.0,
+        "min_bucket_fps": 60.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 1.9985665729923576,
+        "top_cpu_threads": [
+          {
+            "tid": 63680,
+            "cpu_ms": 26218.75,
+            "average_cores": 0.8684
+          },
+          {
+            "tid": 65396,
+            "cpu_ms": 12500.0,
+            "average_cores": 0.414
+          },
+          {
+            "tid": 55276,
+            "cpu_ms": 7281.25,
+            "average_cores": 0.2412
+          },
+          {
+            "tid": 61976,
+            "cpu_ms": 6968.75,
+            "average_cores": 0.2308
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 19797,
+          "mean_ms": 0.082308,
+          "max_ms": 1.094656,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "game": "System Override / deployment pressure",
+        "max_bucket_fps": 60.0,
+        "backbuffer_dimensions": [
+          1280,
+          720
+        ],
+        "display_sample_count": 30,
+        "mean_command_batches_per_second": 124.66666666666667,
+        "native_so_clock_ratio": {
+          "native_seconds": 38.066084000000004,
+          "wall_seconds_low": 37.8703804,
+          "wall_seconds_high": 38.2551455,
+          "native_per_wall_low": 0.9950578805144005,
+          "native_per_wall_high": 1.0051677220543578,
+          "scope": "Includes setup/observations around the measurement; non-atomic read timestamps bound each clock sample."
+        },
+        "stress_inputs": 189,
+        "max_native_mobile_category3": 18,
+        "max_native_total_entities": 61,
+        "profile_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec"
+      },
+      {
+        "profile": "tr-stress-60-u-20261103",
+        "mode": "1",
+        "max_fps": 60,
+        "stamp": "20261103-094050-134",
+        "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+        "pdb_sha256": "5eb2be1a31968585e2ae73f32cd7f4d0100ce36733a3fa724598ee8a9f69ae61",
+        "report": "artifacts\\tr-stress-60-u-20261103-measurement\\report.json",
+        "report_sha256": "27e21c2e8371e45904c6ac2272804187cba40ff6f48e7d9eba46b6ecaf3f72c7",
+        "stderr_sha256": "0cef1f25a452c1348742fd0673a9391ef92381f948427a918460a6917a043f57",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-u-20261103-measurement-playing.json",
+        "measurement_sha256": "62f9334738ed4d5b9e848dd2693c7e0301ffed7adaeea89482c294d56d859a1c",
+        "native_outcome": "Native course interval measured; stress input and requested samplers completed",
+        "private_profile_unchanged": true,
+        "mean_fps": 56.94,
+        "min_bucket_fps": 36.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 2.6858983306493447,
+        "top_cpu_threads": [
+          {
+            "tid": 19656,
+            "cpu_ms": 23250.0,
+            "average_cores": 0.775
+          },
+          {
+            "tid": 26316,
+            "cpu_ms": 20281.25,
+            "average_cores": 0.676
+          },
+          {
+            "tid": 12892,
+            "cpu_ms": 15218.75,
+            "average_cores": 0.5073
+          },
+          {
+            "tid": 35788,
+            "cpu_ms": 13750.0,
+            "average_cores": 0.4583
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 17811,
+          "mean_ms": 0.156097,
+          "max_ms": 1.291264,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "game": "Trace Route / steering and items",
+        "max_bucket_fps": 60.0,
+        "backbuffer_dimensions": [
+          1280,
+          720
+        ],
+        "display_sample_count": 30,
+        "mean_command_batches_per_second": 136.07833333333332,
+        "native_so_clock_ratio": null,
+        "stress_inputs": 124,
+        "max_native_mobile_category3": null,
+        "max_native_total_entities": null,
+        "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f"
+      },
+      {
+        "profile": "tr-stress-120-a-20261103",
+        "mode": "1",
+        "max_fps": 120,
+        "stamp": "20261103-094233-023",
+        "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+        "pdb_sha256": "5eb2be1a31968585e2ae73f32cd7f4d0100ce36733a3fa724598ee8a9f69ae61",
+        "report": "artifacts\\tr-stress-120-a-20261103-measurement\\report.json",
+        "report_sha256": "d847937fa03b9fcd018299079bdf3ace80f2a90cfa76ffbd8d693d491b59f36d",
+        "stderr_sha256": "557ab8486eff934edc489b3f81545cc24ffb46581695207d7266f3204e13b194",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-120-a-20261103-measurement-playing.json",
+        "measurement_sha256": "9a2042dd023cef5d561da689e0fc5bf261c072efe45215cede6cbc37f1031f9f",
+        "native_outcome": "Native course interval measured; stress input and requested samplers completed",
+        "private_profile_unchanged": true,
+        "mean_fps": 57.53333333333333,
+        "min_bucket_fps": 41.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 2.665934979657397,
+        "top_cpu_threads": [
+          {
+            "tid": 66980,
+            "cpu_ms": 22703.125,
+            "average_cores": 0.7527
+          },
+          {
+            "tid": 61576,
+            "cpu_ms": 20281.25,
+            "average_cores": 0.6724
+          },
+          {
+            "tid": 66056,
+            "cpu_ms": 14984.375,
+            "average_cores": 0.4968
+          },
+          {
+            "tid": 62708,
+            "cpu_ms": 14187.5,
+            "average_cores": 0.4704
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 18824,
+          "mean_ms": 0.151224,
+          "max_ms": 1.303552,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "game": "Trace Route / steering and items",
+        "max_bucket_fps": 60.0,
+        "backbuffer_dimensions": [
+          1280,
+          720
+        ],
+        "display_sample_count": 30,
+        "mean_command_batches_per_second": 142.86666666666667,
+        "native_so_clock_ratio": null,
+        "stress_inputs": 124,
+        "max_native_mobile_category3": null,
+        "max_native_total_entities": null,
+        "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f"
+      }
+    ],
+    "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+    "guest_speed": 1,
+    "normal_play_cap_unchanged": 30,
+    "limitations": [
+      "FPS statistics are one-second native DISPLAY buckets, not instantaneous minima or 1% lows.",
+      "Command batches are not unique displayed gameplay frames; native motion/pause proof separately establishes the selected stage is running.",
+      "SO native-clock ratios use separate non-atomic memory observations around the measurement. Other cases verify the 1x configuration and native motion/pause, not a measured universal simulation rate.",
+      "GPU cumulative timings include boot/setup and are not a scoped per-frame cost.",
+      "One hidden-window run per game/cap is an observation of these stress cases, not proof of full-game foreground stability or unlocked frame-rate support."
+    ]
+  },
+  "analysis_evidence": {
+    "path": "artifacts/gameplay-caps-v5-20261103.json",
+    "sha256": "66c95d765722796976452c4eb29e75cd5b6291018b00c7631e3a4afca9265910"
+  },
+  "summary": [
+    {
+      "game": "Hardware Crack / laser rotation",
+      "cap": 60,
+      "mean_fps": 41.452413793103446,
+      "lowest_one_second_bucket_fps": 38.0,
+      "over_50ms_intervals": 0
+    },
+    {
+      "game": "Hardware Crack / laser rotation",
+      "cap": 120,
+      "mean_fps": 41.55166666666667,
+      "lowest_one_second_bucket_fps": 38.0,
+      "over_50ms_intervals": 0
+    },
+    {
+      "game": "System Override / deployment pressure",
+      "cap": 60,
+      "mean_fps": 59.96666666666667,
+      "lowest_one_second_bucket_fps": 59.0,
+      "over_50ms_intervals": 0
+    },
+    {
+      "game": "System Override / deployment pressure",
+      "cap": 120,
+      "mean_fps": 60.0,
+      "lowest_one_second_bucket_fps": 60.0,
+      "over_50ms_intervals": 0
+    },
+    {
+      "game": "Trace Route / steering and items",
+      "cap": 60,
+      "mean_fps": 56.94,
+      "lowest_one_second_bucket_fps": 36.0,
+      "over_50ms_intervals": 0
+    },
+    {
+      "game": "Trace Route / steering and items",
+      "cap": 120,
+      "mean_fps": 57.53333333333333,
+      "lowest_one_second_bucket_fps": 41.0,
+      "over_50ms_intervals": 0
+    }
+  ],
+  "observations": [
+    "Raising only the cap from60 to120 did not produce120fps in any of these selected scenes. HardwareCrack stayed around41.5fps; SystemOverride around60; TraceRoute around57 with larger fluctuations.",
+    "SystemOverride retained peak category3 mobile counts18 in each cap window; total entities peaked59/61. Its native clock/read-timestamp bounds stayed within about0.6% of real time at both caps.",
+    "All six windows recorded zero intervals exceeding50ms. This is a bounded observation, not a full-game stability guarantee.",
+    "The source frame clock retains60Hz virtual VBlank ticks (next_tick +=16666667ns); the present-rate cap does not alter that frequency. The outer loop can also service pending flips, so this is not a claim of a universal hard60fps limit.",
+    "The separate inline SPU lookup experiment showed no repeatable gain and remains disabled; these cap measurements use the actual existing V5 binary, not that experimental executable."
+  ],
+  "normal_entry_unchanged": {
+    "entry": "Play-Ignition-Shader-Preview.cmd",
+    "release": "optimized-play-release-shader-preview-v5-20261103",
+    "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+    "max_fps": 30,
+    "logic_speed": 1,
+    "native_resources_verified": 37
+  },
+  "protected_checks": {
+    "four_original_checkpoint_profile_members_and_double_checksums": true,
+    "delivered_xlsx_sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+    "v5_play_executable_and_37_resources_unchanged": true,
+    "six_private_test_profiles_unchanged": true
+  },
+  "process_lifetime": "Both inline experiment coordinator and six-cap coordinator returned exit0 after stopping/joining their owned Probes, samplers and watchers; last native session records stopped. No new visible game was launched.",
+  "source_sha256": {
+    "scripts/start-local-probe.ps1": "957caf4855383a9dc734f986dde72a5be465605029a3a87afb372875479e74ab",
+    "scripts/fixtures/gameplay-stress-cohort-20261102.ps1": "16620d3fff9d7a45813be3608b618ff854b77a535d063509750439cb8839b485",
+    "scripts/fixtures/gameplay-caps-cohort-20261103.ps1": "a4a8d6779a991d931850b19b6d70818b8f0006fdfd411f0181b8bf95e4279059",
+    "scripts/analyze-probe-caps.py": "bb3599e96dab9347a9e6693e4e5c79c6784d9e941497c1c16922f8645fae4e01",
+    "port/ds-ignition/main.cpp": "c8a8dca346938c66e9ce6b3bfb711cd231d02724f203b068fd91a73f9ed86d7f"
+  },
+  "remaining": [
+    "Longer foreground play, all frame-time percentiles, later stages and high-rate gameplay correctness are not established by these runs.",
+    "Continue optimizing TraceRoute fluctuations and HardwareCrack throughput when the broader goal resumes. The current goal panel reports paused; do not resume or mark it complete on the agent own initiative."
+  ]
+}

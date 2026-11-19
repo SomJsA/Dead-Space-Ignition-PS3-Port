@@ -1,0 +1,292 @@
+{
+  "date": "2026-11-03",
+  "recorded_utc": "2026-11-03T12:05:38.122650+00:00",
+  "scope": "Default-off scoped x86 SPU float path: exact CPU tests and four native HC throughput scenes; not a promoted release",
+  "goal_status": "active",
+  "sdk_commit": "5ef24ad634473397638c270ca3c8b313f5c0345d",
+  "root_commit_before": "0a62180a2204b2fe9604085aba7f0a24cd377b4f",
+  "implementation": [
+    "AVX2/FMA-only compile option PORT_SPU_X86_FLOAT_RZ defaults OFF; runtime SPU_FLOAT_RZ defaults0. Existing unsupported/disabled paths retained.",
+    "Validate MXCSR_MASK, then use original SPU entry/exit protection with full caller MXCSR and nested TLS restoration. No OS/driver/global control changes.",
+    "RTZ/FTZ/DAZ native packed float add/multiply/FMA with opaque operands; exceptional input and FLT_MAX boundary repair retain exact SPU results.",
+    "Double/frds temporarily use RN with denormals preserved, restore all state. Per-operation MXCSR reads rejected in favor of scoped TLS."
+  ],
+  "frozen_build": {
+    "path": "artifacts/avx2-scoped-rz-frozen-build-20261103.json",
+    "sha256": "1522607a01fd15cbcd93b78a36700080080be9ea05f71ab33a347338f773677a",
+    "executable_sha256": "ad9ee71bf2787a7709df70c186e87d8a0feaecb6edaefd4b9fea7922dc3b6f9e",
+    "pdb_sha256": "a2f813bb99bc19e65082480cbc77ac79f0f3f84e3840f72c3355f42e941a3e6f"
+  },
+  "linked_isa": {
+    "path": "artifacts/avx2-scoped-rz-linked-isa-20261103.json",
+    "sha256": "c219744f35f86238397f86cfe8c022e5ee21bc3bed3fe3856be163d12130e285",
+    "decoded_instructions": 13310131,
+    "avx512_candidates": 0
+  },
+  "math_oracles": [
+    {
+      "path": "artifacts/avx2-scoped-rz-tls-float-oracles-20261103/report.json",
+      "sha256": "6d2137bda95042dd5ac4071c0c50d27136408eeae77a30daae6b0d405110682f",
+      "mode": "TowardZero",
+      "suites": 4,
+      "exact_lanes": 446840832,
+      "mismatches": 0
+    },
+    {
+      "path": "artifacts/avx2-scoped-rz-tls-nearest-oracles-20261103/report.json",
+      "sha256": "0338fd183fe5d5d9d711039e2e1f2733317d0f9d6faf4affc65b56a931670a61",
+      "mode": "Nearest",
+      "suites": 4,
+      "exact_lanes": 446840832,
+      "mismatches": 0
+    }
+  ],
+  "runtime_scope": {
+    "path": "artifacts/spu-x86-float-scope-v4-20261103/report.json",
+    "sha256": "86e410fa5148875edd65b08da6853dcfd7199c88101612d722efbea16d935910",
+    "checks": 1014,
+    "independent_threads": 3,
+    "normal_halt_nested_restore": true
+  },
+  "double_isolation": {
+    "path": "artifacts/spu-x86-float-double-20261103/report.json",
+    "sha256": "e3b718cb666bbc558272d1840170fe41401f5aa1386cf36e24fc5d5bce365ea8",
+    "operations": 52000000,
+    "mismatches": 0,
+    "directed_frds": 2
+  },
+  "native_geometry_replay": {
+    "path": "artifacts/geometry-caller-avx2-scoped-rz-v2-20261103/report.json",
+    "sha256": "acd49b264ec727807f11aa346683ab382d895e5dd5683824f11facc9adc7e0d7",
+    "gprs": 128,
+    "local_store_bytes": 262144,
+    "control_fields": 9,
+    "additional_cases": 3,
+    "mismatches": 0,
+    "actual_rz_active_and_host_restored": true
+  },
+  "microbenchmark": {
+    "unit": "ns per fixture fma+fm pair; selected test runs, not game FPS",
+    "original_observed": 5.7,
+    "initial_mxcsr_per_op_rejected": 11.5,
+    "selected_tls_rz": 1.7,
+    "compiled_but_nearest_fallback": 6.2
+  },
+  "parser_validation": {
+    "path": "artifacts/avx2-scoped-rz-parser-validation-20261103.json",
+    "sha256": "fcb25a75b7ce1776dacf31926e63fa3fc94800a3c47241b14b299d98e98ed87d",
+    "real_scenes": 3,
+    "metadata_rejections": 5
+  },
+  "release_gates": {
+    "path": "artifacts/avx2-scoped-rz-release-gates-20261103.json",
+    "sha256": "ab00ecb2926f7ad4fe7bc183dc3d9fe8a3b7bfdecc5aa2531c99bc565f3022c7"
+  },
+  "native_cohort": {
+    "path": "artifacts/avx2-scoped-rz-headroom-20261103.json",
+    "sha256": "966b7fd6b06b48834238bcef22cb3aceda138a88ddb246e789d98e9d1ebd041c",
+    "order": "0/1/1/0 same frozen binary",
+    "case": "HardwareCrack",
+    "max_fps": 60,
+    "logic_speed": 1,
+    "seconds_each": 30,
+    "geometry_mode": 180,
+    "lookup_address_filter": 1,
+    "shader_preload": true,
+    "async_file_controls": true,
+    "gpu_timestamps": true,
+    "cpu_timeline_without_suspend": true,
+    "present_stats_mode": 0,
+    "trials": [
+      {
+        "profile": "hc-stress-60-ab-20261103",
+        "stamp": "20261103-195429-988",
+        "float_rz_mode": "0",
+        "mean_fps": 30.201333333333334,
+        "min_bucket_fps": 29.0,
+        "frame_gaps_over_50ms": 2,
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "cpu_average_cores": 2.787565889095182,
+        "report": "artifacts\\hc-stress-60-ab-20261103-measurement\\report.json",
+        "report_sha256": "e911cc4811f442e3aac6766912919f1d7a4a0f71cbae17a7fa1542e40125cb39",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-ab-20261103-measurement-playing.json",
+        "measurement_sha256": "f05c11609a241fff323554904a9cd56fd38f4a22bbdfbcf05f5007857b114caf",
+        "stderr_sha256": "866353d979699867e583b675cec66dfcb90174a362bf9b539f31f51dc6c9e756"
+      },
+      {
+        "profile": "hc-stress-60-ac-20261103",
+        "stamp": "20261103-195640-649",
+        "float_rz_mode": "1",
+        "mean_fps": 37.809666666666665,
+        "min_bucket_fps": 36.0,
+        "frame_gaps_over_50ms": 0,
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "cpu_average_cores": 2.966988666957785,
+        "report": "artifacts\\hc-stress-60-ac-20261103-measurement\\report.json",
+        "report_sha256": "1f3c87c1c0cd73210f89f247b50c6f63e4305cb72f4e5c3798249e543a10c075",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-ac-20261103-measurement-playing.json",
+        "measurement_sha256": "810147640f606c4bf8ea16043c4c8a93f7ac08203c92b4948dcccd3976321fa8",
+        "stderr_sha256": "53f2afa6fb7c5e299bc63983541a3ea500ed2c0aa9a19d4ceda98d32a508abdc"
+      },
+      {
+        "profile": "hc-stress-60-ad-20261103",
+        "stamp": "20261103-195839-713",
+        "float_rz_mode": "1",
+        "mean_fps": 35.084,
+        "min_bucket_fps": 32.0,
+        "frame_gaps_over_50ms": 0,
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "cpu_average_cores": 2.91031248647372,
+        "report": "artifacts\\hc-stress-60-ad-20261103-measurement\\report.json",
+        "report_sha256": "84e02a52f153baeb3c8381cdd6abcb91c81efcb3b35f4e1da69a5f874d1a4591",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-ad-20261103-measurement-playing.json",
+        "measurement_sha256": "26f8122c60b377fb6242f575e6422eb28cb7bccb4d0f53c10934f8a71e713889",
+        "stderr_sha256": "c528357519e3cb446e55b8423314271c52f43eb35d0c7b07b2c1d3234ffe2fdd"
+      },
+      {
+        "profile": "hc-stress-60-ae-20261103",
+        "stamp": "20261103-200037-509",
+        "float_rz_mode": "0",
+        "mean_fps": 28.07,
+        "min_bucket_fps": 25.0,
+        "frame_gaps_over_50ms": 1,
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "cpu_average_cores": 2.747049663889818,
+        "report": "artifacts\\hc-stress-60-ae-20261103-measurement\\report.json",
+        "report_sha256": "9e94bbde66b6ad82b610a94eebb388733a2e9fff6adb995a2c6a3e5f05ffb66e",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-ae-20261103-measurement-playing.json",
+        "measurement_sha256": "b8ae296b2ff01a712f0fc54201855177c023319c3856d578d1990a16342b9ac6",
+        "stderr_sha256": "cc220054e9ac4664dcfc8ce2ce51965af428580900382acd44c0d39b9c27bda5"
+      }
+    ],
+    "groups": {
+      "0": {
+        "mean_fps": 29.135666666666665,
+        "gaps_over_50ms": 3
+      },
+      "1": {
+        "mean_fps": 36.44683333333333,
+        "gaps_over_50ms": 0
+      }
+    },
+    "observed_group_gain_percent": 25.093527978308373
+  },
+  "protected_checks": {
+    "path": "artifacts/avx2-scoped-rz-protected-checks-20261103.json",
+    "sha256": "8c821e9dd70b2c8a5d954487be1b9607cddcde7e4a9636febf5c83a92df7d386",
+    "checks": [
+      {
+        "archive": "chinese-subtitles-on-first-win-user-20261101-204508-335599.zip",
+        "profile_member_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+        "double_checksum_ok": true
+      },
+      {
+        "archive": "first-win-verified-second-win-user-20261101-230924-299893.zip",
+        "profile_member_sha256": "763d85e79f03f88b657bf0317cd9ea9cc04ec7ee700a9a895f67cdbff23fc7f3",
+        "double_checksum_ok": true
+      },
+      {
+        "archive": "first-win-verified-third-win-user-20261101-231547-022993.zip",
+        "profile_member_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+        "double_checksum_ok": true
+      },
+      {
+        "archive": "hc-fourth-replay-20261102-autosave-20261102-145302-037854.zip",
+        "profile_member_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+        "double_checksum_ok": true
+      },
+      {
+        "file": "outputs\\ignition-l10n-movies-20261102\\Ignition_英文汉化校对表.xlsx",
+        "sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+        "bytes": 375873
+      },
+      {
+        "release": "optimized-play-release-v2-20261102",
+        "executable_sha256": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+        "pdb_sha256": "ce33ae4999beca8739edcc705ff5c250c64633699ed4a4a6262e4af794640f52"
+      },
+      {
+        "release": "optimized-play-release-video-preview-20261102",
+        "executable_sha256": "99290a08dde46bf90fbe9c457af263060cbca7c4c967ca2393a50fbcdd7c4833",
+        "pdb_sha256": "ee5a5695bef3257f950f2f82c13f1e7c8ff06f400afb40ffba9603ca5f3d6778"
+      },
+      {
+        "release": "optimized-play-release-shader-preview-v4-20261103",
+        "executable_sha256": "2d435da7f13f6fe8c33c116c736eec7f65ce8018f74821ffb42fd255f769863f",
+        "pdb_sha256": "2417e1cf72d480361d03ab4bfa00d6d4e5bab4271c53e9d0c01ab57b48014aab"
+      },
+      {
+        "release": "optimized-play-release-shader-preview-v5-20261103",
+        "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+        "pdb_sha256": "5eb2be1a31968585e2ae73f32cd7f4d0100ce36733a3fa724598ee8a9f69ae61"
+      },
+      {
+        "release": "optimized-play-release-avx2-preview-v1-20261103",
+        "executable_sha256": "2d98093b46a9aa8bffd3636dadf43446313c26f9f6d2c369940c00cf39e14ab8",
+        "pdb_sha256": "63a0ff327ed1971cdb4704cbfaa03f50882189a61e989b7e67c691b5cd00dcf9"
+      },
+      {
+        "native_resources": 37,
+        "elf_sha256": "9b912b568c105e18b51b22199d4e37a61e9859ef7f903e47fee4c28082c4c140",
+        "font_sha256": "df140c929d10307ca270de1161134d20bf1cc3b12aaee7b6df50ebfb4b8ceb2d",
+        "cue_sha256": "3129f728cf6e6e76c7a398ca5493e36f788d1732d6f5d99cfa28435312983c5e",
+        "seed_manifest_sha256": "cef64ce1ecac3d8436bccb0a62d71395fa1b5ed7c1391ae54d9c6dfe9feafe0a",
+        "seed_objects": 730,
+        "private_hc_profiles_unchanged": 4,
+        "existing_cmd_entries_unchanged": true,
+        "sdk_worktree_clean": true
+      }
+    ]
+  },
+  "process_lifetime": {
+    "coordinator_exit": 0,
+    "last_profile": "hc-stress-60-ae-20261103",
+    "last_stage": "Native gameplay stress cohort ended; own Probe stopped",
+    "own_native_samplers_watchers_joined": true,
+    "scope_and_double_and_replay_build_tests_terminal": true
+  },
+  "promoted_as_play_release": false,
+  "long_frame_fixed": false,
+  "limitations": [
+    "9950X/RTX4090D host only; i3-12100/RTX2060 and physically non-AVX512 CPUs remain untested.",
+    "Selected hidden native scenes, not full foreground visual or whole-campaign acceptance. Present S_OK is not scanout proof.",
+    "The minimum is the lowest one-second DISPLAY bucket, not instantaneous minimum or1%low. Four30-second ABBA windows are provisional.",
+    "No>50ms gaps in two active windows does not establish that intermittent Present stalls are repaired.",
+    "Other-game throughput, three-type normal30 regression and60/120 headroom have not yet been tested with this new float mode. No steady30/60/120 claim.",
+    "Root packaging and launcher deliberately reject experimental float builds; existing five packages and manual CMD entries remain available."
+  ],
+  "next": [
+    "Run fixture -Phase Normal for three selected30fps native stress scenes, retaining native motion/pause and private-save checks.",
+    "Run -Phase OtherGames for SO/TR same-binary mode0/1 throughput; inspect regressions and long intervals before considering promotion.",
+    "If long frames recur, use return-only Present diagnostics and scheduling-aware evidence; do not call absence a fix.",
+    "Preserve localization workbook/native resources; full image/video localization and low-end foreground acceptance remain open."
+  ],
+  "source_sha256": {
+    "tools/ps3recomp/runtime/spu/spu_helpers.h": "58c68bd669c4fe6cb9d70fd4855d263687180c0d1999a67f97f105e2ddd38b09",
+    "tools/ps3recomp/runtime/spu/spu_x86_float_mode.h": "8b068a5e962ff300e33072690992f80de10fe3db7ff6c3bbb9ce3b7db0862345",
+    "tools/ps3recomp/runtime/spu/spu_channels.c": "66f8f92b6866ee7b7fcd6cec6aaad8c502efeef1973e13625153a822ecf95818",
+    "tools/ps3recomp/runtime/spu/spu_interp.c": "0c9fa1d6f8e8ebe4d65bc9725002e4b2e73988742fbf6960ac2f21d16f890562",
+    "tools/ps3recomp/libs/video/rsx_d3d12_backend.c": "a0279459e470ccd88b8f1fd2fdc0db2bf4e857ce007fa66416439c6fe716d28e",
+    "port/ds-ignition/CMakeLists.txt": "a6d38c60a11c4510c9fdf7a4015368fe34f394ab735d60c5d8e701f22d4674d2",
+    "scripts/build-port.ps1": "5703444642aff8c8402a80127bba9b9d43d2cd80baaa2f0b35c8d19098d1e708",
+    "scripts/build-probe.ps1": "b83c92012657c3fb5785541f5f75d19609f190ec8e513b2465b0fd0c8092f793",
+    "scripts/analyze-probe-avx2.py": "8d2374a4818ca019a858e3827e8fbad665e10a85c0b85ccf977d141c4b7060cd",
+    "scripts/test-analyze-probe-scoped-rz.py": "751567dc35842068d02ce3ebce006482069cbd39d6993870bc189f51cfd6f897",
+    "scripts/fixtures/avx2-scoped-rz-cohort-20261103.ps1": "e5348306f17d2802937c0a7cc6b3153cf9de1d3d5fe83f405ce656358070e5c2",
+    "scripts/test-spu-avx2-compat.ps1": "a7902c7f367d425c39a8b8e7117dc3d01a3743b0cdabdcb9fd3f8086d250cb19",
+    "scripts/test-spu-x86-float-scope.ps1": "a073ac2297e61e97787a01b65c6858a5a2824a1c24317532fd1c13419501602b",
+    "scripts/fixtures/test-spu-x86-float-scope.c": "cca5d8350d03e8f4015e876fb8ecfdcf18af0e3b39a0504698dafa5b65e9bf06",
+    "scripts/test-spu-x86-float-double.ps1": "baecf416e5c9c92763fcdfe696fcc3a07370c628135e945f124dcb888500df8d",
+    "scripts/fixtures/test-spu-x86-float-double.c": "23863363e94df3bf9a0e4d7720ba0cac010a078ffa442bc9970be3e3d6324f17",
+    "scripts/replay-geometry-caller.ps1": "07db6cee82f5aca45a4ba8294c998c8088803ffdf41cc68ee60d6aa93606f20c",
+    "scripts/fixtures/replay-geometry-caller.c": "d7d922d3900781c8a3b0f52d0305dcc5b4beb93cdc6261f3157d5a92c0decad0",
+    "scripts/play-optimized.ps1": "d9a8336a2af035bd66ee3a37a0f648d27e332411bb16c6f233f525a311a03b7f",
+    "scripts/package-optimized-play.ps1": "fed32801f3a89b3dac3ce63be8b4dd79fb0862a903726981ea27dd17c9f0e1b8",
+    "scripts/start-local-probe.ps1": "0e0a1ca0bb81b4cd39a2f456d3097f96caccc4a7974108798d86d00b3cb9452e",
+    "scripts/fixtures/gameplay-stress-cohort-20261102.ps1": "b351b9751aee57ab7ea3bfb1745c46e37baf7abcaa8a6213cb9a7ce27f29a56e"
+  }
+}

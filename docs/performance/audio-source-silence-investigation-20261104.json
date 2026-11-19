@@ -1,0 +1,392 @@
+{
+  "date": "2026-11-04",
+  "kind": "Failed user audio acceptance and source-silence investigation",
+  "fixed": false,
+  "user_feedback": "问题小幅减轻，但是还是会；出兵之后交战或死亡时，背景系统音有卡顿和相互覆盖感",
+  "manual_session": "20261104-203651-426",
+  "manual_final_save": "artifacts/save-checkpoints/optimized-audio-preview-v1-autosave-20261104-204204-064397.zip",
+  "manual_final_save_checksum_ok": true,
+  "runs": [
+    {
+      "run": "on2",
+      "report": "artifacts\\so-audio-review-20261104-on2.json",
+      "report_sha256": "be5e38ce432eff2018aab86ae39bae5aefa3b5978a6d38ab9dd9725908d05a59",
+      "analysis": "artifacts\\so-audio-review-20261104-on2-analysis.json",
+      "analysis_sha256": "a9059c3eff6730bc76687b71ffe13c3a258516b315c2041d4580ab32ce3b0778",
+      "executable_sha256": "27c505444efc577271915fba74fdabf6bc70fa3b4d96823e8f030da24679cffe",
+      "max_fps": 30,
+      "clock_paced": 0,
+      "owned_processes_joined": true,
+      "phases": [
+        {
+          "phase": "quiet30",
+          "pcm_seconds": 30.336,
+          "exact_stereo_silence_percent": 0.0,
+          "longest_exact_silence_ms": 0.0,
+          "silence_runs_at_least_one_block": 0,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": []
+        },
+        {
+          "phase": "dense1",
+          "pcm_seconds": 30.4,
+          "exact_stereo_silence_percent": 47.21052631578947,
+          "longest_exact_silence_ms": 48.0,
+          "silence_runs_at_least_one_block": 705,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": []
+        },
+        {
+          "phase": "dense2",
+          "pcm_seconds": 30.197333333333333,
+          "exact_stereo_silence_percent": 45.272071485340874,
+          "longest_exact_silence_ms": 42.666666666666664,
+          "silence_runs_at_least_one_block": 751,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": []
+        }
+      ]
+    },
+    {
+      "run": "cap60",
+      "report": "artifacts\\so-audio-review-20261104-cap60.json",
+      "report_sha256": "210870f919f94b32dd6f9b6567fb34a79bc1fc317c4b414b592773b1ce954757",
+      "analysis": "artifacts\\so-audio-review-20261104-cap60-analysis.json",
+      "analysis_sha256": "f8bd70d33f3aaf74f2ce2175e1ae4e278fea0bf3ddfc5c1cf16fe2b820cc708a",
+      "executable_sha256": "27c505444efc577271915fba74fdabf6bc70fa3b4d96823e8f030da24679cffe",
+      "max_fps": 60,
+      "clock_paced": 0,
+      "owned_processes_joined": true,
+      "phases": [
+        {
+          "phase": "quiet30",
+          "pcm_seconds": 30.4,
+          "exact_stereo_silence_percent": 0.0,
+          "longest_exact_silence_ms": 0.0,
+          "silence_runs_at_least_one_block": 0,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": []
+        },
+        {
+          "phase": "dense1",
+          "pcm_seconds": 30.069333333333333,
+          "exact_stereo_silence_percent": 51.2770485987939,
+          "longest_exact_silence_ms": 42.666666666666664,
+          "silence_runs_at_least_one_block": 687,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": []
+        },
+        {
+          "phase": "dense2",
+          "pcm_seconds": 30.304,
+          "exact_stereo_silence_percent": 42.52326425554382,
+          "longest_exact_silence_ms": 42.666666666666664,
+          "silence_runs_at_least_one_block": 764,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": []
+        }
+      ]
+    },
+    {
+      "run": "source",
+      "report": "artifacts\\so-audio-review-20261104-source.json",
+      "report_sha256": "0d7449a131be3672c42053695aee0a33b34a1c59ac06bbd08c155d2171aa25b9",
+      "analysis": "artifacts\\so-audio-review-20261104-source-details.json",
+      "analysis_sha256": "f0668b85b56a650c46191d2f2cd3b2d133835e356abb817e96872c4f2e29ea51",
+      "executable_sha256": "cbddde3ec4b2f8b44b847b7df0f366530cbf4526ce61c7545c35002dc6bfc8d6",
+      "max_fps": 30,
+      "clock_paced": 0,
+      "owned_processes_joined": true,
+      "phases": [
+        {
+          "phase": "quiet30",
+          "pcm_seconds": 30.389333333333333,
+          "exact_stereo_silence_percent": 0.0,
+          "longest_exact_silence_ms": 0.0,
+          "silence_runs_at_least_one_block": 0,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": [
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            }
+          ]
+        },
+        {
+          "phase": "dense1",
+          "pcm_seconds": 30.410666666666668,
+          "exact_stereo_silence_percent": 49.105576990529634,
+          "longest_exact_silence_ms": 42.666666666666664,
+          "silence_runs_at_least_one_block": 725,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": [
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 144,
+              "empty_with_other_ring_data": 116
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 647,
+              "empty_with_other_ring_data": 485
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 633,
+              "empty_with_other_ring_data": 470
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 609,
+              "empty_with_other_ring_data": 456
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 476,
+              "empty_with_other_ring_data": 355
+            }
+          ]
+        },
+        {
+          "phase": "dense2",
+          "pcm_seconds": 30.186666666666667,
+          "exact_stereo_silence_percent": 48.409893992932865,
+          "longest_exact_silence_ms": 42.666666666666664,
+          "silence_runs_at_least_one_block": 747,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": [
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 418,
+              "empty_with_other_ring_data": 330
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 453,
+              "empty_with_other_ring_data": 341
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 563,
+              "empty_with_other_ring_data": 430
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 512,
+              "empty_with_other_ring_data": 394
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 481,
+              "empty_with_other_ring_data": 370
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "run": "clock",
+      "report": "artifacts\\so-audio-review-20261104-clock.json",
+      "report_sha256": "fc204e9d22fc4e1c0bf47579946c7453603f4e7e7c0800b2235cf2d15d691139",
+      "analysis": "artifacts\\so-audio-review-20261104-clock-analysis.json",
+      "analysis_sha256": "c5184605641ad9d1cf994bc147082bd04afd3169c9edf63bee726de30ce7f1b2",
+      "executable_sha256": "46e0cf4bca8333cb66e0df3490d0439900b043d1e33189bc464961ad54590447",
+      "max_fps": 30,
+      "clock_paced": 1,
+      "owned_processes_joined": true,
+      "phases": [
+        {
+          "phase": "quiet30",
+          "pcm_seconds": 30.357333333333333,
+          "exact_stereo_silence_percent": 0.0,
+          "longest_exact_silence_ms": 0.0,
+          "silence_runs_at_least_one_block": 0,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": [
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 0,
+              "empty_with_other_ring_data": 0
+            }
+          ]
+        },
+        {
+          "phase": "dense1",
+          "pcm_seconds": 30.133333333333333,
+          "exact_stereo_silence_percent": 49.620022123893804,
+          "longest_exact_silence_ms": 42.666666666666664,
+          "silence_runs_at_least_one_block": 723,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": [
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 171,
+              "empty_with_other_ring_data": 138
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 653,
+              "empty_with_other_ring_data": 486
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 637,
+              "empty_with_other_ring_data": 494
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 619,
+              "empty_with_other_ring_data": 476
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 465,
+              "empty_with_other_ring_data": 367
+            }
+          ]
+        },
+        {
+          "phase": "dense2",
+          "pcm_seconds": 30.154666666666667,
+          "exact_stereo_silence_percent": 50.03537318712416,
+          "longest_exact_silence_ms": 42.666666666666664,
+          "silence_runs_at_least_one_block": 721,
+          "underruns_logged": 0,
+          "max_dropped_frames_per_sec": 0.0,
+          "at_full_scale_percent": 0.0,
+          "source_buffer_windows": [
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 408,
+              "empty_with_other_ring_data": 329
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 491,
+              "empty_with_other_ring_data": 379
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 519,
+              "empty_with_other_ring_data": 408
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 499,
+              "empty_with_other_ring_data": 388
+            },
+            {
+              "port": 0,
+              "consumed": 1024,
+              "empty": 581,
+              "empty_with_other_ring_data": 456
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "conclusions": [
+    "All four runs reproduce dense-combat exact stereo silence with no reported device underruns/dropped frames or full-scale output samples.",
+    "Source diagnostics see empty consumed guest PCM blocks before the limiter, often while other ring slots contain data. This does not establish whether producer timing, indexing, or intentional game silence is responsible.",
+    "Cap60 and fixed QPC consumption cadence did not eliminate the symptom. Neither is a fix. QPC experiment was removed from source; play packages unchanged."
+  ],
+  "next": "Trace the guest PCM producer writes and audio notifications against read-slot transitions in an isolated profile; measure producer lateness/queue delivery before changing ring semantics. Compare with original playback to distinguish intentional gating.",
+  "limitations": [
+    "Hidden runs with PCM capture are not foreground listening equivalence.",
+    "Source diagnostics scan ordinary guest memory; snapshots are not atomic.",
+    "Different builds and nondeterministic input timing prevent treating phase differences as controlled performance improvements."
+  ]
+}

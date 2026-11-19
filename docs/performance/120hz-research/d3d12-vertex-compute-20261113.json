@@ -1,0 +1,236 @@
+{
+  "state": "native_d3d12_executor_and_indexed_graphics_consumer_passed",
+  "verified_hashes": 145,
+  "result": {
+    "vendor": 4318,
+    "device": 9861,
+    "software": false,
+    "debug_layer": true,
+    "debug_errors": 0,
+    "submissions": 20,
+    "raster_references": 178052,
+    "raster_words": 11395328,
+    "api_rejections": 219,
+    "gated_busy_checks": 4,
+    "resource_reuses": 12,
+    "stale_lease_checks": 15,
+    "producer_poisoned": true,
+    "native_c_executor": true,
+    "graphics_consumer_checked": true,
+    "performance_validated": false
+  },
+  "independent_raster_references": 178052,
+  "diagnostic_snapshots": 12,
+  "negative_dispatches": 2,
+  "cycles": [
+    {
+      "diagnostic": 0,
+      "slot": 0,
+      "mode": "normal",
+      "fence": 1,
+      "generation": 1,
+      "failure_mask": 0,
+      "raster_references": 17527
+    },
+    {
+      "diagnostic": 0,
+      "slot": 1,
+      "mode": "nofreq",
+      "fence": 2,
+      "generation": 2,
+      "failure_mask": 0,
+      "raster_references": 16786
+    },
+    {
+      "diagnostic": 0,
+      "slot": 0,
+      "mode": "runs",
+      "fence": 3,
+      "generation": 3,
+      "failure_mask": 0,
+      "raster_references": 3072
+    },
+    {
+      "diagnostic": 0,
+      "slot": 1,
+      "mode": "real",
+      "fence": 4,
+      "generation": 4,
+      "failure_mask": 0,
+      "raster_references": 4752
+    },
+    {
+      "diagnostic": 0,
+      "slot": 0,
+      "mode": "normal",
+      "fence": 5,
+      "generation": 5,
+      "failure_mask": 0,
+      "raster_references": 17527
+    },
+    {
+      "diagnostic": 0,
+      "slot": 1,
+      "mode": "nofreq",
+      "fence": 6,
+      "generation": 6,
+      "failure_mask": 0,
+      "raster_references": 16786
+    },
+    {
+      "diagnostic": 0,
+      "slot": 0,
+      "mode": "runs",
+      "fence": 7,
+      "generation": 7,
+      "failure_mask": 0,
+      "raster_references": 3072
+    },
+    {
+      "diagnostic": 0,
+      "slot": 1,
+      "mode": "real",
+      "fence": 8,
+      "generation": 8,
+      "failure_mask": 0,
+      "raster_references": 4752
+    },
+    {
+      "diagnostic": 1,
+      "slot": 0,
+      "mode": "normal",
+      "fence": 1,
+      "generation": 1,
+      "failure_mask": 0,
+      "raster_references": 17527
+    },
+    {
+      "diagnostic": 1,
+      "slot": 1,
+      "mode": "nofreq",
+      "fence": 2,
+      "generation": 2,
+      "failure_mask": 0,
+      "raster_references": 16786
+    },
+    {
+      "diagnostic": 1,
+      "slot": 0,
+      "mode": "runs",
+      "fence": 3,
+      "generation": 3,
+      "failure_mask": 0,
+      "raster_references": 3072
+    },
+    {
+      "diagnostic": 1,
+      "slot": 1,
+      "mode": "real",
+      "fence": 4,
+      "generation": 4,
+      "failure_mask": 0,
+      "raster_references": 4752
+    },
+    {
+      "diagnostic": 1,
+      "slot": 0,
+      "mode": "normal",
+      "fence": 5,
+      "generation": 5,
+      "failure_mask": 0,
+      "raster_references": 17527
+    },
+    {
+      "diagnostic": 1,
+      "slot": 1,
+      "mode": "nofreq",
+      "fence": 6,
+      "generation": 6,
+      "failure_mask": 0,
+      "raster_references": 16786
+    },
+    {
+      "diagnostic": 1,
+      "slot": 0,
+      "mode": "runs",
+      "fence": 7,
+      "generation": 7,
+      "failure_mask": 0,
+      "raster_references": 3072
+    },
+    {
+      "diagnostic": 1,
+      "slot": 1,
+      "mode": "real",
+      "fence": 8,
+      "generation": 8,
+      "failure_mask": 0,
+      "raster_references": 4752
+    },
+    {
+      "diagnostic": 1,
+      "slot": 0,
+      "mode": "real",
+      "fence": 9,
+      "generation": 9,
+      "failure_mask": 4,
+      "raster_references": 0
+    },
+    {
+      "diagnostic": 1,
+      "slot": 0,
+      "mode": "real",
+      "fence": 10,
+      "generation": 10,
+      "failure_mask": 0,
+      "raster_references": 4752
+    },
+    {
+      "diagnostic": 1,
+      "slot": 1,
+      "mode": "real",
+      "fence": 11,
+      "generation": 11,
+      "failure_mask": 2,
+      "raster_references": 0
+    },
+    {
+      "diagnostic": 1,
+      "slot": 1,
+      "mode": "real",
+      "fence": 12,
+      "generation": 12,
+      "failure_mask": 0,
+      "raster_references": 4752
+    }
+  ],
+  "host_idle_screen": "failed",
+  "retained_failures": [
+    {
+      "bundle": "d3d12-vertex-compute-20261113-01",
+      "decision": {
+        "state": "native_c_compile_failed",
+        "reason": "The installed D3D12 C vtable GetDesc signature takes an explicit output descriptor, unlike the C++ value-return call",
+        "superseded_by": "d3d12-vertex-compute-20261113-02"
+      }
+    },
+    {
+      "bundle": "d3d12-vertex-compute-20261113-03",
+      "decision": {
+        "state": "coverage_harness_compile_failed",
+        "reason": "Windows rpcndr.h defines small as char; the new local readback-probe variable collided with that macro. Renamed without changing executor code",
+        "superseded_by": "d3d12-vertex-compute-20261113-04"
+      }
+    }
+  ],
+  "renderer_game_path_connected": false,
+  "live_guest_synchronization_proven": false,
+  "performance_validated": false,
+  "goal_complete": false,
+  "limitations": [
+    "Hardware raster consumer is an offscreen diagnostic pipeline, not the actual game vertex/fragment program.",
+    "The caller must notify submission only after executing exactly once and must discard unsubmitted command lists before abandon.",
+    "Device removal, Signal failure and readback Map failure quarantine paths are implemented but not fault-injected on hardware.",
+    "Actual game producer batching, mixed VB/IB binding, CPU fallback publication and 4K A/B still remain."
+  ]
+}

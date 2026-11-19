@@ -1,0 +1,36 @@
+{
+  "workbook": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\outputs\\ignition-l10n-movies-20261102\\Ignition_英文汉化校对表.xlsx",
+  "bytes": 375873,
+  "sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+  "native_records": 1903,
+  "machine_drafts": 1723,
+  "human_references": 708,
+  "native_and_existing_review_rows_unchanged": true,
+  "movie_audit": {
+    "counts": {
+      "movies": 45,
+      "samples": 5568,
+      "unique": 5545,
+      "english_ocr_frames": 162,
+      "reviewed_events": 11
+    },
+    "audit_sha256": "46f276dd78fefdb98c0c7792555403804d066008e1dcc55476f24a6161b80cb8",
+    "ocr_sha256": "d718cfa8214801ae458151673b8e8687065e3de858e6dcda506759ac2e0022fc",
+    "all_visual_text_complete": false,
+    "fps": 2,
+    "scope": "Periodic samples of every movie; transient text between samples can be missed."
+  },
+  "review_sheet_rows": {
+    "图片英文核对": 15,
+    "脚本英文候选": 145,
+    "视频英文核对": 11
+  },
+  "strict_reimport_verified": true,
+  "visual_qa_verified": true,
+  "game_resources_modified": false,
+  "remaining": [
+    "视频采样间的快速闪现文字仍需逐帧核对；本轮不宣称穷尽",
+    "诊所标牌裁切文字、蓝屏 status 转写待人工确认",
+    "图片/视频文字须另行重绘回封，脚本候选仍须运行时证实"
+  ]
+}

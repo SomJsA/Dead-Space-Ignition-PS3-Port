@@ -1,0 +1,121 @@
+{
+  "scope": "Process-owned optional video cue state plus default-disabled gameplay regression. Hidden native data only; not foreground/manual acceptance.",
+  "root_base_commit": "592a31e",
+  "sdk_commit": "d62068d",
+  "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+  "pdb_sha256": "ca652922ddbb3a1d1c892d95d9d268bc0e385b113eec5077d28a2a565eef8aaa",
+  "change": "Bounded immutable cue storage is process-owned so static destruction cannot free it while frame thread remains alive. No allocation when opt-in is absent.",
+  "enabled_cue_recheck": {
+    "evidence": "artifacts/movie-overlay-owned-comic15-cue-20261102/report.json",
+    "source_frame": 939,
+    "opaque_glyph_pixels": 4793,
+    "max_rgb_difference": 0
+  },
+  "default_disabled_gameplay": [
+    {
+      "game": "tr",
+      "measurement": "artifacts\\movie-overlay-off-tr-20261102.json",
+      "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "observed_gameplay_asset": "hack_1_1.hack",
+      "samples": 20,
+      "mean": 29.601999999999997,
+      "median": 30.0,
+      "min": 26.0,
+      "max": 30.51,
+      "average_cpu_cores": 1.7100000000000002,
+      "native_movie_active_before_and_after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "logic_speed": 1,
+      "cap": 30,
+      "overlay_provider_not_requested": true,
+      "scene_manual_review_pending": true
+    },
+    {
+      "game": "so",
+      "measurement": "artifacts\\movie-overlay-off-so-20261102.json",
+      "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "observed_gameplay_asset": "hack_1_2.tur",
+      "samples": 20,
+      "mean": 30.0,
+      "median": 30.0,
+      "min": 30.0,
+      "max": 30.0,
+      "average_cpu_cores": 1.3976,
+      "native_movie_active_before_and_after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "logic_speed": 1,
+      "cap": 30,
+      "overlay_provider_not_requested": true,
+      "scene_manual_review_pending": true
+    },
+    {
+      "game": "hc",
+      "measurement": "artifacts\\movie-overlay-off-hc-20261102.json",
+      "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "observed_gameplay_asset": "hack_1_3.crack",
+      "samples": 20,
+      "mean": 27.7635,
+      "median": 27.795,
+      "min": 25.0,
+      "max": 29.0,
+      "average_cpu_cores": 2.8549999999999995,
+      "native_movie_active_before_and_after": [
+        0,
+        0,
+        0,
+        0
+      ],
+      "logic_speed": 1,
+      "cap": 30,
+      "overlay_provider_not_requested": true,
+      "scene_manual_review_pending": true
+    }
+  ],
+  "matched_HC_input_ab": {
+    "evidence": "artifacts/hc-overlay-off-input-ab-20261102-report.json",
+    "complete": true,
+    "separate_processes": true,
+    "same_native_checkpoint": true,
+    "warmup_seconds": 4,
+    "one_Cross_after_target": true,
+    "windows": [
+      {
+        "label": "reference-a",
+        "mean": 28.559999999999995,
+        "median": 28.785,
+        "min": 27.56,
+        "max": 29.53,
+        "executable_sha256": "f193114e6356500129387ab3da6b02888a65d5e575930a5d41a7fa0b3d383f56"
+      },
+      {
+        "label": "enabled",
+        "mean": 27.791500000000003,
+        "median": 30.0,
+        "min": 8.65,
+        "max": 30.54,
+        "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8"
+      },
+      {
+        "label": "reference-b",
+        "mean": 28.5545,
+        "median": 29.0,
+        "min": 25.0,
+        "max": 30.0,
+        "executable_sha256": "f193114e6356500129387ab3da6b02888a65d5e575930a5d41a7fa0b3d383f56"
+      }
+    ],
+    "interpretation": "No clear sustained slowdown is established: candidate median30 versus references28.785/29.0, but candidate had 15.05 and8.65 bins and lower mean. During these bins Present and GPU waits increased with zero PSO misses. Cause is unproven; transient stalls and complex gameplay remain optimization targets."
+  },
+  "normal_V2_sha256": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+  "workbook_sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+  "native_new_wins_observed": false,
+  "user_foreground_feedback_pending": true
+}

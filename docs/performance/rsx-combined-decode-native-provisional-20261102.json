@@ -1,0 +1,331 @@
+{
+  "scope": "Same-process hidden native 1x cap30. New frames only saved and compared numerically; no new manual or foreground validation.",
+  "decision": "Do not enable packed vertex decoder in user package: repeat did not reproduce a clear benefit.",
+  "default_enabled": false,
+  "reference_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-caller-cache-ab-02-20261102-reference-b-end.jpg",
+  "reports": [
+    {
+      "benchmark": {
+        "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+        "scene_verified": false,
+        "feature": "VertexDecode",
+        "session": {
+          "kind": "hidden-native-probe",
+          "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+          "executable_sha256": "0627d7039513176f184b0dda9e96eb74feea0d03d267875ba278d79033607a37",
+          "pdb_sha256": "71614fcf7ceb3e848a196a7343256bd628aabe8baa29b7af8fe6713c59f8c2c6",
+          "build_options": {
+            "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+            "PORT_DYNAMIC_KERNEL": "True",
+            "PORT_GEOMETRY_LEAF_REGS": "True",
+            "PORT_OPTIMIZE_GUEST": "True",
+            "PORT_PROFILE_RUNTIME": "True",
+            "PORT_RSX_VERTEX_SIMD": "True",
+            "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+            "PORT_SPURS_JOB_ENV_CACHE": "True",
+            "PORT_SPU_AVX2": "True",
+            "PORT_SPU_AVX512_RZ": "True",
+            "PORT_SPU_RUNTIME_SIMD": "False",
+            "PORT_SPU_VBMI": "True",
+            "PORT_SPU_VBMI_RUNTIME": "True",
+            "PORT_SPU_WIDE_REPAIR": "True"
+          },
+          "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+          "flags": {
+            "D3D12_MASK_INPUTS": "0",
+            "D3D12_MASK_INPUTS_CONTROL": null,
+            "D3D12_VERTEX_SIMD": "0",
+            "D3D12_VERTEX_SIMD_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-vp-decode-combined-20261102.txt",
+            "D3D12_FP_ENV_CACHE": "1",
+            "D3D12_FP_ENV_CACHE_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-fp-env-combined-20261102.txt",
+            "DSIGN_GEOMETRY_EXTRA": "0",
+            "DSIGN_GEOMETRY_LEAF": "54",
+            "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-rsx-combined-20261102.txt",
+            "DSIGN_GEOMETRY_CAPTURE": null,
+            "DSIGN_GEOMETRY_CAPTURE_PC": null,
+            "DSIGN_DYNAMIC_KERNEL": "0",
+            "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-rsx-combined-20261102.txt",
+            "SPU_INTERP_DECODE_CACHE": "0",
+            "SPU_INTERP_STATS": null,
+            "SPU_INTERP_STATS_IMAGE": null,
+            "SPU_INTERP_CAPTURE": null,
+            "SPU_INTERP_CAPTURE_IMAGE": null,
+            "SPU_INTERP_CAPTURE_OWNER": null,
+            "SPU_INTERP_CAPTURE_PCMIN": null,
+            "PS3_SAMPLE": null,
+            "PS3_SAMPLE_MAIN": null,
+            "PS3_SAMPLE_DRAIN": null
+          },
+          "launcher": 73536,
+          "pid": 50792,
+          "stamp": "20261102-090440-733",
+          "profile": "hc-rsx-combined-ab-20261102",
+          "stage": "Gameplay",
+          "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-090440-733.stdout.log",
+          "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-090440-733.stderr.log",
+          "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-090440-733.txt",
+          "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-090440-733",
+          "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-090440-733.trigger",
+          "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-090440-733.txt",
+          "max_fps": 30,
+          "input": "internal PAD_FILE only",
+          "visible": false,
+          "performance_proof": false,
+          "boot_speed": 4,
+          "speed_reset_to_one": true,
+          "elapsed_seconds": 31.51
+        },
+        "enabled_mode": 1,
+        "reference_mode": 0,
+        "windows": [
+          {
+            "mode": 0,
+            "measurement": "artifacts/hc-rsx-combined-decode-ab-20261102-reference-a.json",
+            "count": 20,
+            "mean": 27.756499999999996,
+            "median": 28.0,
+            "min": 23.0,
+            "max": 29.0,
+            "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-ab-20261102-reference-a-begin.jpg",
+            "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-ab-20261102-reference-a-end.jpg"
+          },
+          {
+            "mode": 1,
+            "measurement": "artifacts/hc-rsx-combined-decode-ab-20261102-enabled.json",
+            "count": 21,
+            "mean": 28.598095238095237,
+            "median": 29.0,
+            "min": 27.56,
+            "max": 29.0,
+            "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-ab-20261102-enabled-begin.jpg",
+            "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-ab-20261102-enabled-end.jpg"
+          },
+          {
+            "mode": 0,
+            "measurement": "artifacts/hc-rsx-combined-decode-ab-20261102-reference-b.json",
+            "count": 20,
+            "mean": 27.385,
+            "median": 28.0,
+            "min": 22.0,
+            "max": 29.0,
+            "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-ab-20261102-reference-b-begin.jpg",
+            "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-ab-20261102-reference-b-end.jpg"
+          }
+        ],
+        "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+      },
+      "relative_percent": 3.72621433256346,
+      "frame_checks": [
+        {
+          "mode": 0,
+          "phase": "begin",
+          "sha256": "2eade76260c067f034ce6d52f343d047f67c818e49ddb6d2d79ddd6ce0238f34",
+          "mean_pixel_difference_vs_previously_verified_board": 2.3788541666666667
+        },
+        {
+          "mode": 0,
+          "phase": "end",
+          "sha256": "5c6f6612afefcce90fa1b0e562b08f65ddf900fedc4e6256a4fc9e7050074ab0",
+          "mean_pixel_difference_vs_previously_verified_board": 2.82894458912037
+        },
+        {
+          "mode": 1,
+          "phase": "begin",
+          "sha256": "6aa1980caddd856231619f609c761c3dec530c1191c7ef701ad8eb01a8b530df",
+          "mean_pixel_difference_vs_previously_verified_board": 3.0392737268518517
+        },
+        {
+          "mode": 1,
+          "phase": "end",
+          "sha256": "52dbc66862168d1d0416e01bcb16da22479e7709e37630049c6fa256051b9b37",
+          "mean_pixel_difference_vs_previously_verified_board": 2.6987434895833333
+        },
+        {
+          "mode": 0,
+          "phase": "begin",
+          "sha256": "4c8135624ca52b0a0a2287c8d81362032d66442da206e518369ecc4d7ed27dec",
+          "mean_pixel_difference_vs_previously_verified_board": 2.456963252314815
+        },
+        {
+          "mode": 0,
+          "phase": "end",
+          "sha256": "652df05d1b74eae0927b6fe868aa237edce7affd29fcfbf1c5d8bf9f90e6852b",
+          "mean_pixel_difference_vs_previously_verified_board": 2.662210648148148
+        }
+      ]
+    },
+    {
+      "benchmark": {
+        "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+        "scene_verified": false,
+        "feature": "VertexDecode",
+        "session": {
+          "kind": "hidden-native-probe",
+          "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+          "executable_sha256": "0627d7039513176f184b0dda9e96eb74feea0d03d267875ba278d79033607a37",
+          "pdb_sha256": "71614fcf7ceb3e848a196a7343256bd628aabe8baa29b7af8fe6713c59f8c2c6",
+          "build_options": {
+            "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+            "PORT_DYNAMIC_KERNEL": "True",
+            "PORT_GEOMETRY_LEAF_REGS": "True",
+            "PORT_OPTIMIZE_GUEST": "True",
+            "PORT_PROFILE_RUNTIME": "True",
+            "PORT_RSX_VERTEX_SIMD": "True",
+            "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+            "PORT_SPURS_JOB_ENV_CACHE": "True",
+            "PORT_SPU_AVX2": "True",
+            "PORT_SPU_AVX512_RZ": "True",
+            "PORT_SPU_RUNTIME_SIMD": "False",
+            "PORT_SPU_VBMI": "True",
+            "PORT_SPU_VBMI_RUNTIME": "True",
+            "PORT_SPU_WIDE_REPAIR": "True"
+          },
+          "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+          "flags": {
+            "D3D12_MASK_INPUTS": "0",
+            "D3D12_MASK_INPUTS_CONTROL": null,
+            "D3D12_VERTEX_SIMD": "0",
+            "D3D12_VERTEX_SIMD_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-vp-decode-combined-20261102.txt",
+            "D3D12_FP_ENV_CACHE": "1",
+            "D3D12_FP_ENV_CACHE_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-fp-env-combined-20261102.txt",
+            "DSIGN_GEOMETRY_EXTRA": "0",
+            "DSIGN_GEOMETRY_LEAF": "54",
+            "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-rsx-combined-20261102.txt",
+            "DSIGN_GEOMETRY_CAPTURE": null,
+            "DSIGN_GEOMETRY_CAPTURE_PC": null,
+            "DSIGN_DYNAMIC_KERNEL": "0",
+            "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-rsx-combined-20261102.txt",
+            "SPU_INTERP_DECODE_CACHE": "0",
+            "SPU_INTERP_STATS": null,
+            "SPU_INTERP_STATS_IMAGE": null,
+            "SPU_INTERP_CAPTURE": null,
+            "SPU_INTERP_CAPTURE_IMAGE": null,
+            "SPU_INTERP_CAPTURE_OWNER": null,
+            "SPU_INTERP_CAPTURE_PCMIN": null,
+            "PS3_SAMPLE": null,
+            "PS3_SAMPLE_MAIN": null,
+            "PS3_SAMPLE_DRAIN": null
+          },
+          "launcher": 73536,
+          "pid": 50792,
+          "stamp": "20261102-090440-733",
+          "profile": "hc-rsx-combined-ab-20261102",
+          "stage": "Gameplay",
+          "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-090440-733.stdout.log",
+          "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-090440-733.stderr.log",
+          "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-090440-733.txt",
+          "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-090440-733",
+          "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-090440-733.trigger",
+          "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-090440-733.txt",
+          "max_fps": 30,
+          "input": "internal PAD_FILE only",
+          "visible": false,
+          "performance_proof": false,
+          "boot_speed": 4,
+          "speed_reset_to_one": true,
+          "elapsed_seconds": 31.51,
+          "vertex_decode_history": [
+            {
+              "enabled": 0,
+              "decode": true,
+              "pipeline_env": false,
+              "utc": "2026-11-02T01:05:39.3834989Z",
+              "ack": "[VP-FETCH] control=0"
+            },
+            {
+              "enabled": 1,
+              "decode": true,
+              "pipeline_env": false,
+              "utc": "2026-11-02T01:06:02.561497Z",
+              "ack": "[VP-FETCH] control=1"
+            },
+            {
+              "enabled": 0,
+              "decode": true,
+              "pipeline_env": false,
+              "utc": "2026-11-02T01:06:26.7489275Z",
+              "ack": "[VP-FETCH] control=0"
+            }
+          ]
+        },
+        "enabled_mode": 1,
+        "reference_mode": 0,
+        "windows": [
+          {
+            "mode": 0,
+            "measurement": "artifacts/hc-rsx-combined-decode-repeat-ab-20261102-reference-a.json",
+            "count": 20,
+            "mean": 27.804999999999996,
+            "median": 28.0,
+            "min": 26.0,
+            "max": 29.0,
+            "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-repeat-ab-20261102-reference-a-begin.jpg",
+            "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-repeat-ab-20261102-reference-a-end.jpg"
+          },
+          {
+            "mode": 1,
+            "measurement": "artifacts/hc-rsx-combined-decode-repeat-ab-20261102-enabled.json",
+            "count": 20,
+            "mean": 27.1305,
+            "median": 27.0,
+            "min": 24.61,
+            "max": 29.0,
+            "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-repeat-ab-20261102-enabled-begin.jpg",
+            "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-repeat-ab-20261102-enabled-end.jpg"
+          },
+          {
+            "mode": 0,
+            "measurement": "artifacts/hc-rsx-combined-decode-repeat-ab-20261102-reference-b.json",
+            "count": 20,
+            "mean": 27.508000000000003,
+            "median": 27.295,
+            "min": 26.57,
+            "max": 29.0,
+            "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-repeat-ab-20261102-reference-b-begin.jpg",
+            "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-rsx-combined-decode-repeat-ab-20261102-reference-b-end.jpg"
+          }
+        ],
+        "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+      },
+      "relative_percent": -1.9019037116048687,
+      "frame_checks": [
+        {
+          "mode": 0,
+          "phase": "begin",
+          "sha256": "f3effa300bf856e03925821d582314135bdcc9d868cf54c28f31096423b61459",
+          "mean_pixel_difference_vs_previously_verified_board": 2.820597511574074
+        },
+        {
+          "mode": 0,
+          "phase": "end",
+          "sha256": "2c7182dcfd23e35027315666475f75442596a09c822f1173c68d7a7ad429160a",
+          "mean_pixel_difference_vs_previously_verified_board": 2.5075553385416667
+        },
+        {
+          "mode": 1,
+          "phase": "begin",
+          "sha256": "4f4471a7abda8536dc6cd5fe37025ace7a5ad6a0a160e7795eaab9a3d214e525",
+          "mean_pixel_difference_vs_previously_verified_board": 2.301488715277778
+        },
+        {
+          "mode": 1,
+          "phase": "end",
+          "sha256": "2e1b8a87ca18ae5da3f7fb3ce835c8ee2a581caf16b3365bfb37e38103360b7f",
+          "mean_pixel_difference_vs_previously_verified_board": 3.0144625289351854
+        },
+        {
+          "mode": 0,
+          "phase": "begin",
+          "sha256": "5a0f9c6f0d7b9c10a82cb7d478429b28cad441786c52dac69d14ba96e45257d2",
+          "mean_pixel_difference_vs_previously_verified_board": 2.3518330439814816
+        },
+        {
+          "mode": 0,
+          "phase": "end",
+          "sha256": "b1cfd75cbf71882f8a552bb8572e00ee22cf947fdf17539bb745a2f7cae03c11",
+          "mean_pixel_difference_vs_previously_verified_board": 2.9549131944444444
+        }
+      ]
+    }
+  ]
+}

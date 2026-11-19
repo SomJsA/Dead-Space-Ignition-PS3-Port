@@ -1,0 +1,148 @@
+{
+  "kind": "Nonblocking speed control and corrected native environment preview evidence",
+  "executable_sha256": "fdc5eeb5195a8e9ba30b269afe0983bfc6497e5eacec0a0c9a9b5c225d114637",
+  "sdk_commit": "a3b166e",
+  "frozen_build": "artifacts/speed-control-worker-frozen-build-20261102.json",
+  "gameplay": [
+    {
+      "game": "tr",
+      "profile": "tr-stress-30-s-20261102",
+      "report": "artifacts\\tr-stress-30-s-20261102-measurement\\report.json",
+      "report_sha256": "ac7f8ad90914efcd2ec29c9b24b3557f5851d9e0adfd87f7598773e9fd9e5215",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-s-20261102-measurement-playing.json",
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "preload": [
+        "[SHADER-PRELOAD] total=1332 completed=1332 shaders=246 psos=210 skipped=876 cancelled=0 milliseconds=1068.244 objects=456"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=116 shader_miss=0 shader_compile=0 pso_hit=133 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=116 pso_ram=133",
+      "speed_worker": [
+        "[speed] control worker; hotkeys=disabled; file=C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-223540-068.txt"
+      ],
+      "phase_and_pause": "Native course interval measured; stress input and requested samplers completed",
+      "profile_unchanged": null
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-f-20261102",
+      "report": "artifacts\\so-stress-30-f-20261102-measurement\\report.json",
+      "report_sha256": "97b73f7bbe89b47b6c5d72a31a535b02f35c01d76bc77ece742cd633e5fe179b",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-f-20261102-measurement-playing.json",
+      "fps_mean": 29.263333333333332,
+      "min_bucket": 20.0,
+      "gaps": [
+        {
+          "reader_elapsed": 16.933,
+          "gap_ms": 57.334,
+          "native_qpc_seconds": 287718.816958,
+          "native_elapsed": 16.778217200015206,
+          "pace_ms": 0.0,
+          "present_ms": 0.382,
+          "prior_fence_ms": 0.17,
+          "prior_title_ms": 0.0,
+          "tid": 69276,
+          "window_tid": 69276,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 17.167,
+          "gap_ms": 105.681,
+          "native_qpc_seconds": 287719.061102,
+          "native_elapsed": 17.0223612000118,
+          "pace_ms": 0.001,
+          "present_ms": 1.121,
+          "prior_fence_ms": 0.104,
+          "prior_title_ms": 0.0,
+          "tid": 69276,
+          "window_tid": 69276,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 17.386,
+          "gap_ms": 273.028,
+          "native_qpc_seconds": 287719.334129,
+          "native_elapsed": 17.295388200029265,
+          "pace_ms": 0.001,
+          "present_ms": 2.129,
+          "prior_fence_ms": 1.809,
+          "prior_title_ms": 1.389,
+          "tid": 69276,
+          "window_tid": 69276,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 17.598,
+          "gap_ms": 89.773,
+          "native_qpc_seconds": 287719.423902,
+          "native_elapsed": 17.38516120001441,
+          "pace_ms": 0.0,
+          "present_ms": 12.238,
+          "prior_fence_ms": 0.743,
+          "prior_title_ms": 0.0,
+          "tid": 69276,
+          "window_tid": 69276,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 17.598,
+          "gap_ms": 130.175,
+          "native_qpc_seconds": 287719.554077,
+          "native_elapsed": 17.515336200012825,
+          "pace_ms": 0.001,
+          "present_ms": 5.766,
+          "prior_fence_ms": 0.258,
+          "prior_title_ms": 0.0,
+          "tid": 69276,
+          "window_tid": 69276,
+          "speed": 1
+        }
+      ],
+      "preload": [
+        "[SHADER-PRELOAD] total=1332 completed=1332 shaders=246 psos=210 skipped=876 cancelled=0 milliseconds=700.639 objects=456"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=73 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=73",
+      "speed_worker": [
+        "[speed] control worker; hotkeys=disabled; file=C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-223721-679.txt"
+      ],
+      "phase_and_pause": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "profile_unchanged": null
+    },
+    {
+      "game": "hc",
+      "profile": "hc-stress-30-e-20261102",
+      "report": "artifacts\\hc-stress-30-e-20261102-measurement\\report.json",
+      "report_sha256": "3dce8cf9ee3411037fecf6fa1d715c2035666c796c02a0210986b40976a6d201",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-e-20261102-measurement-playing.json",
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "preload": [
+        "[SHADER-PRELOAD] total=1332 completed=1332 shaders=246 psos=210 skipped=876 cancelled=0 milliseconds=1091.138 objects=456"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=93 shader_miss=0 shader_compile=0 pso_hit=107 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=93 pso_ram=107",
+      "speed_worker": [
+        "[speed] control worker; hotkeys=disabled; file=C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-223843-440.txt"
+      ],
+      "phase_and_pause": "Planned native layout, running rotation and paused states verified around measured window",
+      "profile_unchanged": null
+    }
+  ],
+  "environment_test": "artifacts/native-environment-20261102/report.json",
+  "environment_prepare": "artifacts/shader-preload-preview-prepare-env-fixed-20261102.json",
+  "invalid_diagnostic": {
+    "report": "artifacts/tr-stress-30-r-20261102-measurement/report.json",
+    "unwound": "artifacts/tr-stress-30-r-unwound-gaps-20261102.json",
+    "render_acceptance": false,
+    "reason": "PrepareOnly null-binding leaked empty native presence switches; FP_OFF enabled, guest PSO0 and diagnostic spills.",
+    "usable_evidence": "23 render-thread snapshots inside poll_guest_speed/GetAsyncKeyState during366.619ms native Present gap; not a fair gameplay FPS comparison."
+  },
+  "shader_oracle": "artifacts/shader-preload-real-compiler-oracle-20261102.json",
+  "seed": "artifacts/shader-preload-current-seed-20261102/manifest.json",
+  "limits": [
+    "Not complete-game cache coverage; foreground visual/hotkey acceptance pending.",
+    "TRs passing does not establish all stalls fixed. SO f still has273ms hitches; investigate remaining CPU/IO/OS waits.",
+    "Original174.526ms gap not proven to share this cause.",
+    "Native first-use guest shader/PSO work removed for known recipes; other backend paths still need tracing."
+  ]
+}

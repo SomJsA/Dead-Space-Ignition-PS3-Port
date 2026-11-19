@@ -1,0 +1,33 @@
+{
+  "scope": "Bounded PAD-only isolated native gameplay attempts; neither attempt verified a win. User three native-win checkpoints untouched.",
+  "trials": [
+    {
+      "report": "artifacts/so-job-opt-autoplay-01-20261102-report.json",
+      "strategy": "Mixed",
+      "inputs": 124,
+      "elapsed_seconds": 121.983,
+      "outcome": "Input trial reached deadline; no native win verified",
+      "native_win_observed": false,
+      "native_saves": [],
+      "profile_before_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "profile_after_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "source_level": "packetattack/hack_1_2.tur",
+      "executable_sha256": "197f8554de180980f83154b09f8aea8efbedbcdbe8a0aa3e8cea32265c181288"
+    },
+    {
+      "report": "artifacts/so-job-opt-autoplay-waves-02-20261102-report.json",
+      "strategy": "CyclerCorruptorWaves",
+      "inputs": 192,
+      "elapsed_seconds": 158.003,
+      "outcome": "Input trial reached deadline; no native win verified",
+      "native_win_observed": false,
+      "native_saves": [],
+      "profile_before_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "profile_after_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "source_level": "packetattack/hack_1_2.tur",
+      "executable_sha256": "197f8554de180980f83154b09f8aea8efbedbcdbe8a0aa3e8cea32265c181288"
+    }
+  ],
+  "strategy_reference": "https://primagames.com/eguides/dead-space-2-eguide/walkthrough/extras/ds-ignition",
+  "remaining": "Need better spawn point / aiming / wave selection; use verified native checkpoint copies for subsequent testing meanwhile."
+}

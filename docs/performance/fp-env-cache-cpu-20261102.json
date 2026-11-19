@@ -1,0 +1,20 @@
+{
+  "scope": "CPU parity of forced-color process diagnostic option cache; same boolean/hex-filter behavior as original PSO lookup. Not a native speed claim.",
+  "default_enabled": false,
+  "cases_per_compiler": 288,
+  "compilers": [
+    "Windows clang-cl",
+    "GCC"
+  ],
+  "cases": [
+    "force absent/empty/nonempty",
+    "filter absent/empty/hex/overflow/invalid",
+    "null draw",
+    "matching and nonmatching raw texture",
+    "owned copied string"
+  ],
+  "logs": {
+    "artifacts/fp-env-cache-tests-windows-01.log": "35acc5f3b1f98564142bdbe17f78848ec40a6ab80c8a0ded02e8674cb45a992a",
+    "artifacts/fp-env-cache-tests-gcc-01.log": "4826966426da3bfb70523c274a51cba466ed8d8f60e6de0f34a775d652bf9f71"
+  }
+}

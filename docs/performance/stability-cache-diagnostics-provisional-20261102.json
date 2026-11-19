@@ -1,0 +1,2067 @@
+{
+  "kind": "provisional stability diagnostics and opt-in cache experiments",
+  "date": "2026-11-02",
+  "base_root_revision": "ad648aa",
+  "base_sdk_revision": "d62068dae70a263fafef9d99ae2498666ac0c18c",
+  "frozen_build": {
+    "path": "artifacts/negative-dispatch-frozen-build-20261102.json",
+    "bytes": 1037,
+    "sha256": "b65c6b0fb0cb4edeb4da31adf3495eb0f83659a94794b6207a137d9640539e20"
+  },
+  "negative_cache_oracle": {
+    "path": "artifacts/spu-negative-cache-oracle-20261102.json",
+    "bytes": 29016,
+    "sha256": "d3754e8aeeb62eb05b77f24057969442d5efe18568002874afe4f6043ba8b957"
+  },
+  "mfc_guarded_oracle": {
+    "path": "artifacts/spu-mfc-lookup-guarded-20261102-retry.log",
+    "bytes": 547,
+    "sha256": "284761a4fbc5512dda073524613cf0ced210244a6d6b06b47e597818f8abf5be"
+  },
+  "runs": [
+    {
+      "profile": "tr-stress-30-d-20261102",
+      "cohort": {
+        "path": "artifacts/tr-stress-30-d-20261102-measurement/report.json",
+        "bytes": 41486,
+        "sha256": "b5900afe83d67e5fcea13548d72804d4cc3b086834dcadadbcaaa23eb33a1f54"
+      },
+      "measurement": {
+        "path": "artifacts/tr-stress-30-d-20261102-measurement-playing.json",
+        "bytes": 15145,
+        "sha256": "4e4a0f9cf177a6465ea4a8284e71aae9dec8496e577dcd23643733b32dae00ed"
+      },
+      "seconds": 20,
+      "fps_bucket_mean": 29.9265,
+      "fps_lowest_bucket": 29.0,
+      "process_cpu_cores": 1.9064,
+      "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "pdb_sha256": "ca652922ddbb3a1d1c892d95d9d268bc0e385b113eec5077d28a2a565eef8aaa",
+      "negative_cache": "0",
+      "mfc_lookup_cache": "0",
+      "log_transport": "legacy",
+      "gap_diagnostic_ms": "0",
+      "gap_count": 0,
+      "max_gap_ms": 0,
+      "frame_gap_samples": [],
+      "native_input_count_including_tail": 56,
+      "cpu_timeline_threads": 40,
+      "cpu_query_failures": 0,
+      "cpu_timeline_reports": [
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-37628.json",
+          "bytes": 4266,
+          "sha256": "b2ed26a449bdafc054069cc9d964a115aa12c054f88d3ecfcf472f40735b9ac4"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-72144.json",
+          "bytes": 4266,
+          "sha256": "c8af10dd8790624f06acfebec1cf2c18d655e0c189f714ba5342391d1155447f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-84300.json",
+          "bytes": 4266,
+          "sha256": "6f6e31664f9989cd3fb1062a335c9b85d27d1a3a2abb66debf34fb4cd07cddd0"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-56304.json",
+          "bytes": 4266,
+          "sha256": "a16c91c630d5e89cdb17ae14d962f93f6f4f066b1186a551e64c265ab3b9c2b2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-84428.json",
+          "bytes": 4266,
+          "sha256": "eb8c2120281c816c46b8cbffd88b7f64e15f9e9c9632261d905c6790ead9e07f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-12428.json",
+          "bytes": 4266,
+          "sha256": "9a089165ef5c036e254d530afb19a53a343f010cd2f6717dbcdffbcc139da43b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-65316.json",
+          "bytes": 4266,
+          "sha256": "b7aacac565f7553b0c250f35a46df629c8693c18ad0cfe5b5811c364185fbfc2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-84596.json",
+          "bytes": 4266,
+          "sha256": "9028a21b36d317c18efe134bc5e88767f83e7c0f4c439fc2bb618a177ddf7160"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-67264.json",
+          "bytes": 4266,
+          "sha256": "067c0cff627e47d38e1444ddf4ce26e3cec0bc391105d9f2d0a9cb755d49a26a"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-74316.json",
+          "bytes": 4266,
+          "sha256": "113c7da3d03042812cf3fc626815e04daa43d757546adc07438d33bec6305ab6"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-46908.json",
+          "bytes": 4266,
+          "sha256": "f28c952436e8e6cb4321fc6498316637c57d5d0ce9ff06a8a59141ff6249ff86"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-49576.json",
+          "bytes": 4266,
+          "sha256": "e3a96b44d5046399c28929a17ff43338f6f152b51f219c6c4403f369837aa48b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-78148.json",
+          "bytes": 4266,
+          "sha256": "aab06407099ab9c1208fdbe3ced94759801b162dae717e55547086f44d53871d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-14284.json",
+          "bytes": 4266,
+          "sha256": "2ff017bf44c0918f1c5652e4e2775536de87a6781987b8c9514f9dc4ef40a70d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-63540.json",
+          "bytes": 4266,
+          "sha256": "2fb064f10afe17e943722ce6e3cc6a0595324cbefb5a4f905df3bb1df6670da1"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-90276.json",
+          "bytes": 4266,
+          "sha256": "859002d45c91e7901dd7553b81bdfe655690c891ae523ab04c111631a3b33547"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-64528.json",
+          "bytes": 4266,
+          "sha256": "5ddd6edc548490dd773d6c5fd86d64f0152fea96ea12a9814f8f3a98fdb32b20"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-43896.json",
+          "bytes": 4266,
+          "sha256": "d6277e945c087b48a53c6fc3c0daaa6c60b8dd5cd632fdb9ad72586278735d6c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-27956.json",
+          "bytes": 4266,
+          "sha256": "aa9cb81fd3a10fc36ef0fc3afd078a9fa9e6fc3fe7316f91228ecb126331c1c2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-51232.json",
+          "bytes": 4266,
+          "sha256": "45236a732cf0ad718ed7d64958080fa70e65ea68ca3661ffb7e4f03f3f887993"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-80944.json",
+          "bytes": 4266,
+          "sha256": "107f0cb70d6297fc047c97f1557966319c1b21e536abbe0248f7e8201a6ada70"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-87192.json",
+          "bytes": 4266,
+          "sha256": "7fda4636047d17bac5b61b2a34c8e14107468116a98c4932c92c3655aa28a418"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-5048.json",
+          "bytes": 4264,
+          "sha256": "518a59aee30c7e0fdc5b8437fde56d1156d0c1e8a794894b9c86b02abd6b9149"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-88264.json",
+          "bytes": 4266,
+          "sha256": "da4748b7f01175faa9ba7c6988fc7d1232c7153972f65bf8880790cc6294bf1e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-87316.json",
+          "bytes": 4266,
+          "sha256": "e4c460e098ebb9484a83c594f132af6263926b0b03024d4bfd5716d5a34812a8"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-92928.json",
+          "bytes": 4266,
+          "sha256": "24de61356a8bd5188268395801e495dfbbfcd90deff1afd8563f58b10db30a43"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-65256.json",
+          "bytes": 4266,
+          "sha256": "fdddbeef85b7dc1378f6e766b1d619669200b4e95a26737a8c6a24c330b1987f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-65564.json",
+          "bytes": 4266,
+          "sha256": "5588efdbfa5ddfb65f63acda791e9b1aecc24cee0ac702f99f1d26a192f2e047"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-52596.json",
+          "bytes": 4266,
+          "sha256": "5558bc9fe51a239765b8255d17c7e40658a843d8a209b830c0b01b30ac8929bc"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-29168.json",
+          "bytes": 4266,
+          "sha256": "8d38bb5d0173e07885e9df89fd921ff58b6842744834568a56cf11ef1f07dd67"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-104024.json",
+          "bytes": 4268,
+          "sha256": "af4e08b84e74f9e66fba44eb2b5afb353bb74e951c170f25913f43b38cec53ea"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-102456.json",
+          "bytes": 4268,
+          "sha256": "8a4fa3ad34ce697d0ce909fc12c497a2779c63922d3300c2ed0950f0ca2d2635"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-75524.json",
+          "bytes": 4266,
+          "sha256": "60c16e39bb1a5101a4b361d1f3a9ca64fee60467d4db7cdd3c939b13b2b1258d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-74800.json",
+          "bytes": 4266,
+          "sha256": "538f363ee07501f1fd6d5626ac6cf37b221f72155e4bae94cd612dc6ba3a04ed"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-58760.json",
+          "bytes": 4266,
+          "sha256": "dc96b7a95a6bd83ecf61006ebd0b27e56e9d6fbb6234dd4c2478eb6fd3bdab36"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-73624.json",
+          "bytes": 4266,
+          "sha256": "35f7154d24294366a21ffa9a3eea0464cc58596c1815d9c10aed28e540784012"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-68948.json",
+          "bytes": 4266,
+          "sha256": "191b3ba9d157c60683d4bb507e8cfb4bdc399e44ddcc8fa5850e2f29b3fec7e2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-78896.json",
+          "bytes": 4266,
+          "sha256": "b791206f45b719f943ed0309a81d6d541b5891dda683540244bb99b4159e6fa0"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-94060.json",
+          "bytes": 4266,
+          "sha256": "264f55e5b4fc22e9ce048d6efda0c792fea1855713157d90bc9caf6aad86755c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-d-20261102-measurement-all-cpu-thread-73788.json",
+          "bytes": 4266,
+          "sha256": "12942d4e7def494b028531da24561dd3d1a432349c2207e5b3dfee9223e1e72b"
+        }
+      ],
+      "course_before_after": [
+        168.37888,
+        303.91974
+      ],
+      "stock_before_after": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "profile": "tr-stress-30-e-20261102",
+      "cohort": {
+        "path": "artifacts/tr-stress-30-e-20261102-measurement/report.json",
+        "bytes": 42885,
+        "sha256": "16a6614364bea37da53ecf15d6659be6247bb9f042be170cd03c9566780ec047"
+      },
+      "measurement": {
+        "path": "artifacts/tr-stress-30-e-20261102-measurement-playing.json",
+        "bytes": 15154,
+        "sha256": "0f5a03457e06fb04b7ca2fe8a72533856e46419bb2b09c3c71b63e427247e544"
+      },
+      "seconds": 20,
+      "fps_bucket_mean": 29.9765,
+      "fps_lowest_bucket": 29.0,
+      "process_cpu_cores": 1.8854,
+      "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "pdb_sha256": "ca652922ddbb3a1d1c892d95d9d268bc0e385b113eec5077d28a2a565eef8aaa",
+      "negative_cache": "0",
+      "mfc_lookup_cache": "0",
+      "log_transport": "powershell-native-pipeline",
+      "gap_diagnostic_ms": "0",
+      "gap_count": 0,
+      "max_gap_ms": 0,
+      "frame_gap_samples": [],
+      "native_input_count_including_tail": 56,
+      "cpu_timeline_threads": 40,
+      "cpu_query_failures": 0,
+      "cpu_timeline_reports": [
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-90160.json",
+          "bytes": 4300,
+          "sha256": "929fbe2ab13d5833ab361d0890487e7e6ea1bd73f08d115a980c3b7370c16145"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-44040.json",
+          "bytes": 4300,
+          "sha256": "d7496c2e0d528ff0b187c0c272d80dc68c84744bb9cd8e80622c9d183feb143a"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-70080.json",
+          "bytes": 4300,
+          "sha256": "ccfc8ee1eb020513b988181bfa88d5e0ff7a3422708a9c4c78d4a8affd6bc6d6"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-102672.json",
+          "bytes": 4302,
+          "sha256": "98d11b0edc7c4cf8486f18a2dbad625f5f5ddd65a2dad27de8ff96f5e1396c5d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-82604.json",
+          "bytes": 4300,
+          "sha256": "7837ac9bf1c189e0d043ce6bc2a787e40ceadda3090161d2623d6916ff5f9726"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-101052.json",
+          "bytes": 4302,
+          "sha256": "9bae979e6ab65eee352281faa0c9fe88baa93fcf30bb14dd2415699f6c92cc56"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-20040.json",
+          "bytes": 4300,
+          "sha256": "c8e8509781567402ea47f4fcfae1837465289856e4bc34a5f900d99427af9775"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-83156.json",
+          "bytes": 4300,
+          "sha256": "98e5d4693de5df13643af46548afd4db82363fa283a4febb7cf9e2cd420465f9"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-87808.json",
+          "bytes": 4300,
+          "sha256": "13ac56224a75daea4af1d87c748254e01ebcddf3c95e13719747c0a738522765"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-12344.json",
+          "bytes": 4300,
+          "sha256": "fe0449aec54462a6946eac14544046c9434b5560cd7423e305248c27fdae2564"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-79080.json",
+          "bytes": 4300,
+          "sha256": "af9171ff1f7e0f662b4627e57815bbe15613237992100018176516c2c3d4dffa"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-37872.json",
+          "bytes": 4300,
+          "sha256": "16c4d11e4b72fd57f49e9f4fbf9a398300c8e35f5c8355ccd6018fd9254b605c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-81900.json",
+          "bytes": 4300,
+          "sha256": "f24b6af1200e8cbb4266a9413648206eb72a43eef91ab2c7780fdab278b30754"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-61788.json",
+          "bytes": 4300,
+          "sha256": "60e5853a993bf4c6a4ccaac394772c0e0fd50ed6c686fc6400d928e2abe4535e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-27020.json",
+          "bytes": 4300,
+          "sha256": "739065a2b5f842291c1ab1d99329f4ea94413fc4bed88a6086768d60db65da92"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-91192.json",
+          "bytes": 4300,
+          "sha256": "a08eee6779ed10740ec28a7dd466155ab8a5d8b536cc3a285ef2b9f76590acc5"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-98188.json",
+          "bytes": 4300,
+          "sha256": "6e10cac1c9d5b25d0adf0f763ae26d8302b59b3951a47fe341fbd8d33a69fef0"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-65328.json",
+          "bytes": 4300,
+          "sha256": "83d95a8225c4178c8d73806a534025b2fddfac760e119dbc608070ec2a13b169"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-69624.json",
+          "bytes": 4300,
+          "sha256": "a0b1c902f97dd577fcf4a8e29e57f4f3e7473f68c6161d4139a953a99bf839b8"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-88656.json",
+          "bytes": 4300,
+          "sha256": "4c446106885b03ef0d22cf0fea793a21d4c6fcf29e1a9a83815267d5e8383ed2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-92184.json",
+          "bytes": 4300,
+          "sha256": "82ffd057e5163b86764eb084cb0aaa54af937c1110f062a63b3b753615e6ddd8"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-43012.json",
+          "bytes": 4300,
+          "sha256": "2a0e832aff19f57c92141afc25e0cc245dac9b580f169d77355610bc7b58fc4e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-70524.json",
+          "bytes": 4300,
+          "sha256": "4e7e61461eb48cbff5dcee151319d778bdeb7477cc3cc4b7b9c12bf09603165f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-99408.json",
+          "bytes": 4300,
+          "sha256": "34e2244bd12784bb007f49550d0fe03df8ea1f7c8efe3a6289535e40f1513c22"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-63040.json",
+          "bytes": 4300,
+          "sha256": "5658c73582d1737810069375f72c6f76615f33b09b949fc130dba563f9bbaa9d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-21632.json",
+          "bytes": 4300,
+          "sha256": "b89696e4ca3b1b9ba3da596686958344855eec0c319c670afaa1e98aed58985f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-46500.json",
+          "bytes": 4300,
+          "sha256": "49408035fa17bbd6321e6c31ff57ee09dad7bec84a1f22b2b15f9cce75ca5a9d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-60876.json",
+          "bytes": 4300,
+          "sha256": "d2c050d6567c06070870b44292f96756a8942e33ee5796b3c4c677f6b18b0923"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-88740.json",
+          "bytes": 4300,
+          "sha256": "5d88365442868023446bc1b3b5af48ea95c1f5432c2a3829f81d5b0e2637811e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-66040.json",
+          "bytes": 4300,
+          "sha256": "08ad4676d06e4799881eaaab171fa4a28c7a448e9363b0f951ccf445ec97306f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-87212.json",
+          "bytes": 4300,
+          "sha256": "75e325119aee378b006e067fd982c7e62300d1498d77dabfac891ae219a9c26d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-90248.json",
+          "bytes": 4300,
+          "sha256": "b9831b262c022c6e2835ddaaa95260267fa9e3cf7d4660607a0448167ce503bf"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-49340.json",
+          "bytes": 4300,
+          "sha256": "4d554fd508b8d2dbdbf0975e056338466a1d9899220705a4fc500c2b3272fe88"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-101328.json",
+          "bytes": 4302,
+          "sha256": "6c99ba76f3b962c8a82324f3635c90262eb0599965c98b1fda3e59e7168971ba"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-95044.json",
+          "bytes": 4300,
+          "sha256": "aba8ab22afa6e3e330bb51f1c3e27cfeb989d03e3a49a1a2b244b2bfaa5517f5"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-12912.json",
+          "bytes": 4300,
+          "sha256": "9add897035b38e0f48d3c10e8ef7d3af0e306110b28e6c5a1fc40ffef2317a0f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-34536.json",
+          "bytes": 4300,
+          "sha256": "d0763b3938d4d3d39dfd5d651b556e0240693c41cb51de9b02543d70f1785cdf"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-43712.json",
+          "bytes": 4300,
+          "sha256": "b35d7148a91d7f4823bffe3d162058760588d1ce2760a71ac1898e57eb96f9fa"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-27556.json",
+          "bytes": 4300,
+          "sha256": "fb6960cb775a92cfa6684ec177e468df2cc5a57af8c00d87a7557e9bdd97ed4a"
+        },
+        {
+          "path": "artifacts/tr-stress-30-e-20261102-measurement-all-cpu-thread-60524.json",
+          "bytes": 4300,
+          "sha256": "1587026fdde88910600f21f9341d2be7d2aea1d356149840dd583968bdb5976a"
+        }
+      ],
+      "course_before_after": [
+        167.35222,
+        297.36685
+      ],
+      "stock_before_after": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "profile": "tr-stress-30-f-20261102",
+      "cohort": {
+        "path": "artifacts/tr-stress-30-f-20261102-measurement/report.json",
+        "bytes": 48635,
+        "sha256": "260021300065c695aa6065b33060b1bf60e51b1ac663c1470b9c2f19a43362ff"
+      },
+      "measurement": {
+        "path": "artifacts/tr-stress-30-f-20261102-measurement-playing.json",
+        "bytes": 22332,
+        "sha256": "d7eacac2a76a3ff5862f46ed2c3fd6cbc3e5f666af0e4c9ede6f182fb02cefe7"
+      },
+      "seconds": 40,
+      "fps_bucket_mean": 29.87775,
+      "fps_lowest_bucket": 26.0,
+      "process_cpu_cores": 1.9985,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "0",
+      "mfc_lookup_cache": "0",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 2,
+      "max_gap_ms": 174.526,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 6.047,
+          "gap_ms": 61.204,
+          "native_qpc_seconds": 275751.509261,
+          "native_elapsed": 5.869674700021278,
+          "pace_ms": 0.0,
+          "present_ms": 0.48,
+          "prior_fence_ms": 0.019,
+          "prior_title_ms": 0.0,
+          "tid": 720,
+          "window_tid": 720,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 32.181,
+          "gap_ms": 174.526,
+          "native_qpc_seconds": 275777.800248,
+          "native_elapsed": 32.16066170000704,
+          "pace_ms": 0.0,
+          "present_ms": 0.323,
+          "prior_fence_ms": 0.046,
+          "prior_title_ms": 0.0,
+          "tid": 720,
+          "window_tid": 720,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 98,
+      "cpu_timeline_threads": 44,
+      "cpu_query_failures": 0,
+      "cpu_timeline_reports": [
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-89876.json",
+          "bytes": 4428,
+          "sha256": "f53734bceaf6b0bfbfef70907433b88aaea659abd92b3afec5a0a5a721e9bf1e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-50616.json",
+          "bytes": 4428,
+          "sha256": "5d6e599be9b2c1de418966166c7f3c0dfc9770df3294790ae81cc7342d7ed82d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-22796.json",
+          "bytes": 4428,
+          "sha256": "4dbc1194733cf9a0558b38aa81816caeec66fc0c127c91a95b1eb007133ec51e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-103604.json",
+          "bytes": 4430,
+          "sha256": "59f0c35125a30aac41db0f40481de1374990bebf615994578d6a290618c696f3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-720.json",
+          "bytes": 4424,
+          "sha256": "dcb9045102ba45c3ab462cf5e766bc9b041106e712b70347d92ce45555a01e11"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-74880.json",
+          "bytes": 4428,
+          "sha256": "5469678635d65f45429840021954f78364f83e7a95a766d511ee44ee39328a57"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-28776.json",
+          "bytes": 4428,
+          "sha256": "38e801ee908c4d7bd0a5eba06e2c38614148057f5f0b0e8fd49e5962cbb684ed"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-70980.json",
+          "bytes": 4428,
+          "sha256": "d4d8456fca01a2e825f72f5d905ca68ce2f5925ecaf6d2094450cf776066c8cc"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-95696.json",
+          "bytes": 4428,
+          "sha256": "9bc3453219d909ff4229242516d0789aff5f0d9595ae7e8ae419b6dfdc1dbdf0"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-27772.json",
+          "bytes": 4428,
+          "sha256": "4a62169c83bd6aaf0858d991eeb19aa85c447b4840f7a2fecba33c7466ef7628"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-95664.json",
+          "bytes": 4428,
+          "sha256": "3a764ac27c48a95de9e3e7e79b6fd619c88c7a954c4cf06d71f492ef963c8dc3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-46480.json",
+          "bytes": 4428,
+          "sha256": "a42a6c6c4d7f2cd8a0a98074d65513cda31db128b1e958dca8014ee5a6b29d30"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-96012.json",
+          "bytes": 4428,
+          "sha256": "6b38270b95399e85493d275faf3260ca6c1db3fd03961c4498ec22f1aec915ac"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-97536.json",
+          "bytes": 4428,
+          "sha256": "112d3264a10eca465747bfeb9b4caacf67be7ae280d24dd08aa6dda7dbdbde34"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-37780.json",
+          "bytes": 4428,
+          "sha256": "c9038384335ca5c84f9ff8ab2bdd5389a99ad27328d5ae85a1fbe11e5d4e445f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-65376.json",
+          "bytes": 4428,
+          "sha256": "00474ea574b5df9a9fbc97bdb279997de9c40c17f9ded4f45694b978efa1a38c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-32448.json",
+          "bytes": 4428,
+          "sha256": "c7813164454e41ab839962117538f49e23d442f10f389f322ad98acf95fa2326"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-36784.json",
+          "bytes": 4428,
+          "sha256": "1eb2869b7f69ea3d1528d4378f517460d3ce5b4e80e5d2ef49be6997d15f7e20"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-28632.json",
+          "bytes": 4428,
+          "sha256": "eb30ca0f2011789be24e168b07ef4b3d264ea07de5a9764bdaf1dad8903cdbca"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-59088.json",
+          "bytes": 4428,
+          "sha256": "6f1535d388ab1437c24ed5dd45b3f3c02540a3861b00304a0c548e5fca4ca93c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-36264.json",
+          "bytes": 4428,
+          "sha256": "30ef439ce987b8a029fde6e1c575e0278c3c849018ace4662867937c14243d75"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-65696.json",
+          "bytes": 4428,
+          "sha256": "f98c12253245c10a343f7d8d76a41ebb5d5cc2a2d9327ec477fb9e549d3209bd"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-73324.json",
+          "bytes": 4428,
+          "sha256": "5a303f5dcf4d96bd7e2be125c0982004766ba549f04b9c0de8359ecb161ee871"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-49316.json",
+          "bytes": 4428,
+          "sha256": "48dffbc9babb9b170366ad9b1fac7bb0c57d3f2ec870591fa472ca578c3a75a9"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-15644.json",
+          "bytes": 4428,
+          "sha256": "9532596c4af8407c61084b68677a49803032a138a7f3ba03c2ddc6c1b044d34e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-96100.json",
+          "bytes": 4428,
+          "sha256": "f49c4f986d91dbaef00e2a3b579e707ce23ab00b7239e50320f3e2ff35d3b79e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-52844.json",
+          "bytes": 4428,
+          "sha256": "4f4dcbaa1693214b216fb593fc5b0d57f2c4e27bd52dd092f55c8c4a108b0d70"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-36612.json",
+          "bytes": 4428,
+          "sha256": "d0a658696f3325abed32198f29eb0e815c89bbb7708b4fc51cea45cb607dc739"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-82916.json",
+          "bytes": 4428,
+          "sha256": "a83936730c87038ae9d57bdfa03bc8789671b429ecb441a22e79074a744d4fa1"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-90684.json",
+          "bytes": 4428,
+          "sha256": "71de70dc1de059bb34ca0194184d73f0ce7ff67974268c4480c407b3d066116e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-64960.json",
+          "bytes": 4428,
+          "sha256": "57cd8232d58e29ec3eaf1a7ec4e582c0bb406a00425f03e3d4bc6f30dad62a9c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-92048.json",
+          "bytes": 4428,
+          "sha256": "74ad383e914baa706aa856f9a8679e4d2560a32aac77361db52f5ef17c49ae2b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-52188.json",
+          "bytes": 4428,
+          "sha256": "8e50f0fdcec8714b9bf022ea5028235d73a6dd9f594d54846dc382c5cdd18af6"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-61344.json",
+          "bytes": 4428,
+          "sha256": "0b173fa94c1b953e85bfefb2a687bd54700050bc32945e918fe300e139572583"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-48576.json",
+          "bytes": 4428,
+          "sha256": "67e4b2575ecff90163297de4a7bb7fc104d19c8cef55e7ef82c8c64aa6730e54"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-49564.json",
+          "bytes": 4428,
+          "sha256": "cfab64cb08033276a6ba03c3d69f899634876d33067c7d8eb2d5ca9c537c7991"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-97212.json",
+          "bytes": 4428,
+          "sha256": "4ad2773d0fd23307693858947641d3ae49643a4e48366eac26b448486826dc0e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-104400.json",
+          "bytes": 4430,
+          "sha256": "b737d4c9c9650a1be730d213a56368d52735f35f979717eb5fd039f7dd398970"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-70612.json",
+          "bytes": 4428,
+          "sha256": "05624b1de9a7c5c2fd06eaa7a9fcf432c68e3adcbc56e2314522a341c4371b1c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-74208.json",
+          "bytes": 4428,
+          "sha256": "abbfe8c5f40a83ed0f7cb2c0090fbe2fcccf66fcdbb94fbf0ee5791d245d5e50"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-45764.json",
+          "bytes": 4428,
+          "sha256": "e138025f5ece0b43304460b4c0ad7acbe57ee1af56f0c475028939cf7a79905e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-27580.json",
+          "bytes": 4428,
+          "sha256": "4e28cec43d448840e74f2ed091975120f5c1dcb5ccbce71f97e6fce19530aed3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-48524.json",
+          "bytes": 4428,
+          "sha256": "3308d503c7e3c083a9b55d94c776bd325d5611d297157d619871e7fc1a7d31a1"
+        },
+        {
+          "path": "artifacts/tr-stress-30-f-20261102-measurement-all-cpu-thread-82040.json",
+          "bytes": 4427,
+          "sha256": "f84c782160fad5d07dc261df0d025982da428f8ba826303a35978012dc688e04"
+        }
+      ],
+      "course_before_after": [
+        53.729816,
+        314.93622
+      ],
+      "stock_before_after": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "profile": "tr-stress-30-g-20261102",
+      "cohort": {
+        "path": "artifacts/tr-stress-30-g-20261102-measurement/report.json",
+        "bytes": 48531,
+        "sha256": "7898ffefe5f6ba66b0ba548eaac5bdc9bbe236e3c5ef250326004e51b9325f9b"
+      },
+      "measurement": {
+        "path": "artifacts/tr-stress-30-g-20261102-measurement-playing.json",
+        "bytes": 22680,
+        "sha256": "9aed16a80c18bd7e48cb28ee7ffcff51693a0eaf69dd9e76fd7aa2fa4e95c9a7"
+      },
+      "seconds": 40,
+      "fps_bucket_mean": 29.9645,
+      "fps_lowest_bucket": 29.0,
+      "process_cpu_cores": 1.8351,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "1",
+      "mfc_lookup_cache": "0",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 3,
+      "max_gap_ms": 53.92,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 5.554,
+          "gap_ms": 52.456,
+          "native_qpc_seconds": 275875.524341,
+          "native_elapsed": 5.38277140003629,
+          "pace_ms": 23.765,
+          "present_ms": 19.125,
+          "prior_fence_ms": 0.02,
+          "prior_title_ms": 0.0,
+          "tid": 27620,
+          "window_tid": 27620,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 26.914,
+          "gap_ms": 53.92,
+          "native_qpc_seconds": 275897.00955,
+          "native_elapsed": 26.867980400042143,
+          "pace_ms": 0.0,
+          "present_ms": 0.705,
+          "prior_fence_ms": 0.055,
+          "prior_title_ms": 0.0,
+          "tid": 27620,
+          "window_tid": 27620,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 32.51,
+          "gap_ms": 53.491,
+          "native_qpc_seconds": 275902.62961,
+          "native_elapsed": 32.488040400028694,
+          "pace_ms": 0.0,
+          "present_ms": 0.237,
+          "prior_fence_ms": 0.015,
+          "prior_title_ms": 0.0,
+          "tid": 27620,
+          "window_tid": 27620,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 100,
+      "cpu_timeline_threads": 43,
+      "cpu_query_failures": 0,
+      "cpu_timeline_reports": [
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-9148.json",
+          "bytes": 4426,
+          "sha256": "9748d3682bdfcf4735036258e53fa4017543a6a284725fb0ffa405b274a72408"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-53852.json",
+          "bytes": 4428,
+          "sha256": "40eb9d31c564f15a6996b27b2a1117b17f38c142b8674b951b0defce72322cd7"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-64400.json",
+          "bytes": 4428,
+          "sha256": "4d7962c030adba0de81b4d6a57800a6f19bad0f594cf2a970f00f8ccaebdb22c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-42652.json",
+          "bytes": 4428,
+          "sha256": "5a9962f864abe586cfa8010d00ff8fd0f165b18aebb72b9ec83d67673ae28a47"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-27620.json",
+          "bytes": 4428,
+          "sha256": "34c2db945e37da914b863f629300eb62d13faf51d246a0e7363a796c8cf2484a"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-85324.json",
+          "bytes": 4428,
+          "sha256": "5af5760bf05caf39f34322b4c74ca7898616ed379f5f721e349200601e42c795"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-83264.json",
+          "bytes": 4428,
+          "sha256": "bd74e2fba61dd984386d7308ee4c8e55f136ab915135e034fac798240e62718d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-55948.json",
+          "bytes": 4428,
+          "sha256": "ed8c6edd5ba6047fe55909e4fa618a20cfe72f6e8858cfb79d755868e450ed0d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-13500.json",
+          "bytes": 4428,
+          "sha256": "8864eaf3c77bd558231e4bec9758ac77fff655db80d90943219249a4b2a0348f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-102096.json",
+          "bytes": 4430,
+          "sha256": "c1cfc7b8c81b293295cc8fc401ce9745629205ec1e603532a5a72d4dcf6499f5"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-35088.json",
+          "bytes": 4428,
+          "sha256": "f177ac431238569540cadfd54252f33f928150483d0cc605ab3ecda6518abbf1"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-72124.json",
+          "bytes": 4428,
+          "sha256": "f2435bf1221315060d1c606d43949d27c767f506fa22f18749bebbfa7bb66d5d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-97524.json",
+          "bytes": 4428,
+          "sha256": "f765afc4ea046484207e9893793d74922d578ad0ed97719d467ea120aa394068"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-19796.json",
+          "bytes": 4428,
+          "sha256": "51d7680f85b4c29d6dae71cc2c5cd5fba90181d0ffb9c21102c619286df17f2a"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-26992.json",
+          "bytes": 4428,
+          "sha256": "3afb596b7b1c32d37f80f3e3fe1f2bf43bb80a6f1dfb34db43b26f4601c08145"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-84352.json",
+          "bytes": 4428,
+          "sha256": "eb9d45b384eb4f7f5d47811efb84021cc82af059ec26e3fbf546dd304b4bb5db"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-50860.json",
+          "bytes": 4428,
+          "sha256": "3d4c9e38b2ffe134bf1681e8e169c16e0ff367a600063bb3316f26f50ec023c0"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-68316.json",
+          "bytes": 4428,
+          "sha256": "96fdea8d33fe0b945016e6c0ea6340314532b1adf100b4513949997fba11af57"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-80180.json",
+          "bytes": 4428,
+          "sha256": "1bbc197c6b7a0e0396af492ffbe8b11198cb656a8da7169c8021c171fbf2fbac"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-85932.json",
+          "bytes": 4428,
+          "sha256": "f8553e84a80de5299b158f25a819e2a92d57727e7fa2f515472efb42cf08784e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-20948.json",
+          "bytes": 4428,
+          "sha256": "cdaf79f1d7d020b6cc7b16f98aa16e8741f882472644ebad89bc29f99a8c37c3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-61592.json",
+          "bytes": 4428,
+          "sha256": "6e72d7ba63df6f750d3d7a4f026884b9675f13098acb6121cb53ae9a23eade32"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-85976.json",
+          "bytes": 4428,
+          "sha256": "ef661e3b6e107b6179558dcef079973b7912dc49c2f38cb85d16406643e6350b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-25124.json",
+          "bytes": 4428,
+          "sha256": "90eba8df949d06fc984120349fd67917917636b2354c2e7b9076e4582a6f058c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-30764.json",
+          "bytes": 4428,
+          "sha256": "be81d96693a78b360dc2151a4355be6e568d9f459062f24b610bbc99cb84c85b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-84204.json",
+          "bytes": 4428,
+          "sha256": "37009cc2bc1f80d33201d974d85a8924eb9c158488bfe6a3a1ef937f5246fd64"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-68168.json",
+          "bytes": 4428,
+          "sha256": "0304bfecedea6be5e5dcbac3d01e50e89ba8161edf9c828f1a28cd798ac35b64"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-104048.json",
+          "bytes": 4430,
+          "sha256": "b729dd3679fcd631816d39de22f02456d799218d4c1af2023386365ee0163a3a"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-7808.json",
+          "bytes": 4426,
+          "sha256": "b216187168042c51d504284944649f2dcfab315c4957ada68df279cedc79b7ba"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-93152.json",
+          "bytes": 4428,
+          "sha256": "c6d8052861a7bbb181db01ce818d9a9367612f178a8dd1dd70bb3f1569991679"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-40192.json",
+          "bytes": 4428,
+          "sha256": "6e7e9701362a9c7c6ec9da707563b5ab98ac8158a48e9e4afdd2a3b87ee18a72"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-73400.json",
+          "bytes": 4428,
+          "sha256": "4580afcc6a8d95c5d6c6828ccfa9a30987a3cf0598e5de9e1591dd486ec135d0"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-60320.json",
+          "bytes": 4428,
+          "sha256": "bc542910237848cb2e02da5d4df4332adb8bd43d31af0b513a19459d99bbaf30"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-6556.json",
+          "bytes": 4426,
+          "sha256": "feacc3cfd872fe42ff84f69d984b78d270f069c4687a88e7f602f271935d7346"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-68868.json",
+          "bytes": 4428,
+          "sha256": "10131d6908e3a194950d6e0495f9ce96f8d0d284466b8cc6f85f318a932ee7a2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-79692.json",
+          "bytes": 4428,
+          "sha256": "da7eca663290e79b07f0f1a1734ecd2911fc4935895861f2b0eb81067c4662b8"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-26940.json",
+          "bytes": 4428,
+          "sha256": "1205c6895ee1634796ae20112b6a56259c9eb9e521b1cff56438cb3b8c6e0a6b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-78056.json",
+          "bytes": 4428,
+          "sha256": "934c62d08fb4b203da8345954c5b5053975b90de8a09df1646da133f98ccbeb3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-71236.json",
+          "bytes": 4428,
+          "sha256": "7872176441f49375cdbc079b0916789d19a8ba97c5cacdead21bf70f947207a4"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-67188.json",
+          "bytes": 4428,
+          "sha256": "42c031de826513590b2a9be8180e64b799e99f1efcb82a2640e4cbf8ffeeb42c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-38232.json",
+          "bytes": 4428,
+          "sha256": "5722af37e490d08c41c2e75b89d13f4347a09dc614646eed85fdf131a52be992"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-63972.json",
+          "bytes": 4428,
+          "sha256": "ca9db43ccbc717be4d2b7da085dfe1ffa44d2bbbbf39ca13e1a26609ae4efa5b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-g-20261102-measurement-all-cpu-thread-65704.json",
+          "bytes": 4428,
+          "sha256": "a4e9e7ab4b0868ed3c170a40465d996075e7860c5deb2a55522483c7efa87269"
+        }
+      ],
+      "course_before_after": [
+        55.352047,
+        306.05725
+      ],
+      "stock_before_after": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "profile": "tr-stress-30-h-20261102",
+      "cohort": {
+        "path": "artifacts/tr-stress-30-h-20261102-measurement/report.json",
+        "bytes": 49437,
+        "sha256": "357722e12899d8088fa663a92df008392d215b1e9768b4ff4a08e0d8256abe6c"
+      },
+      "measurement": {
+        "path": "artifacts/tr-stress-30-h-20261102-measurement-playing.json",
+        "bytes": 22346,
+        "sha256": "35db03bdd46e4c36e7b1f3aafa415faf77f1268219a28b8cf1ef42f834508d14"
+      },
+      "seconds": 40,
+      "fps_bucket_mean": 29.964,
+      "fps_lowest_bucket": 29.0,
+      "process_cpu_cores": 1.8226,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "0",
+      "mfc_lookup_cache": "0",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 2,
+      "max_gap_ms": 58.757,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 6.29,
+          "gap_ms": 53.185,
+          "native_qpc_seconds": 276363.596661,
+          "native_elapsed": 6.218994700000621,
+          "pace_ms": 0.0,
+          "present_ms": 0.215,
+          "prior_fence_ms": 0.019,
+          "prior_title_ms": 0.0,
+          "tid": 82356,
+          "window_tid": 82356,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 34.096,
+          "gap_ms": 58.757,
+          "native_qpc_seconds": 276391.36016,
+          "native_elapsed": 33.98249369999394,
+          "pace_ms": 0.0,
+          "present_ms": 0.234,
+          "prior_fence_ms": 0.018,
+          "prior_title_ms": 0.0,
+          "tid": 82356,
+          "window_tid": 82356,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 101,
+      "cpu_timeline_threads": 43,
+      "cpu_query_failures": 0,
+      "cpu_timeline_reports": [
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-46756.json",
+          "bytes": 4428,
+          "sha256": "9a68b3beab010d487e7a055533e38c3f3a09adedf3602a6a5f93f79621429ec4"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-68000.json",
+          "bytes": 4428,
+          "sha256": "20bd085398959aa0bb009dab4efd2df52d0b480e14f779faa1900b7f7ce66ec3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-63820.json",
+          "bytes": 4428,
+          "sha256": "2a8587597596c9e8b02faed15667f1c5d3d841addda5c002889555c88e4f18d3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-80564.json",
+          "bytes": 4428,
+          "sha256": "ec153693353fc25c518b82ed5dca7124df6a79766c4768ed04b5c872c5faa669"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-82356.json",
+          "bytes": 4428,
+          "sha256": "f410ec7230023f65841d3f74dc80c9d15f7e3f2f5225bb8f443331359e0c1f0d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-96616.json",
+          "bytes": 4428,
+          "sha256": "2a72136377926e182876a5b37834d5c4aee905826f407121aafd8c3ccd3f3c03"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-14888.json",
+          "bytes": 4428,
+          "sha256": "ab487a5cc97de47c93e7047a222385438db5e7c87c55db30288306ec9d32b2c6"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-81796.json",
+          "bytes": 4428,
+          "sha256": "24597e9a11b9750d677bd9744ce62d3a4596938475182d63e29ccc58cba04466"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-81372.json",
+          "bytes": 4428,
+          "sha256": "023f0ff52e37203547d47f83d9cd00f6fefd5695e283c9a6e997f6dfdeee6e3a"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-78232.json",
+          "bytes": 4428,
+          "sha256": "532804c20e05f648adb7a686be5ad8bc1dcf7e2eff44bc141c0ba29fffcb4b93"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-69972.json",
+          "bytes": 4428,
+          "sha256": "8ea210dc411c5551334ce72482096c1e7cd81e97c59848d277a66111298fcb69"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-98640.json",
+          "bytes": 4428,
+          "sha256": "f83e64078c92d0159a229ff0d3ebc9863bdc23c5caeb3e4262e5179e818eb5f3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-74960.json",
+          "bytes": 4428,
+          "sha256": "2ae32eb7b960fbdf09d66e03f36aeccb7570df06bef1c17f342cbe0f2be14b18"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-41564.json",
+          "bytes": 4428,
+          "sha256": "ca730bc212595841d70a0d58279372e7a535782519194b801ee0524d805f801d"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-77940.json",
+          "bytes": 4428,
+          "sha256": "2be031b69d53268e6a6e58546bcc58077805de3d84bdb24707fbc7929252580f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-38444.json",
+          "bytes": 4428,
+          "sha256": "4c23be592e8751c408d9f006c61dc3f23a24506e889948f78adacd079ac27c0f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-88892.json",
+          "bytes": 4428,
+          "sha256": "1b22224672fedf388839cb6817d36cc2a3bcfbb699846caa6ffe7c3f9796af95"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-52912.json",
+          "bytes": 4428,
+          "sha256": "7c3071b8c03baf877f3292135f8ef003b07242a2dec5a1f3146595198151bf46"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-80876.json",
+          "bytes": 4428,
+          "sha256": "770670792e8d1a6c0e76f8bb056ae130a3742bba104531bb54eaffd0c711603f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-96144.json",
+          "bytes": 4428,
+          "sha256": "ed92de46e7c5c2396874703eafc439dbc45c66fa85ecc6bc29a6de0631f7d3e2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-44624.json",
+          "bytes": 4428,
+          "sha256": "23270dc9c4eadf67fd5ada4b847c9ed312937b712cbc115785c0024358b8f5a8"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-100844.json",
+          "bytes": 4430,
+          "sha256": "25f58a2b697a2a894017a004d1c30cd9dc0c3233dca2ed3fd034ef388fd4799c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-67312.json",
+          "bytes": 4428,
+          "sha256": "b7d5e68718afcd86286d075ea2dd2e4cc7ae5414b6a8e422dc3b43d62aad28b9"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-84196.json",
+          "bytes": 4428,
+          "sha256": "b39bde75784322d6889f93d7c8c57247b813884cbbfb67858f7b614e146468d4"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-3100.json",
+          "bytes": 4426,
+          "sha256": "be9981e646364cebb4f8c38f5527340e28df9e2fd3f3134dbeecadf65f34a9f4"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-83428.json",
+          "bytes": 4428,
+          "sha256": "a5b807b6984b5ef7cf72a5666ff99540c7640df0df89048fd0e7c9b9ea9ea36b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-104212.json",
+          "bytes": 4430,
+          "sha256": "f7538672630fcf0d339828b40c80d65c760f015562029152fa8ff3602497da38"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-44040.json",
+          "bytes": 4428,
+          "sha256": "2bf8e44273062ca0857250cae40df405dda03502621a53533fe1699398b173e0"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-6588.json",
+          "bytes": 4426,
+          "sha256": "461819511fafbfd1c651c2ab741c6620847b7d038a6c5900b88d43660504521c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-37504.json",
+          "bytes": 4428,
+          "sha256": "20ca352b611e66c58a4775f4f6cb215477098fdcc7f22cc38ccfa26a2e3aeb9f"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-52860.json",
+          "bytes": 4428,
+          "sha256": "d9fa4c1cf97613269a1ee897a0456366012ae6f1331b1c19f0441233e88df26b"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-64544.json",
+          "bytes": 4428,
+          "sha256": "a11412e40fefad8c07fec3f1c9785ec467154c22be7ba1de4d9a10ca747c5bc4"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-85332.json",
+          "bytes": 4428,
+          "sha256": "02548e09754c0dd431dda2b35acb1282c5fcc36b4e0ebef7130a5d919a7658a3"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-62792.json",
+          "bytes": 4428,
+          "sha256": "0a9d4eeccfaf2833c930e65a238329e1e61bcf531d61376b720b9d33e4d51813"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-68416.json",
+          "bytes": 4428,
+          "sha256": "09bf98bfa5222d32bbb453287c0861ed0c20c94e3e063aeac87ca53b85d97eb2"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-16868.json",
+          "bytes": 4428,
+          "sha256": "e47dfcda54982e244e70fed3b3e8dbd597e087f24780f428a35430422aed747c"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-95032.json",
+          "bytes": 4428,
+          "sha256": "40f9f25f932559a7f7ea68ca8a2881e5bdea5081eac86951108b94fcde2b3dca"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-83156.json",
+          "bytes": 4428,
+          "sha256": "b8abf5b986f88e2e88076d2a26e6f5ce75887eaa3b587fa91d53d05437714259"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-99108.json",
+          "bytes": 4428,
+          "sha256": "013a75006e0f31868e376b11c051a9f48e9c7a76fe0864452d46d0e405cac565"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-62620.json",
+          "bytes": 4428,
+          "sha256": "8388a75d068173843ab5fffb9f51e92813331121dc1b9bdc893c887aee4f2161"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-87856.json",
+          "bytes": 4428,
+          "sha256": "4e59c2c84ea1a2494f5a4f13ed5e85436c54aa4e9d3c5c60a1bedabc6e52addb"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-82996.json",
+          "bytes": 4428,
+          "sha256": "3e5fe00f63db3bd6808cec09710aa4558dc8f5459762507d4a42b9fae94cd81e"
+        },
+        {
+          "path": "artifacts/tr-stress-30-h-20261102-measurement-all-cpu-thread-94260.json",
+          "bytes": 4428,
+          "sha256": "99d0607c192671f7ff7ac19df07645842c1e2aa49dcc7d5e25efa4489aac4029"
+        }
+      ],
+      "course_before_after": [
+        53.998463,
+        313.94037
+      ],
+      "stock_before_after": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "profile": "hc-stress-60-c-20261102",
+      "cohort": {
+        "path": "artifacts/hc-stress-60-c-20261102-measurement/report.json",
+        "bytes": 39810,
+        "sha256": "c9973bcc9985cabcee19bb67edbaa9535b661430b70a0c510503706bd8cb24c9"
+      },
+      "measurement": {
+        "path": "artifacts/hc-stress-60-c-20261102-measurement-playing.json",
+        "bytes": 21562,
+        "sha256": "12fc4e6ec1d6b2db223376b2612439d9ca2315b56397bd3f461417a14b1581b9"
+      },
+      "seconds": 20,
+      "fps_bucket_mean": 32.173,
+      "fps_lowest_bucket": 28.0,
+      "process_cpu_cores": 2.9194,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "0",
+      "mfc_lookup_cache": "0",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 18,
+      "max_gap_ms": 71.744,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 1.092,
+          "gap_ms": 70.176,
+          "native_qpc_seconds": 275332.070737,
+          "native_elapsed": 1.0454201999818906,
+          "pace_ms": 0.0,
+          "present_ms": 0.372,
+          "prior_fence_ms": 0.147,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 1.305,
+          "gap_ms": 52.96,
+          "native_qpc_seconds": 275332.123697,
+          "native_elapsed": 1.0983801999827847,
+          "pace_ms": 0.0,
+          "present_ms": 2.148,
+          "prior_fence_ms": 0.053,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 3.666,
+          "gap_ms": 66.737,
+          "native_qpc_seconds": 275334.555387,
+          "native_elapsed": 3.5300701999804005,
+          "pace_ms": 0.0,
+          "present_ms": 1.098,
+          "prior_fence_ms": 0.076,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 4.091,
+          "gap_ms": 54.105,
+          "native_qpc_seconds": 275334.955712,
+          "native_elapsed": 3.930395200033672,
+          "pace_ms": 0.0,
+          "present_ms": 0.375,
+          "prior_fence_ms": 0.039,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 5.599,
+          "gap_ms": 53.735,
+          "native_qpc_seconds": 275336.446346,
+          "native_elapsed": 5.421029200020712,
+          "pace_ms": 0.0,
+          "present_ms": 0.532,
+          "prior_fence_ms": 0.029,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 5.6,
+          "gap_ms": 51.072,
+          "native_qpc_seconds": 275336.497418,
+          "native_elapsed": 5.472101200022735,
+          "pace_ms": 0.0,
+          "present_ms": 0.666,
+          "prior_fence_ms": 0.156,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 9.915,
+          "gap_ms": 70.628,
+          "native_qpc_seconds": 275340.887857,
+          "native_elapsed": 9.862540200003423,
+          "pace_ms": 0.001,
+          "present_ms": 1.132,
+          "prior_fence_ms": 0.164,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.15,
+          "gap_ms": 65.571,
+          "native_qpc_seconds": 275340.953429,
+          "native_elapsed": 9.928112199995667,
+          "pace_ms": 0.001,
+          "present_ms": 2.508,
+          "prior_fence_ms": 0.315,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 11.253,
+          "gap_ms": 61.451,
+          "native_qpc_seconds": 275342.23925,
+          "native_elapsed": 11.213933199993335,
+          "pace_ms": 0.0,
+          "present_ms": 0.862,
+          "prior_fence_ms": 0.057,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 12.103,
+          "gap_ms": 52.411,
+          "native_qpc_seconds": 275342.97471,
+          "native_elapsed": 11.949393199989572,
+          "pace_ms": 0.0,
+          "present_ms": 0.376,
+          "prior_fence_ms": 0.025,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 12.319,
+          "gap_ms": 50.127,
+          "native_qpc_seconds": 275343.232124,
+          "native_elapsed": 12.206807199981995,
+          "pace_ms": 0.0,
+          "present_ms": 0.401,
+          "prior_fence_ms": 0.146,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 14.017,
+          "gap_ms": 71.744,
+          "native_qpc_seconds": 275344.937755,
+          "native_elapsed": 13.91243820003001,
+          "pace_ms": 0.0,
+          "present_ms": 3.339,
+          "prior_fence_ms": 0.186,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 14.236,
+          "gap_ms": 61.015,
+          "native_qpc_seconds": 275345.16929,
+          "native_elapsed": 14.143973199999891,
+          "pace_ms": 0.0,
+          "present_ms": 0.577,
+          "prior_fence_ms": 0.165,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 14.872,
+          "gap_ms": 53.352,
+          "native_qpc_seconds": 275345.686546,
+          "native_elapsed": 14.661229200020898,
+          "pace_ms": 0.001,
+          "present_ms": 1.039,
+          "prior_fence_ms": 0.091,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 16.373,
+          "gap_ms": 50.808,
+          "native_qpc_seconds": 275347.308651,
+          "native_elapsed": 16.283334200037643,
+          "pace_ms": 0.0,
+          "present_ms": 0.53,
+          "prior_fence_ms": 0.101,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 16.588,
+          "gap_ms": 52.931,
+          "native_qpc_seconds": 275347.552586,
+          "native_elapsed": 16.527269200014416,
+          "pace_ms": 0.0,
+          "present_ms": 0.809,
+          "prior_fence_ms": 0.087,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 18.082,
+          "gap_ms": 62.229,
+          "native_qpc_seconds": 275348.924103,
+          "native_elapsed": 17.89878620003583,
+          "pace_ms": 0.0,
+          "present_ms": 0.301,
+          "prior_fence_ms": 0.03,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 18.509,
+          "gap_ms": 67.194,
+          "native_qpc_seconds": 275349.343969,
+          "native_elapsed": 18.31865219998872,
+          "pace_ms": 0.0,
+          "present_ms": 0.422,
+          "prior_fence_ms": 0.133,
+          "prior_title_ms": 0.0,
+          "tid": 98968,
+          "window_tid": 98968,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 54,
+      "profile_unchanged": true
+    },
+    {
+      "profile": "hc-stress-60-d-20261102",
+      "cohort": {
+        "path": "artifacts/hc-stress-60-d-20261102-measurement/report.json",
+        "bytes": 39783,
+        "sha256": "16df52d8b4aeb1127bf49224e44f53f8eb761bf2b3fe2445f6f98b42c534941d"
+      },
+      "measurement": {
+        "path": "artifacts/hc-stress-60-d-20261102-measurement-playing.json",
+        "bytes": 20953,
+        "sha256": "6b7c58a91279c282aedaae1ade7e1007758cabcde9d13a7575e87f9e3c8f33e0"
+      },
+      "seconds": 20,
+      "fps_bucket_mean": 33.5435,
+      "fps_lowest_bucket": 31.0,
+      "process_cpu_cores": 2.8729,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "1",
+      "mfc_lookup_cache": "0",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 17,
+      "max_gap_ms": 88.461,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 0.66,
+          "gap_ms": 58.141,
+          "native_qpc_seconds": 275490.667513,
+          "native_elapsed": 0.5689400000264868,
+          "pace_ms": 0.001,
+          "present_ms": 0.931,
+          "prior_fence_ms": 0.145,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 2.791,
+          "gap_ms": 53.17,
+          "native_qpc_seconds": 275492.853131,
+          "native_elapsed": 2.754558000015095,
+          "pace_ms": 0.0,
+          "present_ms": 4.4,
+          "prior_fence_ms": 0.05,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 3.012,
+          "gap_ms": 56.34,
+          "native_qpc_seconds": 275493.110782,
+          "native_elapsed": 3.012209000007715,
+          "pace_ms": 0.001,
+          "present_ms": 0.716,
+          "prior_fence_ms": 0.182,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 4.931,
+          "gap_ms": 57.829,
+          "native_qpc_seconds": 275494.892038,
+          "native_elapsed": 4.793464999995194,
+          "pace_ms": 0.0,
+          "present_ms": 0.373,
+          "prior_fence_ms": 0.038,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 5.153,
+          "gap_ms": 79.021,
+          "native_qpc_seconds": 275495.114652,
+          "native_elapsed": 5.016079000022728,
+          "pace_ms": 0.0,
+          "present_ms": 0.342,
+          "prior_fence_ms": 0.035,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 7.541,
+          "gap_ms": 57.966,
+          "native_qpc_seconds": 275497.532228,
+          "native_elapsed": 7.433655000000726,
+          "pace_ms": 0.0,
+          "present_ms": 0.805,
+          "prior_fence_ms": 0.07,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 7.541,
+          "gap_ms": 67.955,
+          "native_qpc_seconds": 275497.600183,
+          "native_elapsed": 7.501609999977518,
+          "pace_ms": 0.0,
+          "present_ms": 0.449,
+          "prior_fence_ms": 0.093,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 8.179,
+          "gap_ms": 58.464,
+          "native_qpc_seconds": 275498.13954,
+          "native_elapsed": 8.040967000008095,
+          "pace_ms": 0.0,
+          "present_ms": 5.319,
+          "prior_fence_ms": 0.05,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 9.684,
+          "gap_ms": 77.41,
+          "native_qpc_seconds": 275499.629889,
+          "native_elapsed": 9.531315999978688,
+          "pace_ms": 0.0,
+          "present_ms": 0.541,
+          "prior_fence_ms": 0.123,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 10.967,
+          "gap_ms": 54.277,
+          "native_qpc_seconds": 275500.85768,
+          "native_elapsed": 10.759107000019867,
+          "pace_ms": 0.0,
+          "present_ms": 1.68,
+          "prior_fence_ms": 0.033,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 12.257,
+          "gap_ms": 50.907,
+          "native_qpc_seconds": 275502.174638,
+          "native_elapsed": 12.076065000030212,
+          "pace_ms": 0.0,
+          "present_ms": 0.305,
+          "prior_fence_ms": 0.101,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 13.748,
+          "gap_ms": 63.097,
+          "native_qpc_seconds": 275503.820653,
+          "native_elapsed": 13.722079999977723,
+          "pace_ms": 0.0,
+          "present_ms": 0.646,
+          "prior_fence_ms": 0.055,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 14.173,
+          "gap_ms": 88.461,
+          "native_qpc_seconds": 275504.132666,
+          "native_elapsed": 14.034092999994755,
+          "pace_ms": 0.0,
+          "present_ms": 0.887,
+          "prior_fence_ms": 0.138,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 16.538,
+          "gap_ms": 51.955,
+          "native_qpc_seconds": 275506.559339,
+          "native_elapsed": 16.46076600003289,
+          "pace_ms": 0.0,
+          "present_ms": 0.968,
+          "prior_fence_ms": 0.054,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 18.26,
+          "gap_ms": 51.664,
+          "native_qpc_seconds": 275508.197018,
+          "native_elapsed": 18.098445000010543,
+          "pace_ms": 0.0,
+          "present_ms": 0.537,
+          "prior_fence_ms": 0.055,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 18.473,
+          "gap_ms": 53.08,
+          "native_qpc_seconds": 275508.41385,
+          "native_elapsed": 18.315277000016067,
+          "pace_ms": 0.0,
+          "present_ms": 0.372,
+          "prior_fence_ms": 0.273,
+          "prior_title_ms": 0.123,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        },
+        {
+          "reader_elapsed": 18.473,
+          "gap_ms": 58.71,
+          "native_qpc_seconds": 275508.472561,
+          "native_elapsed": 18.373987999977544,
+          "pace_ms": 0.0,
+          "present_ms": 0.398,
+          "prior_fence_ms": 0.106,
+          "prior_title_ms": 0.0,
+          "tid": 83940,
+          "window_tid": 83940,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 54,
+      "profile_unchanged": true
+    },
+    {
+      "profile": "hc-stress-60-e-20261102",
+      "cohort": {
+        "path": "artifacts/hc-stress-60-e-20261102-measurement/report.json",
+        "bytes": 41188,
+        "sha256": "486442b481df8736a94aa8ff9131c146eb586d775548acfd4c6064052f687b7c"
+      },
+      "measurement": {
+        "path": "artifacts/hc-stress-60-e-20261102-measurement-playing.json",
+        "bytes": 15494,
+        "sha256": "0a18dd6b045630a83420097aeca10dc5ca9eea49f1c289960970223db9c05929"
+      },
+      "seconds": 20,
+      "fps_bucket_mean": 35.063,
+      "fps_lowest_bucket": 30.0,
+      "process_cpu_cores": 2.9541,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "0",
+      "mfc_lookup_cache": "1",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 1,
+      "max_gap_ms": 55.815,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 13.728,
+          "gap_ms": 55.815,
+          "native_qpc_seconds": 277606.638879,
+          "native_elapsed": 13.583382399985567,
+          "pace_ms": 0.0,
+          "present_ms": 0.252,
+          "prior_fence_ms": 0.034,
+          "prior_title_ms": 0.0,
+          "tid": 49280,
+          "window_tid": 49280,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 60,
+      "profile_unchanged": true
+    },
+    {
+      "profile": "hc-stress-60-f-20261102",
+      "cohort": {
+        "path": "artifacts/hc-stress-60-f-20261102-measurement/report.json",
+        "bytes": 40260,
+        "sha256": "5fbc0b3d83c268de7b145326fbadeb53211e9b96b7043af6bea23963fe8b6745"
+      },
+      "measurement": {
+        "path": "artifacts/hc-stress-60-f-20261102-measurement-playing.json",
+        "bytes": 15613,
+        "sha256": "c2a35f174be48b87f0b638bdb2eaf46cb6044ad6eda8b55d1794540c7f670909"
+      },
+      "seconds": 20,
+      "fps_bucket_mean": 36.6435,
+      "fps_lowest_bucket": 35.0,
+      "process_cpu_cores": 2.9908,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "0",
+      "mfc_lookup_cache": "0",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 1,
+      "max_gap_ms": 50.499,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 5.652,
+          "gap_ms": 50.499,
+          "native_qpc_seconds": 277883.448946,
+          "native_elapsed": 5.610448900028132,
+          "pace_ms": 0.001,
+          "present_ms": 0.425,
+          "prior_fence_ms": 0.028,
+          "prior_title_ms": 0.0,
+          "tid": 89696,
+          "window_tid": 89696,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 56,
+      "profile_unchanged": true
+    },
+    {
+      "profile": "so-stress-30-b-20261102",
+      "cohort": {
+        "path": "artifacts/so-stress-30-b-20261102-measurement/report.json",
+        "bytes": 32930,
+        "sha256": "960cc6e69995474781ffec336fd3f1e1456df1658332b101e1a4c9482e6157b2"
+      },
+      "measurement": {
+        "path": "artifacts/so-stress-30-b-20261102-measurement-playing.json",
+        "bytes": 15682,
+        "sha256": "357c6a640ea17257ec8ef75ae32b8be0632b5de9e35de6aecb38398ec8d49b44"
+      },
+      "seconds": 20,
+      "fps_bucket_mean": 29.9765,
+      "fps_lowest_bucket": 29.53,
+      "process_cpu_cores": 1.5071,
+      "executable_sha256": "942df59cb4448a3596ad7632e8cf2891a5ebf4169b831a0a0b4dbbb7cc78ec6a",
+      "pdb_sha256": "47585fbcf1b54742fce4bd5def624f75609ed1c51ae2dcc5a5cb78d859afea8a",
+      "negative_cache": "1",
+      "mfc_lookup_cache": "0",
+      "log_transport": "raw-async-files-unbuffered",
+      "gap_diagnostic_ms": "50",
+      "gap_count": 1,
+      "max_gap_ms": 51.106,
+      "frame_gap_samples": [
+        {
+          "reader_elapsed": 2.13,
+          "gap_ms": 51.106,
+          "native_qpc_seconds": 276777.394913,
+          "native_elapsed": 2.0092429000069387,
+          "pace_ms": 0.0,
+          "present_ms": 0.802,
+          "prior_fence_ms": 0.02,
+          "prior_title_ms": 0.0,
+          "tid": 69712,
+          "window_tid": 69712,
+          "speed": 1
+        }
+      ],
+      "native_input_count_including_tail": 106,
+      "profile_unchanged": true
+    }
+  ],
+  "rejected_pilots": [
+    {
+      "profile": "tr-stress-30-b-20261102",
+      "reason": "CIM provider unavailable; startup stopped before owned PID discovery, no surviving process. Replaced default probe discovery with an owned child manifest."
+    },
+    {
+      "profile": "tr-stress-30-c-20261102",
+      "reason": "Native CPU timeline captured40threads with0queryfailures, but4KB managed file buffering delivered several DISPLAY lines together. Reject frame/CPU bin alignment; switched raw stream files to unbuffered async writes."
+    }
+  ],
+  "findings": [
+    "The frozen candidate has the same recorded build options as A856. NULL caching is default-off; all five real Linux start/residency/interpreter configurations passed172checks each.",
+    "Original and direct log transports both had20second runs without a low bucket. Log transport alone is not established as the sporadic hitch cause.",
+    "An actual174.526ms successful-Present interval was captured in the40second NULL-cache-off race. Current pace=0ms, Present=.323ms, prior fence=.046ms and prior title=0ms; render/window thread IDs are both720. These measurements do not attribute the gap to the GPU, pacer or title update.",
+    "CPU-only counters during that interval: render thread720 averaged about.327core, busy thread36264 about.694core.100ms process-thread-state snapshots included DelayExecution on the render thread; this is not a fully unwound guest/host wait diagnosis.",
+    "The first NULL-cache-on race window had a53.920ms maximum recorded interval, but another cache-off instruction-sampled run had a58.757ms maximum. The rare long hitch is not proven fixed or attributable to the cache.",
+    "HC first NULL-cache pair:32.173→33.5435FPS and2.9194→2.8729cores. Native scene decoration/input timing varies; the small throughput gain is provisional. Longest intervals71.744→88.461ms do not show a stability improvement."
+  ],
+  "mfc_followup": "MFC-on HC35.063FPS versus its initial off32.173; subsequent MFC-off repeat36.6435FPS exceeded the on run. Initial gain is not reliable; keep default off.",
+  "sdk_commit": "7463cf0",
+  "next_actions": [
+    "Correlate an over100ms race gap with instruction/stack snapshots and CPU counters; retain suspend duration to distinguish instrumentation stalls.",
+    "Evaluate the existing guarded MFC lookup cache in matching native stress scenes, then repeat off/on controls.",
+    "Do not enable extra image202entries before complete native entry/return state oracles.",
+    "Continue full Chinese import/video/image coverage and all-route native save/playback checks after the performance bottleneck work; no full-goal completion claim."
+  ],
+  "limitations": [
+    "DISPLAY means are bucket arithmetic means, not per-frame1%lows. FRAME_GAP intervals are successful Present call boundaries, not GPU scan-out timestamps.",
+    "CPU-only counters never suspend/read contexts. Instruction sampling does, and its per-sample suspend ticks must be considered.",
+    "A single off/on pair cannot prove rare-stall removal or eliminate simulation/host-load variation.",
+    "Production launchers, protected saves and translation workbook remain unchanged; no foreground/CUA/manual acceptance."
+  ],
+  "production_defaults_changed": false,
+  "new_inline_images": 0,
+  "computer_use": false,
+  "guest_memory_writes": false
+}

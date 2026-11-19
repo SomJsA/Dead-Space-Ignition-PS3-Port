@@ -1,0 +1,22 @@
+{
+  "scope": "CPU correctness only; no native FPS conclusion yet.",
+  "feature": "Opt-in exact byte-validated workload fingerprint cache; eight owned snapshots shared under existing registry cache lock. Default off; <=256KiB per snapshot, all bytes compared at every hit.",
+  "coverage": [
+    "Actual spu_workload_fingerprint_cached path, old and new runtime modes",
+    "Every bit in 257-byte images; sizes 0 through 256KiB and oversized fallback",
+    "Same address reused, size changes, A/B/A, >8 key eviction",
+    "Owned snapshot, no fingerprint recomputation on hit",
+    "Allocation failure retains old entries and takes original path",
+    "Protected-page tails including zero-length input",
+    "8192 concurrent reads across 8 workers with runtime switching"
+  ],
+  "windows": "PASS; clang-cl, artifacts/workload-compare-windows-02/run.log",
+  "gcc": "PASS; artifacts/workload-compare-gcc-02.log; same final fixture source as Windows",
+  "hashes": {
+    "tools/ps3recomp/runtime/spu/spu_workload.c": "5660a3af7eef6c096047ae14a900a1d5d6186a3a74509cd29085a16f3c6543d4",
+    "tools/ps3recomp/runtime/spu/spu_workload_compare_cache.h": "fa60dc11420f8001459b80baa2582c99ad369e40ced49269f14a375ece70cc82",
+    "tools/ps3recomp/runtime/spu/tests/test_spu_workload_compare.c": "3379241093687ec6ed1f0290b4420f156fb643d0ebac03adc32540c7d3e4bd17",
+    "artifacts/workload-compare-windows-02/run.log": "3c3c6edd43cf46a7618234273d1d0f9e25a5b51d50d89c5572f693290421bc91",
+    "artifacts/workload-compare-gcc-02.log": "3c3c6edd43cf46a7618234273d1d0f9e25a5b51d50d89c5572f693290421bc91"
+  }
+}

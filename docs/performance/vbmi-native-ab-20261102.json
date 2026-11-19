@@ -1,0 +1,105 @@
+{
+  "scope": "Same-process hidden native presents/s for one complete Hardware Crack board, 1x logic, cap30. Not foreground FPS or whole-game completion.",
+  "session": {
+    "kind": "hidden-native-probe",
+    "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+    "executable_sha256": "89ac578f386b6f4df0e8cdebd9f91bffd2de57a48afeb319ce6245e95cd9e172",
+    "pdb_sha256": "434dd85436fe1c8ad7ec75d710ce4c903e77eabba29c35624ae6ccfac64f37a1",
+    "build_options": {
+      "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+      "PORT_GEOMETRY_LEAF_REGS": "True",
+      "PORT_OPTIMIZE_GUEST": "True",
+      "PORT_PROFILE_RUNTIME": "True",
+      "PORT_SPU_AVX2": "True",
+      "PORT_SPU_AVX512_RZ": "True",
+      "PORT_SPU_RUNTIME_SIMD": "False",
+      "PORT_SPU_VBMI": "True",
+      "PORT_SPU_VBMI_RUNTIME": "True"
+    },
+    "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+    "flags": {
+      "D3D12_MASK_INPUTS": "0",
+      "DSIGN_GEOMETRY_EXTRA": "0",
+      "DSIGN_GEOMETRY_LEAF": "0",
+      "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-vbmi-ab-20261102.txt",
+      "DSIGN_GEOMETRY_CAPTURE": null,
+      "DSIGN_GEOMETRY_CAPTURE_PC": null,
+      "SPU_INTERP_DECODE_CACHE": "0",
+      "PS3_SAMPLE": null,
+      "PS3_SAMPLE_MAIN": null,
+      "PS3_SAMPLE_DRAIN": null
+    },
+    "launcher": 65388,
+    "pid": 88476,
+    "stamp": "20261102-052205-314",
+    "profile": "hc-vbmi-ab-20261102",
+    "stage": "Gameplay",
+    "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-052205-314.stdout.log",
+    "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-052205-314.stderr.log",
+    "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-052205-314.txt",
+    "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-052205-314",
+    "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-052205-314.trigger",
+    "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-052205-314.txt",
+    "max_fps": 30,
+    "input": "internal PAD_FILE only",
+    "visible": false,
+    "performance_proof": false,
+    "elapsed_seconds": 54.99,
+    "geometry_leaf_history": [
+      {
+        "enabled": 0,
+        "register_cache": false,
+        "vbmi": false,
+        "utc": "2026-11-01T21:23:34.5318334Z",
+        "ack": "[ignition] geometry leaf control=0 eligible=1 vbmi=0"
+      }
+    ]
+  },
+  "scene_verified": true,
+  "windows": [
+    {
+      "mode": 0,
+      "file": "artifacts\\hc-vbmi-ab-reference-a-20261102.json",
+      "count": 20,
+      "mean": 13.4905,
+      "median": 13.5,
+      "min": 12.81,
+      "max": 14.0,
+      "native_frame_sha256": {
+        "begin": "43a7891e1983397eeed45a2534429d746df6c213166e309d7dc4b579659fb0fe",
+        "end": "a23ffd56aa181248d6967ea0f65d8edf38af788ef47ec7a887de1f60dc1e3bae"
+      }
+    },
+    {
+      "mode": 2,
+      "file": "artifacts\\hc-vbmi-ab-enabled-20261102.json",
+      "count": 21,
+      "mean": 14.226666666666667,
+      "median": 14.0,
+      "min": 14.0,
+      "max": 15.0,
+      "native_frame_sha256": {
+        "begin": "69f658e71dedb13e5fbe7e4cc2de6e76a5c27af454a84bf233a39ca0162f6a43",
+        "end": "e674ddb36fb1525fa68d4af87fdfb79a5e3db71f3e4aa495be7f522df66bce68"
+      }
+    },
+    {
+      "mode": 0,
+      "file": "artifacts\\hc-vbmi-ab-reference-b-20261102.json",
+      "count": 21,
+      "mean": 13.523809523809524,
+      "median": 14.0,
+      "min": 13.0,
+      "max": 14.0,
+      "native_frame_sha256": {
+        "begin": "fe8a13996064be26afb3e862717c62f9f57cbd8148e815569b3c1a9ee5d5ea27",
+        "end": "9dbd8240199b3a519a329999737334bfecd66f79377de5c9a9931618c11fa325"
+      }
+    }
+  ],
+  "baseline_mean": 13.507560975609756,
+  "gain_percent": 5.323727150707525,
+  "all_final_frames_verified": true,
+  "native_30fps_achieved": false,
+  "reproducer": "scripts/measure-probe-simd-ab.ps1 -EnabledMode 2 -Seconds 20 -StopAfter"
+}

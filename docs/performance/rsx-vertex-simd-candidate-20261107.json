@@ -1,0 +1,117 @@
+{
+  "status": "isolated candidate ready; no gameplay A/B run",
+  "candidate_exe_sha256": "bc2c593d4a57e41967f041672e243c2d92001d1a8959d5e8d1e7fd461c6a8f8b",
+  "candidate_pdb_sha256": "923701fbb1b30b08a1df45b4142f0d9f0b3dd87333140319f9bba981363049b7",
+  "standard_exe_sha256": "ca861dc060e693b5dbe2e48b835246e0dd615b8ac0315311ca0eb104e76d8de5",
+  "formal_v5_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+  "runtime_flag": "D3D12_VERTEX_SIMD=1",
+  "compile_option": "PORT_RSX_VERTEX_SIMD=True",
+  "correctness": {
+    "vectors": 8388616,
+    "source": "artifacts/rsx-vertex-simd-correctness-20261107",
+    "result": "PASS"
+  },
+  "fixed_input_cost": {
+    "rounds": 4000000,
+    "result": {
+      "rounds": 4000000,
+      "cases": [
+        {
+          "type": 2,
+          "size": 1,
+          "scalar_ns": 14478100.0,
+          "simd_ns": 16459500.0,
+          "change_percent": 13.685
+        },
+        {
+          "type": 2,
+          "size": 2,
+          "scalar_ns": 14410100.0,
+          "simd_ns": 13820200.0,
+          "change_percent": -4.094
+        },
+        {
+          "type": 2,
+          "size": 3,
+          "scalar_ns": 16145300.0,
+          "simd_ns": 14157500.0,
+          "change_percent": -12.312
+        },
+        {
+          "type": 2,
+          "size": 4,
+          "scalar_ns": 16216800.0,
+          "simd_ns": 14715400.0,
+          "change_percent": -9.258
+        },
+        {
+          "type": 3,
+          "size": 1,
+          "scalar_ns": 16843300.0,
+          "simd_ns": 16564000.0,
+          "change_percent": -1.658
+        },
+        {
+          "type": 3,
+          "size": 2,
+          "scalar_ns": 20850100.0,
+          "simd_ns": 18818200.0,
+          "change_percent": -9.745
+        },
+        {
+          "type": 3,
+          "size": 3,
+          "scalar_ns": 27285800.0,
+          "simd_ns": 17579400.0,
+          "change_percent": -35.573
+        },
+        {
+          "type": 3,
+          "size": 4,
+          "scalar_ns": 35046700.0,
+          "simd_ns": 16394300.0,
+          "change_percent": -53.222
+        }
+      ],
+      "sink": 79786368
+    },
+    "kind": "Fixed-input SSSE3 vertex decode cost screen; not gameplay FPS",
+    "compile_command": [
+      "/nologo",
+      "/O2",
+      "/std:c17",
+      "/DRSX_VERTEX_FETCH_SIMD=1",
+      "/clang:-mssse3",
+      "/D_CRT_SECURE_NO_WARNINGS",
+      "/IC:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\include",
+      "/IC:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video",
+      "/FoC:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\rsx-vertex-simd-cost-20261107-c\\obj/",
+      "/FeC:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\rsx-vertex-simd-cost-20261107-c\\test-vertex-decode-cost.exe",
+      "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\tools\\..\\libs\\video\\tests\\test_vertex_decode_cost.c",
+      "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\tools\\..\\libs\\video\\rsx_vertex_fetch.c"
+    ],
+    "executable_sha256": "03b7fa80d37569641f2cf394aeb08d3a7c123bc2230660b43179a95c9df583cd"
+  },
+  "historical_vertex_stats": {
+    "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-222127-819.stderr.log",
+    "last_attributes_line": "[vtx-stats]   attributes (type x size, per s): t2x1=150 t2x2=390 t2x3=24782 t2x4=2910 t3x2=15241 t3x4=9871 t4x4=14703 t6x1=17342; draws by enabled count: 1:690 2:6300 3:10081 4:4441 5:2791 6:1620 7:60; freq-divided 3060, indices >= 2^20 0",
+    "counts": {
+      "t2x1": 150,
+      "t2x2": 390,
+      "t2x3": 24782,
+      "t2x4": 2910,
+      "t3x2": 15241,
+      "t3x4": 9871,
+      "t4x4": 14703,
+      "t6x1": 17342
+    },
+    "warning": "Older diagnostic probe statistics, not current HC/TR/SO A/B and not used as gameplay proof"
+  },
+  "scope": [
+    "Only exact SSSE3 float32/half decode; UB/S1/S32K/CMP/UB256 remain scalar.",
+    "Float1 can regress in isolated cost screen; common float3/float4 and half2/half4 paths were faster.",
+    "Runtime selector remains explicit via D3D12_VERTEX_SIMD=1 and can be disabled without rebuilding.",
+    "No vertex plan, batch fetch, MASK_INPUTS or address shortcut was enabled.",
+    "No gameplay FPS, Present, GPU or long-frame claim yet."
+  ]
+}

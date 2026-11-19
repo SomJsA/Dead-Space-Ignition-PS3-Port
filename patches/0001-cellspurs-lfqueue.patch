@@ -1,0 +1,968 @@
+diff --git a/libs/spurs/cellSpurs.c b/libs/spurs/cellSpurs.c
+index 82ea66c..f6bf2c9 100644
+--- a/libs/spurs/cellSpurs.c
++++ b/libs/spurs/cellSpurs.c
+@@ -15,6 +15,7 @@
+ #include "spu_workload.h"   /* SPU image -> lifted-entry dispatch (runtime/spu) */
+ #include "spurs_taskset.h"  /* REAL BE CellSpursTaskset layout builders (fork Option-B) */
+ #include "../../runtime/ppu/ppu_memory.h"   /* vm_base (guest mem) */
++#include "../../runtime/spu/spu_coherency.h"
+ #include "ps3emu/ps3_tprof.h"    /* PS3_TPROF: in-process samples of the SPU workers */
+ #include <stdio.h>
+ #include <stdlib.h>   /* getenv -- an implicit decl returns int, truncating the pointer */
+@@ -39,6 +40,7 @@ uint32_t g_ydkj_real_spurs_ea   = 0;   /* real CellSpurs instance EA (for the ta
+ #include <windows.h>
+ #else
+ #include <pthread.h>
++#include <sched.h>
+ #include <time.h>
+ #endif
+ #include "ps3emu/thread_name.h"
+@@ -75,6 +77,21 @@ static SpursWorkload s_workloads[CELL_SPURS_MAX_WORKLOAD];
+ static SpursTask     s_tasks[CELL_SPURS_MAX_TASK];
+ static u32           s_next_task_id = 0;
+
++typedef struct {
++    u32 spurs;
++    u32 taskset;
++} SpursTasksetMap;
++static SpursTasksetMap s_taskset_map[32];
++static u32 s_taskset_map_count = 0;
++
++static u32 spurs_taskset_lookup(u32 spurs_ea)
++{
++    for (u32 i = 0; i < s_taskset_map_count; ++i)
++        if (s_taskset_map[i].spurs == spurs_ea)
++            return s_taskset_map[i].taskset;
++    return 0;
++}
++
+ /* ---------------------------------------------------------------------------
+  * Event flag sync side table
+  *
+@@ -100,6 +117,9 @@ typedef struct {
+ } EventFlagSync;
+
+ static EventFlagSync s_ef_sync[MAX_EVENT_FLAGS];
++extern PPU_THREAD_LOCAL ppu_context* g_active_ctx;
++extern void ppu_dump_guest_stack(ppu_context*, const char*);
++extern void ppu_log_host_chain(const char*);
+
+ /* PPU threads inside cellSpursEventFlagWait. The SPU sets a flag with
+  * GETLLAR/PUTLLC on the guest struct, which never touched the waiter's
+@@ -909,6 +929,11 @@ static s32 spurs_create_taskset(CellSpurs* spurs, CellSpursTaskset* taskset,
+      * little-endian = garbage to the SPU). Overwrites 0x00-0x80 with BE fields. */
+     spurs_taskset_init(taskset_ea, spurs_ea, args, /*wid*/0,
+                        taskset_size, /*evf1*/0, /*evf2*/0);
++    if (s_taskset_map_count < 32u) {
++        s_taskset_map[s_taskset_map_count].spurs = spurs_ea;
++        s_taskset_map[s_taskset_map_count].taskset = taskset_ea;
++        ++s_taskset_map_count;
++    }
+     g_ydkj_real_taskset_ea = taskset_ea;
+
+     g_ydkj_real_spurs_ea = spurs_ea;   /* capture for the taskset-policy handoff (LS[0x1C0]) */
+@@ -1331,7 +1356,9 @@ s32 cellSpursSendSignal(CellSpursTaskset* taskset, CellSpursTaskId taskId)
+      * waiter (spu_taskset_wait_signal) keys on the guest EA + taskId. */
+     uint32_t taskset_ea = (uint32_t)(uintptr_t)taskset;
+
+-    printf("[cellSpurs] SendSignal(taskset=0x%08X id=%u)\n", taskset_ea, taskId);
++    { static int _n = 0;
++      if (PS3_LOG_FIRST(_n, 8))
++          printf("[cellSpurs] SendSignal(taskset=0x%08X id=%u)\n", taskset_ea, taskId); }
+
+     /* Deliver the signal for real: set the task's bit in the guest taskset's
+      * SIGNALLED bitset and wake its blocked host thread. (Was a documented
+@@ -2130,6 +2157,15 @@ s32 cellSpursEventFlagWait(CellSpursEventFlag* eventFlag, u16* bits,
+                     fflush(stderr);
+                 }
+             }
++            if (waits == 500 && getenv("DSIGN_EVFBT")) {
++                fprintf(stderr, "[evfbt] flag=0x%08X active_ctx=%p lr=0x%08X cia=0x%08X\n",
++                        ea, (void*)g_active_ctx,
++                        g_active_ctx ? (u32)g_active_ctx->lr : 0u,
++                        g_active_ctx ? (u32)g_active_ctx->cia : 0u);
++                if (g_active_ctx)
++                    ppu_dump_guest_stack(g_active_ctx, "dsign-evf-block");
++                ppu_log_host_chain("dsign-evf-block");
++            }
+             if (s_force && waits >= 1000) {
+                 fprintf(stderr, "[cellSpurs] EventFlagWait: SPURS_EF_FORCE -- faking pattern "
+                                 "0x%04X (NOT real; A/B only)\n", pattern);
+@@ -2257,7 +2293,9 @@ s32 _cellSpursEventFlagInitialize(void* spurs, void* taskset,
+ s32 _cellSpursSendSignal(void* taskset, u32 taskId)
+ {
+     uint32_t taskset_ea = (uint32_t)(uintptr_t)taskset;
+-    printf("[cellSpurs] _SendSignal(taskset=0x%08X id=%u)\n", taskset_ea, taskId);
++    { static int _n = 0;
++      if (PS3_LOG_FIRST(_n, 8))
++          printf("[cellSpurs] _SendSignal(taskset=0x%08X id=%u)\n", taskset_ea, taskId); }
+     /* Real delivery now that SPU tasks execute (comment was stale). */
+     if (taskset_ea) spu_taskset_signal_task(taskset_ea, taskId);
+     return CELL_OK;
+@@ -2563,10 +2601,18 @@ s32 cellSpursJobGuardInitialize(u64 jc_ea, u64 guard_ea, u32 notify_count,
+     s_jobguards[i].auto_reset = auto_reset;
+     s_jobguards[i].active     = 1;
+
+-    /* Mirror the count into guest memory. The SPU side reads the guard on
+-     * hardware; keeping the two consistent costs nothing and makes a guest-side
+-     * peek meaningful. */
+-    vm_write32(ea, notify_count);
++    /* CellSpursJobGuard is a 128-byte shared object. The SPU policy module
++     * reads all of it, not just ncount0: ncount1 is the auto-reset value,
++     * +0x08 names the owning chain, and +0x10/+0x20/+0x30 carry request,
++     * auto-reset and the "policy may run" flag. Leaving those as reused heap
++     * bytes made the two guards of one chain behave differently. */
++    for (u32 off = 0; off < 0x80; off += 4) vm_write32(ea + off, 0);
++    vm_write32(ea + 0x00, notify_count);          /* ncount0 */
++    vm_write32(ea + 0x04, notify_count);          /* ncount1 */
++    vm_write32(ea + 0x08, (u32)jc_ea);            /* jobChain */
++    vm_write32(ea + 0x10, request_spu_count);
++    vm_write32(ea + 0x20, auto_reset);
++    vm_write32(ea + 0x30, 0);
+
+     printf("[cellSpurs] JobGuardInitialize(guard=0x%08X chain=0x%08X notify=%u "
+            "autoReset=%u)\n", ea, (u32)jc_ea, notify_count, auto_reset);
+@@ -2582,6 +2628,12 @@ s32 cellSpursJobGuardNotify(u64 guard_ea)
+         printf("[cellSpurs] JobGuardNotify(0x%08X) -- unknown guard\n", ea);
+         return CELL_SPURS_TASK_ERROR_INVAL;
+     }
++
++    u32 guest_count = vm_read32(ea + 0x00);
++    if (!guest_count)
++        return CELL_SPURS_TASK_ERROR_STAT;
++    vm_write32(ea + 0x00, guest_count - 1);
++
+     /* Count notifications as CREDITS rather than decrementing to a floor of
+      * zero. The guard used to reload its count at the moment the walker
+      * OBSERVED zero, which threw away any notify that arrived while the job
+@@ -2591,7 +2643,7 @@ s32 cellSpursJobGuardNotify(u64 guard_ea)
+     { u32 remaining = (s_jobguards[i].pending >= s_jobguards[i].reset)
+                     ? 0u : s_jobguards[i].reset - s_jobguards[i].pending;
+       s_jobguards[i].count = remaining;
+-      vm_write32(ea, remaining); }
++      vm_write32(ea + 0x00, remaining); }
+     { static int _n = 0;
+       if (PS3_LOG_FIRST(_n, 8))
+           printf("[cellSpurs] JobGuardNotify(0x%08X) -> %u remaining\n",
+@@ -2606,7 +2658,7 @@ s32 cellSpursJobGuardReset(u64 guard_ea)
+     int i = jg_find(ea);
+     if (i < 0) return CELL_SPURS_TASK_ERROR_INVAL;
+     s_jobguards[i].count = s_jobguards[i].reset;
+-    vm_write32(ea, s_jobguards[i].count);
++    vm_write32(ea + 0x00, s_jobguards[i].count);
+     return CELL_OK;
+ }
+
+@@ -2625,7 +2677,7 @@ static int jg_wait(u32 ea)
+             s_jobguards[i].pending -= s_jobguards[i].reset;
+             if (!s_jobguards[i].auto_reset) s_jobguards[i].reset = 0;
+             s_jobguards[i].count = s_jobguards[i].reset;
+-            vm_write32(ea, s_jobguards[i].count);
++            vm_write32(ea + 0x00, s_jobguards[i].count);
+             return 1;
+         }
+ #ifdef _WIN32
+@@ -3405,64 +3457,105 @@ s32 cellSpursQueueAttachLv2EventQueue(u64 queue_ea)
+     return CELL_OK;
+ }
+
+-/* _cellSpursLFQueueInitialize(void* pTasksetOrSpurs, CellSpursLFQueue* pQueue,
+- *      const void* buffer, u32 size, u32 depth, u32 direction)
+- *
+- * This one CANNOT be a stub, because the consumer is recompiled SPU code that
+- * reads the queue out of main memory itself. Disassembling image 1 around the
+- * task's WAIT_SIGNAL call site (LS 0x12B80) shows the real protocol: it builds
+- * a 128-byte line at LS 0x80 and commits it with
+- *
+- *   wrch MFC_LSA,0x80 / MFC_EAH / MFC_EAL / MFC_Size,128 / MFC_Cmd,0xB4 (PUTLLC)
+- *   rdch MFC_RdAtomicStat ; brnz -> retry
+- *
+- * i.e. a GETLLAR/PUTLLC lock-line atomic on the queue's own cache line. So the
+- * bytes in guest memory ARE the interface, and they have to be the real
+- * big-endian CellSyncLFQueue: one 128-byte, 128-aligned line.
+- *
+- *   0x00 pop1     0x10 size     0x18 buffer(u64)  0x24 direction  0x2C init
+- *   0x08 push1    0x14 depth    0x20 bs[4]        0x28 v1         0x70 eaSignal
+- *
+- * The title's own call corroborates the size: it passes q=0x4059FD00 with
+- * buffer=0x4059FD80, exactly 128 bytes later.
+- *
+- * NOTE: libs/sync/cellSync.c has a CellSyncLFQueue too, but that one is a
+- * HOST-native struct (atomic_uint, a 64-bit host buffer pointer). It is fine
+- * for a queue both of whose ends are HLE, and completely wrong here -- writing
+- * it into guest memory would hand the SPU a host pointer where a 32-bit big-
+- * endian EA belongs. Hence a separate, guest-accurate initializer rather than
+- * delegating to it.
+- *
+- * What is set here is only what the arguments determine outright: size, depth,
+- * buffer, direction, and the init flag, over a zeroed line (the documented
+- * empty state). The bs[]/v1 slot state machine is left zero -- see PROGRESS.md;
+- * it is not guessed at. */
++/* CellSpursLFQueue is the documented 128-byte big-endian CellSyncLFQueue,
++ * shared directly with lifted SPU code through GETLLAR/PUTLLC. */
++#define LFQ_POP_COMMIT    0x00u
++#define LFQ_POP_DONE      0x02u
++#define LFQ_POP_RESERVE   0x06u
++#define LFQ_PUSH_COMMIT   0x08u
++#define LFQ_PUSH_DONE     0x0Au
++#define LFQ_PUSH_RESERVE  0x0Eu
++#define LFQ_SIZE          0x10u
++#define LFQ_DEPTH         0x14u
++#define LFQ_BUFFER        0x18u
++#define LFQ_PORT          0x20u
++#define LFQ_DIRECTION     0x24u
++#define LFQ_V1            0x28u
++#define LFQ_INIT          0x2Cu
++#define LFQ_POP_PACK      0x30u
++#define LFQ_PUSH_PACK     0x50u
++#define LFQ_SIGNAL        0x70u
++
++#define LFQ_DIR_ANY2ANY   3u
++#define LFQ_DIR_PPU2SPU   2u
++
++#define LFQ_ERR_AGAIN     ((s32)0x80410901u)
++#define LFQ_ERR_INVAL     ((s32)0x80410902u)
++#define LFQ_ERR_PERM      ((s32)0x80410909u)
++#define LFQ_ERR_ALIGN     ((s32)0x80410910u)
++#define LFQ_ERR_NULL      ((s32)0x80410911u)
++
++static u16 lfq_read16(u32 ea)
++{
++    u16 raw;
++    memcpy(&raw, vm_base + ea, sizeof(raw));
++    return ps3_bswap16(raw);
++}
++
++static void lfq_write16(u32 ea, u16 value)
++{
++    u16 raw = ps3_bswap16(value);
++    memcpy(vm_base + ea, &raw, sizeof(raw));
++}
++
++static int lfq_dist(int x, int y, int depth)
++{
++    return x >= y ? x - y : x - y + 2 * depth;
++}
++
++static int lfq_advance(int x, int by, int depth)
++{
++    x += by;
++    return x >= 2 * depth ? x - 2 * depth : x;
++}
++
++static int lfq_complete(u32 q, u32 commit_off, u32 done_off, int pointer, int depth)
++{
++    int var = lfq_dist(pointer, lfq_read16(q + commit_off), depth), n = 0;
++    u32 bitmap = lfq_read16(q + done_off);
++    if (var <= 15) bitmap |= 1u << (15 - var);
++    while (n < 16 && (bitmap & (0x8000u >> n))) ++n;
++    lfq_write16(q + commit_off, (u16)lfq_advance(lfq_read16(q + commit_off), n, depth));
++    lfq_write16(q + done_off, (u16)((bitmap << n) & 0xffffu));
++    return n;
++}
++
++static int lfq_pk_lo(u16 pack)  { return pack & 31; }
++static int lfq_pk_mid(u16 pack) { return (pack >> 5) & 31; }
++static int lfq_pk_hi(u16 pack)  { return (pack >> 10) & 31; }
++static int lfq_mod30(int value) { return value < 0 ? value + 30 : value; }
++static int lfq_inc30(int value) { return value == 29 ? 0 : value + 1; }
++static int lfq_slot15(int value) { return value <= 14 ? value : value - 15; }
++static u16 lfq_pk_set_hi(u16 pack, int value)
++{
++    return (u16)((pack & 0x83ffu) | (value << 10));
++}
++
+ s32 _cellSpursLFQueueInitialize(u64 owner_ea, u64 queue_ea, u64 buffer_ea,
+                                 u32 size, u32 depth, u32 direction)
+ {
+     if (!queue_ea || !buffer_ea) return CELL_SPURS_TASK_ERROR_NULL_POINTER;
+     if (!size || !depth)         return CELL_SPURS_TASK_ERROR_INVAL;
++    if ((queue_ea & 127u) || (buffer_ea & 15u)) return CELL_SPURS_TASK_ERROR_ALIGN;
++    if ((size & 15u) || size > 0x4000u || depth > 0x7fffu || direction > LFQ_DIR_ANY2ANY)
++        return CELL_SPURS_TASK_ERROR_INVAL;
+
+     uint32_t q = (uint32_t)queue_ea;
+     for (uint32_t o = 0; o < 128; o += 4) vm_write32(q + o, 0);
+
+-    /* W3 at +0x0C is the ring modulus the consumer reduces indices by: the
+-     * empty test is (W1-W0) mod 2*W3 and the buffer slot is index mod W3
+-     * (derived at 0x12914..0x129B8). Leaving it zero degenerated both and made
+-     * the queue look permanently empty no matter what a producer wrote. */
+-    vm_write32(q + 0x0C, depth);
+-    vm_write32(q + 0x10, size);
+-    vm_write32(q + 0x14, depth);
+-    vm_write64(q + 0x18, (u64)(uint32_t)buffer_ea);   /* bcptr<void,u64> */
+-    /* NOT direction at +0x24 and NOT init at +0x2C. Both sit inside the
+-     * 16-byte group at +0x20..+0x2F that the consumer owns and shifts wholesale
+-     * (shlqbyi <group>,1 at 0x12A0C). The trace shows the two values we used to
+-     * write there marching through it one byte per dequeue --
+-     *   +0x24: 00000002 -> 00000200 -> 00020000 -> 02000000
+-     *   +0x2C: 00000001 -> 00000100 -> 00010000 -> 01000000
+-     * -- i.e. we were feeding garbage into the SPU's own state every cycle.
+-     * Whatever holds direction/init, it is not these offsets. */                          /* init: constructed */
+-    vm_write64(q + 0x70, (u64)(uint32_t)owner_ea);    /* eaSignal <- taskset/spurs */
++    vm_write32(q + LFQ_SIZE, size);
++    vm_write32(q + LFQ_DEPTH, depth);
++    vm_write64(q + LFQ_BUFFER,
++               (u64)(uint32_t)(direction == LFQ_DIR_ANY2ANY ? (buffer_ea | 1u) : buffer_ea));
++    vm_write32(q + LFQ_PORT, 0xffffffffu);
++    vm_write32(q + LFQ_DIRECTION, direction);
++    if (direction == LFQ_DIR_ANY2ANY) {
++        vm_write32(q + LFQ_V1, 0xffffffffu);
++        vm_write16(q + LFQ_POP_PACK, 0xffffu);
++        vm_write16(q + LFQ_PUSH_PACK, 0xffffu);
++    }
++    vm_write32(q + LFQ_INIT, 2);
++    vm_write64(q + LFQ_SIGNAL, (u64)(uint32_t)owner_ea);
+
+     memset(vm_base + (uint32_t)buffer_ea, 0, (size_t)size * depth);
+
+@@ -3473,6 +3566,127 @@ s32 _cellSpursLFQueueInitialize(u64 owner_ea, u64 queue_ea, u64 buffer_ea,
+     return CELL_OK;
+ }
+
++/* _cellSpursLFQueuePushBody(CellSpursLFQueue* queue, const void* buffer,
++ *                           unsigned isBlocking)
++ *
++ * PPU producer side of the same big-endian queue. Reserve one ring index,
++ * copy the entry, then publish the completion. The reserve/commit state is
++ * updated under the shared SPU lock-line lock so a concurrent GETLLAR/PUTLLC
++ * cannot overwrite the transition. */
++s32 _cellSpursLFQueuePushBody(u64 queue_ea, u64 buffer_ea, u32 is_blocking)
++{
++    if (!queue_ea || !buffer_ea) return LFQ_ERR_NULL;
++    if (queue_ea & 127u)         return LFQ_ERR_ALIGN;
++
++    const u32 q = (u32)queue_ea;
++    const u32 src = (u32)buffer_ea;
++    u32 size, depth, direction;
++    int pointer;
++    unsigned waits = 0;
++
++    for (;;) {
++        spu_lockline_lock();
++        size = vm_read32(q + LFQ_SIZE);
++        depth = vm_read32(q + LFQ_DEPTH);
++        direction = vm_read32(q + LFQ_DIRECTION);
++        if (!size || !depth || depth > 0x7fffu || direction > LFQ_DIR_ANY2ANY) {
++            spu_lockline_unlock();
++            return LFQ_ERR_INVAL;
++        }
++        if (direction != LFQ_DIR_PPU2SPU && direction != LFQ_DIR_ANY2ANY) {
++            spu_lockline_unlock();
++            return LFQ_ERR_PERM;
++        }
++
++        const int pop_commit = lfq_read16(q + LFQ_POP_COMMIT);
++        const int push_commit = lfq_read16(q + LFQ_PUSH_COMMIT);
++        const int push_reserve = lfq_read16(q + LFQ_PUSH_RESERVE);
++        const int used = lfq_dist(push_reserve, pop_commit, (int)depth);
++        const int outstanding = lfq_dist(push_reserve, push_commit, (int)depth);
++        if (used < (int)depth && outstanding <= 15) {
++            pointer = push_reserve;
++            lfq_write16(q + LFQ_PUSH_RESERVE,
++                        (u16)lfq_advance(push_reserve, 1, (int)depth));
++            spu_coh_notify_write(q);
++            spu_lockline_unlock();
++            break;
++        }
++        spu_lockline_unlock();
++        if (!is_blocking) return LFQ_ERR_AGAIN;
++#ifdef _WIN32
++        Sleep(0);
++#else
++        sched_yield();
++#endif
++        if ((++waits & 0x3ffu) == 0) {
++            static int _warn = 0;
++            if (PS3_LOG_FIRST(_warn, 4))
++                fprintf(stderr, "[cellSpurs] LFQueuePush waiting q=0x%08X used=%d/%u out=%d\n",
++                        q, used, depth, outstanding);
++        }
++    }
++
++    const u32 slot = pointer >= (int)depth ? (u32)pointer - depth : (u32)pointer;
++    const u64 buffer = vm_read64(q + LFQ_BUFFER);
++    const u32 dst = (u32)(buffer & ~1ull) + slot * size;
++    for (u32 done = 0; done < size; done += 128u) {
++        const u32 chunk = size - done < 128u ? size - done : 128u;
++        VM_WRITE_COH(dst + done, vm_base + src + done, chunk);
++    }
++
++    spu_lockline_lock();
++    const int old_push_commit = lfq_read16(q + LFQ_PUSH_COMMIT);
++    const int old_push_reserve = lfq_read16(q + LFQ_PUSH_RESERVE);
++    const int completed = lfq_complete(q, LFQ_PUSH_COMMIT, LFQ_PUSH_DONE,
++                                       pointer, (int)depth);
++    if (old_push_commit == old_push_reserve)
++        lfq_write16(q + LFQ_PUSH_RESERVE, lfq_read16(q + LFQ_PUSH_COMMIT));
++
++    u32 wake_ids[16];
++    u32 wake_count = 0;
++    const u32 pop_pack_off = direction == LFQ_DIR_ANY2ANY ? 0x04u : LFQ_POP_PACK;
++    u16 pack = lfq_read16(q + pop_pack_off);
++    int registered = lfq_mod30(lfq_pk_lo(pack) - lfq_pk_hi(pack));
++    int wake = completed < registered ? completed : registered;
++    for (int i = 0; i < wake; ++i) {
++        const int slot = lfq_slot15(lfq_pk_hi(pack));
++        wake_ids[wake_count++] = lfq_read16(q + LFQ_POP_PACK + 2u + (u32)slot * 2u);
++        pack = lfq_pk_set_hi(pack, lfq_inc30(lfq_pk_hi(pack)));
++    }
++    if (wake_count) lfq_write16(q + pop_pack_off, pack);
++    spu_coh_notify_write(q);
++    spu_lockline_unlock();
++
++    const u64 signal_ea = vm_read64(q + LFQ_SIGNAL);
++    for (u32 i = 0; i < wake_count; ++i) {
++        const u32 id = wake_ids[i];
++        if (id == 0xffffu) continue;
++        if ((signal_ea & 0xfu) == 0u) {
++            cellSpursSendSignal((CellSpursTaskset*)(uintptr_t)(u32)signal_ea, id & 0xffu);
++        } else {
++            const u32 spurs = (u32)signal_ea & ~0xfu;
++            const u32 workload = (id >> 8) & 31u;
++            const u32 info = spurs + ((workload & 16u) ? 0x1000u : 0xb00u) +
++                             (workload & 15u) * 0x20u + 0x08u;
++            u32 taskset = spurs_taskset_lookup(spurs);
++            if (!taskset) taskset = (u32)vm_read64(info);
++            if (taskset) {
++                cellSpursSendSignal((CellSpursTaskset*)(uintptr_t)taskset, id & 0xffu);
++                static int _wake = 0;
++                if (PS3_LOG_FIRST(_wake, 8))
++                    fprintf(stderr, "[cellSpurs] LFQueuePush wake taskset=0x%08X id=%u\n",
++                            taskset, id & 0xffu);
++            }
++        }
++    }
++
++    static int _n = 0;
++    if (PS3_LOG_FIRST(_n, 40))
++        fprintf(stderr, "[cellSpurs] LFQueuePushBody q=0x%08X src=0x%08X size=%u depth=%u slot=%u\n",
++                q, src, size, depth, slot);
++    return CELL_OK;
++}
++
+ s32 cellSpursLFQueueAttachLv2EventQueue(u64 queue_ea)
+ {
+     static int _n = 0;
+diff --git a/libs/video/cellGcmSys.c b/libs/video/cellGcmSys.c
+index 298ee7d..f7eeba1 100644
+--- a/libs/video/cellGcmSys.c
++++ b/libs/video/cellGcmSys.c
+@@ -573,6 +573,13 @@ s32 cellGcmInit(u32 cmdSize, u32 ioSize, u32 ioAddress)
+     vm_write32(GCM_CONTROL_GUEST_ADDR + 4, 0);
+     vm_write32(GCM_CONTROL_GUEST_ADDR + 8, 0);
+
++    /* The game's own libgcm expects the lv2 driverInfo page and its interrupt
++     * queue to exist even when cellGcmInit is handled entirely by HLE. */
++    { extern void sys_rsx_bringup_driver_info(void);
++      sys_rsx_bringup_driver_info();
++      g_gcm_driver_info_ea = VM_HLE_INJECT_BASE + 0x31000u;
++      gcm_update_handler_mask(); }
++
+     /* Watch SPU DMA for pushbuffers. A title that builds its command stream on
+      * an SPU never tells libgcm where that stream is, so the write is the only
+      * evidence of it -- see gcm_note_spu_put. Costs one NULL check per SPU DMA
+@@ -874,6 +881,10 @@ void ppu_gcm_pump(void)
+     }
+     if (user) {
+         u32 cmd = (u32)user;
++        { static int _u = 0;
++          if (getenv("GCM_USER_DBG") && PS3_LOG_FIRST(_u, 16))
++              fprintf(stderr, "[gcm-user] deliver cmd=0x%08X handler=0x%08X%c",
++                      cmd, s_user_handler_opd, 10); }
+         if (s_user_handler_opd && g_ps3_guest_caller)
+             g_ps3_guest_caller(s_user_handler_opd, (uint64_t)cmd, 0, 0, 0, 0, 0, 0, 0);
+     }
+diff --git a/libs/video/rsx_d3d12_backend.c b/libs/video/rsx_d3d12_backend.c
+index bc05a30..74e5fb8 100644
+--- a/libs/video/rsx_d3d12_backend.c
++++ b/libs/video/rsx_d3d12_backend.c
+@@ -152,6 +152,7 @@ typedef struct {
+      * indices into vp_ib, relative to the vertex at vb_byte_offset. */
+     int   indexed;
+     u32   ib_first, index_count;
++    int   movie_direct;   /* draw was redirected from an offscreen movie target */
+ } D3D12DrawRecord;
+ /* An indexed run (upload_tris_vp_ix) may take the next batch; cleared with the records. */
+ static int s_ix_run_valid;
+@@ -382,6 +383,8 @@ typedef struct {
+     ID3D12DescriptorHeap* ds_heap;              /* one DSV per OffDS              */
+     ID3D12RootSignature*  dsconv_rs;            /* depth -> guest colour bytes    */
+     ID3D12PipelineState*  dsconv_pso;
++    ID3D12RootSignature*  rtcopy_rs;
++    ID3D12PipelineState*  rtcopy_pso;
+     /* DRAW_ARRAYS batch merging (see d3d12_draw_arrays): the vertex index one
+      * past the last batch, and whether the current BEGIN/END may still be
+      * extended. */
+@@ -417,6 +420,10 @@ typedef struct {
+ static D3D12State s_d3d;
+ char g_rsx_title_base[128] = "ps3recomp";
+ static u32 s_dbg_last_draws = 0;
++static u32 s_movie_plane_ea, s_movie_plane_w, s_movie_plane_h;
++static int s_movie_plane_valid;
++static u32 s_movie_offscreen, s_movie_offscreen_frame;
++static u32 s_movie_direct_skip_frame = 0xFFFFFFFFu;
+ static u64 s_req_verts = 0, s_req_draws = 0, s_drop_draws = 0;
+ /* Raw bind offset of the duck's texture, identified by CONTENT (duck.tga is
+  * overwhelmingly yellow, avg 243,191,23). VRAM offsets move between runs, so a
+@@ -4346,9 +4353,199 @@ static void composite_present(u32 fi)
+     s_d3d.cmd_list->lpVtbl->ResourceBarrier(s_d3d.cmd_list, 2, b);
+ }
+
++/* Full-screen SRV draw for an offscreen colour target. The Texture2D.Load
++ * path avoids the texture-to-swapchain copy state quirk that left the RT
++ * contents invisible even though the same RT read back correctly. */
++static int rtcopy_init(void)
++{
++    if (s_d3d.rtcopy_pso) return 1;
++    static int failed = 0;
++    if (failed) return 0;
++    failed = 1;
++    static const char vs[] =
++        "float4 main(uint id : SV_VertexID) : SV_Position {\n"
++        "    float2 p = float2((id << 1) & 2, id & 2);\n"
++        "    return float4(p * float2(2, -2) + float2(-1, 1), 0, 1);\n"
++        "}\n";
++    static const char ps_sample[] =
++        "Texture2D<float4> src : register(t0);\n"
++        "SamplerState samp : register(s0);\n"
++        "float4 main(float4 pos : SV_Position) : SV_Target {\n"
++        "    uint w, h; src.GetDimensions(w, h);\n"
++        "    return src.SampleLevel(samp, pos.xy / float2(w, h), 0);\n"
++        "}\n";
++    static const char ps_const[] =
++        "float4 main(float4 pos : SV_Position) : SV_Target {\n"
++        "    return float4(1, 0, 1, 1);\n"
++        "}\n";
++    const char* ps = getenv("RTCOPY_CONST") ? ps_const : ps_sample;
++    const SIZE_T ps_size = getenv("RTCOPY_CONST") ? sizeof ps_const - 1 : sizeof ps_sample - 1;
++    ID3DBlob *vb = NULL, *pb = NULL, *err = NULL;
++    if (FAILED(D3DCompile(vs, sizeof vs - 1, "rtcopy_vs", NULL, NULL, "main", "vs_5_0", 0, 0, &vb, &err)) ||
++        FAILED(D3DCompile(ps, ps_size, "rtcopy_ps", NULL, NULL, "main", "ps_5_0", 0, 0, &pb, &err))) {
++        printf("[D3D12] RT copy shader: %s%c",
++               err ? (const char*)err->lpVtbl->GetBufferPointer(err) : "?", 10);
++        return 0;
++    }
++    D3D12_DESCRIPTOR_RANGE rg = {0};
++    rg.RangeType = D3D12_DESCRIPTOR_RANGE_TYPE_SRV;
++    rg.NumDescriptors = 1;
++    D3D12_ROOT_PARAMETER rp = {0};
++    rp.ParameterType = D3D12_ROOT_PARAMETER_TYPE_DESCRIPTOR_TABLE;
++    rp.DescriptorTable.NumDescriptorRanges = 1;
++    rp.DescriptorTable.pDescriptorRanges = &rg;
++    rp.ShaderVisibility = D3D12_SHADER_VISIBILITY_PIXEL;
++    D3D12_ROOT_SIGNATURE_DESC rd = {0};
++    rd.NumParameters = 1; rd.pParameters = &rp;
++    D3D12_STATIC_SAMPLER_DESC samp = {0};
++    samp.Filter = D3D12_FILTER_MIN_MAG_MIP_POINT;
++    samp.AddressU = samp.AddressV = samp.AddressW = D3D12_TEXTURE_ADDRESS_MODE_CLAMP;
++    samp.ShaderRegister = 0;
++    samp.MaxLOD = D3D12_FLOAT32_MAX;
++    samp.ShaderVisibility = D3D12_SHADER_VISIBILITY_PIXEL;
++    rd.NumStaticSamplers = 1; rd.pStaticSamplers = &samp;
++    ID3DBlob* sig = NULL;
++    if (FAILED(D3D12SerializeRootSignature(&rd, D3D_ROOT_SIGNATURE_VERSION_1, &sig, &err)) ||
++        FAILED(s_d3d.device->lpVtbl->CreateRootSignature(
++            s_d3d.device, 0, sig ? sig->lpVtbl->GetBufferPointer(sig) : NULL,
++            sig ? sig->lpVtbl->GetBufferSize(sig) : 0,
++            &IID_ID3D12RootSignature, (void**)&s_d3d.rtcopy_rs)))
++        return 0;
++    D3D12_GRAPHICS_PIPELINE_STATE_DESC pd = {0};
++    pd.pRootSignature = s_d3d.rtcopy_rs;
++    pd.VS.pShaderBytecode = vb->lpVtbl->GetBufferPointer(vb);
++    pd.VS.BytecodeLength = vb->lpVtbl->GetBufferSize(vb);
++    pd.PS.pShaderBytecode = pb->lpVtbl->GetBufferPointer(pb);
++    pd.PS.BytecodeLength = pb->lpVtbl->GetBufferSize(pb);
++    pd.RasterizerState.FillMode = D3D12_FILL_MODE_SOLID;
++    pd.RasterizerState.CullMode = D3D12_CULL_MODE_NONE;
++    pd.RasterizerState.DepthClipEnable = TRUE;
++    pd.BlendState.RenderTarget[0].RenderTargetWriteMask = D3D12_COLOR_WRITE_ENABLE_ALL;
++    pd.SampleMask = UINT_MAX;
++    pd.PrimitiveTopologyType = D3D12_PRIMITIVE_TOPOLOGY_TYPE_TRIANGLE;
++    pd.NumRenderTargets = 1;
++    pd.RTVFormats[0] = DXGI_FORMAT_R8G8B8A8_UNORM;
++    pd.SampleDesc.Count = 1;
++    if (FAILED(s_d3d.device->lpVtbl->CreateGraphicsPipelineState(
++            s_d3d.device, &pd, &IID_ID3D12PipelineState, (void**)&s_d3d.rtcopy_pso)))
++        return 0;
++    failed = 0;
++    return 1;
++}
++
++static int rtcopy_to_backbuffer(u32 fi, u32 raw_off)
++{
++    int rt = off_rt_find(raw_off);
++    if (rt < 0 || !s_d3d.off_rt[rt].res || !rtcopy_init()) return 0;
++    OffRT* r = &s_d3d.off_rt[rt];
++    D3D12_CPU_DESCRIPTOR_HANDLE sh;
++    s_d3d.srv_heap->lpVtbl->GetCPUDescriptorHandleForHeapStart(s_d3d.srv_heap, &sh);
++    sh.ptr += (SIZE_T)(SRV_HEAP_SIZE - 1) * s_d3d.srv_inc;
++    D3D12_SHADER_RESOURCE_VIEW_DESC sv = {0};
++    sv.Format = (DXGI_FORMAT)r->dxgi;
++    sv.ViewDimension = D3D12_SRV_DIMENSION_TEXTURE2D;
++    sv.Shader4ComponentMapping = D3D12_DEFAULT_SHADER_4_COMPONENT_MAPPING;
++    sv.Texture2D.MipLevels = 1;
++    s_d3d.device->lpVtbl->CreateShaderResourceView(s_d3d.device, r->res, &sv, sh);
++
++    off_rt_transition(rt, D3D12_RESOURCE_STATE_PIXEL_SHADER_RESOURCE);
++    D3D12_CPU_DESCRIPTOR_HANDLE bb;
++    s_d3d.rtv_heap->lpVtbl->GetCPUDescriptorHandleForHeapStart(s_d3d.rtv_heap, &bb);
++    bb.ptr += (SIZE_T)fi * s_d3d.rtv_descriptor_size;
++    s_d3d.cmd_list->lpVtbl->OMSetRenderTargets(s_d3d.cmd_list, 1, &bb, FALSE, NULL);
++    D3D12_VIEWPORT vp = {0, 0, (float)s_d3d.width, (float)s_d3d.height, 0.0f, 1.0f};
++    D3D12_RECT sc = {0, 0, (LONG)s_d3d.width, (LONG)s_d3d.height};
++    s_d3d.cmd_list->lpVtbl->RSSetViewports(s_d3d.cmd_list, 1, &vp);
++    s_d3d.cmd_list->lpVtbl->RSSetScissorRects(s_d3d.cmd_list, 1, &sc);
++    s_d3d.cmd_list->lpVtbl->SetGraphicsRootSignature(s_d3d.cmd_list, s_d3d.rtcopy_rs);
++    s_d3d.cmd_list->lpVtbl->SetPipelineState(s_d3d.cmd_list, s_d3d.rtcopy_pso);
++    ID3D12DescriptorHeap* hp[] = { s_d3d.srv_heap };
++    s_d3d.cmd_list->lpVtbl->SetDescriptorHeaps(s_d3d.cmd_list, 1, hp);
++    D3D12_GPU_DESCRIPTOR_HANDLE gh;
++    s_d3d.srv_heap->lpVtbl->GetGPUDescriptorHandleForHeapStart(s_d3d.srv_heap, &gh);
++    gh.ptr += (SIZE_T)(SRV_HEAP_SIZE - 1) * s_d3d.srv_inc;
++    s_d3d.cmd_list->lpVtbl->SetGraphicsRootDescriptorTable(s_d3d.cmd_list, 0, gh);
++    s_d3d.cmd_list->lpVtbl->IASetPrimitiveTopology(s_d3d.cmd_list, D3D_PRIMITIVE_TOPOLOGY_TRIANGLELIST);
++    s_d3d.cmd_list->lpVtbl->DrawInstanced(s_d3d.cmd_list, 3, 1, 0, 0);
++    off_rt_transition(rt, r->st);
++    { static int _n = 0;
++      if (PS3_LOG_FIRST(_n, 4))
++          fprintf(stderr, "[RTCOPY] 0x%08X -> backbuffer (draw)%c", raw_off, 10); }
++    return 1;
++}
++
+
+ static void guest_fb_present(u32 fi)
+ {
++    if (getenv("MOVIE_PREVIEW") && s_movie_plane_valid && vm_base) {
++        static ID3D12Resource* movie_up = NULL;
++        static u32 movie_w, movie_h, movie_pitch;
++        const u32 w = s_d3d.width, h = s_d3d.height;
++        if (!movie_up || movie_w != w || movie_h != h) {
++            if (movie_up) { movie_up->lpVtbl->Release(movie_up); movie_up = NULL; }
++            movie_w = w; movie_h = h;
++            movie_pitch = (w * 4u + 255u) & ~255u;
++            D3D12_HEAP_PROPERTIES hp = {0}; hp.Type = D3D12_HEAP_TYPE_UPLOAD;
++            D3D12_RESOURCE_DESC rd = {0};
++            rd.Dimension = D3D12_RESOURCE_DIMENSION_BUFFER;
++            rd.Width = (u64)movie_pitch * h; rd.Height = 1;
++            rd.DepthOrArraySize = 1; rd.MipLevels = 1;
++            rd.SampleDesc.Count = 1; rd.Layout = D3D12_TEXTURE_LAYOUT_ROW_MAJOR;
++            if (FAILED(s_d3d.device->lpVtbl->CreateCommittedResource(
++                    s_d3d.device, &hp, D3D12_HEAP_FLAG_NONE, &rd,
++                    D3D12_RESOURCE_STATE_GENERIC_READ, NULL,
++                    &IID_ID3D12Resource, (void**)&movie_up)))
++                movie_up = NULL;
++        }
++        void* mapped = NULL; D3D12_RANGE nr = {0, 0};
++        if (movie_up &&
++            SUCCEEDED(movie_up->lpVtbl->Map(movie_up, 0, &nr, &mapped)) && mapped) {
++            const u32 sw = s_movie_plane_w, sh = s_movie_plane_h;
++            const u8* src = vm_base + s_movie_plane_ea;
++            for (u32 y = 0; y < h; y++) {
++                u8* row = (u8*)mapped + (u64)y * movie_pitch;
++                const u32 sy = sh ? (u64)y * sh / h : 0;
++                for (u32 x = 0; x < w; x++) {
++                    const u32 sx = sw ? (u64)x * sw / w : 0;
++                    const u8 v = (sw && sh) ? src[(u64)sy * sw + sx] : 0;
++                    row[x*4+0] = v; row[x*4+1] = v; row[x*4+2] = v; row[x*4+3] = 255;
++                }
++            }
++            D3D12_RANGE wr = {0, (SIZE_T)movie_pitch * h};
++            movie_up->lpVtbl->Unmap(movie_up, 0, &wr);
++
++            D3D12_RESOURCE_BARRIER b = {0};
++            b.Type = D3D12_RESOURCE_BARRIER_TYPE_TRANSITION;
++            b.Transition.pResource = s_d3d.render_targets[fi];
++            b.Transition.Subresource = D3D12_RESOURCE_BARRIER_ALL_SUBRESOURCES;
++            b.Transition.StateBefore = D3D12_RESOURCE_STATE_RENDER_TARGET;
++            b.Transition.StateAfter = D3D12_RESOURCE_STATE_COPY_DEST;
++            s_d3d.cmd_list->lpVtbl->ResourceBarrier(s_d3d.cmd_list, 1, &b);
++
++            D3D12_TEXTURE_COPY_LOCATION dst = {0}, src_loc = {0};
++            dst.pResource = s_d3d.render_targets[fi];
++            dst.Type = D3D12_TEXTURE_COPY_TYPE_SUBRESOURCE_INDEX;
++            dst.SubresourceIndex = 0;
++            src_loc.pResource = movie_up;
++            src_loc.Type = D3D12_TEXTURE_COPY_TYPE_PLACED_FOOTPRINT;
++            src_loc.PlacedFootprint.Footprint.Format = DXGI_FORMAT_R8G8B8A8_UNORM;
++            src_loc.PlacedFootprint.Footprint.Width = w;
++            src_loc.PlacedFootprint.Footprint.Height = h;
++            src_loc.PlacedFootprint.Footprint.Depth = 1;
++            src_loc.PlacedFootprint.Footprint.RowPitch = movie_pitch;
++            s_d3d.cmd_list->lpVtbl->CopyTextureRegion(
++                s_d3d.cmd_list, &dst, 0, 0, 0, &src_loc, NULL);
++
++            b.Transition.StateBefore = D3D12_RESOURCE_STATE_COPY_DEST;
++            b.Transition.StateAfter = D3D12_RESOURCE_STATE_RENDER_TARGET;
++            s_d3d.cmd_list->lpVtbl->ResourceBarrier(s_d3d.cmd_list, 1, &b);
++            static int _n = 0;
++            if (PS3_LOG_FIRST(_n, 4))
++                fprintf(stderr, "[MOVIE-PREVIEW] b8 ea=0x%08X %ux%u -> %ux%u%c",
++                        s_movie_plane_ea, sw, sh, w, h, 10);
++        }
++        return;
++    }
+     static int inited = 0;
+     static u32 off, gw, gh, gpitch, up_pitch;
+     static ID3D12Resource* up = NULL;
+@@ -4824,6 +5021,21 @@ static void render_frame(void)
+                 }
+             }
+             /* Display-sized sampler source -> the rendered frame. */
++            if (dr->tex[_u].set && dr->tex[_u].w == s_d3d.width &&
++                dr->tex[_u].h == s_d3d.height) {
++                static const char* dtrt = (const char*)1;
++                if (dtrt == (const char*)1) dtrt = getenv("DISPLAY_TEX_RT");
++                if (dtrt && *dtrt) {
++                    int rt = off_rt_find((u32)strtoul(dtrt, NULL, 16));
++                    if (rt >= 0) {
++                        dr->tex_rt[_u] = rt;
++                        srv_write(wslot, s_d3d.off_rt[rt].res,
++                                  (DXGI_FORMAT)s_d3d.off_rt[rt].dxgi,
++                                  D3D12_DEFAULT_SHADER_4_COMPONENT_MAPPING);
++                        continue;
++                    }
++                }
++            }
+             if (dr->tex[_u].set && s_screen_copy &&
+                 dr->tex[_u].w == s_d3d.width && dr->tex[_u].h == s_d3d.height) {
+                 static int en = -1;
+@@ -5413,6 +5625,12 @@ static void render_frame(void)
+                 } else
+                 s_d3d.cmd_list->lpVtbl->DrawInstanced(s_d3d.cmd_list,
+                     dr->vertex_count, 1, dr->vb_byte_offset / 256, 0);
++                if (dr->movie_direct && getenv("MOVIE_SEED_SCREEN")) {
++                    screen_copy_capture(fi);
++                    static int _seed_n = 0;
++                    if (PS3_LOG_FIRST(_seed_n, 8))
++                        fprintf(stderr, "[MOVIE-SEED] captured current movie frame into display copy%c", 10);
++                }
+                 /* VP_SUBMIT=<N>: prove the VP pass actually reaches the GPU.
+                  * "records exist" and "draws were submitted" are different
+                  * claims, and every blank-output investigation conflates them. */
+@@ -5633,6 +5851,12 @@ static void render_frame(void)
+       if (mind > 0 && s_dbg_last_draws < (u32)mind) goto skip_dump_consider; }
+     if (s_d3d.dump_skip_left > 0 && s_d3d.dump_frames_left > 0) s_d3d.dump_skip_left--;
+ skip_dump_consider: ;
++    if (getenv("MOVIE_DIRECT") && s_movie_offscreen) {
++        const u32 movie_rt = s_movie_offscreen;
++        s_movie_offscreen = 0;
++        if (!rtcopy_to_backbuffer(fi, movie_rt))
++            rsx_d3d12_composite_from_offscreen(movie_rt);
++    }
+     guest_fb_present(fi);
+     composite_present(fi);
+     int dumping = (s_d3d.dump_frames_left > 0 && s_d3d.readback_buf
+@@ -5641,6 +5865,15 @@ skip_dump_consider: ;
+       if (mind2 < 0) { const char* e = getenv("CELLMARK_DUMP_MINDRAWS");
+                        mind2 = e ? atoi(e) : 0; }
+       if (mind2 > 0 && s_dbg_last_draws < (u32)mind2) dumping = 0; }
++    { static ULONGLONG after_t0 = 0; static u32 after_s = 0xFFFFFFFFu;
++      if (after_s == 0xFFFFFFFFu) {
++          const char* e = getenv("CELLMARK_DUMP_AFTER_SECONDS");
++          after_s = e ? (u32)strtoul(e, NULL, 0) : 0;
++      }
++      if (after_s) {
++          if (!after_t0) after_t0 = GetTickCount64();
++          if (GetTickCount64() - after_t0 < (ULONGLONG)after_s * 1000u) dumping = 0;
++      } }
+     /* CELLMARK_DUMP_EVERY=N: after each dump, skip N-1 frames -- samples the whole
+      * run instead of one contiguous window, so a short burst of real content
+      * can't fall between the dumped frames. */
+@@ -5697,7 +5930,12 @@ skip_dump_consider: ;
+      * error the debug layer is swallowing. Off unless the env var is set. */
+     { static int _iq = -1;
+       if (_iq < 0) { const char* e = getenv("D3D12_IQ"); _iq = e ? 1 : 0; }
+-      if (_iq && s_d3d.device) {
++      static u32 iq_after = 0xFFFFFFFFu;
++      if (iq_after == 0xFFFFFFFFu) {
++          const char* e = getenv("D3D12_IQ_AFTER");
++          iq_after = e ? (u32)strtoul(e, NULL, 0) : 0;
++      }
++      if (_iq && s_d3d.frame_count >= iq_after && s_d3d.device) {
+         ID3D12InfoQueue* iq = NULL;
+         if (SUCCEEDED(s_d3d.device->lpVtbl->QueryInterface(
+                 s_d3d.device, &IID_ID3D12InfoQueue, (void**)&iq)) && iq) {
+@@ -5822,6 +6060,8 @@ skip_dump_consider: ;
+       if (cap) {
+         static int s_cap_parsed = 0;
+         static u32 s_cap_start = 0, s_cap_count = 1, s_cap_stride = 1, s_cap_done = 0;
++        static ULONGLONG s_cap_after_t0 = 0;
++        static u32 s_cap_after = 0xFFFFFFFFu;
+         if (!s_cap_parsed) {
+             s_cap_parsed = 1;
+             u32 a = 0, b = 1, c = 1;
+@@ -5829,10 +6069,19 @@ skip_dump_consider: ;
+             s_cap_start  = (n >= 1 && a) ? a : 200;
+             s_cap_count  = (n >= 2 && b) ? b : 1;
+             s_cap_stride = (n >= 3 && c) ? c : 1;
++            const char* e = getenv("RSX_CAP_AFTER_SECONDS");
++            s_cap_after = e ? (u32)strtoul(e, NULL, 0) : 0;
+         }
+         if (s_cap_done < s_cap_count) {
+             u32 target = s_cap_start + s_cap_done * s_cap_stride;
+-            if (s_d3d.frame_count >= target && s_dbg_last_draws > 0) {
++            int after_due = 1;
++            if (s_cap_after) {
++                if (!s_cap_after_t0) s_cap_after_t0 = GetTickCount64();
++                after_due = GetTickCount64() - s_cap_after_t0 >=
++                            (ULONGLONG)s_cap_after * 1000u;
++            }
++            if (after_due && (s_cap_after || s_d3d.frame_count >= target) &&
++                s_dbg_last_draws > 0) {
+                 rsx_capture_frame(fi, s_dbg_last_draws, s_cap_done);
+                 s_cap_done++;
+             }
+@@ -7014,6 +7263,25 @@ static u32 upload_strip_vp_indexed(const rsx_state* state, u32 first, u32 count,
+     return o;
+ }
+
++static int movie_direct_adjust(D3D12DrawRecord* dr)
++{
++    if (!getenv("MOVIE_DIRECT_DRAW") || !dr->rt_off) return 0;
++    if ((dr->fp_addr & ~3u) != 0x600u) return 0;
++    if (s_d3d.cur_texs[1].w != 640 && s_d3d.cur_texs[2].w != 640) return 0;
++    dr->rt_off = 0;
++    dr->rt_w = s_d3d.width;
++    dr->rt_h = s_d3d.height;
++    dr->no_color = 0;
++    dr->movie_direct = 1;
++    if (!getenv("MOVIE_SEED_SCREEN"))
++        s_movie_direct_skip_frame = s_d3d.frame_count;
++    static int _n = 0;
++    if (PS3_LOG_FIRST(_n, 8))
++        fprintf(stderr, "[MOVIE-DIRECT-DRAW] fp=0x%08X -> backbuffer frame=%u%c",
++                dr->fp_addr, s_d3d.frame_count, 10);
++    return 1;
++}
++
+ static void d3d12_draw_arrays(void* ud, u32 primitive, u32 first, u32 count)
+ {
+     /* RSX_LIVE_FEED_DBG=1: pair with the [feed] method counts so "the FIFO
+@@ -7032,10 +7300,44 @@ static void d3d12_draw_arrays(void* ud, u32 primitive, u32 first, u32 count)
+                (unsigned long long)s_total, primitive, first, count);
+     }
+     s_total++;
++    if (s_movie_direct_skip_frame == s_d3d.frame_count) {
++        const char* ov = getenv("MOVIE_OVERLAY_FP");
++        if (!ov || !s_d3d.current_rsx_state ||
++            s_d3d.current_rsx_state->shader_program != (u32)strtoul(ov, NULL, 16))
++            return;
++        static int _n = 0;
++        if (PS3_LOG_FIRST(_n, 8))
++            fprintf(stderr, "[MOVIE-DIRECT-DRAW] keep overlay fp=0x%08X frame=%u%c",
++                    s_d3d.current_rsx_state->shader_program, s_d3d.frame_count, 10);
++    }
+
+     if (!s_d3d.pipeline_ready || !s_d3d.vb_mapped) return;
+     if (count == 0 || count > MAX_VERTICES) return;
+     vs_arrays(s_d3d.current_rsx_state, primitive, count);
++    if ((getenv("MOVIE_DRAW_DBG") || getenv("MOVIE_DIRECT")) &&
++        (s_d3d.cur_texs[1].w == 640 || s_d3d.cur_texs[2].w == 640)) {
++        static int _n = 0;
++        if (PS3_LOG_FIRST(_n, 32)) {
++            u32 rw = 0, rh = 0, mrt[3] = {0,0,0};
++            u32 rt = current_rt_off(&rw, &rh, mrt);
++            if (rt && rw == s_d3d.width && rh == s_d3d.height &&
++                !s_movie_offscreen && getenv("MOVIE_DIRECT")) {
++                s_movie_offscreen = rt;
++                s_movie_offscreen_frame = s_d3d.frame_count;
++            }
++            if (getenv("MOVIE_DRAW_DBG"))
++            fprintf(stderr, "[mv-draw] #%d prim=%u count=%u rt=0x%08X %ux%u "
++                    "fp=0x%08X vp=%.0fx%.0f t0=%08X(%ux%u) t1=%08X(%ux%u) "
++                    "t2=%08X(%ux%u)%c",
++                    _n, primitive, count, rt, rw, rh,
++                    s_d3d.current_rsx_state ? s_d3d.current_rsx_state->shader_program : 0,
++                    s_d3d.current_rsx_state ? s_d3d.current_rsx_state->viewport_w : 0.0f,
++                    s_d3d.current_rsx_state ? s_d3d.current_rsx_state->viewport_h : 0.0f,
++                    s_d3d.cur_texs[0].raw, s_d3d.cur_texs[0].w, s_d3d.cur_texs[0].h,
++                    s_d3d.cur_texs[1].raw, s_d3d.cur_texs[1].w, s_d3d.cur_texs[1].h,
++                    s_d3d.cur_texs[2].raw, s_d3d.cur_texs[2].w, s_d3d.cur_texs[2].h, 10);
++        }
++    }
+
+     /* QUADS (prim 8) have no D3D12 topology; expand to a triangle list.
+      * dbgfont draws all text as quads. Prefer the real vertex-program path
+@@ -7100,6 +7402,7 @@ static void d3d12_draw_arrays(void* ud, u32 primitive, u32 first, u32 count)
+                         fprintf(stderr, "[BLEND] enable=%d key=0x%X%c",
+                                 dr->blend, dr->blend_key, 10); } }
+                 dr->rt_off = current_rt_off(&dr->rt_w, &dr->rt_h, dr->rt_mrt); rec_zeta(dr);
++                movie_direct_adjust(dr);
+                 dr->rt_fmt = s_d3d.current_rsx_state ? s_d3d.current_rsx_state->surface_format : 0;
+                 if (s_d3d.current_rsx_state) {
+                     dr->vp_x = s_d3d.current_rsx_state->viewport_x;
+@@ -7215,6 +7518,7 @@ static void d3d12_draw_arrays(void* ud, u32 primitive, u32 first, u32 count)
+             dr->blend = s_d3d.current_rsx_state ? s_d3d.current_rsx_state->blend_enable : 1;
+             dr->blend_key = rsx_blend_key(s_d3d.current_rsx_state, dr->blend);
+             dr->rt_off = current_rt_off(&dr->rt_w, &dr->rt_h, dr->rt_mrt); rec_zeta(dr);
++            movie_direct_adjust(dr);
+             dr->rt_fmt = s_d3d.current_rsx_state ? s_d3d.current_rsx_state->surface_format : 0;
+             if (s_d3d.current_rsx_state) {
+                 dr->vp_x = s_d3d.current_rsx_state->viewport_x;
+@@ -7382,6 +7686,7 @@ static void d3d12_draw_indexed(void* ud, u32 primitive, u32 first, u32 count)
+         dr->blend = s_d3d.current_rsx_state ? s_d3d.current_rsx_state->blend_enable : 1;
+         dr->blend_key = rsx_blend_key(s_d3d.current_rsx_state, dr->blend);
+         dr->rt_off = current_rt_off(&dr->rt_w, &dr->rt_h, dr->rt_mrt); rec_zeta(dr);
++        movie_direct_adjust(dr);
+         dr->rt_fmt = s_d3d.current_rsx_state ? s_d3d.current_rsx_state->surface_format : 0;
+         if (s_d3d.current_rsx_state) {
+             dr->vp_x = s_d3d.current_rsx_state->viewport_x;
+@@ -7536,6 +7841,12 @@ static void d3d12_bind_texture(void* ud, u32 unit, const rsx_texture_state* tex)
+     }
+     if (base_fmt == 0x81 /* B8 */) {
+         s_d3d.tex_src_offset = cellGcmResolveLocated((tex->format & 3) == 1, offset);
++        if (unit < 4 && width == 640 && height == 360) {
++            s_movie_plane_ea = s_d3d.cur_texs[unit].off;
++            s_movie_plane_w = width;
++            s_movie_plane_h = height;
++            s_movie_plane_valid = s_movie_plane_ea != 0;
++        }
+         if (s_d3d.tex_w != width || s_d3d.tex_h != height) {
+             /* dims changed -> resource must be (re)created in render_frame */
+             s_d3d.tex_ready = 0;
+diff --git a/libs/video/sys_rsx.c b/libs/video/sys_rsx.c
+index 2a64c8e..663e988 100644
+--- a/libs/video/sys_rsx.c
++++ b/libs/video/sys_rsx.c
+@@ -180,6 +180,17 @@ static void rsx_driver_info_init(u32 local_size)
+     rsx_isr_queue_bringup();
+ }
+
++/* cellGcmInit is the common entry for titles that link libgcm directly and
++ * never call sys_rsx_memory_allocate themselves. Publish the same driverInfo
++ * and ISR queue for that path, or handlerMask stays zero and RSX user
++ * commands have no completion path. */
++void sys_rsx_bringup_driver_info(void)
++{
++    extern uint32_t g_gcm_driver_info_ea;
++    g_gcm_driver_info_ea = RSX_DRIVER_INFO_EA;
++    rsx_driver_info_init(0x10000000u);
++}
++
+ /* ---------------------------------------------------------------------------
+  * The gcm interrupt queue and its vblank tick
+  * -----------------------------------------------------------------------*/
+diff --git a/runtime/ppu/ppu_loader.cpp b/runtime/ppu/ppu_loader.cpp
+index 9309f2d..174c47d 100644
+--- a/runtime/ppu/ppu_loader.cpp
++++ b/runtime/ppu/ppu_loader.cpp
+@@ -937,6 +937,7 @@ extern "C" void ppu_resv_register(ppu_context* c)
+  * while calling out every pass. Reading a pinned lr as "no calls since
+  * entry" narrowed a search to the wrong loop once already. lr names the
+  * last DIRECT call site and nothing more. */
++extern "C" void ppu_dump_guest_stack(ppu_context*, const char*);
+ extern "C" void ppu_report_guest_lrs(void)
+ {
+     long n = g_resv_ctx_n; if (n > PPU_RESV_MAX) n = PPU_RESV_MAX;
+@@ -946,6 +947,8 @@ extern "C" void ppu_report_guest_lrs(void)
+         fprintf(stderr, "[WATCHDOG]   guest-tid %-3u lr=0x%08X  r3=0x%08X sp=0x%08X\n",
+                 (unsigned)c->thread_id, (uint32_t)c->lr,
+                 (uint32_t)c->gpr[3], (uint32_t)c->gpr[1]);
++        if (getenv("PS3_WATCHDOG_STACKS"))
++            ppu_dump_guest_stack(c, "watchdog");
+         /* With BCTRL_RING armed, follow it with that thread's recent INDIRECT
+          * targets. lr cannot see those (bctrl does not write it), so for a
+          * thread looping on a vtable call the ring is the only record of where

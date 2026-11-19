@@ -1,0 +1,8 @@
+{
+  "image": 202,
+  "local_store_base": 16384,
+  "payload_bytes": 56320,
+  "payload_sha256": "e9656f75786664b6fa0fd622d88941c11cc5f5478df333893b521c816ad3fce7",
+  "entries": ["0xBC0C", "0xBC44", "0xD1CC", "0xFE8C", "0xFEB4", "0xFF00", "0xFF14", "0xFF2C"],
+  "evidence": "Native interpreter statistics, session 20261102-012325-594; image 202 LS payload matched all 56320 original bytes in session 20261102-013740-019."
+}

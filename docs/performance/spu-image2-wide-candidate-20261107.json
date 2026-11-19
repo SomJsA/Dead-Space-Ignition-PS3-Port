@@ -1,0 +1,60 @@
+{
+  "kind": "isolated image-2 wide native SPU candidate",
+  "date": "2026-11-07",
+  "status": "rejected pending returning state oracle",
+  "baseline": {
+    "executable": "port/ds-ignition/build-ab-nid-shufb-rz-vtxsimd-ready-20261107/DSIgnitionProbe.exe",
+    "sha256": "bc2c593d4a57e41967f041672e243c2d92001d1a8959d5e8d1e7fd461c6a8f8b",
+    "log": "artifacts/probe-20261107-183522-427.stderr.log",
+    "scene": "softwarehack/hack_1_1.hack",
+    "spu_interp_steps_per_second_after_scene_load": "0.9M-2.1M",
+    "top_pages": ["0x37C00", "0x37000", "0x37400"],
+    "display_observation": "roughly 20-50 presents/s during the same window"
+  },
+  "candidate": {
+    "executable": "port/ds-ignition/build-spu-image2-wide-20261107/DSIgnitionProbe.exe",
+    "sha256": "9ea63dfed947354e47018d8a310b63f71fbfca79fe1e602bce3ae926e46534fb",
+    "pdb_sha256": "ae262899c07f11ef5fbd2491d73042c9b99d6f07392e18e700e0cb47fa23daa6",
+    "log": "artifacts/probe-20261107-185814-976.stderr.log",
+    "scene": "softwarehack/hack_1_1.hack",
+    "snapshot": "artifacts/spu-image2-softwarehack-20261107.ls.bin",
+    "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+    "code_start": "0x33348",
+    "code_end": "0x37F44",
+    "code_sha256": "adc74f0477ca0bdd0b1199b8519b1fbb8853a1066ed982be37a9ae22dfd81566",
+    "generated_source_sha256": "f163878bc5cb3200df5c83820aac301d4317d57c8254935e1b9b1b3306249d70",
+    "dynamic_hook": "verified=1; dispatch entry 0x36E58; return not observed",
+    "spu_interp_after_scene_load": "no further snapshots, but this is inconclusive because the native entry did not return",
+    "return_oracle": {
+      "entry_snapshot": "artifacts/spu-image2-wide-oracle2-20261107.json",
+      "return_snapshot": null,
+      "dynamic_kernel_return_log": false,
+      "candidate_rejected": true
+    },
+    "reference_boundary_evidence": {
+      "capture": "artifacts/image2-wide-reference-20261108",
+      "entry": "0x36E58",
+      "return": "0x0711C",
+      "reference_returns": true,
+      "offline_replay_block": "uncaptured channel write 16 at PC 0x3324C",
+      "native_candidate_status": "still rejected; external channel equivalence is unproven"
+    },
+    "display_observation": "still low in parts of the scene; no performance claim is retained"
+  },
+  "runtime": {
+    "D3D12_IGNITION_SCALE": "3",
+    "DSIGN_GEOMETRY_EXTRA": "1",
+    "DSIGN_DYNAMIC_KERNEL": "2",
+    "SPU_FLOAT_RZ": "1",
+    "SPU_MFC_LOOKUP_CACHE": "1",
+    "D3D12_VERTEX_SIMD": "1",
+    "D3D12_VSYNC": "0",
+    "GCM_SEGMENT_BYTES": "4194304"
+  },
+  "next": [
+    "state/oracle validation for the wide kernel",
+    "split the long image-2 entry into verified returning regions or capture the real SPURS job boundary",
+    "separate RSX indexed-upload optimization",
+    "repeat HardwareCrack, TraceRoute, and SystemOverride 20-second native-4K measurements after both paths are validated"
+  ]
+}

@@ -1,0 +1,554 @@
+{
+  "kind": "optimized-native-play-test",
+  "version": "optimized-play-release-audio-fixed-4k-v2-20261104",
+  "executable": "DSIgnitionPlay.exe",
+  "executable_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c",
+  "pdb_sha256": "5aa8aa62b8244b7b3018dbf6c4f7e13b9da052dd824d3b6252a00e40b79e1ef7",
+  "source_root_commit": "e7a84da2b6a97ae32f5bc2b7e77f20f9443c89aa",
+  "source_sdk_commit": "e9bac2369bb5669327b8f647970e356b713ee4ef",
+  "build_options": {
+    "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+    "PORT_DYNAMIC_KERNEL": "True",
+    "PORT_DYNAMIC_KERNEL_HOOK": "True",
+    "PORT_ENABLE_SPU": "ON",
+    "PORT_EXECUTABLE_NAME": "DSIgnitionProbe",
+    "PORT_GEOMETRY_EXTRA_ENTRIES": "ON",
+    "PORT_GEOMETRY_LEAF_REGS": "True",
+    "PORT_OPTIMIZE_GUEST": "True",
+    "PORT_PRECISE_GUEST_SLEEP": "True",
+    "PORT_PROFILE_RUNTIME": "True",
+    "PORT_RSX_VERTEX_SIMD": "False",
+    "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+    "PORT_SPURS_JOB_ENV_CACHE": "True",
+    "PORT_SPU_AVX2": "True",
+    "PORT_SPU_AVX512_RZ": "False",
+    "PORT_SPU_INPUTS": "",
+    "PORT_SPU_RUNTIME_SIMD": "False",
+    "PORT_SPU_VBMI": "False",
+    "PORT_SPU_VBMI_RUNTIME": "False",
+    "PORT_SPU_WIDE_REPAIR": "False",
+    "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False",
+    "PORT_SPU_X86_FLOAT_RZ": "False",
+    "PS3RECOMP_SPU_INTERP_ADDRESS_INLINE": "False"
+  },
+  "geometry_mode": 180,
+  "mask_inputs": 0,
+  "dynamic_kernel": 2,
+  "vertex_decode": 0,
+  "fp_env_cache": 1,
+  "vsync": 0,
+  "max_fps": 30,
+  "logic_speed": 1,
+  "hdd0": "artifacts/l10n-hdd0-full-mt-ui-v5",
+  "native_resource_hashes": [
+    {
+      "resource": "resource/sumotool/bgframes001_en.stz",
+      "bytes": 1012512,
+      "sha256": "61243c5119084a28ceda01b031f7d5f64c8da580006fba9419cb5813277ba23b"
+    },
+    {
+      "resource": "resource/sumotool/bgframes002_en.stz",
+      "bytes": 962848,
+      "sha256": "4c70766b718f356a59535fcb0f13012d796872c60b2caac06b4536aa7d7582c3"
+    },
+    {
+      "resource": "resource/sumotool/bgframes003_en.stz",
+      "bytes": 716640,
+      "sha256": "9527463ed9509fa4cc232e22cdf6e6abdad8d2ffaef43e9038e74cf36d92dc77"
+    },
+    {
+      "resource": "resource/sumotool/bgframes004_en.stz",
+      "bytes": 623648,
+      "sha256": "107eeaf8625b7120de551c41572ec37e41ebc67c6398e0973f87242333e2b482"
+    },
+    {
+      "resource": "resource/sumotool/bgframes005_en.stz",
+      "bytes": 788896,
+      "sha256": "02d511bf7f6313d19fb72059490c16d8bbd2b06210a987f310cc000c16c18ab8"
+    },
+    {
+      "resource": "resource/sumotool/bgframes006_en.stz",
+      "bytes": 1082528,
+      "sha256": "7316da1505722a9764416d5e88459ed7bf22aa9b17252978fa9f958472379f79"
+    },
+    {
+      "resource": "resource/sumotool/bgframes007_en.stz",
+      "bytes": 988896,
+      "sha256": "7a4bf3728807157da5ba22e1b8ef1a82d989c53255b27f89848e61c941e380bb"
+    },
+    {
+      "resource": "resource/sumotool/bgframes008_en.stz",
+      "bytes": 985184,
+      "sha256": "71b22e8db57c755d8e74228935ea7e5bbe86a7a44bf906952a5f43a9e8d58b35"
+    },
+    {
+      "resource": "resource/sumotool/bgframes009_en.stz",
+      "bytes": 856032,
+      "sha256": "445adcc86a7b5ab7a03569707258e62e2dd9976ff805bf0364ba128e1807749f"
+    },
+    {
+      "resource": "resource/sumotool/bgframes010_en.stz",
+      "bytes": 907808,
+      "sha256": "e6156b5366406577f806321b7f13ff5bdbedeada8d371e19e5ecb5c193ea2bee"
+    },
+    {
+      "resource": "resource/sumotool/bgframes011_en.stz",
+      "bytes": 579296,
+      "sha256": "ace49dd6d57c9bac3f4218004ee72cd305a36534cc462d04a75636fc45204f9e"
+    },
+    {
+      "resource": "resource/sumotool/bgframes012_en.stz",
+      "bytes": 1105376,
+      "sha256": "3826e033c35a2b424db9745ae121e68935a1780f3692c54bc12c742055ba6998"
+    },
+    {
+      "resource": "resource/sumotool/bgframes013_en.stz",
+      "bytes": 765152,
+      "sha256": "a0c65a26a00bff5d369bd924f05caa905f72afddbec2b31dfa1717a87d18419a"
+    },
+    {
+      "resource": "resource/sumotool/bgframes014_en.stz",
+      "bytes": 772064,
+      "sha256": "602e5276ce1fab5848f8f8eef4542fa5c46dbe8dc73eee69bc9846dae80ed7df"
+    },
+    {
+      "resource": "resource/sumotool/bgframes015_en.stz",
+      "bytes": 948960,
+      "sha256": "41320db24ab98480f14e288d963a8348766b6fa4a9f8b32d353a431281d02622"
+    },
+    {
+      "resource": "resource/sumotool/bgframes016_en.stz",
+      "bytes": 999648,
+      "sha256": "2df7e7a2c874335095414798f389dd4b9fa2086870f45940040ce04df41148d0"
+    },
+    {
+      "resource": "resource/sumotool/bgframes017_en.stz",
+      "bytes": 1031904,
+      "sha256": "17880c9cdaf05407b24e7c87cd32822889baa2b91a90a124052fc0831a74ad78"
+    },
+    {
+      "resource": "resource/sumotool/bgframes018_en.stz",
+      "bytes": 775072,
+      "sha256": "963556de152542f2fe54520ea693f5c6237f74a8cdd8d0d582ff1a26b0049503"
+    },
+    {
+      "resource": "resource/sumotool/bgframes019_en.stz",
+      "bytes": 903520,
+      "sha256": "8d58ba3e44b1a868198fc78a5bf86a11f3b0ae103d6564aebfde583275ca3fb9"
+    },
+    {
+      "resource": "resource/sumotool/bgframes020_en.stz",
+      "bytes": 853408,
+      "sha256": "2b7cd571f5fdaa3f4fdb0f706eb4c170ac67e7d29d3bec0f3582d1d88b8061d2"
+    },
+    {
+      "resource": "resource/sumotool/bgframes021_en.stz",
+      "bytes": 887648,
+      "sha256": "ec3b8c6a2493362542a56ab792082916f687517fef829f402320f7c742137f19"
+    },
+    {
+      "resource": "resource/sumotool/bgframes022_en.stz",
+      "bytes": 983456,
+      "sha256": "2d3f277909e7568abae80ace5312598169af8bda8dedcbe9907c1d94e8fce58b"
+    },
+    {
+      "resource": "resource/sumotool/bgframes023_en.stz",
+      "bytes": 858336,
+      "sha256": "70042b04f9cf31cb54267c392fff4593f6828c5c2451291081acebec2c7d5f1d"
+    },
+    {
+      "resource": "resource/sumotool/bgframes024_en.stz",
+      "bytes": 807968,
+      "sha256": "625cecc3fc011ae2e23a1465c8381c6fdb58491fb8060e4e303db1478f3a7246"
+    },
+    {
+      "resource": "resource/sumotool/bgframes025_en.stz",
+      "bytes": 960800,
+      "sha256": "d6152d644827647e36fb27e9b8eabb3901715227b9c3a7a5d0e5bc31254ca343"
+    },
+    {
+      "resource": "resource/sumotool/bgframes026_en.stz",
+      "bytes": 961952,
+      "sha256": "0ec7f971d17f11625d14e8e704bdc97903962b175c8c751dfe2c5f6a4a8939ba"
+    },
+    {
+      "resource": "resource/sumotool/esrb_en.stz",
+      "bytes": 31917,
+      "sha256": "94730bd6c79de890adcf2dbb55156fbdc9b960829339db52f0c6d41a8219c333"
+    },
+    {
+      "resource": "resource/sumotool/frontend_en.stz",
+      "bytes": 6844277,
+      "sha256": "b7f991f4f2be365e5358c16c288fedbccfa6b09934f93bd5274704fa2d10521d"
+    },
+    {
+      "resource": "resource/sumotool/mcmsgs_en.stz",
+      "bytes": 5232,
+      "sha256": "1c51e03b3fc1e0b2db9e92013c8737339f923e5f8ba8ac2da3c513177a28940c"
+    },
+    {
+      "resource": "resource/sumotool/multi_timers_en.stz",
+      "bytes": 422274,
+      "sha256": "685f46bceb4afe8ecd15ef9ad9be423efd42c57ee7a9cb62ef32d5840d97aa1e"
+    },
+    {
+      "resource": "resource/packetattack/paassets_en.dat",
+      "bytes": 128,
+      "sha256": "3c3125dccd4db6182eb497d7b57e2764b706fb1b34b82db4d12344f907c41c62"
+    },
+    {
+      "resource": "resource\\packetattack\\paassets_en.gpu",
+      "bytes": 65536,
+      "sha256": "4a5d834ed5e17fb23fc41f9430c20f2115791d093369e967943b8685c308b485"
+    },
+    {
+      "resource": "resource\\packetattack\\paassets_en.rel",
+      "bytes": 128,
+      "sha256": "6e43b0661c9a34241c23c20f705dba2bb5abfd85c9acadc546bff27b6b3d2ff7"
+    },
+    {
+      "resource": "resource/sumotool/popups_en.stz",
+      "bytes": 555474,
+      "sha256": "817a219ddee7c4102407e88065a5e9afed8454aab71466cd362ca646be289d69"
+    },
+    {
+      "resource": "resource/sumotool/software_hacking_en.stz",
+      "bytes": 1809033,
+      "sha256": "d35daaf2db5dd78e89825bcd2397fe113ec5e9f32033a25987de795198e1913c"
+    },
+    {
+      "resource": "resource/sumotool/subtitles_proj_en.stz",
+      "bytes": 509868,
+      "sha256": "f3ca9f22d972fadfcb19236f99ddc5c7f7869c9af4aae024a897527244cdc3cf"
+    },
+    {
+      "resource": "resource/sumotool/upsell_en.stz",
+      "bytes": 1258218,
+      "sha256": "0eae0cec719a41c285be6524fcc4731925ab10917278666806ce8aa062ec8fb9"
+    }
+  ],
+  "gameplay_measurements": [
+    {
+      "game": "Trace Route",
+      "measurement": "artifacts\\tr-stress-60-af-20261104-measurement-playing.json",
+      "count": 20,
+      "mean": 53.7,
+      "median": 58.0,
+      "min": 33.0,
+      "max": 60.0,
+      "probe_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c"
+    },
+    {
+      "game": "Hardware Crack",
+      "measurement": "artifacts\\hc-stress-60-af-20261104-measurement-playing.json",
+      "count": 20,
+      "mean": 27.278,
+      "median": 27.0,
+      "min": 26.0,
+      "max": 28.0,
+      "probe_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c"
+    },
+    {
+      "game": "System Override",
+      "measurement": "artifacts\\so-stress-60-af-20261104-measurement-playing.json",
+      "count": 20,
+      "mean": 59.9,
+      "median": 60.0,
+      "min": 59.0,
+      "max": 60.0,
+      "probe_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c"
+    }
+  ],
+  "renderer_environment": [
+    "BLENDDBG",
+    "CELLMARK_BLINKDBG",
+    "CELLMARK_DUMP",
+    "CELLMARK_DUMP_AFTER_SECONDS",
+    "CELLMARK_DUMP_DIR",
+    "CELLMARK_DUMP_EVERY",
+    "CELLMARK_DUMP_MINDRAWS",
+    "CELLMARK_DUMP_SKIP",
+    "CELLMARK_IGPU",
+    "CLEAR_RGB",
+    "CMASK_FORCE",
+    "CUBEDBG",
+    "CUBEKEYDBG",
+    "CULL_FLIP",
+    "CULL_OFF",
+    "D3D12_DBG",
+    "D3D12_FP_ENV_CACHE",
+    "D3D12_FP_ENV_CACHE_CONTROL",
+    "D3D12_FRAME_GAP_MS",
+    "D3D12_GPU_TIMESTAMPS",
+    "D3D12_IGNITION_SCALE",
+    "D3D12_IQ",
+    "D3D12_IQ_AFTER",
+    "D3D12_MASK_INPUTS",
+    "D3D12_MASK_INPUTS_CONTROL",
+    "D3D12_MAX_FPS",
+    "D3D12_PACE_STATS",
+    "D3D12_PERSIST_DISPLAY",
+    "D3D12_PRESENT_STATS",
+    "D3D12_VERTEX_PLAN",
+    "D3D12_VERTEX_PLAN_CHECK",
+    "D3D12_VERTEX_SIMD",
+    "D3D12_VERTEX_SIMD_CONTROL",
+    "D3D12_VSYNC",
+    "D3D12_WINDOW_HIDDEN",
+    "D3D12_WINDOW_MODE",
+    "D3D12_WINDOW_SELFTEST",
+    "DBG_CENTER",
+    "DBG_LOCK",
+    "DBG_ZOOM",
+    "DEPTH_OFF",
+    "DISPLAY_TEX_RT",
+    "DRAW_KEEP_BLEND",
+    "DRAW_KEEP_NOCLEAR",
+    "DRAW_KEEP_TEX",
+    "DRAW_LAST_TEX",
+    "DRAW_LIMIT",
+    "DRAW_SKIP_TEX",
+    "DRAWARGS",
+    "DUMP_UI_DDS",
+    "EMPTYTEX",
+    "FP_ALPHA_COLOR",
+    "FP_CONSTBUF",
+    "FP_DUMP",
+    "FP_FINAL_DUMP",
+    "FP_FORCE",
+    "FP_FORCE_TEX0",
+    "FP_IDCOLOR",
+    "FP_KILL",
+    "FP_LIST",
+    "FP_OFF",
+    "FP_ONE",
+    "FP_PICK",
+    "FP_PSO_DEBUG",
+    "FP_SHOW",
+    "FP_TEX",
+    "FP_TEX_DIMS",
+    "FP_TEX_FP",
+    "FP_TEX_LOAD",
+    "FP_TEX_UV",
+    "FPK_DBG",
+    "FRAME_BUDGET",
+    "GCM_GUEST_FB",
+    "HASHDBG",
+    "IDX_DBG",
+    "IDXDBG",
+    "MOVIE_AFTER_DRAW_DBG",
+    "MOVIE_ALLOW_AFTER",
+    "MOVIE_DIRECT",
+    "MOVIE_DIRECT_DRAW",
+    "MOVIE_DRAW_DBG",
+    "MOVIE_FIND",
+    "MOVIE_OVERLAY_FP",
+    "MOVIE_PREVIEW",
+    "MOVIE_SEED_SCREEN",
+    "MOVIE_TEX_DBG",
+    "MVP_BASE",
+    "PAD_BINDINGS_FILE",
+    "PERF",
+    "PSOMISSDBG",
+    "REMAPDBG",
+    "RENDERDOC_DIR",
+    "RENDERDOC_DLL",
+    "RENDERDOC_MAX",
+    "RSX_ACCUM_FRAME",
+    "RSX_CAP",
+    "RSX_CAP_AFTER_SECONDS",
+    "RSX_CAP_ASYNC",
+    "RSX_CAP_BACKBUFFER_ONLY",
+    "RSX_CAP_DIR",
+    "RSX_CAP_PRESENT_ONLY",
+    "RSX_CAP_TRIGGER",
+    "RSX_CUBE_TEX",
+    "RSX_DBG_CB",
+    "RSX_DBG_PICK",
+    "RSX_DBG_RECENTER",
+    "RSX_DBG_SCALE",
+    "RSX_DBG_SHIFT",
+    "RSX_DBG_TRACK",
+    "RSX_DBG_VP",
+    "RSX_DBG_VTX",
+    "RSX_FP_CTRL_AUTO",
+    "RSX_LIVE_FEED_DBG",
+    "RSX_VTXDBG",
+    "RT_CLEARDBG",
+    "RT_DISPLAY_BY_SIZE",
+    "RT_FORCE_RGBA8",
+    "RT_OFFDBG",
+    "RT_REBIND",
+    "RT_SEQDBG",
+    "RT_SOURCE_STAMP",
+    "RTCOPY_CONST",
+    "RTT_SAVEA",
+    "RTT_SAVERT_AFTER",
+    "RTT_SAVERT_SKIP",
+    "RTT_VIEWRT",
+    "SCREEN_AS_TEX",
+    "SCREENCOPY_DUMP",
+    "SCREENTEX",
+    "SUBVP_DBG",
+    "SUBVP_RTT",
+    "TEX_AVGDBG",
+    "TEX_BINDDBG",
+    "TEX_BUDGET",
+    "TEX_HILITE",
+    "TEX_MARKEMPTY",
+    "TEX_NOCACHE",
+    "TEX_OFF_BIAS",
+    "TEX_PROBE",
+    "TEX_REMAP",
+    "TEX_REMAP_ID",
+    "TEX_RESOLVE_AUTO",
+    "TEX_SAVE",
+    "TEX_SRCDBG",
+    "TEXUP_DBG",
+    "VBFULL",
+    "VP_ATTRS_DUMP",
+    "VP_ATTRS_FP",
+    "VP_BYPASS",
+    "VP_DUMP",
+    "VP_MVP",
+    "VP_START_OFF",
+    "VP_SUBMIT",
+    "VP_TESTTRI",
+    "VP_W_ONE",
+    "VRAMSCAN",
+    "VRAMSCAN_BASE",
+    "VTX_CACHE_CHECK",
+    "VTX_DUMP_FP",
+    "VTX_LIST",
+    "VTX_NOCACHE",
+    "VTX_POS",
+    "VTX_STATS"
+  ],
+  "native_scene_review_pending": false,
+  "scope": "Optional AVX2/FMA compatibility preview, 1x/cap30 and independent saves. Existing Chinese text, video-label draft and shader loading are retained. Tested on the current host through the AVX2 path; i3-12100/RTX2060 performance and long foreground play are not validated.",
+  "play_profile": "optimized-play",
+  "source_profile": "first-win-verified",
+  "spu_lookup_address_filter": 1,
+  "frozen_build_identity": {
+    "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\audio-fixed-native4k-frozen-build-v2-20261104.json",
+    "sha256": "b08213c95f510915af957e92c23813e01a8f651d320e741c24b8c574b8ca2314",
+    "source_hashes": [
+      {
+        "file": "port/ds-ignition/CMakeLists.txt",
+        "sha256": "edbd603c66f7719db5cbc89ba05e089f2bc4abe7cfee0158b2a4c45c6dbb9caf"
+      },
+      {
+        "file": "port/ds-ignition/dynamic_kernel.c",
+        "sha256": "1d1cef3b27bf83a62689eb5abc5871edde08969c09b9dbb515538f0ed8c98e7c"
+      },
+      {
+        "file": "port/ds-ignition/dynamic-kernel-expanded.json",
+        "sha256": "0c8d99ab27f29b2613d98fc860bc3be0e6aaa19c59ab4c6bd3f1fc65296f50fc"
+      },
+      {
+        "file": "port/ds-ignition/geometry_leaf_capture.h",
+        "sha256": "cb2ff0d036d37b6cbcbfee31121a921b8c2cd55f076d01a6179fe6092e8f1d6a"
+      },
+      {
+        "file": "scripts/generate-dynamic-kernel.py",
+        "sha256": "eeef0485b94fa9e2f71091b797fa6ea21e4493d77e1c7896c40cd6be36430e84"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_backend.c",
+        "sha256": "310b7a494076024128a23cb8f223c6f8b5821a163d1c8a3354f59618755c89de"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/ignition_render_scale.h",
+        "sha256": "7eb20deeac1c4d75cdf60f559e4d2941a383601d3684680645318fe5236b0984"
+      },
+      {
+        "file": "tools/ps3recomp/libs/input/cellPad.c",
+        "sha256": "ccf8131b7d954f90ea7c0f24490041ce6c0d845db14aad9d1916a0e1a71461f0"
+      },
+      {
+        "file": "tools/ps3recomp/libs/input/pad_mouse_stick.h",
+        "sha256": "c4b7e3c37a090d13cb50fe626fe16f783c014028f0acf90a020032a019b5c04c"
+      },
+      {
+        "file": "tools/ps3recomp/libs/audio/cellAudio.c",
+        "sha256": "cda6d3a8e9497756c1e3e88f0e0910a6ac8620d919199caee00fecff97c9d755"
+      },
+      {
+        "file": "tools/ps3recomp/libs/audio/audio_source_marks.h",
+        "sha256": "6a69ff237d44b83382aa31cbc0228bbacca3cd7099d741300603e4dcd8d6780d"
+      }
+    ]
+  },
+  "renderer_environment_source": "Current source superset for environment sanitization; not an assertion that every key exists in the older frozen executable",
+  "gameplay_evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\docs\\performance\\audio-fixed-native4k-gameplay-20261104.json",
+  "movie_cues": {
+    "file": "movie-cues.bin",
+    "sha256": "3129f728cf6e6e76c7a398ca5493e36f788d1732d6f5d99cfa28435312983c5e",
+    "count": 10,
+    "allow_draft": true,
+    "timing_approved": false,
+    "synthetic_allowed": false
+  },
+  "shader_preload": {
+    "enabled": true,
+    "seed_directory": "shader-cache-seed",
+    "seed_manifest_sha256": "cef64ce1ecac3d8436bccb0a62d71395fa1b5ed7c1391ae54d9c6dfe9feafe0a",
+    "shaders": 509,
+    "psos": 221,
+    "coverage": "Original-library baseline: 2D textures, branch bits zero, no vertex textures; actual draw variants may still miss. Full PSOs only from previously observed native draws. Not full-campaign or pixel-equivalence acceptance.",
+    "loading_font": "loading-swei.ttf",
+    "loading_font_sha256": "df140c929d10307ca270de1161134d20bf1cc3b12aaee7b6df50ebfb4b8ceb2d"
+  },
+  "spu_decode_cache": 1,
+  "cpu_target": "avx2",
+  "cpu_instruction_audit": {
+    "file": "cpu-isa-audit.json",
+    "sha256": "164a766d528d7aaaefae1b89fdf96477479d54351d18120dced95c0b8b964921"
+  },
+  "audio_output_protection": {
+    "enabled": true,
+    "lookahead_frames": 256,
+    "sample_rate": 48000,
+    "ceiling": 0.999,
+    "release_ms": 150,
+    "stereo_linked": true,
+    "validation_file": "audio-validation.json",
+    "validation_sha256": "eb5de26364dd8df48266d6fa7b4a41247c5c39cef5995c3603ecf78793c13b61",
+    "scope": "Native dense-spawn hard clipping removed in captured windows. Quiet signal unity tested. Adds 5.333 ms output delay; subjective listening and whole-campaign audio acceptance pending."
+  },
+  "guarded_kernel": {
+    "runtime_mode": 2,
+    "code_start": "0x33348",
+    "entry": "0x36498",
+    "end": "0x36E58",
+    "code_sha256": "aac0ceddc002da02c0126985cb0d4a0cd77209848c9ad6b491974677f265247a",
+    "validation_file": "guarded-kernel-validation.json",
+    "validation_sha256": "23752e91d1820254cf9ff3902c945ae0f7276d6a0db86317bb7b9f687b3fc2a2",
+    "scope": "Exact-byte-guarded SPU compilation removes reproduced producer-late silence in enabled marked, unmarked and lean 4K dense windows. Guest timing and sound content remain native; user listening acceptance pending."
+  },
+  "native_resolution": {
+    "base_width": 1280,
+    "base_height": 720,
+    "width": 3840,
+    "height": 2160,
+    "max_scale": 3,
+    "executable_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c",
+    "geometry_rasterization": true,
+    "screen_passes_scaled": true,
+    "luminance_and_scratch_preserved": true,
+    "validation_file": "native-resolution-validation.json",
+    "validation_sha256": "7ea4752c1f37a6ee3a7f1416afc196b4cc016a2d8fedc8f1e4ed33277627402a"
+  },
+  "pc_controls": {
+    "api_version": 1,
+    "keyboard_fixture": "artifacts/pad-keyboard-mouse-test-v2-20261104.exe",
+    "tested": [
+      "default keyboard mapping",
+      "custom mapping and invalid value",
+      "mouse delta clamp/release",
+      "focus loss release",
+      "no-host isolation",
+      "hidden borderless/windowed rectangle roundtrip"
+    ]
+  }
+}

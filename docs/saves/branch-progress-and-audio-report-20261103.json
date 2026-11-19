@@ -1,0 +1,119 @@
+{
+  "date": "2026-11-03",
+  "scope": "Actual user branch progress and delegated background gameplay; not full-story or all-route completion",
+  "autonomous_win_scope": {
+    "verified_level": "hack_1_5.crack",
+    "independent_native_replay": true,
+    "evidence": "docs/saves/hardware-crack-autoplay-native-20261102.json",
+    "whole_story_complete": false,
+    "trace_route_or_system_override_autonomous_win": false,
+    "verified_levels": [
+      "hack_1_5.crack",
+      "hack_2a_1.crack"
+    ],
+    "additional_evidence": "docs/saves/lighting-failure-first-native-win-20261103.json"
+  },
+  "shared_prebranch": {
+    "user_trace_route_win": "softwarehack/hack_1_4.hack",
+    "profile_sha256": "f42680ac02b0ff26b6168fc154a1004001b606c1092ec2b526a9536962da0e27",
+    "evidence": "docs/performance/manual-tr-win-20261103.json"
+  },
+  "lighting_failure": {
+    "user_selected_branch": true,
+    "native_movie": "comic2a_1.bik",
+    "delegated_level": "hardwarecrack/hack_2a_1.crack",
+    "checkpoint": {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\manual-win-20261103-201145-lighting-branch-before-autoplay-20261103-202430-644251.zip",
+      "archive_sha256": "63b9e1ee17279578d5ee8659413eca00dca61a0aea96c93886571e977619971a",
+      "profile_sha256": "7623c3c6d54d1644d13cdcd36efc5038573a727d94d993fd4496f4ed62246adf",
+      "files": 4,
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    },
+    "won_by_agent": true,
+    "whole_route_complete": false,
+    "native_postwin_movie": "comic2a_2.bik",
+    "win_evidence": "docs/saves/lighting-failure-first-native-win-20261103.json",
+    "preferred_next_profile_sha256": "e2ea112e545d8c97bd62f84560606278bf75f4d1676a0b73fb2730e0f831c708"
+  },
+  "hostage_situation": {
+    "user_selected_branch": true,
+    "first_level": "packetattack/hack_2b_1.tur",
+    "user_reported_win": true,
+    "native_postwin_movie": "comic2b_2.bik",
+    "native_next_level": "hardwarecrack/hack_2b_2.crack",
+    "native_autosave_time_local": "2026-11-03T20:34:55",
+    "first_win_checkpoint": {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\manual-prebranch-20261103-202612-hostage-first-win-user-20261103-203540-072300.zip",
+      "archive_sha256": "9aaa50d90e0c8c23987bde95a8249f9fe30c8478032fc6df5f8d4c5441bc0fbb",
+      "profile_sha256": "2452d6b8531f4cd28052edaca0cb3c9dc92f9a733765db471e4116c15258e6de",
+      "files": 4,
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    },
+    "handoff_checkpoint": {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\manual-prebranch-20261103-202612-hostage-lighting-handoff-user-20261103-203636-365027.zip",
+      "archive_sha256": "2ce9428cbdfb9b698e48fb1358e3f5e08e51e5188c972900b9a5aade82604259",
+      "profile_sha256": "2452d6b8531f4cd28052edaca0cb3c9dc92f9a733765db471e4116c15258e6de",
+      "files": 4,
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    },
+    "next_hardware_crack_delegated_to_agent": true,
+    "whole_route_complete": false,
+    "agent_next_hc_win_verified": false,
+    "last_owned_attempt": "artifacts/hc-hostage-a-owned-report-20261103.json"
+  },
+  "frontend": {
+    "profile": "manual-prebranch-20261103-202612",
+    "session": "20261103-202615-089",
+    "user_closed_game": true,
+    "owner_bound_watcher_stopped_local": "2026-11-03T20:36:23",
+    "watcher_reason": "owning game exited; final native save preserved",
+    "automatic_visible_restart_authorized": false
+  },
+  "audio_issue": {
+    "user_report": "大量派兵时音效互相堵塞、爆音",
+    "scene": "packetattack/hack_2b_1.tur",
+    "prebattle_reproduction_checkpoint": {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\manual-prebranch-20261103-202612-autosave-20261103-202717-381136.zip",
+      "archive_sha256": "167153a013aa4b6ce808ac29c397244a9c29a9688779320ac211ed978a8c366f",
+      "profile_sha256": "0c155cdff383c6d989b06f05cb41eb2fc9d2f6691679c4c51c0616613189337f",
+      "files": 4,
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    },
+    "cause_confirmed": true,
+    "fixed": false,
+    "existing_diagnostics": [
+      "AUDIO_RATE",
+      "AUDIO_PEAK",
+      "AUDIO_WAV",
+      "AUDIO_MIX_STATS"
+    ],
+    "next": "Use the independent audio preview for later listening. Preserve all user route saves; continue the delegated hostage Hardware Crack puzzle separately.",
+    "confirmed_component": "Game floating-point mix exceeds unity and is hard clipped at the native port output; guest channel peak 2.749308 in R2. This is not evidence of queued sound effects or device starvation.",
+    "candidate_sdk_commit": "dac64aa2f9b3b7ff1c24296c0ccb3eb9d6da1677",
+    "candidate_signal_checks_passed": 4819763,
+    "same_executable_off_on": {
+      "off": "artifacts/so-hostage-audio-diagnostic-r3off-analysis-20261103.json",
+      "on": "artifacts/so-hostage-audio-diagnostic-r4on-analysis-20261103.json",
+      "dense_full_scale_samples_on": 0,
+      "device_underruns_or_drops_on": 0
+    },
+    "hard_clipping_component_fixed": true,
+    "fixed_scope_note": "Output hard clipping corrected and an opt-in AVX2 audio preview prepared; full subjective audio/voice scheduling acceptance remains pending.",
+    "fix_evidence": "docs/performance/system-override-audio-clipping-fix-20261103.json",
+    "preview_entry": "Play-Ignition-Audio-Preview.cmd"
+  },
+  "controls": {
+    "computer_use": false,
+    "guest_memory_writes": false,
+    "internal_pad_authorized": true,
+    "manual_and_background_profiles_separate": true
+  },
+  "evidence_sha256": {
+    "artifacts/branch-and-hostage-saves-verified-20261103.json": "3a0d4ccc0da0897625defe837b5645c0484f537e303bc11bf6e4a910df95b7b2",
+    "artifacts/manual-prebranch-reload-20261103.json": "9f0ce3f6bbb58c2e2d3f1a5b73a30516856fe42c4db1ec913a76f0d51a3ee10a"
+  }
+}

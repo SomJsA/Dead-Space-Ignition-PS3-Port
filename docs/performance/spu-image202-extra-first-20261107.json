@@ -1,0 +1,48 @@
+{
+  "kind": "isolated image-202 supplementary-entry dispatch fix",
+  "date": "2026-11-07",
+  "status": "validated CPU replay; gameplay performance pending",
+  "formal_entry_changed": false,
+  "source": {
+    "file": "port/ds-ignition/spu/lifted/jobmods_register.c",
+    "behavior": "register supplementary image-202 entries before the original table when DSIGN_GEOMETRY_EXTRA=1",
+    "reason": "SPU registry lookup is first-match-wins"
+  },
+  "candidate": {
+    "executable": "port/ds-ignition/build-spu-image202-extra-20261107/DSIgnitionProbe.exe",
+    "sha256": "f8954a6da5555d3ac32a1dc51a43f7e7e4aa66c0b1b086a751f107be892fbddc",
+    "pdb_sha256": "b5468b8d7de8154f3e493f3a88746aa4bc423671706acbd6e9fbf14e7f366c52",
+    "runtime_trace": "artifacts/probe-20261107-201511-858.stderr.log"
+  },
+  "registry_trace": {
+    "0x0BC0C": 202,
+    "0x0D1CC": 202,
+    "0x0FE8C": 202,
+    "registry_entries": 1615
+  },
+  "cpu_replay": {
+    "report": "artifacts/image202-entry-replay-20261107/report.json",
+    "entries": [
+      {"entry": "0xBC0C", "return": "0xD1CC", "register_byte_differences": 0, "local_store_byte_differences": 0},
+      {"entry": "0xBC44", "return": "0xD1CC", "register_byte_differences": 0, "local_store_byte_differences": 0}
+    ],
+    "scope": "128 GPRs and full 256 KB LS"
+  },
+  "gameplay_observation": {
+    "scene": "softwarehack/hack_1_1.hack",
+    "log": "artifacts/probe-20261107-201511-858.stderr.log",
+    "image202_interpreter_after_scene": "not observed in the post-scene samples",
+    "remaining_image2_interpreter_windows_steps_per_second": ["7.2M", "2.3M", "1.1M"],
+    "formal_fps_proof": false
+  },
+  "interactive_launcher": {
+    "file": "scripts/start-interactive-ball.ps1",
+    "added_runtime_flag": "SPU_INTERP_DECODE_CACHE=1",
+    "prior_evidence": "about 6% lower isolated process CPU; no established FPS change"
+  },
+  "next": [
+    "split or safely replay the residual image-2 0x36E58 body before native conversion",
+    "run the later same-window HardwareCrack/TraceRoute/SystemOverride measurements when the machine is idle",
+    "keep formal entry and audio state unchanged"
+  ]
+}

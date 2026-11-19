@@ -1,0 +1,39 @@
+{
+  "level": "hack_1_5.crack",
+  "width": 10,
+  "height": 8,
+  "reflectors": [
+    {
+      "x": 4,
+      "y": 7,
+      "degrees": 45
+    },
+    {
+      "x": 2,
+      "y": 4,
+      "degrees": 135
+    },
+    {
+      "x": 2,
+      "y": 1,
+      "degrees": 45
+    },
+    {
+      "x": 4,
+      "y": 1,
+      "degrees": 45
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "degrees": 135
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "degrees": 135
+    }
+  ],
+  "source_sha256": "75991ab1e9c456e6e2281c3ab3f56af61d3f8873f84242ecdb8dadcf5d52aeaf",
+  "orientation": "Native current angle at part+0x30, modulo 180 degrees; placement starts at 45 degrees."
+}

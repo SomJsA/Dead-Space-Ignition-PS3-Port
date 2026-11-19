@@ -1,0 +1,144 @@
+{
+  "scope": "Same-process 1x cap30 hardware crack benchmark. Additional native frame manual review remains pending because this chat exceeded cumulative image budget. Numeric comparison only is not new visual acceptance. No significant FPS gain.",
+  "benchmark": {
+    "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+    "scene_verified": false,
+    "feature": "Geometry",
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+      "executable_sha256": "4f0873160d68af3025896710db16e93c79b2d4554efa49f8db59be3106dd6391",
+      "pdb_sha256": "eb61e8adaf2164705288bd47378384bb370fc19ed29686dc3472fba023b3e6d1",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "True",
+        "PORT_SPU_WIDE_REPAIR": "True"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "DSIGN_GEOMETRY_EXTRA": "0",
+        "DSIGN_GEOMETRY_LEAF": "6",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-wide-repair-02-20261102.txt",
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-wide-repair-02-20261102.txt",
+        "SPU_INTERP_DECODE_CACHE": "0",
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_IMAGE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null
+      },
+      "launcher": 77928,
+      "pid": 88328,
+      "stamp": "20261102-081008-435",
+      "profile": "hc-wide-repair-ab-02-20261102",
+      "stage": "Gameplay",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-081008-435.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-081008-435.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-081008-435.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-081008-435",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-081008-435.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-081008-435.txt",
+      "max_fps": 30,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "elapsed_seconds": 50.65
+    },
+    "enabled_mode": 14,
+    "reference_mode": 6,
+    "windows": [
+      {
+        "mode": 6,
+        "measurement": "artifacts/hc-wide-repair-ab-02-20261102-reference-a.json",
+        "count": 20,
+        "mean": 15.5405,
+        "median": 16.0,
+        "min": 11.81,
+        "max": 17.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-wide-repair-ab-02-20261102-reference-a-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-wide-repair-ab-02-20261102-reference-a-end.jpg"
+      },
+      {
+        "mode": 14,
+        "measurement": "artifacts/hc-wide-repair-ab-02-20261102-enabled.json",
+        "count": 20,
+        "mean": 15.4,
+        "median": 15.5,
+        "min": 14.0,
+        "max": 16.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-wide-repair-ab-02-20261102-enabled-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-wide-repair-ab-02-20261102-enabled-end.jpg"
+      },
+      {
+        "mode": 6,
+        "measurement": "artifacts/hc-wide-repair-ab-02-20261102-reference-b.json",
+        "count": 20,
+        "mean": 15.15,
+        "median": 15.0,
+        "min": 14.0,
+        "max": 16.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-wide-repair-ab-02-20261102-reference-b-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-wide-repair-ab-02-20261102-reference-b-end.jpg"
+      }
+    ],
+    "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+  },
+  "baseline_mean": 15.34525,
+  "relative_percent": 0.3567879311187516,
+  "frame_checks": [
+    {
+      "mode": 6,
+      "phase": "begin",
+      "sha256": "ff9538522495798faf0d7438a824857173b87996c0a0e4e9470fb6319720806f",
+      "mean_absolute_pixel_difference_against_prior_verified_board": 2.781856915509259
+    },
+    {
+      "mode": 6,
+      "phase": "end",
+      "sha256": "b68ff26383d1d044aac7852a99c5ffeb7e28e296f67e3c9ca8cec13ea2f7043f",
+      "mean_absolute_pixel_difference_against_prior_verified_board": 2.485248842592593
+    },
+    {
+      "mode": 14,
+      "phase": "begin",
+      "sha256": "df09a991377d186f506faa896504e957fa4d83859da361ba171034f63a6a1991",
+      "mean_absolute_pixel_difference_against_prior_verified_board": 2.7691417100694444
+    },
+    {
+      "mode": 14,
+      "phase": "end",
+      "sha256": "22d6d28f8de40224d1fa897dd0e7a18b1b5296d11afa6374beb67aa14fa2ff41",
+      "mean_absolute_pixel_difference_against_prior_verified_board": 2.8853150318287035
+    },
+    {
+      "mode": 6,
+      "phase": "begin",
+      "sha256": "d718adaf5971358ecc53540f0d5720455e73b8ecc3af3e8964cda4dca95f3d30",
+      "mean_absolute_pixel_difference_against_prior_verified_board": 2.2660485387731484
+    },
+    {
+      "mode": 6,
+      "phase": "end",
+      "sha256": "e622d293cad888a1df9a2be6bfed348cbda1a4e07348aaaa7084e56e0a720131",
+      "mean_absolute_pixel_difference_against_prior_verified_board": 2.789627097800926
+    }
+  ],
+  "default_enabled": false,
+  "native_manual_visual_review_pending": true
+}

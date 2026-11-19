@@ -1,0 +1,147 @@
+{
+  "scope": "Same-process vertex input mask comparison on optimized job baseline. First baseline has low outliers; enabled mean matches the final baseline. No proven added FPS benefit; remain off. New final images saved and numerically compared only, not manually reviewed.",
+  "benchmark": {
+    "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+    "scene_verified": false,
+    "feature": "VertexInputs",
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+      "executable_sha256": "7b267857bf9dfd253f35ac962a50d98bc4abb3104b2aa2510c480febf990f8ae",
+      "pdb_sha256": "25c128e748e7062e94c21055b15125c693127bc9c6c898c5e8973fc151fa183b",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+        "PORT_SPURS_JOB_ENV_CACHE": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "True",
+        "PORT_SPU_WIDE_REPAIR": "True"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "D3D12_MASK_INPUTS_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-vp-inputs-job-opt-20261102.txt",
+        "DSIGN_GEOMETRY_EXTRA": "0",
+        "DSIGN_GEOMETRY_LEAF": "54",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-vp-mask-job-opt-20261102.txt",
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-vp-mask-job-opt-20261102.txt",
+        "SPU_INTERP_DECODE_CACHE": "0",
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_IMAGE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null
+      },
+      "launcher": 33796,
+      "pid": 37220,
+      "stamp": "20261102-083655-729",
+      "profile": "hc-vp-mask-job-opt-ab-20261102",
+      "stage": "Gameplay",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-083655-729.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-083655-729.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-083655-729.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-083655-729",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-083655-729.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-083655-729.txt",
+      "max_fps": 30,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "elapsed_seconds": 54.29
+    },
+    "enabled_mode": 1,
+    "reference_mode": 0,
+    "windows": [
+      {
+        "mode": 0,
+        "measurement": "artifacts/hc-vp-mask-job-opt-ab-20261102-reference-a.json",
+        "count": 20,
+        "mean": 26.039499999999997,
+        "median": 26.380000000000003,
+        "min": 19.69,
+        "max": 29.56,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vp-mask-job-opt-ab-20261102-reference-a-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vp-mask-job-opt-ab-20261102-reference-a-end.jpg"
+      },
+      {
+        "mode": 1,
+        "measurement": "artifacts/hc-vp-mask-job-opt-ab-20261102-enabled.json",
+        "count": 20,
+        "mean": 27.7055,
+        "median": 28.0,
+        "min": 26.0,
+        "max": 29.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vp-mask-job-opt-ab-20261102-enabled-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vp-mask-job-opt-ab-20261102-enabled-end.jpg"
+      },
+      {
+        "mode": 0,
+        "measurement": "artifacts/hc-vp-mask-job-opt-ab-20261102-reference-b.json",
+        "count": 20,
+        "mean": 27.6515,
+        "median": 27.59,
+        "min": 26.19,
+        "max": 29.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vp-mask-job-opt-ab-20261102-reference-b-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vp-mask-job-opt-ab-20261102-reference-b-end.jpg"
+      }
+    ],
+    "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+  },
+  "relative_percent": 3.203516418021657,
+  "last_control_mean": 27.6515,
+  "frame_checks": [
+    {
+      "mode": 0,
+      "phase": "begin",
+      "sha256": "21eecf1fbc38239c85a8f99fe9354b1973380a3835a7fcca5da5133a66840c46",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.766692708333333
+    },
+    {
+      "mode": 0,
+      "phase": "end",
+      "sha256": "da65d1160445a55e16b77a221467af39b254c5f38637428c92d87ae002c0dbf0",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.4547214988425927
+    },
+    {
+      "mode": 1,
+      "phase": "begin",
+      "sha256": "46152a6ddc050750d5770ea7dd30dee8092b6867daa1c3bb779c633ad1bc6355",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.689364149305556
+    },
+    {
+      "mode": 1,
+      "phase": "end",
+      "sha256": "af8c585445ba8887dfdc6710cfb7576d07ff7afc126fcff836c79e544c770615",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.839845558449074
+    },
+    {
+      "mode": 0,
+      "phase": "begin",
+      "sha256": "8c65a7dd9099835503bfdc79004494658980da7662466790a2aa7b26e556457c",
+      "mean_absolute_pixel_difference_vs_verified_board": 1.9963740596064816
+    },
+    {
+      "mode": 0,
+      "phase": "end",
+      "sha256": "cc1152655bc7848cfabb91e491d5ed23dd33bfcc7aaff2a76f1ad70102c8a9ee",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.872351345486111
+    }
+  ],
+  "signature_test": "artifacts/vp-mask-job-opt-reflection-test-01.log",
+  "default_enabled": false
+}

@@ -1,0 +1,279 @@
+{
+  "scope": "All ten compiled production draft labels exercised by native BIK decoding in eight isolated original-movie substitution fixtures. Not normal plot progression, new wins, exhaustive video text coverage or manual visual acceptance.",
+  "native_executable_sha256": "ddb922314ecfecc04db9b8b3b630eee3cc3551f11795cadd2b0b4281075fa352",
+  "native_pdb_sha256": "a64b25abae1f9ebfcc81ce13b1faf006c7d915951ebd303b165272d435d096a7",
+  "source_base_root": "7b802b1",
+  "paired_sdk_commit": "d62068dae70a263fafef9d99ae2498666ac0c18c",
+  "cue_binary_sha256": "d71b18c34e7fcd6659e6d33437ef96d4e0a9cdcd9988c544f3492689491e252c",
+  "cue_binary_bytes": 4067904,
+  "native_cases": [
+    {
+      "cue_id": "VIDEO:ade3d50f4d1deb7b:id-message",
+      "actual_original_movie": "comic1_5.bik",
+      "source_frame": 934,
+      "interval": [
+        876,
+        1032
+      ],
+      "expected_translation": "ID 已编码。\n准备复苏\nF. Delille",
+      "native_opaque_glyph_pixels": 4793,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-125333-726\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "bc882dfdb15802c8e1ac71cb4c6314d989737df71f10739c962b7eef55f9c2c1",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic15-cue-20261102-native.jpg",
+      "evidence": "artifacts\\movie-overlay-real-comic15-cue-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-comic15-overlay-20261102",
+      "ocr_label_region_text": "旧 已 编 码 。 / 准 备 复 苏 / F. DeliIIe",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:769668b91f753e36:terminal-status",
+      "actual_original_movie": "comic2b_1.bik",
+      "source_frame": 2570,
+      "interval": [
+        2520,
+        2635
+      ],
+      "expected_translation": "状态：就绪",
+      "native_opaque_glyph_pixels": 1762,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-125750-232\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "fef05efdab56b3c688708b6c9a44666b4bed5045514a6ee5f89e4d636e8e79a7",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic2b_1-terminal-status-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic2b_1-terminal-status-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic2b_1-20261102",
+      "ocr_label_region_text": "状 态 ： 就 绪",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:7e60f6a7f2a41dd1:sector-sign",
+      "actual_original_movie": "comic3a_2.bik",
+      "source_frame": 736,
+      "interval": [
+        660,
+        852
+      ],
+      "expected_translation": "49 区",
+      "native_opaque_glyph_pixels": 876,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-125908-088\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "c68003ed52b0195de6d33fc74d5fccd3061a4b23c7ab73d70f08ed25e992eeb8",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3a_2-sector-sign-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3a_2-sector-sign-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3a_2-20261102",
+      "ocr_label_region_text": "",
+      "ocr_manual_review": false,
+      "ocr_incomplete": true,
+      "note": "Short 49/sector label was not recognized by OCR; exact opaque native glyph pixels and original font provenance were verified. Manual reading remains pending."
+    },
+    {
+      "cue_id": "VIDEO:195a4f5f56fd8dc7:danger-sign",
+      "actual_original_movie": "comic3a_6.bik",
+      "source_frame": 588,
+      "interval": [
+        540,
+        648
+      ],
+      "expected_translation": "危险",
+      "native_opaque_glyph_pixels": 825,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-125947-201\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "1c6012093349840f697f1752e1ef36158c353c49adf9e342fa5ddc2e3e98c5de",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3a_6-danger-sign-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3a_6-danger-sign-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3a_6-20261102",
+      "ocr_label_region_text": "危 险",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:195a4f5f56fd8dc7:id-message",
+      "actual_original_movie": "comic3a_6.bik",
+      "source_frame": 691,
+      "interval": [
+        660,
+        732
+      ],
+      "expected_translation": "ID 已编码。\nF. Delille",
+      "native_opaque_glyph_pixels": 2982,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-125947-201\\frame_1002\\backbuffer.bmp",
+      "native_final_frame_sha256": "e1871c3300102145eee8cea67a7b6fbce160e6f1da2dcbcc2fb37fe40b8746df",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3a_6-id-message-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3a_6-id-message-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3a_6-20261102",
+      "ocr_label_region_text": "e",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:0bc72529909b0e92:id-message",
+      "actual_original_movie": "comic3b_4.bik",
+      "source_frame": 447,
+      "interval": [
+        420,
+        468
+      ],
+      "expected_translation": "ID 已编码。",
+      "native_opaque_glyph_pixels": 1706,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-130029-889\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "498dd841dcf2b51bb6a2a4ae3200c3bc0d6401407e9a6fcecd122a85c8e3f24f",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3b_4-id-message-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3b_4-id-message-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3b_4-20261102",
+      "ocr_label_region_text": "旧 已 编 码 。",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:f8d088a72c419508:id-message",
+      "actual_original_movie": "comic3c_5.bik",
+      "source_frame": 544,
+      "interval": [
+        516,
+        588
+      ],
+      "expected_translation": "ID 已编码。\n他在等待\nF. Delille",
+      "native_opaque_glyph_pixels": 4689,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-130103-168\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "ed50afc77ff94427177673f96d10161e1c5ef9c221bef969c92102ed4ecc6956",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3c_5-id-message-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3c_5-id-message-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3c_5-20261102",
+      "ocr_label_region_text": "旧 已 编 码 。 / 他 在 等 待 / F. 囗 巳 lil",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:9386a8dc1b66d29b:psyche-sign",
+      "actual_original_movie": "comic3c_6.bik",
+      "source_frame": 236,
+      "interval": [
+        204,
+        264
+      ],
+      "expected_translation": "心智开发",
+      "native_opaque_glyph_pixels": 1459,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-130138-213\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "c4ba2b3f39f1e341f720d09aee80015a664a5a2deb4919f714bbc986b8d85712",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3c_6-psyche-sign-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3c_6-psyche-sign-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3c_6-20261102",
+      "ocr_label_region_text": "心 智 开 发",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:425072786977b32d:door-status",
+      "actual_original_movie": "comic3d_5.bik",
+      "source_frame": 366,
+      "interval": [
+        336,
+        408
+      ],
+      "expected_translation": "门已锁定",
+      "native_opaque_glyph_pixels": 1550,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-130207-630\\frame_1001\\backbuffer.bmp",
+      "native_final_frame_sha256": "3f75f9ce628299be0483f74c5b080c89071c0cd0a9916411a41a2e47051c9755",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3d_5-door-status-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3d_5-door-status-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3d_5-20261102",
+      "ocr_label_region_text": "DOOR LOCNI-»",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    },
+    {
+      "cue_id": "VIDEO:425072786977b32d:psyche-sign",
+      "actual_original_movie": "comic3d_5.bik",
+      "source_frame": 887,
+      "interval": [
+        864,
+        900
+      ],
+      "expected_translation": "心智开发",
+      "native_opaque_glyph_pixels": 1459,
+      "native_opaque_rgb_max_difference": 0,
+      "native_opaque_rgb_mad": 0.0,
+      "native_final_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-130207-630\\frame_1002\\backbuffer.bmp",
+      "native_final_frame_sha256": "033f535305381b9f4f3fe5bd3b914236a04b36ccd45b5d5245c33f719a8ad11b",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3d_5-psyche-sign-20261102-native.jpg",
+      "evidence": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\movie-overlay-real-comic3d_5-psyche-sign-20261102\\report.json",
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "substitution_hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-movie-hdd0-overlay-comic3d_5-20261102",
+      "ocr_label_region_text": "心 智 开 发",
+      "ocr_manual_review": false,
+      "ocr_incomplete": false
+    }
+  ],
+  "counts": {
+    "native_cue_observations": 10,
+    "distinct_original_movies": 8,
+    "opaque_pixels_byte_exact": 22101,
+    "debug_severe_messages_logged": 0,
+    "ocr_nonempty_label_regions": 9
+  },
+  "chinese_font": "SweiShearSansCJKsc-Regular.ttf at native 30 px",
+  "english_font": "Original native subtitle FONT E834FAFE atlas and advances.",
+  "synthetic_display_checks": {
+    "opaque_rgb_mad": 0.0,
+    "alpha_composite_rgb_mad": 0.41745057702064514,
+    "paused_1x_to_2x_final_frames_byte_identical": true,
+    "interval_exit_key_transitions": [
+      "[IGNITION-MOVIE-CUE] key=1",
+      "[IGNITION-MOVIE-CUE] key=0"
+    ],
+    "after_exit_former_overlay_rgb_mad_vs_original": 1.5274323225021362,
+    "severe_debug_messages_logged": 0
+  },
+  "tests": {
+    "native_actual_binary_checks_per_toolchain": 158,
+    "toolchains": [
+      "Windows clang-cl",
+      "Linux GCC"
+    ],
+    "linux_C17_overlay_stub_Werror": true,
+    "python_import_and_clock_tests_passed": 19,
+    "default_rejects_sample_timing_without_explicit_draft_opt_in": true,
+    "powershell_syntax_checks_passed": true
+  },
+  "evidence": {
+    "native_cues": "artifacts\\movie-overlay-real-cohort-ocr-validated-20261102.json",
+    "synthetic_pixels": "artifacts/movie-overlay-font-clock-pixel-check-20261102/report.json",
+    "interval_exit": "artifacts/movie-overlay-after-cue-pixel-check-20261102/report.json"
+  },
+  "timing_approved": false,
+  "new_manual_visual_acceptance": false,
+  "normal_user_V2_package_modified": false,
+  "new_win_or_normal_route_unlock_claimed": false,
+  "original_movies_or_user_workbook_modified": false,
+  "remaining": [
+    "Draft 2-fps cue boundaries need frame-level review; OCR/transcriptions can be incomplete.",
+    "Supplementary labels do not repaint baked English or rebuild BIK/PKG.",
+    "Foreground full-play and manual visual acceptance pending; user unavailable.",
+    "Explicit opt-in experimental Probe only; normal V2 unchanged."
+  ]
+}

@@ -1,0 +1,161 @@
+{
+  "scope": "Functional internal PAD input and actual final-backbuffer capture only. Compiler was running concurrently: no FPS validation; no new manual visual inspection.",
+  "session": {
+    "kind": "hidden-native-probe",
+    "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-fixed-options-profile-20261102\\DSIgnitionProbe.exe",
+    "executable_sha256": "3ef612d087359ec93b751dbdf4a748676275f218d1ec8e366bc53afe4b8ad27d",
+    "pdb_sha256": "6af0ac35938757f696ffe49f49b8d5d832b22fefe6159e864fe03ea98e13ecb3",
+    "build_options": {
+      "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+      "PORT_DYNAMIC_KERNEL": "True",
+      "PORT_DYNAMIC_KERNEL_HOOK": "False",
+      "PORT_GEOMETRY_LEAF_REGS": "True",
+      "PORT_OPTIMIZE_GUEST": "True",
+      "PORT_PRECISE_GUEST_SLEEP": "False",
+      "PORT_PROFILE_RUNTIME": "True",
+      "PORT_RSX_VERTEX_SIMD": "False",
+      "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+      "PORT_SPURS_JOB_ENV_CACHE": "True",
+      "PORT_SPU_AVX2": "True",
+      "PORT_SPU_AVX512_RZ": "True",
+      "PORT_SPU_RUNTIME_SIMD": "False",
+      "PORT_SPU_VBMI": "True",
+      "PORT_SPU_VBMI_RUNTIME": "False",
+      "PORT_SPU_WIDE_REPAIR": "False",
+      "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False"
+    },
+    "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+    "flags": {
+      "D3D12_MASK_INPUTS": "0",
+      "D3D12_MASK_INPUTS_CONTROL": null,
+      "D3D12_VERTEX_SIMD": "0",
+      "D3D12_VERTEX_SIMD_CONTROL": null,
+      "D3D12_FP_ENV_CACHE": "1",
+      "D3D12_FP_ENV_CACHE_CONTROL": null,
+      "D3D12_PACE_STATS": "0",
+      "DSIGN_GEOMETRY_EXTRA": null,
+      "DSIGN_GEOMETRY_LEAF": "52",
+      "DSIGN_GEOMETRY_LEAF_CONTROL": null,
+      "DSIGN_GEOMETRY_CAPTURE": null,
+      "DSIGN_GEOMETRY_CAPTURE_PC": null,
+      "DSIGN_DYNAMIC_KERNEL": "0",
+      "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+      "SPU_INTERP_DECODE_CACHE": null,
+      "SPU_INTERP_STATS": null,
+      "SPU_INTERP_STATS_IMAGE": null,
+      "SPU_INTERP_CAPTURE": null,
+      "SPU_INTERP_CAPTURE_IMAGE": null,
+      "SPU_INTERP_CAPTURE_OWNER": null,
+      "SPU_INTERP_CAPTURE_PCMIN": null,
+      "PS3_SAMPLE": null,
+      "PS3_SAMPLE_MAIN": null,
+      "PS3_SAMPLE_DRAIN": null
+    },
+    "launcher": 73016,
+    "pid": 77060,
+    "stamp": "20261102-100242-380",
+    "profile": "tr-fixed-input-20261102",
+    "stage": "Trace Route frozen-build input and Chinese pause OCR complete; own probe stopped",
+    "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-100242-380.stdout.log",
+    "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-100242-380.stderr.log",
+    "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-100242-380.txt",
+    "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-100242-380",
+    "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-100242-380.trigger",
+    "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-100242-380.txt",
+    "max_fps": 30,
+    "input": "internal PAD_FILE only",
+    "visible": false,
+    "performance_proof": false,
+    "boot_speed": 4,
+    "speed_reset_to_one": true,
+    "elapsed_seconds": 27.31
+  },
+  "inputs": [
+    {
+      "name": "neutral"
+    },
+    {
+      "name": "up",
+      "left_y": 0,
+      "reports": 30,
+      "hold_ms": 1100
+    },
+    {
+      "name": "down",
+      "left_y": 255,
+      "reports": 30,
+      "hold_ms": 1100
+    },
+    {
+      "name": "pause",
+      "mask": "0x0008",
+      "reports": 4,
+      "hold_ms": 550
+    }
+  ],
+  "captures": [
+    {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-neutral-20261102.jpg",
+      "bytes": 159716,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-100242-380\\frame_1001\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false
+    },
+    {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-up-20261102.jpg",
+      "bytes": 182702,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-100242-380\\frame_1002\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false
+    },
+    {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-down-20261102.jpg",
+      "bytes": 183930,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-100242-380\\frame_1003\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false
+    },
+    {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-paused-20261102.jpg",
+      "bytes": 65727,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-100242-380\\frame_1004\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false
+    }
+  ],
+  "ocr": [
+    {
+      "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-neutral-20261102.jpg",
+      "input_sha256": "28cc927326739bc93381c78f524f933c3e3813e233fa1d0042a60f26494d10ce",
+      "provider": "Windows.Media.Ocr zh-Hans",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-up-20261102.jpg",
+      "input_sha256": "ec27b7f7e6a61ad20dd4c7982d683ca953dafbef15507efb47d07b83cb07c661",
+      "provider": "Windows.Media.Ocr zh-Hans",
+      "text": "40",
+      "reviewed": false
+    },
+    {
+      "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-down-20261102.jpg",
+      "input_sha256": "dffcf9c8242b5702dbcb49cacf7222375cbbc9f3fd4efee3137b692e8eeec213",
+      "provider": "Windows.Media.Ocr zh-Hans",
+      "text": "",
+      "reviewed": false
+    },
+    {
+      "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-fixed-input-paused-20261102.jpg",
+      "input_sha256": "0eecf14b493f529f5d50eafe830fdfe9ce9d255f3b915f5b9820a936a1771381",
+      "provider": "Windows.Media.Ocr zh-Hans",
+      "text": "继 续 满 戏 排 行 榜 帮 助 和 选 项 退 出 游 戏 0 后 退 @选择",
+      "reviewed": false
+    }
+  ],
+  "interpretation": "Different rendered gameplay frames follow admitted up/down input; OCR recognizes Chinese pause labels. Not proof of player coordinates or an autonomous race win."
+}

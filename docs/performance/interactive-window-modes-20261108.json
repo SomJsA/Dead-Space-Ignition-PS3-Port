@@ -1,0 +1,30 @@
+{
+  "kind": "interactive-window-mode-candidate",
+  "date": "2026-11-08",
+  "internal_render": {
+    "width": 3840,
+    "height": 2160,
+    "scale": 3
+  },
+  "modes": [
+    "windowed",
+    "borderless",
+    "exclusive"
+  ],
+  "env": [
+    "D3D12_WINDOW_WIDTH",
+    "D3D12_WINDOW_HEIGHT",
+    "D3D12_WINDOW_MODE"
+  ],
+  "launcher": "scripts/start-interactive-spu-candidate-20261108.ps1",
+  "launcher_sha256": "956ab047f1f10272dbbd174842c032bb552a093f8f6e475268609aee14aab33e",
+  "backend": "tools/ps3recomp/libs/video/rsx_d3d12_backend.c",
+  "backend_sha256": "043e8943c68d0ac4782256378499964be1596898303388e21c4b075ad93a4835",
+  "executable": "port/ds-ignition/build-spu-image2-33348-36498-20261108/DSIgnitionProbe.exe",
+  "executable_sha256": "621a9091d297957061e9febb6d6f7702ab5c39d8b52de01e5984b4b62090bb7c",
+  "pdb": "port/ds-ignition/build-spu-image2-33348-36498-20261108/DSIgnitionProbe.pdb",
+  "pdb_sha256": "fe6521d8cb3a474839ea236922d70160606054eeab8244a280869f6641017139",
+  "status": "built-not-play-validated",
+  "formal_entry_unchanged": true,
+  "audio_scope": "paused"
+}

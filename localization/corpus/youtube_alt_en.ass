@@ -1,0 +1,812 @@
+﻿[Script Info]
+Title: youtube_alt_en
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,60,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,3,1,2,160,160,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:09.760,0:00:12.100,Default,,0,0,0,,damnit
+Dialogue: 0,0:00:12.100,0:00:15.770,Default,,0,0,0,,gotcha see that wasn't so hard that's
+Dialogue: 0,0:00:15.770,0:00:16.789,Default,,0,0,0,,what she said
+Dialogue: 0,0:00:16.789,0:00:18.980,Default,,0,0,0,,careful officer Anderson I might report
+Dialogue: 0,0:00:18.980,0:00:21.589,Default,,0,0,0,,you for sexual harassment promises
+Dialogue: 0,0:00:21.589,0:00:22.279,Default,,0,0,0,,promises
+Dialogue: 0,0:00:22.279,0:00:23.720,Default,,0,0,0,,what are you doing here this early
+Dialogue: 0,0:00:23.720,0:00:25.759,Default,,0,0,0,,anyway got a remote alert that my
+Dialogue: 0,0:00:25.759,0:00:27.710,Default,,0,0,0,,terminal crashed wanted to fix it before
+Dialogue: 0,0:00:27.710,0:00:29.689,Default,,0,0,0,,my shift starts the way things have been
+Dialogue: 0,0:00:29.689,0:00:32.479,Default,,0,0,0,,lately you needn't have bothered I'm
+Dialogue: 0,0:00:32.479,0:00:34.400,Default,,0,0,0,,sending you out Franco we've got a
+Dialogue: 0,0:00:34.400,0:00:36.230,Default,,0,0,0,,malfunctioning heavy-duty door over at
+Dialogue: 0,0:00:36.230,0:00:39.050,Default,,0,0,0,,the CEC facility in Europe I should be
+Dialogue: 0,0:00:39.050,0:00:41.000,Default,,0,0,0,,able to do that from here if we could
+Dialogue: 0,0:00:41.000,0:00:42.739,Default,,0,0,0,,reach it remotely I would have dealt
+Dialogue: 0,0:00:42.739,0:00:45.410,Default,,0,0,0,,with it already smart ass pack your bag
+Dialogue: 0,0:00:45.410,0:00:47.210,Default,,0,0,0,,and get over there ask for supervisor
+Dialogue: 0,0:00:47.210,0:00:49.100,Default,,0,0,0,,birkoff in processing you want me to
+Dialogue: 0,0:00:49.100,0:00:50.989,Default,,0,0,0,,come with like you said things have been
+Dialogue: 0,0:00:50.989,0:00:53.059,Default,,0,0,0,,pretty hairy out there lately not a bad
+Dialogue: 0,0:00:53.059,0:00:55.609,Default,,0,0,0,,idea Anderson while you're at it pack a
+Dialogue: 0,0:00:55.609,0:00:57.350,Default,,0,0,0,,lunch or it's already lightened up
+Dialogue: 0,0:00:57.350,0:01:00.160,Default,,0,0,0,,you'll probably be out most of the day
+Dialogue: 0,0:01:00.160,0:01:02.870,Default,,0,0,0,,keep your comm active I'll update you
+Dialogue: 0,0:01:02.870,0:01:04.640,Default,,0,0,0,,with anything else that comes in you got
+Dialogue: 0,0:01:04.640,0:01:07.100,Default,,0,0,0,,it boss you think you could have been
+Dialogue: 0,0:01:07.100,0:01:10.700,Default,,0,0,0,,any less subtle I'm sure I could try you\N该死的明白了，这不是那么难，那是她说的，细心的安德森警官，我可能会举报你的性骚扰承诺承诺你这么早来这里做什么无论如何我的终端机崩溃了远程警报想要在我轮班开始之前修复它最近发生的事情你不必打扰我要派你出去佛朗哥我们在欧洲的 CEC 工厂有一个重型门发生故障如果我们可以远程到达它我应该可以从这里做到这一点我本来会处理它已经自作聪明打包你的包然后到那里要求主管 birkoff 处理你想让我一起去就像你说的事情最近很毛茸茸安德森当你在的时候这不是一个坏主意打包午餐或者它已经减轻了你可能一天中的大部分时间都在外面 保持你的通讯活跃我  可以试着让你
+Dialogue: 0,0:01:10.700,0:01:13.520,Default,,0,0,0,,complaining hell no you know I'd tell\N抱怨地狱 不，你知道
+Dialogue: 0,0:01:13.520,0:01:16.060,Default,,0,0,0,,the world if I didn't fear your wrath\N，如果我不再害怕你的愤怒
+Dialogue: 0,0:01:16.060,0:01:19.610,Default,,0,0,0,,not that again please I told you already\N，我会告诉全世界，求求你，我已经告诉过你了，
+Dialogue: 0,0:01:19.610,0:01:23.060,Default,,0,0,0,,I'm I just need time it's been almost\N我只是需要时间，已经快
+Dialogue: 0,0:01:23.060,0:01:26.660,Default,,0,0,0,,six months Sarah I know please not today\N六个月了，莎拉，我知道，今天
+Dialogue: 0,0:01:26.660,0:01:28.460,Default,,0,0,0,,sounds like it's going to be hectic\N听起来像 这将是足够忙碌
+Dialogue: 0,0:01:28.460,0:01:31.940,Default,,0,0,0,,enough supervisor Birkhoff Frankel de\N的主管 Birkhoff Frankel de
+Dialogue: 0,0:01:31.940,0:01:33.590,Default,,0,0,0,,lisle CPD he said you got a\Nlisle CPD 他说你的门出了
+Dialogue: 0,0:01:33.590,0:01:35.780,Default,,0,0,0,,malfunctioning door malfunctioning is\N故障 故障是
+Dialogue: 0,0:01:35.780,0:01:38.090,Default,,0,0,0,,one way to put it sure you ask me\N一种
+Dialogue: 0,0:01:38.090,0:01:40.970,Default,,0,0,0,,somebody hammered it you mean
+Dialogue: 0,0:01:40.970,0:01:43.520,Default,,0,0,0,,sabotage one minute it's working the
+Dialogue: 0,0:01:43.520,0:01:46.250,Default,,0,0,0,,next it isn't and when I open the door\N说法 门
+Dialogue: 0,0:01:46.250,0:01:48.980,Default,,0,0,0,,bad yeah I see what you mean\N坏了是的，我明白你的意思，
+Dialogue: 0,0:01:48.980,0:01:51.260,Default,,0,0,0,,someone did a number on this and not\N有人在这上面做了一些数字，而
+Dialogue: 0,0:01:51.260,0:01:54.620,Default,,0,0,0,,just the wires but you can fix it right\N不仅仅是电线，但你可以把它修好，
+Dialogue: 0,0:01:54.620,0:01:56.930,Default,,0,0,0,,I got a few hundred tons of ore\N我今天有几百吨矿石
+Dialogue: 0,0:01:56.930,0:01:58.550,Default,,0,0,0,,scheduled to pass through here today\N计划通过这里，
+Dialogue: 0,0:01:58.550,0:02:01.300,Default,,0,0,0,,I'll certainly do my best\N我当然会
+Dialogue: 0,0:02:01.300,0:02:03.550,Default,,0,0,0,,that don't sweat if it's made of\N尽力而为 如果它是由
+Dialogue: 0,0:02:03.550,0:02:07.200,Default,,0,0,0,,circuits and wires he can make it work\N电路和电线制成的，他可以
+Dialogue: 0,0:02:12.260,0:02:15.210,Default,,0,0,0,,[Music]
+Dialogue: 0,0:02:15.210,0:02:19.590,Default,,0,0,0,,basic connection approved
+Dialogue: 0,0:02:23.250,0:02:29.189,Default,,0,0,0,,[Music]
+Dialogue: 0,0:02:33.000,0:02:36.060,Default,,0,0,0,,[Music]
+Dialogue: 0,0:02:40.850,0:02:43.910,Default,,0,0,0,,[Music]
+Dialogue: 0,0:02:45.380,0:02:48.209,Default,,0,0,0,,vandalism detected in primary control
+Dialogue: 0,0:02:48.209,0:02:52.440,Default,,0,0,0,,grill CPG security has been notified
+Dialogue: 0,0:02:52.440,0:03:13.930,Default,,0,0,0,,[Music]
+Dialogue: 0,0:03:15.530,0:03:19.060,Default,,0,0,0,,warning system security compromised
+Dialogue: 0,0:03:19.060,0:03:22.790,Default,,0,0,0,,initiating system defenses CBT\N让它工作 碳纤维 T
+Dialogue: 0,0:03:22.790,0:03:25.430,Default,,0,0,0,,authorized engineer access detailing\N授权工程师访问详细说明
+Dialogue: 0,0:03:25.430,0:03:30.190,Default,,0,0,0,,shutting down fatal Security Response\N关闭致命安全响应
+Dialogue: 0,0:03:30.420,0:03:34.330,Default,,0,0,0,,great thanks no problem it happens again\N非常感谢没问题它再次发生
+Dialogue: 0,0:03:34.330,0:03:37.209,Default,,0,0,0,,just give us a call hey before you head\N只是给我们打个电话嘿在你
+Dialogue: 0,0:03:37.209,0:03:40.270,Default,,0,0,0,,back can you stop by logistics friend of\N回去之前你能不能顺便拜访我的物流
+Dialogue: 0,0:03:40.270,0:03:42.069,Default,,0,0,0,,mine over there was saying they got\N朋友在那里说他们有
+Dialogue: 0,0:03:42.069,0:03:44.410,Default,,0,0,0,,computer problems did he call it in\N电脑问题他打电话
+Dialogue: 0,0:03:44.410,0:03:47.520,Default,,0,0,0,,beats me but you're already here right\N打败了我 但你已经在这里了，对吧，
+Dialogue: 0,0:03:47.520,0:03:50.560,Default,,0,0,0,,Weaver this is de lisle fix that door\NWeaver 这是 de lisle 修那扇门
+Dialogue: 0,0:03:50.560,0:03:52.209,Default,,0,0,0,,but the super is asking about an issue\N但是超级问了一个
+Dialogue: 0,0:03:52.209,0:03:55.000,Default,,0,0,0,,in logistics yeah I was gonna ask you to\N物流问题是的，我
+Dialogue: 0,0:03:55.000,0:03:56.019,Default,,0,0,0,,head over that way while you're there\N正要你在那里的时候让你过去，
+Dialogue: 0,0:03:56.019,0:03:58.060,Default,,0,0,0,,they've got a supply logging terminal\N他们有一个供应记录
+Dialogue: 0,0:03:58.060,0:04:00.910,Default,,0,0,0,,that keeps sending bad data so this is\N终端 不断发送错误数据，所以这
+Dialogue: 0,0:04:00.910,0:04:03.760,Default,,0,0,0,,how he knew we'd be out all day nice of\N就是他知道我们会整天出去的原因
+Dialogue: 0,0:04:03.760,0:04:05.650,Default,,0,0,0,,him to give us some notice that's Weaver\N他很高兴给我们一些通知 那是
+Dialogue: 0,0:04:05.650,0:04:08.860,Default,,0,0,0,,what can you do anyway assuming he's\NWeaver 如果他是对的，你无论如何都可以做什么
+Dialogue: 0,0:04:08.860,0:04:11.049,Default,,0,0,0,,right you want to get drinks after shift\N你想在轮班后喝点酒
+Dialogue: 0,0:04:11.049,0:04:11.930,Default,,0,0,0,,sure\N当然
+Dialogue: 0,0:04:11.930,0:04:13.310,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:04:13.310,0:04:16.200,Default,,0,0,0,,Dalila this is Weaver got another flag\NDalila 我是 Weaver 为你准备了另一面旗帜
+Dialogue: 0,0:04:16.200,0:04:18.510,Default,,0,0,0,,for you we're not even at that second\N，我们甚至还没有完成第二
+Dialogue: 0,0:04:18.510,0:04:21.269,Default,,0,0,0,,job yet the sky panel on the cec sector\N份工作，但 cec 部门的天空面板
+Dialogue: 0,0:04:21.269,0:04:23.550,Default,,0,0,0,,is on the fritz likely a power routing\N出现故障，可能是电源路由
+Dialogue: 0,0:04:23.550,0:04:28.020,Default,,0,0,0,,problem can't someone else take that get\N问题，其他人不能接受它，
+Dialogue: 0,0:04:28.020,0:04:30.330,Default,,0,0,0,,it closest officer to the field don't\N让它离现场最近的官员别
+Dialogue: 0,0:04:30.330,0:04:32.850,Default,,0,0,0,,worry boss I'll look after him he's safe\N担心，老板 我去看看 告诉他
+Dialogue: 0,0:04:32.850,0:04:36.060,Default,,0,0,0,,in my hands good to know whose side are\N他在我手中很安全 很高兴知道
+Dialogue: 0,0:04:36.060,0:04:39.210,Default,,0,0,0,,you on anyway uh it's kind of cute you\N你站在哪一边 呃 这有点可爱
+Dialogue: 0,0:04:39.210,0:04:41.670,Default,,0,0,0,,can hold my hand if you get scared are\N如果你害怕你可以握住我的手 你是
+Dialogue: 0,0:04:41.670,0:04:42.450,Default,,0,0,0,,you cops\N警察吗
+Dialogue: 0,0:04:42.450,0:04:45.360,Default,,0,0,0,,I reported this two days ago sorry\N我两天前报告了这件事 抱歉
+Dialogue: 0,0:04:45.360,0:04:46.620,Default,,0,0,0,,we're stretched pretty thin right now\N我们现在已经拉得很紧了
+Dialogue: 0,0:04:46.620,0:04:48.750,Default,,0,0,0,,half the sprawl seems to be falling\N一半 蔓延似乎正在
+Dialogue: 0,0:04:48.750,0:04:49.290,Default,,0,0,0,,apart
+Dialogue: 0,0:04:49.290,0:04:51.120,Default,,0,0,0,,well I hope you can put this back\N分崩离析 我希望你能把它重新
+Dialogue: 0,0:04:51.120,0:04:53.340,Default,,0,0,0,,together it keeps sending the wrong\N组合
+Dialogue: 0,0:04:53.340,0:04:54.990,Default,,0,0,0,,figures and half a ton here and there
+Dialogue: 0,0:04:54.990,0:04:59.990,Default,,0,0,0,,adds up you know huh maybe a bug glitch
+Dialogue: 0,0:04:59.990,0:05:03.620,Default,,0,0,0,,I'll see what I can do
+Dialogue: 0,0:05:05.690,0:05:09.420,Default,,0,0,0,,Franco brand new software is online this\N起来 在网上，这
+Dialogue: 0,0:05:09.420,0:05:12.240,Default,,0,0,0,,is your slave er virus to send it a\N是你的奴隶病毒，向它发送一个
+Dialogue: 0,0:05:12.240,0:05:15.540,Default,,0,0,0,,slaver tap the Y button this confuses\N奴隶点击 Y 按钮，这会混淆
+Dialogue: 0,0:05:15.540,0:05:17.460,Default,,0,0,0,,antivirus systems so they'll attack each\N防病毒系统，因此它们现在会互相攻击
+Dialogue: 0,0:05:17.460,0:05:19.740,Default,,0,0,0,,other now the effect doesn't last\N，效果不会
+Dialogue: 0,0:05:19.740,0:05:22.130,Default,,0,0,0,,forever and they have a limited range\N永远持续，它们的范围有限，
+Dialogue: 0,0:05:22.130,0:05:24.510,Default,,0,0,0,,mix them up with some corruption units\N将它们与一些腐败单位混在一起
+Dialogue: 0,0:05:24.510,0:05:27.210,Default,,0,0,0,,and you can cause some real damage now\N，你 可能会造成一些真正的损害
+Dialogue: 0,0:05:27.210,0:05:30.080,Default,,0,0,0,,get back to work\N现在恢复工作
+Dialogue: 0,0:05:33.980,0:05:38.210,Default,,0,0,0,,link initiated\N链接已启动
+Dialogue: 0,0:06:13.480,0:06:16.919,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:06:42.329,0:06:45.329,Default,,0,0,0,,detective\N侦探
+Dialogue: 0,0:06:51.820,0:06:54.930,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:06:56.200,0:06:58.100,Default,,0,0,0,,there was some corruption in the
+Dialogue: 0,0:06:58.100,0:07:01.190,Default,,0,0,0,,terminal I Oh weird almost looked like\N终端出现了一些损坏我哦很奇怪几乎看起来
+Dialogue: 0,0:07:01.190,0:07:02.990,Default,,0,0,0,,it could have been infected you mean\N它可能已经被感染你的意思
+Dialogue: 0,0:07:02.990,0:07:03.950,Default,,0,0,0,,like a virus\N可能是病毒
+Dialogue: 0,0:07:03.950,0:07:06.260,Default,,0,0,0,,possibly and I'll check it out when I\N我会检查一下 当
+Dialogue: 0,0:07:06.260,0:07:08.570,Default,,0,0,0,,get back downtown either way you should\N我下来的时候 镇上不管怎样你
+Dialogue: 0,0:07:08.570,0:07:09.410,Default,,0,0,0,,be good now\N现在应该很好
+Dialogue: 0,0:07:09.410,0:07:14.510,Default,,0,0,0,,thanks a million so weird - no don't\N谢谢一百万如此奇怪 - 不，不要
+Dialogue: 0,0:07:14.510,0:07:16.730,Default,,0,0,0,,pretend you forgot we're going REM word\N假装你忘记了我们正在
+Dialogue: 0,0:07:16.730,0:07:20.330,Default,,0,0,0,,to the sky panel I didn't forget I was\N向天空面板发送 REM 消息我没有忘记我
+Dialogue: 0,0:07:20.330,0:07:23.330,Default,,0,0,0,,hoping you had I'll never get why you\N希望你有我永远不会明白你为什么
+Dialogue: 0,0:07:23.330,0:07:26.330,Default,,0,0,0,,don't like spacewalks anyway look some\N不' 无论如何我都不喜欢太空行走看起来
+Dialogue: 0,0:07:26.330,0:07:27.980,Default,,0,0,0,,of us were born on a planet okay\N我们中的一些人出生在一个星球上好吧
+Dialogue: 0,0:07:27.980,0:07:29.690,Default,,0,0,0,,I like having some gravity holding me\N我喜欢有一些重力将我
+Dialogue: 0,0:07:29.690,0:07:33.980,Default,,0,0,0,,down you're not filling me with\N压低你没有让我
+Dialogue: 0,0:07:33.980,0:07:41.180,Default,,0,0,0,,confidence Sarah hello yawning blackness\N充满信心莎拉你好打哈欠
+Dialogue: 0,0:07:41.180,0:07:45.230,Default,,0,0,0,,of space you should fear when you're\N的太空黑暗当你紧张时你应该害怕
+Dialogue: 0,0:07:45.230,0:07:45.650,Default,,0,0,0,,nervous
+Dialogue: 0,0:07:45.650,0:07:47.540,Default,,0,0,0,,can we please just get this over with\N我们可以得到这个 以
+Dialogue: 0,0:07:47.540,0:07:49.970,Default,,0,0,0,,less what the talking was he not falling\N更少的谈话结束他没有
+Dialogue: 0,0:07:49.970,0:07:53.300,Default,,0,0,0,,off I'm no engineer but I'd say that\N摔倒我不是工程师但我会说
+Dialogue: 0,0:07:53.300,0:07:55.790,Default,,0,0,0,,shouldn't be happening as a fully\N作为一名完全
+Dialogue: 0,0:07:55.790,0:07:58.280,Default,,0,0,0,,qualified and highly trained engineer I\N合格且训练有素的工程师不应该发生我
+Dialogue: 0,0:07:58.280,0:08:03.530,Default,,0,0,0,,find your input invaluable yeah\N发现你的输入非常宝贵是的
+Dialogue: 0,0:08:03.530,0:08:06.020,Default,,0,0,0,,definitely a hardware problem telling me\N肯定是硬件问题告诉
+Dialogue: 0,0:08:06.020,0:08:08.060,Default,,0,0,0,,up would you walking up to Team Magma\N我你会吗 走到 Team Magma
+Dialogue: 0,0:08:08.060,0:08:19.010,Default,,0,0,0,,level think shorter de Lisle its Weaver\N级别想想更短的 de Lisle its Weaver
+Dialogue: 0,0:08:19.010,0:08:21.530,Default,,0,0,0,,here's something you need to remember if\N这是你需要记住的东西如果
+Dialogue: 0,0:08:21.530,0:08:23.480,Default,,0,0,0,,you really know your stuff you can break\N你真的知道你的东西你可以
+Dialogue: 0,0:08:23.480,0:08:25.670,Default,,0,0,0,,off some of those components pick one\N打破其中的一些组件选择
+Dialogue: 0,0:08:25.670,0:08:27.650,Default,,0,0,0,,that's in the way to break a component\N一个在打破组件的方式中
+Dialogue: 0,0:08:27.650,0:08:30.260,Default,,0,0,0,,tap the Y button once you've removed a\N点击 Y 按钮一旦你 删除了一个
+Dialogue: 0,0:08:30.260,0:08:32.419,Default,,0,0,0,,component the beams can pass over where\N组件 光束可以越过
+Dialogue: 0,0:08:32.419,0:08:33.700,Default,,0,0,0,,it was\N它原来的位置，
+Dialogue: 0,0:08:33.700,0:08:37.059,Default,,0,0,0,,you'll also come across capacitors if\N如果能量太近，你也会遇到电容器，如果
+Dialogue: 0,0:08:37.059,0:08:39.159,Default,,0,0,0,,you get an energy being too close these\N能量
+Dialogue: 0,0:08:39.159,0:08:41.620,Default,,0,0,0,,will start to charge if it reaches the\N到达顶部，它们就会开始充电
+Dialogue: 0,0:08:41.620,0:08:45.280,Default,,0,0,0,,top the thing will explode and not loose\N，东西会爆炸，不会松动
+Dialogue: 0,0:08:45.280,0:08:48.400,Default,,0,0,0,,any pieces you placed so be careful now\N你放置的任何部件，所以现在要小心
+Dialogue: 0,0:08:48.400,0:08:50.050,Default,,0,0,0,,get moving those things won't fix\N移动那些 事情不会
+Dialogue: 0,0:08:50.050,0:08:58.540,Default,,0,0,0,,themselves panel operation is off lying\N自己解决 面板操作不对
+Dialogue: 0,0:08:58.540,0:09:03.090,Default,,0,0,0,,please advise station maintenance\N请告知车站维护
+Dialogue: 0,0:09:03.200,0:09:11.600,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:09:11.600,0:09:14.970,Default,,0,0,0,,energy instability detected in finery\N在华丽混合体中检测到能量不稳定
+Dialogue: 0,0:09:14.970,0:09:17.540,Default,,0,0,0,,hybrid
+Dialogue: 0,0:09:19.350,0:09:28.760,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:09:28.760,0:09:31.860,Default,,0,0,0,,got it you should hold it up and get a\N知道了，你应该坚持下去
+Dialogue: 0,0:09:31.860,0:09:42.480,Default,,0,0,0,,crew out here at least Franco's don't\N，至少 Franco 不会
+Dialogue: 0,0:09:42.480,0:09:44.990,Default,,0,0,0,,sweat it\N出汗，它
+Dialogue: 0,0:09:45.500,0:09:57.420,Default,,0,0,0,,come here you big baby you all right I'm\N会来这里 你这个大宝贝你没事我
+Dialogue: 0,0:09:57.420,0:09:57.990,Default,,0,0,0,,fine\N很好
+Dialogue: 0,0:09:57.990,0:10:04.680,Default,,0,0,0,,let's just get out of here all right\N让我们离开这里好吧
+Dialogue: 0,0:10:04.680,0:10:07.010,Default,,0,0,0,,let's get you inside\N让你进入
+Dialogue: 0,0:10:07.010,0:10:13.730,Default,,0,0,0,,gotcha i'ma walk in three two one mark\N陷阱我要走三二一
+Dialogue: 0,0:10:13.730,0:10:18.389,Default,,0,0,0,,are we cool now yeah I just need a\N标记我们现在很酷是的我只需要一
+Dialogue: 0,0:10:18.389,0:10:19.850,Default,,0,0,0,,minute\N分钟
+Dialogue: 0,0:10:19.850,0:10:23.010,Default,,0,0,0,,well what the hell was that meteorite\N好吧陨石撞击到底是什么
+Dialogue: 0,0:10:23.010,0:10:24.600,Default,,0,0,0,,strike on the outer door seal we're\N在外门密封上 我们
+Dialogue: 0,0:10:24.600,0:10:27.300,Default,,0,0,0,,losing it gotta get out grab a mask I'll\N要失去它了 拿个面具 我会
+Dialogue: 0,0:10:27.300,0:10:30.320,Default,,0,0,0,,lock it down before we leave\N在我们离开之前锁定它
+Dialogue: 0,0:10:35.490,0:10:39.900,Default,,0,0,0,,error in system operations\N系统操作错误
+Dialogue: 0,0:10:54.910,0:10:58.250,Default,,0,0,0,,energy instability detected from primary\N从主电网检测到能量不稳定
+Dialogue: 0,0:10:58.250,0:11:14.290,Default,,0,0,0,,power grid power lost\N电源丢失
+Dialogue: 0,0:11:26.220,0:11:30.060,Default,,0,0,0,,energy instability
+Dialogue: 0,0:11:44.080,0:11:47.260,Default,,0,0,0,,energy instability detected in primary\N能量不稳定 在主电源中检测到能量
+Dialogue: 0,0:11:47.260,0:11:49.920,Default,,0,0,0,,power grid\N不稳定 er grid
+Dialogue: 0,0:12:21.910,0:12:25.760,Default,,0,0,0,,the energy instability detected in every\N在每个
+Dialogue: 0,0:12:25.760,0:12:28.360,Default,,0,0,0,,Power Grid\N电网中
+Dialogue: 0,0:12:35.480,0:12:38.590,Default,,0,0,0,,[Music]
+Dialogue: 0,0:12:47.170,0:12:50.620,Default,,0,0,0,,[Music]
+Dialogue: 0,0:12:56.520,0:12:59.710,Default,,0,0,0,,[Music]
+Dialogue: 0,0:13:07.770,0:13:11.110,Default,,0,0,0,,energy instability detected in primary\N检测到能量不稳定
+Dialogue: 0,0:13:11.110,0:13:13.740,Default,,0,0,0,,power grid
+Dialogue: 0,0:13:22.170,0:13:25.280,Default,,0,0,0,,[Music]
+Dialogue: 0,0:13:38.690,0:13:41.690,Default,,0,0,0,,control
+Dialogue: 0,0:13:44.360,0:13:47.480,Default,,0,0,0,,[Music]
+Dialogue: 0,0:14:07.860,0:14:10.730,Default,,0,0,0,,alert
+Dialogue: 0,0:14:24.690,0:14:30.050,Default,,0,0,0,,the energy instability detected by me
+Dialogue: 0,0:14:30.050,0:14:38.410,Default,,0,0,0,,[Music]
+Dialogue: 0,0:15:06.590,0:15:09.590,Default,,0,0,0,,lost
+Dialogue: 0,0:15:15.370,0:15:23.350,Default,,0,0,0,,[Music]
+Dialogue: 0,0:15:27.010,0:15:30.139,Default,,0,0,0,,[Music]
+Dialogue: 0,0:15:36.940,0:15:40.310,Default,,0,0,0,,energy instability detected in primary\N在主要模式中检测到能量不稳定性
+Dialogue: 0,0:15:40.310,0:15:42.550,Default,,0,0,0,,pattern
+Dialogue: 0,0:15:45.570,0:15:49.009,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:15:50.750,0:15:52.810,Default,,0,0,0,,you\N你的
+Dialogue: 0,0:15:59.139,0:16:03.669,Default,,0,0,0,,Sasa connection approved\NSasa 连接被批准
+Dialogue: 0,0:16:22.230,0:16:26.250,Default,,0,0,0,,transpiring to some 13\N到一些 13
+Dialogue: 0,0:16:41.700,0:16:46.369,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:16:54.260,0:16:58.190,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:17:01.930,0:17:05.339,Default,,0,0,0,,aspiring to subroutine\N渴望子程序
+Dialogue: 0,0:17:09.270,0:17:11.790,Default,,0,0,0,,[Applause]\N[掌声]
+Dialogue: 0,0:17:11.790,0:17:19.349,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:17:31.250,0:17:34.549,Default,,0,0,0,,if you continue I won't let you have any\N如果你继续我不会让你有任何
+Dialogue: 0,0:17:34.549,0:17:36.760,Default,,0,0,0,,cake\N蛋糕
+Dialogue: 0,0:17:46.300,0:17:50.250,Default,,0,0,0,,sub-routine quarantine\N子程序隔离
+Dialogue: 0,0:17:50.260,0:17:52.320,Default,,0,0,0,,you\N你
+Dialogue: 0,0:17:55.549,0:18:02.190,Default,,0,0,0,,go go all this and it's not even\N去 做这一切，甚至还没到
+Dialogue: 0,0:18:02.190,0:18:07.230,Default,,0,0,0,,lunchtime hey boss what's up I've been\N午餐时间嘿，老大，怎么了我一直在
+Dialogue: 0,0:18:07.230,0:18:08.760,Default,,0,0,0,,trying to read you having some problems\N努力读懂你有一些
+Dialogue: 0,0:18:08.760,0:18:10.890,Default,,0,0,0,,with conflict I need you to stay in the\N冲突问题我需要你留在
+Dialogue: 0,0:18:10.890,0:18:13.520,Default,,0,0,0,,field another job there will be\N现场另一份工作
+Dialogue: 0,0:18:13.520,0:18:15.539,Default,,0,0,0,,something weird happened while you're\N当你在天空面板上时会发生一些奇怪的事情
+Dialogue: 0,0:18:15.539,0:18:17.160,Default,,0,0,0,,out on the sky panel some kind of\N某种
+Dialogue: 0,0:18:17.160,0:18:21.289,Default,,0,0,0,,outbreak a lot of folks are freaking out\N爆发很多人都吓坏了
+Dialogue: 0,0:18:21.470,0:18:23.580,Default,,0,0,0,,hold on I got a message\N坚持我收到一条消息
+Dialogue: 0,0:18:23.580,0:18:25.710,Default,,0,0,0,,what kind of outbreak are we talking\N我们正在谈论什么样的爆发
+Dialogue: 0,0:18:25.710,0:18:29.070,Default,,0,0,0,,disease of what details unknown Anderson\N疾病的细节未知安德森
+Dialogue: 0,0:18:29.070,0:18:30.780,Default,,0,0,0,,hopefully we'll get some good Intel soon\N希望我们能尽快得到一些好的情报
+Dialogue: 0,0:18:30.780,0:18:33.120,Default,,0,0,0,,till then head for the nearest tram Ivan\N然后前往最近的电车伊万
+Dialogue: 0,0:18:33.120,0:18:35.309,Default,,0,0,0,,wait to city where we need you copy that\N等待 到我们需要的城市 你复制
+Dialogue: 0,0:18:35.309,0:18:39.470,Default,,0,0,0,,bus what was that\N那辆公共汽车
+Dialogue: 0,0:18:39.470,0:18:42.690,Default,,0,0,0,,wrong number that Weaver said we're\N韦弗说我们
+Dialogue: 0,0:18:42.690,0:18:44.640,Default,,0,0,0,,having comm trouble unless I got lines\N遇到通信问题的错误号码是多少 除非我在
+Dialogue: 0,0:18:44.640,0:18:47.400,Default,,0,0,0,,crossed somewhere oz wants us to hang\N某个地方越过线路 oz 希望我们
+Dialogue: 0,0:18:47.400,0:18:49.140,Default,,0,0,0,,out at the tram hub wait for directions\N在电车枢纽
+Dialogue: 0,0:18:49.140,0:18:51.720,Default,,0,0,0,,great we get something to eat on the way\N处闲逛 方式
+Dialogue: 0,0:18:51.720,0:18:54.799,Default,,0,0,0,,I'm starving\N我饿
+Dialogue: 0,0:18:57.360,0:19:00.400,Default,,0,0,0,,sure you don't want something I'll pass\N确定你不想要的东西我会通过
+Dialogue: 0,0:19:00.400,0:19:02.710,Default,,0,0,0,,thanks I don't know how you eat that\N谢谢我不知道你怎么吃那些
+Dialogue: 0,0:19:02.710,0:19:05.860,Default,,0,0,0,,[ __ ] Sarah we're on a space station it's\N狗屎莎拉我们在空间站它
+Dialogue: 0,0:19:05.860,0:19:10.690,Default,,0,0,0,,not like anything we eat is fresh hold\N不像我们吃的任何东西都是新鲜的
+Dialogue: 0,0:19:10.690,0:19:23.800,Default,,0,0,0,,on what's all that about hmm holy [ __ ]\N坚持到底是怎么回事嗯 天哪
+Dialogue: 0,0:19:23.800,0:19:25.090,Default,,0,0,0,,what is that\N，CPD 是什么
+Dialogue: 0,0:19:25.090,0:19:32.320,Default,,0,0,0,,CPD get out of the way move you missed I\N让开你错过了我
+Dialogue: 0,0:19:32.320,0:19:34.390,Default,,0,0,0,,didn't miss that thing's took out three\N没有错过那个东西已经拿出三颗
+Dialogue: 0,0:19:34.390,0:19:36.870,Default,,0,0,0,,bullets\N子弹
+Dialogue: 0,0:19:37.179,0:19:39.970,Default,,0,0,0,,watch it I'm armed\N看它我武装了
+Dialogue: 0,0:19:39.970,0:19:44.289,Default,,0,0,0,,oh crap Sarah do something I lost my gun\N哦废话莎拉做点什么我丢了枪
+Dialogue: 0,0:19:44.289,0:19:45.960,Default,,0,0,0,,let's try something else\N让我们试试别的东西
+Dialogue: 0,0:19:45.960,0:19:48.960,Default,,0,0,0,,wait\N等等
+Dialogue: 0,0:19:53.120,0:19:56.390,Default,,0,0,0,,it worked\N它起作用了
+Dialogue: 0,0:19:59.590,0:20:04.030,Default,,0,0,0,,man what the hell is that\N伙计 该死的
+Dialogue: 0,0:20:06.250,0:20:11.000,Default,,0,0,0,,related to these guys maybe everybody on\N与这些人有关，也许电车上的每个人
+Dialogue: 0,0:20:11.000,0:20:13.690,Default,,0,0,0,,the tram now\N现在
+Dialogue: 0,0:20:18.110,0:20:23.179,Default,,0,0,0,,it's doping Tara come on\N都在服用兴奋剂 Tara 来吧，
+Dialogue: 0,0:20:25.340,0:20:30.110,Default,,0,0,0,,whoa everybody all right okay then\N哇，每个人都好吧，好吧，
+Dialogue: 0,0:20:30.110,0:20:32.480,Default,,0,0,0,,let's get out of here\N让我们离开这里
+Dialogue: 0,0:20:32.480,0:20:36.240,Default,,0,0,0,,de Lisle you there barely I think we\Nde Lisle 你那里几乎没有我认为我们
+Dialogue: 0,0:20:36.240,0:20:38.430,Default,,0,0,0,,found your outbreak big thing sharp\N发现你的爆发大东西锋利的
+Dialogue: 0,0:20:38.430,0:20:40.860,Default,,0,0,0,,teeth shrugs off bullets that's what I\N牙齿摆脱子弹这就是我
+Dialogue: 0,0:20:40.860,0:20:41.820,Default,,0,0,0,,was gonna tell you\N会告诉你
+Dialogue: 0,0:20:41.820,0:20:43.260,Default,,0,0,0,,we've had several reports from across\N我们有好几次 我来自
+Dialogue: 0,0:20:43.260,0:20:45.630,Default,,0,0,0,,the hall lighting is down in public\N大厅对面的报告 公共部门的照明已关闭
+Dialogue: 0,0:20:45.630,0:20:48.090,Default,,0,0,0,,sector 45 get over there and fix it\N45
+Dialogue: 0,0:20:48.090,0:20:48.630,Default,,0,0,0,,quick
+Dialogue: 0,0:20:48.630,0:20:50.400,Default,,0,0,0,,if this outbreak reaches that objective\N如果这次疫情达到该目标，请过去并快速修复它
+Dialogue: 0,0:20:50.400,0:20:52.110,Default,,0,0,0,,losing the lights will seriously hamper\N失去灯光将严重妨碍
+Dialogue: 0,0:20:52.110,0:21:00.680,Default,,0,0,0,,security who's that it's Hodgkins\N安全 这
+Dialogue: 0,0:21:00.680,0:21:03.900,Default,,0,0,0,,hostage situation in public sector 27\N是公共部门 27 的霍奇金斯人质事件
+Dialogue: 0,0:21:03.900,0:21:06.210,Default,,0,0,0,,really use your help I'll try but no\N真的需要你的帮助 我会 试试看，但不要
+Dialogue: 0,0:21:06.210,0:21:07.860,Default,,0,0,0,,promises it's got a situation of my own\N保证我有自己的情况，
+Dialogue: 0,0:21:07.860,0:21:11.520,Default,,0,0,0,,here come on we're heading to 45 we've\N拜托，我们正在前往 45，我们
+Dialogue: 0,0:21:11.520,0:21:13.530,Default,,0,0,0,,got a sector-wide lighting failure no\N遇到了整个部门的照明故障，
+Dialogue: 0,0:21:13.530,0:21:14.250,Default,,0,0,0,,wait\N不等了，
+Dialogue: 0,0:21:14.250,0:21:16.050,Default,,0,0,0,,my old partner just called wants me to\N我的老伙伴刚刚打电话要我
+Dialogue: 0,0:21:16.050,0:21:18.120,Default,,0,0,0,,help with a hostage situation in 27\N帮助解决 27 的人质事件
+Dialogue: 0,0:21:18.120,0:21:25.410,Default,,0,0,0,,where first what the hell happened while\N，首先是什么 我们在外面的时候发生了该死的事
+Dialogue: 0,0:21:25.410,0:21:28.650,Default,,0,0,0,,we were outside I have no idea but I do\N我不
+Dialogue: 0,0:21:28.650,0:21:31.350,Default,,0,0,0,,know this I'm hanging onto this plasma\N知道但我知道我挂在这台等离子
+Dialogue: 0,0:21:31.350,0:21:33.559,Default,,0,0,0,,cutter\N切割机
+Dialogue: 0,0:21:38.420,0:21:41.280,Default,,0,0,0,,did you see where it came from no idea\N上你看到它是从哪里来的不知道
+Dialogue: 0,0:21:41.280,0:21:42.810,Default,,0,0,0,,we just finished our shift and we're\N我们刚下完班我们正
+Dialogue: 0,0:21:42.810,0:21:44.670,Default,,0,0,0,,walking to the tram it's like it came\N步行去电车就像它来了一样
+Dialogue: 0,0:21:44.670,0:21:47.040,Default,,0,0,0,,out of the wall man what was it all they\N墙外的人，他们
+Dialogue: 0,0:21:47.040,0:21:49.020,Default,,0,0,0,,told us was it's an outbreak of some\N告诉我们的是什么，这是某种形式的爆发，
+Dialogue: 0,0:21:49.020,0:21:50.520,Default,,0,0,0,,kind which is a hell of an\N这是一种轻描淡写的地狱
+Dialogue: 0,0:21:50.520,0:21:51.180,Default,,0,0,0,,understatement
+Dialogue: 0,0:21:51.180,0:21:52.470,Default,,0,0,0,,well they probably don't want to panic\N好吧，他们可能不想让
+Dialogue: 0,0:21:52.470,0:21:54.930,Default,,0,0,0,,people yeah well maybe that wouldn't be\N人们恐慌是的，好吧，也许那不会
+Dialogue: 0,0:21:54.930,0:21:58.610,Default,,0,0,0,,so bad words gonna spread regardless\N那么糟糕的话无论如何都会传播
+Dialogue: 0,0:21:58.610,0:22:06.060,Default,,0,0,0,,this is our sector stop no I weren't\N这是  我们的部门停止不，我不是
+Dialogue: 0,0:22:06.060,0:22:07.920,Default,,0,0,0,,kidding about the lights even half the\N在开灯开玩笑，即使一半的
+Dialogue: 0,0:22:07.920,0:22:10.650,Default,,0,0,0,,auxiliaries are down so we better not\N辅助设备都坏了所以我们最好
+Dialogue: 0,0:22:10.650,0:22:13.170,Default,,0,0,0,,hang around where do you need to go the\N不要在你需要去的地方闲逛
+Dialogue: 0,0:22:13.170,0:22:15.120,Default,,0,0,0,,sector power hub it won't be easy to\N部门电源中心它不容易
+Dialogue: 0,0:22:15.120,0:22:17.310,Default,,0,0,0,,locate with the lights off it could be\N找到灯熄灭它可能会
+Dialogue: 0,0:22:17.310,0:22:19.380,Default,,0,0,0,,faster to take a maintenance vent no\N更快 去维修通风口 不，
+Dialogue: 0,0:22:19.380,0:22:20.010,Default,,0,0,0,,thanks\N谢谢
+Dialogue: 0,0:22:20.010,0:22:21.750,Default,,0,0,0,,if we're gonna get lost I'd prefer to be\N如果我们要迷路的话 我
+Dialogue: 0,0:22:21.750,0:22:28.670,Default,,0,0,0,,out in the open hold on what's that oh\N宁愿在露天举行 什么是什么 哦
+Dialogue: 0,0:22:28.670,0:22:33.120,Default,,0,0,0,,this doesn't sound good you're already\N这听起来不太好 你已经
+Dialogue: 0,0:22:33.120,0:22:35.510,Default,,0,0,0,,here\N在这里了
+Dialogue: 0,0:22:35.590,0:22:37.480,Default,,0,0,0,,maybe that maintenance of it wasn't such\N也许维护它不是
+Dialogue: 0,0:22:37.480,0:22:39.340,Default,,0,0,0,,a bad idea yeah I hear you\N这样 坏主意是的我听说你
+Dialogue: 0,0:22:39.340,0:22:43.090,Default,,0,0,0,,just hold on found one hold them off\N只是坚持发现一个
+Dialogue: 0,0:22:43.090,0:22:45.809,Default,,0,0,0,,while I get it open\N在我打开它时阻止它们
+Dialogue: 0,0:22:46.410,0:22:49.509,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:22:54.510,0:22:57.720,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:23:06.159,0:23:09.909,Default,,0,0,0,,how lost\N如何丢失
+Dialogue: 0,0:23:20.660,0:23:23.759,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:23:23.770,0:23:27.890,Default,,0,0,0,,laser radiation and high voltages ensure\N激光辐射和高压确保
+Dialogue: 0,0:23:27.890,0:23:33.460,Default,,0,0,0,,privacy is used before panel maintenance\N隐私在面板维护之前使用
+Dialogue: 0,0:23:37.360,0:23:43.600,Default,,0,0,0,,energy instability detected environment\N能源不稳定检测到环境
+Dialogue: 0,0:24:18.790,0:24:21.890,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:24:25.500,0:24:29.789,Default,,0,0,0,,[Music]\N[ 音乐]
+Dialogue: 0,0:24:36.040,0:24:39.290,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:24:44.420,0:24:48.230,Default,,0,0,0,,energy instability\N能量不稳定
+Dialogue: 0,0:24:59.650,0:25:02.819,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:25:24.710,0:25:27.779,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:25:30.190,0:25:32.900,Default,,0,0,0,,Oh death or blindness\N哦，死亡或失明
+Dialogue: 0,0:25:32.900,0:25:35.570,Default,,0,0,0,,only authorized engineers should access\N只有授权工程师才能访问
+Dialogue: 0,0:25:35.570,0:25:38.200,Default,,0,0,0,,this panel\N此面板
+Dialogue: 0,0:26:05.130,0:26:08.199,Default,,0,0,0,,[Music]
+Dialogue: 0,0:26:15.270,0:26:18.920,Default,,0,0,0,,power lost
+Dialogue: 0,0:26:33.230,0:26:36.600,Default,,0,0,0,,energy instability detected in five new
+Dialogue: 0,0:26:36.600,0:26:39.410,Default,,0,0,0,,hospitals
+Dialogue: 0,0:27:08.450,0:27:11.820,Default,,0,0,0,,energy instability detected in finally
+Dialogue: 0,0:27:11.820,0:27:14.390,Default,,0,0,0,,progress
+Dialogue: 0,0:27:24.310,0:27:27.410,Default,,0,0,0,,[Music]
+Dialogue: 0,0:27:38.520,0:27:41.770,Default,,0,0,0,,[Music]
+Dialogue: 0,0:27:42.030,0:27:46.670,Default,,0,0,0,,energy instability in primary power grid\N在小学 mary power grid
+Dialogue: 0,0:27:46.670,0:27:50.829,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,0:27:56.670,0:28:00.660,Default,,0,0,0,,energy insta\Nenergy insta
+Dialogue: 0,0:28:02.600,0:28:04.330,Default,,0,0,0,,you\Nyou
+Dialogue: 0,0:28:04.330,0:28:07.450,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,0:28:08.370,0:28:09.850,Default,,0,0,0,,it's open\Nit's open
+Dialogue: 0,0:28:09.850,0:28:14.530,Default,,0,0,0,,go sorry handsome private party where\Ngo sorry 英俊的私人派对
+Dialogue: 0,0:28:14.530,0:28:17.620,Default,,0,0,0,,does it spin go no clue honestly so long\N它在哪里旋转 老实说，
+Dialogue: 0,0:28:17.620,0:28:18.760,Default,,0,0,0,,as it's away from those things\N只要它远离那些
+Dialogue: 0,0:28:18.760,0:28:26.470,Default,,0,0,0,,I don't care is that you I thought it\N我不在乎的东西就是你 我以为
+Dialogue: 0,0:28:26.470,0:28:29.250,Default,,0,0,0,,was you\N是你
+Dialogue: 0,0:28:33.470,0:28:36.289,Default,,0,0,0,,I take it back and this wasn't such a\N我带走了 它回来了，这不是一个太晚的
+Dialogue: 0,0:28:36.289,0:28:36.860,Default,,0,0,0,,good idea\N好主意
+Dialogue: 0,0:28:36.860,0:28:42.590,Default,,0,0,0,,too late now just keep moving can you\N现在继续前进你能
+Dialogue: 0,0:28:42.590,0:28:47.360,Default,,0,0,0,,see where we are not yet wait\N看到我们还没有等待的地方
+Dialogue: 0,0:28:47.360,0:28:52.190,Default,,0,0,0,,oh great how did we even get this far we\N哦太棒了我们怎么会走到这一步我们
+Dialogue: 0,0:28:52.190,0:28:53.450,Default,,0,0,0,,must have been in the vents longer than\N一定比我想象的要在通风口待的时间更长
+Dialogue: 0,0:28:53.450,0:28:57.110,Default,,0,0,0,,I thought can I help you\N我能帮你吗
+Dialogue: 0,0:28:57.110,0:28:59.690,Default,,0,0,0,,no thanks we just took a wrong turn\N不，谢谢，我们只是在某个地方转错了方向
+Dialogue: 0,0:28:59.690,0:29:02.809,Default,,0,0,0,,somewhere sir there's a security\N，先生，
+Dialogue: 0,0:29:02.809,0:29:04.790,Default,,0,0,0,,situation throughout the sprawl is this\N整个蔓延区都存在安全问题，这个
+Dialogue: 0,0:29:04.790,0:29:06.860,Default,,0,0,0,,place secure do you have barricades a\N地方安全吗，你有路障吗，
+Dialogue: 0,0:29:06.860,0:29:09.650,Default,,0,0,0,,situation is that why our engineer\N情况是我们的工程师
+Dialogue: 0,0:29:09.650,0:29:11.960,Default,,0,0,0,,hasn't arrived you're expecting an\N没有到达的原因，你在等 CPD 的
+Dialogue: 0,0:29:11.960,0:29:15.440,Default,,0,0,0,,engineer from the CPD no a private\N工程师，不是私人
+Dialogue: 0,0:29:15.440,0:29:17.360,Default,,0,0,0,,contractor you should have been here\N承包商，你
+Dialogue: 0,0:29:17.360,0:29:18.460,Default,,0,0,0,,almost an hour ago\N差不多一个小时前
+Dialogue: 0,0:29:18.460,0:29:21.049,Default,,0,0,0,,to check our security measures in fact\N就应该来这里检查我们的安全措施事实上
+Dialogue: 0,0:29:21.049,0:29:22.850,Default,,0,0,0,,well then it's your lucky day because\N好吧那么今天是你的幸运日因为
+Dialogue: 0,0:29:22.850,0:29:24.230,Default,,0,0,0,,you're probably going to need them lead\N你可能需要他们
+Dialogue: 0,0:29:24.230,0:29:26.990,Default,,0,0,0,,on Franco we really don't have to\N带领佛朗哥我们真的不需要
+Dialogue: 0,0:29:26.990,0:29:28.400,Default,,0,0,0,,there's still people that need our help\N还有人需要我们的帮助
+Dialogue: 0,0:29:28.400,0:29:30.750,Default,,0,0,0,,cinema\N电影院
+Dialogue: 0,0:29:30.750,0:29:33.929,Default,,0,0,0,,so what's the problem we ran a drill of\N所以这是什么 我们的问题
+Dialogue: 0,0:29:33.929,0:29:35.730,Default,,0,0,0,,the security shields a couple of weeks\N几周前对安全防护罩进行了一次演练，发现了
+Dialogue: 0,0:29:35.730,0:29:39.510,Default,,0,0,0,,ago and several failed shields what's so\N几个失效的防护罩，这是非常
+Dialogue: 0,0:29:39.510,0:29:41.039,Default,,0,0,0,,valuable you need to shut the place down\N有价值的，你需要关闭这个地方，
+Dialogue: 0,0:29:41.039,0:29:44.159,Default,,0,0,0,,like that this isn't just a church\N就像这样，这不仅仅是一个教会
+Dialogue: 0,0:29:44.159,0:29:48.090,Default,,0,0,0,,officer we're also a mausoleum entrusted\N官员，我们也是一个陵墓，
+Dialogue: 0,0:29:48.090,0:29:49.470,Default,,0,0,0,,with the care of loved ones who await\N受托照顾亲人
+Dialogue: 0,0:29:49.470,0:29:53.880,Default,,0,0,0,,the next life oh Jesus you've never seen\N等待下辈子 哦，耶稣，你从来没有
+Dialogue: 0,0:29:53.880,0:29:56.309,Default,,0,0,0,,a Unitologist mausoleum before you\N见过 Unitologist 陵墓，在你
+Dialogue: 0,0:29:56.309,0:29:59.789,Default,,0,0,0,,should it's something else go take a\N应该它之前，这是别的东西，
+Dialogue: 0,0:29:59.789,0:30:03.500,Default,,0,0,0,,look around while I do this please yes\N请在我这样做的时候四处看看，是的，
+Dialogue: 0,0:30:03.500,0:30:05.940,Default,,0,0,0,,many visitors find the crypt most\N许多游客发现地穴最
+Dialogue: 0,0:30:05.940,0:30:11.340,Default,,0,0,0,,interesting you sure absolutely go on\N有趣，你肯定会继续
+Dialogue: 0,0:30:11.340,0:30:20.159,Default,,0,0,0,,this could take a while they see\N下去，他们可能需要一段时间才能看到
+Dialogue: 0,0:30:20.159,0:30:23.690,Default,,0,0,0,,connection approved\N连接已获准
+Dialogue: 0,0:30:24.830,0:30:37.279,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:30:42.190,0:30:44.420,Default,,0,0,0,,[Music]\N[音乐
+Dialogue: 0,0:30:44.420,0:30:48.300,Default,,0,0,0,,under subroutine compromised preparing\N] 子程序受损准备
+Dialogue: 0,0:30:48.300,0:30:51.050,Default,,0,0,0,,adjective 1\N形容词 1
+Dialogue: 0,0:30:54.360,0:31:02.729,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:31:04.290,0:31:08.130,Default,,0,0,0,,transferring to 17\N转移到 17
+Dialogue: 0,0:31:14.240,0:31:17.509,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:31:21.820,0:31:24.800,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:31:24.800,0:31:28.940,Default,,0,0,0,,danger system compromised initiating\N危险系统受损启动
+Dialogue: 0,0:31:28.940,0:31:43.460,Default,,0,0,0,,subroutines separation volunteer\N子程序分离志愿者
+Dialogue: 0,0:31:43.460,0:31:46.710,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:31:51.910,0:31:55.929,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:31:55.929,0:32:01.370,Default,,0,0,0,,subroutine quarantined transferring\N子程序隔离转移
+Dialogue: 0,0:32:01.370,0:32:04.269,Default,,0,0,0,,controls TVs\N控制电视
+Dialogue: 0,0:32:06.750,0:32:08.410,Default,,0,0,0,,there you go\N在那里你
+Dialogue: 0,0:32:08.410,0:32:11.860,Default,,0,0,0,,all online and operational anything else\N全部在线和 操作
+Dialogue: 0,0:32:11.860,0:32:14.140,Default,,0,0,0,,you need doing actually there is\N你需要做的任何其他事情实际上有
+Dialogue: 0,0:32:14.140,0:32:24.390,Default,,0,0,0,,something oh man this is just so wrong\N一些东西哦伙计这太错误了
+Dialogue: 0,0:32:25.100,0:32:27.940,Default,,0,0,0,,screw this\N螺丝这个
+Dialogue: 0,0:32:32.970,0:32:37.200,Default,,0,0,0,,hey pretty incredible huh that's one way\N嘿非常不可思议哈这是
+Dialogue: 0,0:32:37.200,0:32:39.030,Default,,0,0,0,,to describe it what's going on back\N描述它的一种方式 后面
+Dialogue: 0,0:32:39.030,0:32:43.130,Default,,0,0,0,,there some kind of funeral exactly yes\N发生了什么 某种葬礼 确实是的
+Dialogue: 0,0:32:43.130,0:32:45.510,Default,,0,0,0,,they've got kids with them you should\N他们有孩子了 你应该
+Dialogue: 0,0:32:45.510,0:32:46.650,Default,,0,0,0,,get those shields down while you still\N在你还可以的时候把那些防护罩放下
+Dialogue: 0,0:32:46.650,0:32:50.910,Default,,0,0,0,,can but wait till we're gone okay come\N但是等到我们走了 好吧
+Dialogue: 0,0:32:50.910,0:32:53.730,Default,,0,0,0,,on let's go just a minute I want to run\N来吧 让我们走
+Dialogue: 0,0:32:53.730,0:32:55.200,Default,,0,0,0,,a diagnostic on their terminals make\N一会儿 他们的终端
+Dialogue: 0,0:32:55.200,0:32:57.090,Default,,0,0,0,,sure everything's okay why wouldn't it\N确保一切正常为什么
+Dialogue: 0,0:32:57.090,0:32:59.550,Default,,0,0,0,,be the shield's not working got me\N不是防护罩不起作用让我
+Dialogue: 0,0:32:59.550,0:33:01.230,Default,,0,0,0,,thinking about the virus possibility I\N想到我提到的病毒可能性
+Dialogue: 0,0:33:01.230,0:33:03.060,Default,,0,0,0,,mentioned I want to make sure they're\N我想确保他们
+Dialogue: 0,0:33:03.060,0:33:07.730,Default,,0,0,0,,not infected all right just make it fast\N没有被感染只是让它快速
+Dialogue: 0,0:33:12.500,0:33:16.820,Default,,0,0,0,,hacking attempt detected\N黑客尝试检测到
+Dialogue: 0,0:34:10.260,0:34:12.340,Default,,0,0,0,,isolation procedure\N隔离程序
+Dialogue: 0,0:34:12.340,0:34:14.910,Default,,0,0,0,,trigger\N触发
+Dialogue: 0,0:34:41.489,0:34:42.560,Default,,0,0,0,,you\N你
+Dialogue: 0,0:34:42.560,0:34:46.690,Default,,0,0,0,,[Music]\N[音乐 ]
+Dialogue: 0,0:34:46.690,0:34:49.790,Default,,0,0,0,,seems clean you're good to go\N看起来很干净你很高兴去
+Dialogue: 0,0:34:49.790,0:34:52.609,Default,,0,0,0,,Thank You officer may the blessings of\N谢谢你官员愿
+Dialogue: 0,0:34:52.609,0:34:55.629,Default,,0,0,0,,the church light your path into eternity\N教会的祝福照亮你通往永恒的道路
+Dialogue: 0,0:34:55.629,0:34:58.250,Default,,0,0,0,,will passed unless the church can\N将会过去除非教会能
+Dialogue: 0,0:34:58.250,0:34:59.630,Default,,0,0,0,,somehow salt the problems we have right\N以某种方式解决我们现在遇到的问题
+Dialogue: 0,0:34:59.630,0:35:00.080,Default,,0,0,0,,now
+Dialogue: 0,0:35:00.080,0:35:03.050,Default,,0,0,0,,I doubt it can save our souls trapped\N我怀疑它能拯救我们
+Dialogue: 0,0:35:03.050,0:35:04.640,Default,,0,0,0,,like a carnival in here\N像狂欢节一样被困在这里的灵魂
+Dialogue: 0,0:35:04.640,0:35:07.520,Default,,0,0,0,,CPD coming through clear the way please\NCPD 开道
+Dialogue: 0,0:35:07.520,0:35:10.030,Default,,0,0,0,,are you cops what the hell's going on\N请你是警察吗 到底发生了
+Dialogue: 0,0:35:10.030,0:35:12.830,Default,,0,0,0,,look we'll fix the lighting if we can\N什么 看 我们会修好照明 如果
+Dialogue: 0,0:35:12.830,0:35:14.900,Default,,0,0,0,,just get through to the power hub how\N我们能通过电源枢纽 谈论照明怎么样
+Dialogue: 0,0:35:14.900,0:35:16.520,Default,,0,0,0,,about talking about the lighting there's
+Dialogue: 0,0:35:16.520,0:35:18.320,Default,,0,0,0,,people dying around here nobody knows\N人们正在死去 在这里没人知道
+Dialogue: 0,0:35:18.320,0:35:21.290,Default,,0,0,0,,why hey calm down we're in the dark just\N为什么嘿冷静下来我们和你一样在黑暗中
+Dialogue: 0,0:35:21.290,0:35:23.060,Default,,0,0,0,,like you nobody's sure what's going on\N没人知道发生了什么
+Dialogue: 0,0:35:23.060,0:35:26.950,Default,,0,0,0,,okay now please let us through\N好吧现在请让我们通过
+Dialogue: 0,0:35:27.010,0:35:30.010,Default,,0,0,0,,[ __ ]\N狗屎
+Dialogue: 0,0:35:30.770,0:35:33.180,Default,,0,0,0,,where's the power hub it's right over\N电源中心在哪里它就在
+Dialogue: 0,0:35:33.180,0:35:33.599,Default,,0,0,0,,here
+Dialogue: 0,0:35:33.599,0:35:37.819,Default,,0,0,0,,come on get to work I'll cover you\N这里开始工作我会弥补你
+Dialogue: 0,0:35:41.250,0:35:45.000,Default,,0,0,0,,error in system operation\N的系统错误 操作
+Dialogue: 0,0:35:45.000,0:35:48.139,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:35:52.650,0:35:55.739,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:36:03.049,0:36:06.049,Default,,0,0,0,,lost\N失去
+Dialogue: 0,0:36:07.720,0:36:10.780,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:36:40.180,0:36:44.760,Default,,0,0,0,,basic radiation and high voltages\N基本辐射和高压
+Dialogue: 0,0:37:25.810,0:37:28.929,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:37:29.170,0:37:33.010,Default,,0,0,0,,energy instability\N能量不稳定
+Dialogue: 0,0:37:51.769,0:37:56.359,Default,,0,0,0,,ensure prophecy is used\N确保预言被使用
+Dialogue: 0,0:38:05.530,0:38:09.370,Default,,0,0,0,,energy instability\N能量不稳定
+Dialogue: 0,0:38:16.030,0:38:19.149,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:38:23.470,0:38:27.300,Default,,0,0,0,,energy instability\N能量不稳定
+Dialogue: 0,0:38:38.660,0:38:41.880,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:38:44.530,0:38:47.589,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:39:11.160,0:39:12.910,Default,,0,0,0,,about time\N关于时间
+Dialogue: 0,0:39:12.910,0:39:16.990,Default,,0,0,0,,what's the situation they've gone for\N他们已经走了什么情况
+Dialogue: 0,0:39:16.990,0:39:19.150,Default,,0,0,0,,now it's getting worse\N现在它是 更糟的是，
+Dialogue: 0,0:39:19.150,0:39:20.880,Default,,0,0,0,,we're just running around in circles\N我们只是在原地打转
+Dialogue: 0,0:39:20.880,0:39:25.930,Default,,0,0,0,,Weaver you there where are you I just\NWeaver 你在那里，你在哪里 我刚刚
+Dialogue: 0,0:39:25.930,0:39:27.610,Default,,0,0,0,,fixed the lighting in 45 but the\N将照明固定在 45，但
+Dialogue: 0,0:39:27.610,0:39:31.060,Default,,0,0,0,,outbreaks reach to you already multiple\N疫情已经蔓延到你
+Dialogue: 0,0:39:31.060,0:39:32.920,Default,,0,0,0,,sectors in the area city of reported had\N所在地区的多个部门 据报道，该地区的城市已经
+Dialogue: 0,0:39:32.920,0:39:39.420,Default,,0,0,0,,outbreaks so what now ourselves meantime\N爆发疫情，所以现在我们自己同时
+Dialogue: 0,0:39:39.810,0:39:42.460,Default,,0,0,0,,you know where we should go the sector\N你知道我们应该在哪里 去区
+Dialogue: 0,0:39:42.460,0:39:45.640,Default,,0,0,0,,hospital are you injured no no it\N医院你受伤了吗不不
+Dialogue: 0,0:39:45.640,0:39:48.490,Default,,0,0,0,,look we're useless out here but people\N看起来我们在这里没用但是
+Dialogue: 0,0:39:48.490,0:39:49.780,Default,,0,0,0,,are gonna go to the hospital for help\N人们会去医院寻求
+Dialogue: 0,0:39:49.780,0:39:51.760,Default,,0,0,0,,and if there's an evacuation it's one of\N帮助如果有疏散这是
+Dialogue: 0,0:39:51.760,0:39:53.590,Default,,0,0,0,,the first places they'll pick up yeah\N他们会接手的第一批地方之一是的
+Dialogue: 0,0:39:53.590,0:39:54.790,Default,,0,0,0,,you're right\N你是对的
+Dialogue: 0,0:39:54.790,0:39:57.400,Default,,0,0,0,,screw Weaver let's take a tram to the\Nscrew Weaver 让我们坐电车到
+Dialogue: 0,0:39:57.400,0:40:02.740,Default,,0,0,0,,inner rim you know that's going to go\N内圈 你知道那会
+Dialogue: 0,0:40:02.740,0:40:04.570,Default,,0,0,0,,right through more of those things I'll\N直接穿过更多的东西 我会
+Dialogue: 0,0:40:04.570,0:40:06.370,Default,,0,0,0,,protect you I promise\N保护你 我保证
+Dialogue: 0,0:40:06.370,0:40:08.650,Default,,0,0,0,,what's the other option you cross the\N还有什么其他选择 你越过
+Dialogue: 0,0:40:08.650,0:40:10.150,Default,,0,0,0,,rim and go through the inverted City\N篮圈并穿过倒置的 City
+Dialogue: 0,0:40:10.150,0:40:12.130,Default,,0,0,0,,Weaver only said the reports were coming\NWeaver 只是说报告即将到来
+Dialogue: 0,0:40:12.130,0:40:14.350,Default,,0,0,0,,in from the up right city so maybe it's\N从右上角的城市进来所以也许那里
+Dialogue: 0,0:40:14.350,0:40:16.000,Default,,0,0,0,,not as bad down there but it'll take\N没那么糟糕但它会花
+Dialogue: 0,0:40:16.000,0:40:18.520,Default,,0,0,0,,twice as long slow but alive sounds a\N两倍的时间慢但活着听起来
+Dialogue: 0,0:40:18.520,0:40:21.900,Default,,0,0,0,,lot better than fast but dead\N比快但死了要好得多
+Dialogue: 0,0:40:22.740,0:40:29.120,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:40:29.120,0:40:32.700,Default,,0,0,0,,all right then let's go for it no\N好吧那么让我们开始吧不要
+Dialogue: 0,0:40:32.700,0:40:36.350,Default,,0,0,0,,looking back damn straight\N回头该死的直接
+Dialogue: 0,0:40:38.939,0:40:42.149,Default,,0,0,0,,let's just hope these things are working\N让我们 希望这些东西能正常工作
+Dialogue: 0,0:40:42.149,0:40:43.389,Default,,0,0,0,,CPD\NCPD
+Dialogue: 0,0:40:43.389,0:40:44.799,Default,,0,0,0,,we need to get across the rim what's the\N我们需要穿过边缘
+Dialogue: 0,0:40:44.799,0:40:47.409,Default,,0,0,0,,fastest route the maintenance elevator\N维护电梯
+Dialogue: 0,0:40:47.409,0:40:49.899,Default,,0,0,0,,skips the tourist stops but you'll need\N跳过旅游站的最快路线是什么 但你需要
+Dialogue: 0,0:40:49.899,0:40:54.749,Default,,0,0,0,,engineers clearance not a problem Thanks\N工程师许可 不是
+Dialogue: 0,0:40:56.729,0:41:02.309,Default,,0,0,0,,all good yep inverted City here we come
+Dialogue: 0,0:41:03.089,0:41:05.499,Default,,0,0,0,,you think folks on that side call us the\N问题 我们
+Dialogue: 0,0:41:05.499,0:41:08.469,Default,,0,0,0,,inverted City I mean we're in space down\N倒置的城市我的意思是我们在
+Dialogue: 0,0:41:08.469,0:41:10.630,Default,,0,0,0,,is where your feet are right can't say\N太空中你的脚是正确的不能说
+Dialogue: 0,0:41:10.630,0:41:11.919,Default,,0,0,0,,I've ever really thought about it and\N我真的想过它
+Dialogue: 0,0:41:11.919,0:41:16.809,Default,,0,0,0,,maybe now isn't the best time either wow\N也许现在不是最好的时间哇
+Dialogue: 0,0:41:16.809,0:41:18.999,Default,,0,0,0,,I've only taken the public elevator\N我以前只乘坐过公共电梯
+Dialogue: 0,0:41:18.999,0:41:19.529,Default,,0,0,0,,before
+Dialogue: 0,0:41:19.529,0:41:22.509,Default,,0,0,0,,yeah I've been down this way before hell\N是的，我有蜜蜂 在
+Dialogue: 0,0:41:22.509,0:41:25.769,Default,,0,0,0,,of a change from topside huh\N从顶部发生变化之前沿着这条路走吧
+Dialogue: 0,0:41:28.920,0:41:32.220,Default,,0,0,0,,you hear that oh god don't tell me\N你听到哦上帝不要告诉我
+Dialogue: 0,0:41:32.220,0:41:33.110,Default,,0,0,0,,they're in here too\N他们也在这里
+Dialogue: 0,0:41:33.110,0:41:35.760,Default,,0,0,0,,no it's it sounds like someone's calling\N不这听起来像是有人在呼唤
+Dialogue: 0,0:41:35.760,0:41:41.820,Default,,0,0,0,,us hey down here come on quick what the\N我们嘿在这里快点快点到底发生了
+Dialogue: 0,0:41:41.820,0:41:44.520,Default,,0,0,0,,hell what's going on where have you been\N什么事在哪里有 你来了
+Dialogue: 0,0:41:44.520,0:41:47.640,Default,,0,0,0,,you're 15 minutes late I think you guys\N你迟到了 15 分钟 我想你们
+Dialogue: 0,0:41:47.640,0:41:49.080,Default,,0,0,0,,have us confused with someone else\N把我们和其他人混淆了
+Dialogue: 0,0:41:49.080,0:41:51.450,Default,,0,0,0,,who are you waiting for us systems\N你在等我们 系统
+Dialogue: 0,0:41:51.450,0:41:54.150,Default,,0,0,0,,engineer call this in a half hour ago\N工程师在半小时前打电话给这个
+Dialogue: 0,0:41:54.150,0:41:56.250,Default,,0,0,0,,not me I was just passing through but\N不是我 我只是路过 但
+Dialogue: 0,0:41:56.250,0:41:58.050,Default,,0,0,0,,I'll take a look what's the problem\N我会看看有什么问题
+Dialogue: 0,0:41:58.050,0:41:59.820,Default,,0,0,0,,the graphs shutting down some idiot\N关闭一些白痴的
+Dialogue: 0,0:41:59.820,0:42:01.770,Default,,0,0,0,,overrode an array of fail-safes over on\N图表覆盖了岩石上的一系列故障保险
+Dialogue: 0,0:42:01.770,0:42:03.420,Default,,0,0,0,,the rock and the generators are going\N装置，发电机将
+Dialogue: 0,0:42:03.420,0:42:05.880,Default,,0,0,0,,into emergency hibernation wait\N进入紧急休眠状态
+Dialogue: 0,0:42:05.880,0:42:09.180,Default,,0,0,0,,the gravity generators as in the actual\N等待重力发电机，就像
+Dialogue: 0,0:42:09.180,0:42:11.070,Default,,0,0,0,,for real artificial [ __ ] gravity\N真正的人造他妈的重力
+Dialogue: 0,0:42:11.070,0:42:14.670,Default,,0,0,0,,generators yeah it's not good why isn't\N发电机一样，是的，这不好，为什么
+Dialogue: 0,0:42:14.670,0:42:15.990,Default,,0,0,0,,there a whole team down here working on\N没有一个完整的 在这里工作的团队
+Dialogue: 0,0:42:15.990,0:42:17.670,Default,,0,0,0,,this Hey you're looking at it there's\N嘿，你在看它，
+Dialogue: 0,0:42:17.670,0:42:19.080,Default,,0,0,0,,supposed to be another dozen guys here\N这里应该还有十几个人，
+Dialogue: 0,0:42:19.080,0:42:21.390,Default,,0,0,0,,but nobody else made it all right well\N但没有其他人让
+Dialogue: 0,0:42:21.390,0:42:22.890,Default,,0,0,0,,just calm down all right these\N一切都好起来，冷静下来，好吧，这些
+Dialogue: 0,0:42:22.890,0:42:23.580,Default,,0,0,0,,fail-safes\N故障保险
+Dialogue: 0,0:42:23.580,0:42:24.870,Default,,0,0,0,,are they actually important to the\N装置实际上对
+Dialogue: 0,0:42:24.870,0:42:26.640,Default,,0,0,0,,gravity can generate or operate without\N重力产生 o 很重要 你在没有它们的情况下运行
+Dialogue: 0,0:42:26.640,0:42:29.520,Default,,0,0,0,,them yeah sure but the system sees all\N是的，但是系统看到
+Dialogue: 0,0:42:29.520,0:42:31.230,Default,,0,0,0,,this other [ __ ] going red and thinks\N所有其他狗屎都变红了，并认为
+Dialogue: 0,0:42:31.230,0:42:32.760,Default,,0,0,0,,we're shutting the sprawl down or\N我们正在关闭蔓延或
+Dialogue: 0,0:42:32.760,0:42:33.150,Default,,0,0,0,,something
+Dialogue: 0,0:42:33.150,0:42:35.310,Default,,0,0,0,,these artificial gravity and we might as\N这些人造重力的东西，我们最好将
+Dialogue: 0,0:42:35.310,0:42:36.180,Default,,0,0,0,,well shut it all down\N其全部关闭
+Dialogue: 0,0:42:36.180,0:42:38.310,Default,,0,0,0,,can you imagine those creatures floating\N你能想象那些生物随心所欲地漂浮
+Dialogue: 0,0:42:38.310,0:42:40.770,Default,,0,0,0,,around wherever they like I know but\N吗我 知道但
+Dialogue: 0,0:42:40.770,0:42:42.570,Default,,0,0,0,,don't panic all we actually need to do\N不要恐慌我们真正需要做的
+Dialogue: 0,0:42:42.570,0:42:44.280,Default,,0,0,0,,is convince the graph system those fail\N就是说服图形系统那些故障
+Dialogue: 0,0:42:44.280,0:42:46.530,Default,,0,0,0,,safes are back in place right I guess\N保险柜回到原位我想
+Dialogue: 0,0:42:46.530,0:42:49.440,Default,,0,0,0,,you can do that I'll certainly do my\N你可以做到我一定会尽我
+Dialogue: 0,0:42:49.440,0:43:00.720,Default,,0,0,0,,best data connection approved\N最大的数据连接批准
+Dialogue: 0,0:43:00.720,0:43:26.690,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:43:26.690,0:43:29.520,Default,,0,0,0,,vandalism detected in ground control\N在地面控制网格中检测到破坏行为
+Dialogue: 0,0:43:29.520,0:43:34.760,Default,,0,0,0,,grid CPG security has been notified\NCPG 安全已收到通知
+Dialogue: 0,0:43:38.130,0:43:45.010,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:43:45.010,0:43:49.960,Default,,0,0,0,,new subroutine access granted\N新子程序访问权限已获准
+Dialogue: 0,0:43:50.410,0:44:02.749,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:44:06.390,0:44:09.350,Default,,0,0,0,,new subroutine access granted\N新子程序访问权限已获准
+Dialogue: 0,0:44:09.350,0:44:21.740,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:44:21.740,0:44:24.500,Default,,0,0,0,,transferring to 70\N转移到 70
+Dialogue: 0,0:44:24.500,0:44:39.889,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:44:44.810,0:44:48.599,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:44:50.520,0:44:55.720,Default,,0,0,0,,danger system compromised initiating 17\N危险系统受损启动 17
+Dialogue: 0,0:44:55.720,0:44:58.500,Default,,0,0,0,,separation\N分离
+Dialogue: 0,0:44:58.500,0:45:05.910,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:45:05.910,0:45:10.630,Default,,0,0,0,,subroutine quarantined authorized\N子程序被隔离授权
+Dialogue: 0,0:45:10.630,0:45:13.720,Default,,0,0,0,,engineer access detective shutting down\N工程师访问侦探关闭
+Dialogue: 0,0:45:13.720,0:45:17.460,Default,,0,0,0,,faithful security response\N忠实安全 只要
+Dialogue: 0,0:45:18.099,0:45:21.650,Default,,0,0,0,,there you go will it keep as long as
+Dialogue: 0,0:45:21.650,0:45:23.859,Default,,0,0,0,,those fail-safes come back on soon yeah\N那些故障保险装置很快恢复正常，它就会一直存在吗是的，
+Dialogue: 0,0:45:23.859,0:45:26.209,Default,,0,0,0,,we should be going got a lot of ground\N我们应该有很多基础
+Dialogue: 0,0:45:26.209,0:45:26.749,Default,,0,0,0,,to cover\N可以覆盖，
+Dialogue: 0,0:45:26.749,0:45:29.359,Default,,0,0,0,,thanks man is it really as crazy out\N谢谢，伙计，是吗 那里真的很疯狂
+Dialogue: 0,0:45:29.359,0:45:33.339,Default,,0,0,0,,there as we've been hearing worse\N，因为我们一直听到更糟糕的
+Dialogue: 0,0:45:33.550,0:45:35.470,Default,,0,0,0,,flip chambers coming up check your\N翻转室出现检查你的
+Dialogue: 0,0:45:35.470,0:45:36.820,Default,,0,0,0,,pockets and hold on to something\N口袋并抓住一些东西
+Dialogue: 0,0:45:36.820,0:45:42.310,Default,,0,0,0,,god I hate this part well you were\N上帝我讨厌这部分好吧你在
+Dialogue: 0,0:45:42.310,0:45:43.720,Default,,0,0,0,,working back there did you see what\N那里工作你看到
+Dialogue: 0,0:45:43.720,0:45:45.310,Default,,0,0,0,,happened to the fail-safes was it that\N故障保险发生了什么事是你的
+Dialogue: 0,0:45:45.310,0:45:48.190,Default,,0,0,0,,virus you mentioned no it was deliberate\N病毒 没有提到，这是故意的，
+Dialogue: 0,0:45:48.190,0:45:50.200,Default,,0,0,0,,but done remotely from somewhere over on\N而是从岩石上的某个地方远程完成的，
+Dialogue: 0,0:45:50.200,0:45:53.290,Default,,0,0,0,,the rock a miner that's insane\N一个疯狂的矿工，
+Dialogue: 0,0:45:53.290,0:45:55.780,Default,,0,0,0,,why would they do that more important\N为什么他们会做更重要的事情
+Dialogue: 0,0:45:55.780,0:45:57.850,Default,,0,0,0,,who could get away with it there's no\N谁可以逃脱它没有
+Dialogue: 0,0:45:57.850,0:45:58.869,Default,,0,0,0,,way you could pull that without
+Dialogue: 0,0:45:58.869,0:46:00.310,Default,,0,0,0,,Authority or someone in authority\N权威或权威人士
+Dialogue: 0,0:46:00.310,0:46:01.480,Default,,0,0,0,,backing you up\N支持你，你不可能把
+Dialogue: 0,0:46:01.480,0:46:06.040,Default,,0,0,0,,it stinks all right where the hell is\N它拉出来，这一切都很糟糕 就在这该死的
+Dialogue: 0,0:46:06.040,0:46:09.100,Default,,0,0,0,,everybody no idea let's just keep moving\N每个人都不知道让我们继续前进
+Dialogue: 0,0:46:09.100,0:46:13.420,Default,,0,0,0,,okay I don't come down here much but\N好吧我不常来这里
+Dialogue: 0,0:46:13.420,0:46:16.869,Default,,0,0,0,,this isn't normal is it absolutely not\N但这不正常是不是它绝对不是
+Dialogue: 0,0:46:16.869,0:46:19.300,Default,,0,0,0,,invert it's not as densely populated as\N倒置它不像直立那样人口稠密
+Dialogue: 0,0:46:19.300,0:46:22.480,Default,,0,0,0,,upright but this is crazy Weaver you\N但这是疯狂的Weaver你
+Dialogue: 0,0:46:22.480,0:46:25.829,Default,,0,0,0,,there [ __ ]\N在那里狗屎
+Dialogue: 0,0:46:25.829,0:46:31.079,Default,,0,0,0,,oh no inside that school CBD we're\N哦没有里面 那所学校的中央商务区我们
+Dialogue: 0,0:46:31.079,0:46:35.940,Default,,0,0,0,,coming in Christ look at this now we\N在基督里来了看看这个现在我们
+Dialogue: 0,0:46:35.940,0:46:37.140,Default,,0,0,0,,know why they didn't get many outbreak\N知道为什么他们没有在这里得到很多爆发
+Dialogue: 0,0:46:37.140,0:46:38.789,Default,,0,0,0,,reports down here nobody left to call\N报告没有人留下来给
+Dialogue: 0,0:46:38.789,0:46:41.089,Default,,0,0,0,,them in\N他们打电话在
+Dialogue: 0,0:46:44.710,0:46:47.240,Default,,0,0,0,,classrooms are empty well empty of\N教室里空荡荡的，
+Dialogue: 0,0:46:47.240,0:46:52.450,Default,,0,0,0,,anything alive whoa hold on panic room\N没有任何活着的东西哇哇哇哇哇哇哇哇哇哇哇哇哇哇哇哇哇哇哇哇
+Dialogue: 0,0:46:52.450,0:46:58.210,Default,,0,0,0,,hey anybody in there this is a CPD hello\N嘿嘿，里面有人这是 CPD 你好
+Dialogue: 0,0:46:58.210,0:47:01.580,Default,,0,0,0,,[ __ ] could have been tripped by mistake\N狗屎可能被错误绊倒了
+Dialogue: 0,0:47:01.580,0:47:03.440,Default,,0,0,0,,we should leave it but what if there\N我们应该离开它但是如果
+Dialogue: 0,0:47:03.440,0:47:05.660,Default,,0,0,0,,really is someone in there then they're\N真的有人在那里那么他们
+Dialogue: 0,0:47:05.660,0:47:07.010,Default,,0,0,0,,a hell of a lot safer than they would be\N比他们在这里要安全得多
+Dialogue: 0,0:47:07.010,0:47:09.560,Default,,0,0,0,,out here and what if they need medical\N，如果他们 需要
+Dialogue: 0,0:47:09.560,0:47:12.500,Default,,0,0,0,,attention what if it's just kids with no\N就医怎么办 如果只有孩子没有
+Dialogue: 0,0:47:12.500,0:47:14.810,Default,,0,0,0,,adults we can't just leave them and if\N大人我们不能就这样离开他们如果
+Dialogue: 0,0:47:14.810,0:47:16.250,Default,,0,0,0,,it's empty we can just reseal it\N它是空的我们可以之后重新密封它
+Dialogue: 0,0:47:16.250,0:47:20.810,Default,,0,0,0,,afterwards right all right but I say\N好吧好吧但我说
+Dialogue: 0,0:47:20.810,0:47:23.470,Default,,0,0,0,,this is a bad idea\N这是一个坏主意
+Dialogue: 0,0:47:26.410,0:47:28.180,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:47:28.180,0:47:32.410,Default,,0,0,0,,link initiated\N链接已启动
+Dialogue: 0,0:47:54.680,0:47:59.870,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:48:28.290,0:48:33.960,Default,,0,0,0,,alert unauthorized access in progress\N警告未经授权的访问 进行
+Dialogue: 0,0:49:56.770,0:50:00.070,Default,,0,0,0,,detective in primary control group CPG\N中 主要控制组中的侦探 CPG
+Dialogue: 0,0:50:00.070,0:50:02.640,Default,,0,0,0,,security
+Dialogue: 0,0:50:56.000,0:50:59.390,Default,,0,0,0,,in control\N安全控制
+Dialogue: 0,0:51:41.570,0:51:46.260,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:51:57.579,0:52:00.849,Default,,0,0,0,,system shutdown\N系统关闭
+Dialogue: 0,0:52:01.960,0:52:06.380,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:52:48.890,0:52:52.100,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:53:00.820,0:53:02.670,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:53:02.670,0:53:06.990,Default,,0,0,0,,hacking attempt detected\N检测到黑客企图
+Dialogue: 0,0:53:15.450,0:53:18.580,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:53:24.830,0:53:28.770,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:53:32.810,0:53:35.810,Default,,0,0,0,,system\N系统
+Dialogue: 0,0:55:55.329,0:55:58.329,Default,,0,0,0,,No\N无
+Dialogue: 0,0:56:49.930,0:56:54.029,Default,,0,0,0,,critical damage detective\N严重损坏侦探
+Dialogue: 0,0:57:18.599,0:57:21.599,Default,,0,0,0,,60%\N60%
+Dialogue: 0,0:57:26.410,0:57:32.260,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:57:32.260,0:57:36.350,Default,,0,0,0,,hello anyone in there it's okay\N你好那里的任何人它没关系
+Dialogue: 0,0:57:36.350,0:57:45.170,Default,,0,0,0,,the coast is clear I don't even want to\N海岸很干净，我什至
+Dialogue: 0,0:57:45.170,0:57:49.360,Default,,0,0,0,,look oh god Franco it's\N不想看哦，天哪，佛朗哥，
+Dialogue: 0,0:57:49.360,0:57:55.060,Default,,0,0,0,,there were dozens of kids in here yeah\N这里有几十个孩子，是的，
+Dialogue: 0,0:57:55.060,0:57:57.330,Default,,0,0,0,,we were wearing the inverted city\N我们穿着倒置的城市
+Dialogue: 0,0:57:57.330,0:58:00.010,Default,,0,0,0,,receptions pretty bad how's it going\N招待会，非常糟糕
+Dialogue: 0,0:58:00.010,0:58:02.350,Default,,0,0,0,,down there well we thought it would be\N，那里的情况如何，我们认为它会
+Dialogue: 0,0:58:02.350,0:58:05.650,Default,,0,0,0,,safer it's not if you were wondering\N更安全，但如果你不是 想知道
+Dialogue: 0,0:58:05.650,0:58:09.690,Default,,0,0,0,,we just found a school full of corpses\N我们 刚刚发现一所满是尸体的学校
+Dialogue: 0,0:58:15.180,0:58:17.590,Default,,0,0,0,,Weaver these people didn't even know\NWeaver 这些人甚至不知道
+Dialogue: 0,0:58:17.590,0:58:18.400,Default,,0,0,0,,what hit them\N是什么击中了他们
+Dialogue: 0,0:58:18.400,0:58:26.050,Default,,0,0,0,,we've got to warn people not a late for
+Dialogue: 0,0:58:26.050,0:58:40.200,Default,,0,0,0,,that Weaver detected tolerances exceeded
+Dialogue: 0,0:58:40.200,0:58:44.220,Default,,0,0,0,,explosion risk level high
+Dialogue: 0,0:58:47.060,0:58:50.119,Default,,0,0,0,,[Music]
+Dialogue: 0,0:58:50.780,0:58:54.500,Default,,0,0,0,,power failing
+Dialogue: 0,0:58:54.840,0:59:09.889,Default,,0,0,0,,[Music]
+Dialogue: 0,0:59:17.160,0:59:21.880,Default,,0,0,0,,[Music]
+Dialogue: 0,0:59:21.880,0:59:25.020,Default,,0,0,0,,power failing\N失败
+Dialogue: 0,0:59:28.690,0:59:32.389,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:59:42.370,0:59:47.999,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,0:59:53.610,0:59:56.980,Default,,0,0,0,,energy instability different rivalry\N能量不稳定性不同的竞争
+Dialogue: 0,0:59:56.980,0:59:59.580,Default,,0,0,0,,hybrid\N混合体
+Dialogue: 0,1:00:05.480,1:00:11.130,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:00:11.130,1:00:14.789,Default,,0,0,0,,and instability detect this is my\N和不稳定性检测到这是我的
+Dialogue: 0,1:00:14.789,1:00:17.299,Default,,0,0,0,,rebound\N反弹
+Dialogue: 0,1:00:17.550,1:00:22.079,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:00:28.830,1:00:33.089,Default,,0,0,0,,it's abnormal panel operation detective\N它是异常的面板操作检测
+Dialogue: 0,1:00:33.089,1:00:36.280,Default,,0,0,0,,tolerances exceeded explosion risk level\N公差超过爆炸风险级别
+Dialogue: 0,1:00:36.280,1:00:38.760,Default,,0,0,0,,hi\N嗨
+Dialogue: 0,1:00:41.660,1:00:45.560,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:00:52.420,1:00:53.510,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:00:53.510,1:00:57.080,Default,,0,0,0,,access detected shutting down faithful\N检测到访问关闭忠实的
+Dialogue: 0,1:00:57.080,1:01:00.100,Default,,0,0,0,,security response\N安全响应
+Dialogue: 0,1:01:01.109,1:01:03.730,Default,,0,0,0,,let's get out of here after all this I\N让我们 在这一切之后离开这里 我
+Dialogue: 0,1:01:03.730,1:01:05.319,Default,,0,0,0,,just want to get off this rock as soon\N只想尽快离开这块岩石
+Dialogue: 0,1:01:05.319,1:01:08.530,Default,,0,0,0,,as possible no argument here there's\N这里没有争论
+Dialogue: 0,1:01:08.530,1:01:10.089,Default,,0,0,0,,probably a tram station nearby to serve\N附近可能有一个电车站为那里
+Dialogue: 0,1:01:10.089,1:01:11.849,Default,,0,0,0,,the school\N的学校
+Dialogue: 0,1:01:11.849,1:01:14.509,Default,,0,0,0,,there\N提供​​服务
+Dialogue: 0,1:01:17.530,1:01:20.729,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:01:20.930,1:01:23.990,Default,,0,0,0,,what was that nothing an appointment\N那是什么 没什么约会
+Dialogue: 0,1:01:23.990,1:01:27.619,Default,,0,0,0,,reminder forget the tram they've been\N提醒 忘记他们去过的电车
+Dialogue: 0,1:01:27.619,1:01:30.079,Default,,0,0,0,,nothing but trouble today what choice do\N今天除了麻烦
+Dialogue: 0,1:01:30.079,1:01:31.849,Default,,0,0,0,,we have if we're trying to get to the\N我们还有什么选择如果我们想尽快去
+Dialogue: 0,1:01:31.849,1:01:33.260,Default,,0,0,0,,hospital as soon as possible\N医院
+Dialogue: 0,1:01:33.260,1:01:36.230,Default,,0,0,0,,maintenance vents and the last time we\N维修通风口而上次我们
+Dialogue: 0,1:01:36.230,1:01:37.970,Default,,0,0,0,,did that we got lost and ended up at the\N这样做我们迷路了最后在
+Dialogue: 0,1:01:37.970,1:01:41.180,Default,,0,0,0,,church [ __ ] or maybe we don't have much\N教堂狗屎或者也许我们
+Dialogue: 0,1:01:41.180,1:01:59.180,Default,,0,0,0,,choice in a maintenance vent under\N在
+Dialogue: 0,1:01:59.180,1:02:02.119,Default,,0,0,0,,topside somewhere around sector 18 get\N18 区附近某处顶部的维护通风口没有太多选择让
+Dialogue: 0,1:02:02.119,1:02:07.550,Default,,0,0,0,,your ass up to 19 here damn thing we're\N你的屁股达到 19 这里该死的我们
+Dialogue: 0,1:02:07.550,1:02:09.470,Default,,0,0,0,,a little busy right now Weaver I don't\N现在有点忙韦弗我
+Dialogue: 0,1:02:09.470,1:02:13.280,Default,,0,0,0,,care if you're on fire get Oh did you\N不在乎你是否在 开火了哦，你
+Dialogue: 0,1:02:13.280,1:02:16.819,Default,,0,0,0,,cut him off yeah [ __ ] alright stop\N打断了他吗是的，他妈的好吧，停下来，
+Dialogue: 0,1:02:16.819,1:02:19.460,Default,,0,0,0,,stop right there what's gotten into you\N停下来，
+Dialogue: 0,1:02:19.460,1:02:21.230,Default,,0,0,0,,since we left that school you've been\N自从我们离开那所学校后，你一直
+Dialogue: 0,1:02:21.230,1:02:24.740,Default,,0,0,0,,acting real weird Sara don't no sulking\N表现得很奇怪，莎拉，不要因为不
+Dialogue: 0,1:02:24.740,1:02:27.380,Default,,0,0,0,,around disobeying orders and just what\N服从命令而生闷气，
+Dialogue: 0,1:02:27.380,1:02:28.640,Default,,0,0,0,,are those messages you keep getting\N你不断收到的信息是什么
+Dialogue: 0,1:02:28.640,1:02:30.799,Default,,0,0,0,,don't lie to me Franco I've known you\N不要 别对我说谎 Franco 我认识你
+Dialogue: 0,1:02:30.799,1:02:32.910,Default,,0,0,0,,too long\N太久了
+Dialogue: 0,1:02:32.910,1:02:36.360,Default,,0,0,0,,fine whatever well I'm going to go help\N好吧 不管我要去帮忙
+Dialogue: 0,1:02:36.360,1:02:40.160,Default,,0,0,0,,you can come or not just show me the way\N你能来还是不来 给我
+Dialogue: 0,1:02:40.160,1:02:42.360,Default,,0,0,0,,okay okay you're right\N指路 好吧 好吧 你是对的
+Dialogue: 0,1:02:42.360,1:02:45.510,Default,,0,0,0,,let me check we can get there from the\N让我看看我们能不能从
+Dialogue: 0,1:02:45.510,1:02:49.010,Default,,0,0,0,,next hatch then walk then let's do it\N下一个舱口到达那里 然后走然后让我们开始
+Dialogue: 0,1:02:49.010,1:02:58.740,Default,,0,0,0,,there's the hatch data connection\N吧 舱口数据连接
+Dialogue: 0,1:02:58.740,1:03:01.610,Default,,0,0,0,,approved\N已获批准
+Dialogue: 0,1:03:09.470,1:03:12.989,Default,,0,0,0,,[Music]
+Dialogue: 0,1:03:17.120,1:03:27.050,Default,,0,0,0,,[Music]
+Dialogue: 0,1:03:27.440,1:03:30.650,Default,,0,0,0,,vandalism country in flight control grid
+Dialogue: 0,1:03:30.650,1:03:35.660,Default,,0,0,0,,CPG security has been notified
+Dialogue: 0,1:03:38.020,1:03:53.579,Default,,0,0,0,,[Music]
+Dialogue: 0,1:03:55.790,1:04:00.159,Default,,0,0,0,,[Music]
+Dialogue: 0,1:04:03.380,1:04:03.650,Default,,0,0,0,,[Music]
+Dialogue: 0,1:04:03.650,1:04:10.090,Default,,0,0,0,,[Applause]
+Dialogue: 0,1:04:24.360,1:04:27.519,Default,,0,0,0,,[Music]
+Dialogue: 0,1:04:29.830,1:04:32.889,Default,,0,0,0,,[Applause]
+Dialogue: 0,1:04:33.930,1:04:35.750,Default,,0,0,0,,mr. integrity\N完整性
+Dialogue: 0,1:04:35.750,1:04:40.110,Default,,0,0,0,,[Applause]\N[掌声]
+Dialogue: 0,1:04:40.330,1:04:41.790,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:04:41.790,1:04:49.699,Default,,0,0,0,,[Applause]\N[掌声]
+Dialogue: 0,1:04:59.280,1:05:02.910,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:05:02.910,1:05:06.260,Default,,0,0,0,,[Applause]\N[掌声]
+Dialogue: 0,1:05:22.880,1:05:28.340,Default,,0,0,0,,[Applause]\N[掌声]
+Dialogue: 0,1:05:34.040,1:05:37.139,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:05:41.690,1:05:45.530,Default,,0,0,0,,subroutine quarantined\N子程序
+Dialogue: 0,1:05:48.680,1:05:51.680,Default,,0,0,0,,Bronte
+Dialogue: 0,1:05:54.730,1:05:56.800,Default,,0,0,0,,after you\N在你之后隔离勃朗特
+Dialogue: 0,1:05:56.800,1:05:58.970,Default,,0,0,0,,all right now which way to the next turn\N现在好吧到下一个转弯
+Dialogue: 0,1:05:58.970,1:06:02.370,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:06:02.370,1:06:07.810,Default,,0,0,0,,Franco I'm so sorry Sara\N佛朗哥我很抱歉莎拉
+Dialogue: 0,1:06:07.810,1:06:11.170,Default,,0,0,0,,but I can't waste any more time it's too\N但我可以' 不要再浪费时间了，这太
+Dialogue: 0,1:06:11.170,1:06:13.650,Default,,0,0,0,,important\N重要了
+Dialogue: 0,1:06:15.410,1:06:18.530,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:06:19.960,1:06:28.170,Default,,0,0,0,,maybe he'll understand in the next life\N也许他会在下辈子明白
+Dialogue: 0,1:06:28.170,1:06:37.320,Default,,0,0,0,,[Music]
+Dialogue: 0,1:06:53.009,1:06:56.680,Default,,0,0,0,,there you are at last it feels like my
+Dialogue: 0,1:06:56.680,1:06:58.089,Default,,0,0,0,,whole life has been leading here you
+Dialogue: 0,1:06:58.089,1:07:01.860,Default,,0,0,0,,know the things I've had to sacrifice
+Dialogue: 0,1:07:01.860,1:07:05.160,Default,,0,0,0,,people have had to leave behind all for
+Dialogue: 0,1:07:05.160,1:07:07.950,Default,,0,0,0,,this moment so let's get you out of\N这一刻不得不抛下一切 所以让我们让你离开
+Dialogue: 0,1:07:07.950,1:07:19.730,Default,,0,0,0,,there Stacy connection approved\N那里 Stacy connection approved
+Dialogue: 0,1:07:20.150,1:07:34.749,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:07:34.749,1:07:53.420,Default,,0,0,0,,control routine danger system\Ncontrol routine danger system
+Dialogue: 0,1:07:53.420,1:07:56.359,Default,,0,0,0,,compromised initiating subroutine\Ncompromise initiating subroutine
+Dialogue: 0,1:07:56.359,1:07:59.170,Default,,0,0,0,,separation\Nseparation
+Dialogue: 0,1:08:04.460,1:08:06.420,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:08:06.420,1:08:10.230,Default,,0,0,0,,subroutine quarantined\Nsubroutine quarantined
+Dialogue: 0,1:08:25.750,1:08:26.890,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:08:26.890,1:08:28.399,Default,,0,0,0,,mr. Drake's\Nmr.  Drake's
+Dialogue: 0,1:08:28.399,1:08:31.270,Default,,0,0,0,,now approaching optical subsystems\Nnow approaching optical subsystems
+Dialogue: 0,1:08:31.270,1:08:34.270,Default,,0,0,0,,initiating\Ninitiating
+Dialogue: 0,1:08:44.939,1:08:46.779,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:08:46.779,1:08:50.940,Default,,0,0,0,,countermeasure initiated\Ncountermeasure initiated
+Dialogue: 0,1:08:56.420,1:09:05.109,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:09:05.109,1:09:08.259,Default,,0,0,0,,[Applause]\N[掌声]
+Dialogue: 0,1:09:14.790,1:09:16.488,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:09:16.488,1:09:19.590,Default,,0,0,0,,tracking unauthorized system access\Ntracking unauthorized system access
+Dialogue: 0,1:09:19.590,1:09:21.540,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:09:21.540,1:09:23.950,Default,,0,0,0,,granted\Ngranted
+Dialogue: 0,1:09:23.950,1:09:30.639,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:09:30.859,1:09:35.089,Default,,0,0,0,,link initiated\Nlink initiated
+Dialogue: 0,1:09:37.170,1:09:56.539,Default,,0,0,0,,[Music]\N[Music]
+Dialogue: 0,1:10:00.910,1:10:05.210,Default,,0,0,0,,threat level critical isolating control\N威胁级别关键隔离控制
+Dialogue: 0,1:10:05.210,1:10:07.690,Default,,0,0,0,,system\N系统
+Dialogue: 0,1:11:16.850,1:11:21.980,Default,,0,0,0,,potential improvements there\N潜在改进
+Dialogue: 0,1:14:03.129,1:14:06.129,Default,,0,0,0,,taeseop\Ntaeseop
+Dialogue: 0,1:14:11.590,1:14:14.739,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:14:15.260,1:14:18.960,Default,,0,0,0,,panel operation is offline please advise\N面板 操作已离线，请告知
+Dialogue: 0,1:14:18.960,1:14:48.989,Default,,0,0,0,,station maintenance energy instability\N站点维护
+Dialogue: 0,1:14:48.989,1:14:53.150,Default,,0,0,0,,detected in primary power grid\N在主电网中检测到能量不稳定
+Dialogue: 0,1:14:53.550,1:14:56.609,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:15:02.680,1:15:06.490,Default,,0,0,0,,energy instability\N能量不稳定
+Dialogue: 0,1:15:23.080,1:15:33.069,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:15:37.240,1:15:40.370,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:15:47.800,1:15:50.959,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:15:54.159,1:15:56.910,Default,,0,0,0,,damage directed\N直接损坏
+Dialogue: 0,1:15:56.910,1:16:02.939,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:16:05.950,1:16:12.020,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:16:25.840,1:16:29.970,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:16:30.540,1:16:33.850,Default,,0,0,0,,the energy instability detected in\N在主电网中检测到能量不稳定
+Dialogue: 0,1:16:33.850,1:16:36.960,Default,,0,0,0,,primary power grid
+Dialogue: 0,1:16:42.090,1:16:50.229,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:16:57.449,1:17:01.389,Default,,0,0,0,,Latian radiation high voltages ensure\N拉提亚辐射高压确保
+Dialogue: 0,1:17:01.389,1:17:03.519,Default,,0,0,0,,proper safety gear is used with your\N适当的安全装置与您的
+Dialogue: 0,1:17:03.519,1:17:06.989,Default,,0,0,0,,conforming panel maintenance\N合格面板维护一起使用
+Dialogue: 0,1:17:15.939,1:17:19.219,Default,,0,0,0,,energy instability detected in fiery\N在火热的阿尔弗雷德能量不稳定中检测到
+Dialogue: 0,1:17:19.219,1:17:21.909,Default,,0,0,0,,Alfred
+Dialogue: 0,1:17:36.730,1:17:40.570,Default,,0,0,0,,energy instability\N能量不稳定
+Dialogue: 0,1:17:41.480,1:17:45.290,Default,,0,0,0,,[Music]
+Dialogue: 0,1:17:56.760,1:18:01.620,Default,,0,0,0,,instability detected in primary
+Dialogue: 0,1:18:02.470,1:18:12.469,Default,,0,0,0,,[Music]
+Dialogue: 0,1:18:12.469,1:18:18.160,Default,,0,0,0,,it's locked out in three two one
+Dialogue: 0,1:18:23.100,1:18:26.299,Default,,0,0,0,,[Music]
+Dialogue: 0,1:18:26.650,1:19:01.580,Default,,0,0,0,,error in system operations instability
+Dialogue: 0,1:19:01.580,1:19:05.220,Default,,0,0,0,,detected in primary power grid\N初级电网
+Dialogue: 0,1:19:05.220,1:19:08.289,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:19:18.030,1:19:20.370,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:19:20.370,1:19:23.380,Default,,0,0,0,,please contact\N请联系
+Dialogue: 0,1:19:23.380,1:19:26.439,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:19:35.290,1:19:44.439,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:19:49.500,1:19:52.630,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:19:54.270,1:19:57.430,Default,,0,0,0,,instability detected a primary power\N不稳定d  etected a primary power
+Dialogue: 0,1:19:57.430,1:19:59.760,Default,,0,0,0,,grid\Ngrid
+Dialogue: 0,1:20:15.700,1:20:18.819,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:20:19.770,1:20:23.340,Default,,0,0,0,,I'm stable\N我很稳定
+Dialogue: 0,1:20:24.590,1:20:28.100,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:20:28.540,1:20:33.070,Default,,0,0,0,,SATA connection approved\NSATA connection approved
+Dialogue: 0,1:20:33.270,1:20:43.569,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:20:50.140,1:20:53.770,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:20:53.770,1:20:58.610,Default,,0,0,0,,danger sister compromised initiating sub\Ndanger sister compromized initializing sub
+Dialogue: 0,1:20:58.610,1:21:15.770,Default,,0,0,0,,routine operation 15 security\Nroutine operation 15 security
+Dialogue: 0,1:21:15.770,1:21:17.840,Default,,0,0,0,,countermeasures to level 2\Ncountermeasures to level 2
+Dialogue: 0,1:21:17.840,1:21:20.919,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:21:22.970,1:21:42.970,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:21:43.989,1:21:48.039,Default,,0,0,0,,sub-routine quarantined\N子程序隔离
+Dialogue: 0,1:22:02.540,1:22:05.270,Default,,0,0,0,,transferring to subroutine\N转移到子程序
+Dialogue: 0,1:22:05.270,1:22:08.699,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:22:11.680,1:22:29.410,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:22:32.550,1:22:40.310,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:22:40.400,1:22:43.400,Default,,0,0,0,,control\N控制
+Dialogue: 0,1:22:44.420,1:22:47.470,Default,,0,0,0,,[Music]\N[音乐]
+Dialogue: 0,1:23:10.560,1:23:14.110,Default,,0,0,0,,unauthorized access of CPD systems is it\N未经授权访问 CPD 系统
+Dialogue: 0,1:23:14.110,1:23:16.360,Default,,0,0,0,,any wonder your location is being\N是否奇怪您的位置正在被
+Dialogue: 0,1:23:16.360,1:23:21.150,Default,,0,0,0,,addressed and station security elected\N寻址并且站安全选出的
+Dialogue: 0,1:23:28.200,1:23:32.040,Default,,0,0,0,,subroutine quarantined\N子程序已被隔离
+Dialogue: 0,1:23:32.420,1:23:35.170,Default,,0,0,0,,granted
+Dialogue: 0,1:23:39.719,1:23:43.710,Default,,0,0,0,,and that's it\N，仅此而已
+Dialogue: 0,1:23:59.040,1:24:14.410,Default,,0,0,0,,[Music]\N[音乐]

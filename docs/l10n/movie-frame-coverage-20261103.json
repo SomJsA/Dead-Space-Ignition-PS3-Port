@@ -1,0 +1,220 @@
+{
+  "date": "2026-11-03",
+  "kind": "Per-frame movie label coverage extension and validated combined shader/video preview",
+  "baseline_cues_sha256": "d71b18c34e7fcd6659e6d33437ef96d4e0a9cdcd9988c544f3492689491e252c",
+  "new_cues_sha256": "3129f728cf6e6e76c7a398ca5493e36f788d1732d6f5d99cfa28435312983c5e",
+  "counts": {
+    "cues": 10,
+    "frame_associations": 1853,
+    "unique_source_frames": 1769,
+    "unique_ocr_images": 1769
+  },
+  "ocr_rows": 1769,
+  "frame_index_oracle": {
+    "path": "artifacts\\l10n-movie-frame-bands-20261103\\frame-index-oracle.json",
+    "sha256": "9ee1d922937a2b2c0851f0aea809371c3523252fd8674940b206090433a669b5",
+    "bytes": 17714
+  },
+  "standalone_first_last_byte_matches": 20,
+  "ocr_evidence": {
+    "path": "artifacts\\l10n-movie-frame-bands-20261103\\ocr-summary.json",
+    "sha256": "3402ac4f51ce53cbd175c0c128c74c948f87fbbfc259cf6015df864efb9cff72",
+    "bytes": 11722
+  },
+  "interval_changes": [
+    {
+      "id": "VIDEO:ade3d50f4d1deb7b:id-message",
+      "before": [
+        876,
+        1032
+      ],
+      "after": [
+        876,
+        1040
+      ],
+      "reason": "Include recognized source text outside nominal 2-fps span; visibility boundaries remain unverified"
+    },
+    {
+      "id": "VIDEO:7e60f6a7f2a41dd1:sector-sign",
+      "before": [
+        660,
+        852
+      ],
+      "after": [
+        659,
+        852
+      ],
+      "reason": "Include recognized source text outside nominal 2-fps span; visibility boundaries remain unverified"
+    },
+    {
+      "id": "VIDEO:195a4f5f56fd8dc7:danger-sign",
+      "before": [
+        540,
+        648
+      ],
+      "after": [
+        518,
+        648
+      ],
+      "reason": "Include recognized source text outside nominal 2-fps span; visibility boundaries remain unverified"
+    },
+    {
+      "id": "VIDEO:195a4f5f56fd8dc7:id-message",
+      "before": [
+        660,
+        732
+      ],
+      "after": [
+        651,
+        734
+      ],
+      "reason": "Include recognized source text outside nominal 2-fps span; visibility boundaries remain unverified"
+    },
+    {
+      "id": "VIDEO:0bc72529909b0e92:id-message",
+      "before": [
+        420,
+        468
+      ],
+      "after": [
+        415,
+        473
+      ],
+      "reason": "Include recognized source text outside nominal 2-fps span; visibility boundaries remain unverified"
+    },
+    {
+      "id": "VIDEO:f8d088a72c419508:id-message",
+      "before": [
+        516,
+        588
+      ],
+      "after": [
+        513,
+        589
+      ],
+      "reason": "Include recognized source text outside nominal 2-fps span; visibility boundaries remain unverified"
+    },
+    {
+      "id": "VIDEO:425072786977b32d:door-status",
+      "before": [
+        336,
+        408
+      ],
+      "after": [
+        336,
+        412
+      ],
+      "reason": "Include recognized source text outside nominal 2-fps span; visibility boundaries remain unverified"
+    }
+  ],
+  "changed_binary_bytes": 10,
+  "glyph_pixels_byte_identical": true,
+  "translation_strings_unchanged": true,
+  "python_tests_passed": 13,
+  "python_tests": {
+    "path": "artifacts\\l10n-movie-frame-bands-20261103\\python-tests.log",
+    "sha256": "d13e457fdb0d5a4341dd0f3657e1bea230e4380ce65ce299a8ac816357419524",
+    "bytes": 117
+  },
+  "native_parser_selection_checks_passed": 158,
+  "native_parser_test": {
+    "path": "artifacts\\l10n-movie-frame-bands-20261103\\native-cue-test.log",
+    "sha256": "10273bad41abbac313c2dc2d040f7f5eb52b2863889a47a0724412af25334d86",
+    "bytes": 78
+  },
+  "native_extension_only_cases": [
+    {
+      "kind": "Native danger label inside extended-only frame interval",
+      "cue_id": "VIDEO:195a4f5f56fd8dc7:danger-sign",
+      "source_frame": 524,
+      "old_interval": [
+        540,
+        648
+      ],
+      "new_interval": [
+        518,
+        648
+      ],
+      "opaque_glyph_pixels": 825,
+      "opaque_rgb_max_difference": 0,
+      "opaque_rgb_mad": 0.0,
+      "backbuffer_sha256": "af86c1a8b1675f92ac609db10fd5c6f0c53525b349be73fb2cc599896236fd62",
+      "movie_cues_sha256": "3129f728cf6e6e76c7a398ca5493e36f788d1732d6f5d99cfa28435312983c5e",
+      "native_report": "artifacts/movie-frame-coverage-danger-a-20261103/report.json",
+      "frame_size": [
+        1280,
+        720
+      ],
+      "foreground_visible": false,
+      "manual_visual_acceptance": false
+    },
+    {
+      "kind": "Exact packaged V4 data and executable alias combined native startup/overlay test",
+      "source_frame": 533,
+      "old_interval": [
+        540,
+        648
+      ],
+      "new_interval": [
+        518,
+        648
+      ],
+      "opaque_glyph_pixels": 825,
+      "opaque_rgb_max_difference": 0,
+      "native_report": "artifacts/movie-frame-coverage-danger-b-20261103/report.json",
+      "preload_log": "[SHADER-PRELOAD] total=1460 completed=1460 shaders=509 psos=221 skipped=730 cancelled=0 milliseconds=5165.902 objects=730",
+      "package_executable_sha256": "2d435da7f13f6fe8c33c116c736eec7f65ce8018f74821ffb42fd255f769863f",
+      "cue_binary_sha256": "3129f728cf6e6e76c7a398ca5493e36f788d1732d6f5d99cfa28435312983c5e",
+      "backbuffer_sha256": "a61c3fac97f1b6279904096e5c2c2563a13714b5b09f66c604a5523d86a9d4bb",
+      "loading_font_sha256": "df140c929d10307ca270de1161134d20bf1cc3b12aaee7b6df50ebfb4b8ceb2d",
+      "foreground_visual_acceptance": false
+    }
+  ],
+  "published_entry": "Play-Ignition-Shader-Preview.cmd",
+  "release": "artifacts/optimized-play-release-shader-preview-v4-20261103",
+  "release_evidence": "docs/performance/shader-video-preview-v4-release-20261103.json",
+  "protected": {
+    "path": "artifacts\\shader-video-preview-v4-protected-check-20261103.json",
+    "sha256": "ee06bc70aa0530fc81f559b931a0e3fba1b9de164b1ad10a2798d8e40c81cc55",
+    "bytes": 5620
+  },
+  "source_files": [
+    {
+      "path": "tools\\ignition_l10n\\audit_movie_boundaries.py",
+      "sha256": "3730d08d03227bdffa91db62130cead7676d5261b1d63b5cc92c9d35059de69a",
+      "bytes": 6525
+    },
+    {
+      "path": "tools\\ignition_l10n\\extend_movie_cue_coverage.py",
+      "sha256": "cefe9709278a38fc5cf70bbdb2386559cf4712b46a62506f0439c93f6bfab27d",
+      "bytes": 6534
+    },
+    {
+      "path": "tools\\ignition_l10n\\test_movie_coverage.py",
+      "sha256": "02f5fe6819620b3488f9f290e3fc3ed477c726e01b5e7696f19e25ea904e4d3a",
+      "bytes": 5410
+    },
+    {
+      "path": "scripts\\advance-probe-movie-cue.ps1",
+      "sha256": "43e9b9de0e4af0fcf9427ed1425210a2a19e5a07192c70a6c68cd435b6ce970b",
+      "bytes": 6272
+    },
+    {
+      "path": "scripts\\package-optimized-play.ps1",
+      "sha256": "7e466e1d066eaecd486f08474bb78a68f53178a644b79fdb235ceaac58474c7b",
+      "bytes": 11546
+    }
+  ],
+  "timing_approved": false,
+  "all_visual_text_complete": false,
+  "movies_modified": false,
+  "user_workbook_modified": false,
+  "limits": [
+    "All 1769 distinct source frames within the ten selected bands were OCRed; other frames/movies remain unaudited at this resolution. Two PSYCHE signs still yield garbled OCR and clipped clinic signage remains untranscribed.",
+    "Positive OCR envelopes do not establish actual visibility boundaries. Seven ranges only expand to include positives; none shrink or become approved.",
+    "Only DANGER was exercised in new-only frames in the native game (524 and 533). Full cue selection boundaries were checked in actual native parser tests; no manual foreground acceptance is claimed.",
+    "The released V4 uses the existing validated 2d435da7 executable / SDK d6950e0, not experimental prepared-vertex or SPU-cleanup binaries.",
+    "SPU/runtime throughput and occasional non-compilation/Present stalls remain unresolved.",
+    "The initial font-path packaging failure is retained in optimized-play-release-shader-preview-v4-incomplete-font-path-20261103; the final package uses the verified real Swei font file."
+  ]
+}

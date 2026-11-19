@@ -1,0 +1,2341 @@
+{
+  "scope": "Three minigames, hidden native 1x cap30 candidate. No new manual frame inspection or foreground stability claim.",
+  "measurements": [
+    {
+      "game": "Trace Route",
+      "selected_geometry_mode": 180,
+      "mean": 29.733333333333334,
+      "median": 30.0,
+      "range": [
+        26.0,
+        30.0
+      ],
+      "average_cpu_cores": 1.3932,
+      "measurement": {
+        "kind": "bounded hidden native presents; not visible FPS proof",
+        "scene_verified": false,
+        "verification": "Inspect both native final frames before accepting gameplay rates",
+        "session": {
+          "kind": "hidden-native-probe",
+          "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+          "executable_sha256": "f193114e6356500129387ab3da6b02888a65d5e575930a5d41a7fa0b3d383f56",
+          "pdb_sha256": "3f50ed956f1d1824296b3fdf37b2b3730e56c4c9816b59b1e0f8f2d7c10a0e3a",
+          "build_options": {
+            "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+            "PORT_DYNAMIC_KERNEL": "True",
+            "PORT_DYNAMIC_KERNEL_HOOK": "False",
+            "PORT_GEOMETRY_LEAF_REGS": "True",
+            "PORT_OPTIMIZE_GUEST": "True",
+            "PORT_PRECISE_GUEST_SLEEP": "True",
+            "PORT_PROFILE_RUNTIME": "True",
+            "PORT_RSX_VERTEX_SIMD": "False",
+            "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+            "PORT_SPURS_JOB_ENV_CACHE": "True",
+            "PORT_SPU_AVX2": "True",
+            "PORT_SPU_AVX512_RZ": "True",
+            "PORT_SPU_RUNTIME_SIMD": "False",
+            "PORT_SPU_VBMI": "True",
+            "PORT_SPU_VBMI_RUNTIME": "False",
+            "PORT_SPU_WIDE_REPAIR": "False",
+            "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False"
+          },
+          "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+          "flags": {
+            "D3D12_MASK_INPUTS": "0",
+            "D3D12_MASK_INPUTS_CONTROL": null,
+            "D3D12_VERTEX_SIMD": "0",
+            "D3D12_VERTEX_SIMD_CONTROL": null,
+            "D3D12_FP_ENV_CACHE": "1",
+            "D3D12_FP_ENV_CACHE_CONTROL": null,
+            "D3D12_PACE_STATS": "1",
+            "DSIGN_GEOMETRY_EXTRA": null,
+            "DSIGN_GEOMETRY_LEAF": "180",
+            "DSIGN_GEOMETRY_LEAF_CONTROL": null,
+            "DSIGN_GEOMETRY_CAPTURE": null,
+            "DSIGN_GEOMETRY_CAPTURE_PC": null,
+            "DSIGN_DYNAMIC_KERNEL": "0",
+            "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+            "SPU_INTERP_DECODE_CACHE": null,
+            "SPU_INTERP_STATS": null,
+            "SPU_INTERP_STATS_IMAGE": null,
+            "SPU_INTERP_CAPTURE": null,
+            "SPU_INTERP_CAPTURE_IMAGE": null,
+            "SPU_INTERP_CAPTURE_OWNER": null,
+            "SPU_INTERP_CAPTURE_PCMIN": null,
+            "PS3_SAMPLE": null,
+            "PS3_SAMPLE_MAIN": null,
+            "PS3_SAMPLE_DRAIN": null
+          },
+          "launcher": 83016,
+          "pid": 46284,
+          "stamp": "20261102-104914-876",
+          "profile": "tr-precise-release-candidate-20261102",
+          "stage": "Gameplay",
+          "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-104914-876.stdout.log",
+          "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-104914-876.stderr.log",
+          "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-104914-876.txt",
+          "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104914-876",
+          "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104914-876.trigger",
+          "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-104914-876.txt",
+          "max_fps": 30,
+          "input": "internal PAD_FILE only",
+          "visible": false,
+          "performance_proof": false,
+          "boot_speed": 4,
+          "speed_reset_to_one": true,
+          "elapsed_seconds": 27.25
+        },
+        "seconds": 15,
+        "process_priority": "BelowNormal",
+        "stderr_start_offset": 166833,
+        "stderr_end_offset": 184038,
+        "begin": {
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-precise-release-candidate-20261102-begin.jpg",
+          "bytes": 183043,
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104914-876\\frame_1001\\backbuffer.bmp",
+          "kind": "native-final-backbuffer",
+          "visible": false,
+          "performance_proof": false
+        },
+        "end": {
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-precise-release-candidate-20261102-end.jpg",
+          "bytes": 187160,
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104914-876\\frame_1002\\backbuffer.bmp",
+          "kind": "native-final-backbuffer",
+          "visible": false,
+          "performance_proof": false
+        },
+        "samples": [
+          {
+            "elapsed": 0.435,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 1.292,
+            "presents": 30.0,
+            "batches": 62.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 2.362,
+            "presents": 26.0,
+            "batches": 51.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 3.431,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 4.29,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 5.364,
+            "presents": 30.0,
+            "batches": 62.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 6.434,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 7.291,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 8.362,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 9.431,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 10.29,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 11.362,
+            "presents": 30.0,
+            "batches": 61.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 12.432,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 13.294,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 14.36,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          }
+        ],
+        "pacing_samples": [
+          {
+            "elapsed": 0.438,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 696.021,
+            "actual_ms": 706.018,
+            "max_overshoot_ms": 0.555,
+            "present_ms": 9.742
+          },
+          {
+            "elapsed": 1.292,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 715.059,
+            "actual_ms": 725.337,
+            "max_overshoot_ms": 0.634,
+            "present_ms": 8.624
+          },
+          {
+            "elapsed": 2.362,
+            "frames": 26,
+            "waited": 25,
+            "requested_ms": 631.125,
+            "actual_ms": 638.252,
+            "max_overshoot_ms": 0.537,
+            "present_ms": 7.745
+          },
+          {
+            "elapsed": 3.431,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 720.821,
+            "actual_ms": 730.676,
+            "max_overshoot_ms": 0.595,
+            "present_ms": 8.638
+          },
+          {
+            "elapsed": 4.291,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 726.12,
+            "actual_ms": 735.689,
+            "max_overshoot_ms": 0.657,
+            "present_ms": 9.996
+          },
+          {
+            "elapsed": 5.365,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 713.134,
+            "actual_ms": 722.594,
+            "max_overshoot_ms": 0.643,
+            "present_ms": 8.601
+          },
+          {
+            "elapsed": 6.434,
+            "frames": 30,
+            "waited": 29,
+            "requested_ms": 686.656,
+            "actual_ms": 697.496,
+            "max_overshoot_ms": 0.724,
+            "present_ms": 9.406
+          },
+          {
+            "elapsed": 7.291,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 678.381,
+            "actual_ms": 689.026,
+            "max_overshoot_ms": 0.551,
+            "present_ms": 9.326
+          },
+          {
+            "elapsed": 8.362,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 702.662,
+            "actual_ms": 713.05,
+            "max_overshoot_ms": 0.561,
+            "present_ms": 9.455
+          },
+          {
+            "elapsed": 9.431,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 710.973,
+            "actual_ms": 719.12,
+            "max_overshoot_ms": 0.575,
+            "present_ms": 9.696
+          },
+          {
+            "elapsed": 10.29,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 714.725,
+            "actual_ms": 724.978,
+            "max_overshoot_ms": 0.584,
+            "present_ms": 9.875
+          },
+          {
+            "elapsed": 11.362,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 704.174,
+            "actual_ms": 714.951,
+            "max_overshoot_ms": 0.597,
+            "present_ms": 9.755
+          },
+          {
+            "elapsed": 12.432,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 717.925,
+            "actual_ms": 728.461,
+            "max_overshoot_ms": 0.934,
+            "present_ms": 9.248
+          },
+          {
+            "elapsed": 13.294,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 712.992,
+            "actual_ms": 721.825,
+            "max_overshoot_ms": 0.574,
+            "present_ms": 9.658
+          },
+          {
+            "elapsed": 14.36,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 707.977,
+            "actual_ms": 717.426,
+            "max_overshoot_ms": 0.591,
+            "present_ms": 10.379
+          }
+        ],
+        "cpu_window_seconds": 15.0063876,
+        "cpu_threads": [
+          {
+            "tid": 50392,
+            "cpu_ms": 10656.25,
+            "average_cores": 0.7101
+          },
+          {
+            "tid": 81792,
+            "cpu_ms": 3890.625,
+            "average_cores": 0.2593
+          },
+          {
+            "tid": 79736,
+            "cpu_ms": 2843.75,
+            "average_cores": 0.1895
+          },
+          {
+            "tid": 44244,
+            "cpu_ms": 2343.75,
+            "average_cores": 0.1562
+          },
+          {
+            "tid": 90252,
+            "cpu_ms": 421.875,
+            "average_cores": 0.0281
+          },
+          {
+            "tid": 73448,
+            "cpu_ms": 140.625,
+            "average_cores": 0.0094
+          },
+          {
+            "tid": 102872,
+            "cpu_ms": 125.0,
+            "average_cores": 0.0083
+          },
+          {
+            "tid": 49720,
+            "cpu_ms": 109.375,
+            "average_cores": 0.0073
+          },
+          {
+            "tid": 4668,
+            "cpu_ms": 109.375,
+            "average_cores": 0.0073
+          },
+          {
+            "tid": 36564,
+            "cpu_ms": 62.5,
+            "average_cores": 0.0042
+          },
+          {
+            "tid": 15316,
+            "cpu_ms": 62.5,
+            "average_cores": 0.0042
+          },
+          {
+            "tid": 70324,
+            "cpu_ms": 62.5,
+            "average_cores": 0.0042
+          },
+          {
+            "tid": 78168,
+            "cpu_ms": 31.25,
+            "average_cores": 0.0021
+          },
+          {
+            "tid": 74472,
+            "cpu_ms": 15.625,
+            "average_cores": 0.001
+          },
+          {
+            "tid": 80560,
+            "cpu_ms": 15.625,
+            "average_cores": 0.001
+          },
+          {
+            "tid": 91760,
+            "cpu_ms": 15.625,
+            "average_cores": 0.001
+          },
+          {
+            "tid": 22264,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 75392,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 48396,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 94016,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 34244,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 79980,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 62776,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 65440,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 51860,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 87676,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 70888,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 61256,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 16844,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 96272,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 100796,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 89792,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 100872,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 48980,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 43272,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 70240,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 70244,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 86280,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 85400,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 87960,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 55760,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 69548,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 40396,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          }
+        ],
+        "count": 15,
+        "median": 30.0,
+        "min": 26.0,
+        "max": 30.0,
+        "paused_after": true
+      },
+      "frame_checks": [
+        {
+          "phase": "begin",
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-precise-release-candidate-20261102-begin.jpg",
+          "sha256": "20342aa135f57b543685557ac4d6a6edee91922839207c161b04fc071e86bc5d"
+        },
+        {
+          "phase": "end",
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-precise-release-candidate-20261102-end.jpg",
+          "sha256": "ad2c2344b101016c4723b4fc0c4688904d2734687742b4f20578a32679eff279"
+        }
+      ]
+    },
+    {
+      "game": "Hardware Crack",
+      "selected_geometry_mode": 180,
+      "mean": 29.674999999999997,
+      "median": 30.0,
+      "range": [
+        28.54,
+        30.0
+      ],
+      "average_cpu_cores": 2.6657000000000006,
+      "measurement": {
+        "kind": "bounded hidden native presents; not visible FPS proof",
+        "scene_verified": false,
+        "verification": "Inspect both native final frames before accepting gameplay rates",
+        "session": {
+          "kind": "hidden-native-probe",
+          "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+          "executable_sha256": "f193114e6356500129387ab3da6b02888a65d5e575930a5d41a7fa0b3d383f56",
+          "pdb_sha256": "3f50ed956f1d1824296b3fdf37b2b3730e56c4c9816b59b1e0f8f2d7c10a0e3a",
+          "build_options": {
+            "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+            "PORT_DYNAMIC_KERNEL": "True",
+            "PORT_DYNAMIC_KERNEL_HOOK": "False",
+            "PORT_GEOMETRY_LEAF_REGS": "True",
+            "PORT_OPTIMIZE_GUEST": "True",
+            "PORT_PRECISE_GUEST_SLEEP": "True",
+            "PORT_PROFILE_RUNTIME": "True",
+            "PORT_RSX_VERTEX_SIMD": "False",
+            "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+            "PORT_SPURS_JOB_ENV_CACHE": "True",
+            "PORT_SPU_AVX2": "True",
+            "PORT_SPU_AVX512_RZ": "True",
+            "PORT_SPU_RUNTIME_SIMD": "False",
+            "PORT_SPU_VBMI": "True",
+            "PORT_SPU_VBMI_RUNTIME": "False",
+            "PORT_SPU_WIDE_REPAIR": "False",
+            "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False"
+          },
+          "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+          "flags": {
+            "D3D12_MASK_INPUTS": "0",
+            "D3D12_MASK_INPUTS_CONTROL": null,
+            "D3D12_VERTEX_SIMD": "0",
+            "D3D12_VERTEX_SIMD_CONTROL": null,
+            "D3D12_FP_ENV_CACHE": "1",
+            "D3D12_FP_ENV_CACHE_CONTROL": null,
+            "D3D12_PACE_STATS": "1",
+            "DSIGN_GEOMETRY_EXTRA": null,
+            "DSIGN_GEOMETRY_LEAF": "180",
+            "DSIGN_GEOMETRY_LEAF_CONTROL": null,
+            "DSIGN_GEOMETRY_CAPTURE": null,
+            "DSIGN_GEOMETRY_CAPTURE_PC": null,
+            "DSIGN_DYNAMIC_KERNEL": "0",
+            "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+            "SPU_INTERP_DECODE_CACHE": null,
+            "SPU_INTERP_STATS": null,
+            "SPU_INTERP_STATS_IMAGE": null,
+            "SPU_INTERP_CAPTURE": null,
+            "SPU_INTERP_CAPTURE_IMAGE": null,
+            "SPU_INTERP_CAPTURE_OWNER": null,
+            "SPU_INTERP_CAPTURE_PCMIN": null,
+            "PS3_SAMPLE": null,
+            "PS3_SAMPLE_MAIN": null,
+            "PS3_SAMPLE_DRAIN": null
+          },
+          "launcher": 21548,
+          "pid": 96640,
+          "stamp": "20261102-104702-539",
+          "profile": "hc-precise-release-candidate-20261102",
+          "stage": "Gameplay",
+          "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-104702-539.stdout.log",
+          "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-104702-539.stderr.log",
+          "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-104702-539.txt",
+          "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104702-539",
+          "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104702-539.trigger",
+          "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-104702-539.txt",
+          "max_fps": 30,
+          "input": "internal PAD_FILE only",
+          "visible": false,
+          "performance_proof": false,
+          "boot_speed": 4,
+          "speed_reset_to_one": true,
+          "elapsed_seconds": 31.41
+        },
+        "seconds": 30,
+        "process_priority": "BelowNormal",
+        "stderr_start_offset": 197214,
+        "stderr_end_offset": 231864,
+        "begin": {
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-release-candidate-20261102-begin.jpg",
+          "bytes": 152061,
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104702-539\\frame_1001\\backbuffer.bmp",
+          "kind": "native-final-backbuffer",
+          "visible": false,
+          "performance_proof": false
+        },
+        "end": {
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-release-candidate-20261102-end.jpg",
+          "bytes": 152069,
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104702-539\\frame_1002\\backbuffer.bmp",
+          "kind": "native-final-backbuffer",
+          "visible": false,
+          "performance_proof": false
+        },
+        "samples": [
+          {
+            "elapsed": 0.238,
+            "presents": 29.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 1.315,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 2.388,
+            "presents": 30.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 3.232,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 4.302,
+            "presents": 29.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 5.374,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 6.231,
+            "presents": 30.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 7.303,
+            "presents": 29.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 8.376,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 9.234,
+            "presents": 29.53,
+            "batches": 59.06,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 10.305,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 11.376,
+            "presents": 29.53,
+            "batches": 59.06,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 12.234,
+            "presents": 30.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 13.306,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 14.377,
+            "presents": 29.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 15.234,
+            "presents": 29.56,
+            "batches": 59.11,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 16.292,
+            "presents": 29.53,
+            "batches": 59.06,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 17.364,
+            "presents": 30.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 18.436,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 19.297,
+            "presents": 28.54,
+            "batches": 58.07,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 20.367,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 21.44,
+            "presents": 30.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 22.297,
+            "presents": 29.0,
+            "batches": 59.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 23.371,
+            "presents": 30.0,
+            "batches": 61.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 24.44,
+            "presents": 29.0,
+            "batches": 58.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 25.296,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 26.355,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 27.423,
+            "presents": 29.56,
+            "batches": 59.11,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 28.496,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 29.353,
+            "presents": 30.0,
+            "batches": 59.0,
+            "speed": 1.0
+          }
+        ],
+        "pacing_samples": [
+          {
+            "elapsed": 0.241,
+            "frames": 29,
+            "waited": 27,
+            "requested_ms": 324.919,
+            "actual_ms": 334.234,
+            "max_overshoot_ms": 0.696,
+            "present_ms": 8.842
+          },
+          {
+            "elapsed": 1.315,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 346.684,
+            "actual_ms": 356.454,
+            "max_overshoot_ms": 0.554,
+            "present_ms": 9.683
+          },
+          {
+            "elapsed": 2.388,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 333.734,
+            "actual_ms": 341.916,
+            "max_overshoot_ms": 0.562,
+            "present_ms": 9.65
+          },
+          {
+            "elapsed": 3.232,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 328.373,
+            "actual_ms": 336.342,
+            "max_overshoot_ms": 0.664,
+            "present_ms": 8.578
+          },
+          {
+            "elapsed": 4.302,
+            "frames": 29,
+            "waited": 27,
+            "requested_ms": 342.195,
+            "actual_ms": 350.969,
+            "max_overshoot_ms": 0.567,
+            "present_ms": 8.814
+          },
+          {
+            "elapsed": 5.374,
+            "frames": 30,
+            "waited": 29,
+            "requested_ms": 350.204,
+            "actual_ms": 359.239,
+            "max_overshoot_ms": 0.718,
+            "present_ms": 8.265
+          },
+          {
+            "elapsed": 6.231,
+            "frames": 30,
+            "waited": 26,
+            "requested_ms": 345.862,
+            "actual_ms": 354.186,
+            "max_overshoot_ms": 0.605,
+            "present_ms": 9.255
+          },
+          {
+            "elapsed": 7.303,
+            "frames": 29,
+            "waited": 28,
+            "requested_ms": 310.452,
+            "actual_ms": 320.787,
+            "max_overshoot_ms": 0.949,
+            "present_ms": 9.131
+          },
+          {
+            "elapsed": 8.377,
+            "frames": 30,
+            "waited": 29,
+            "requested_ms": 327.206,
+            "actual_ms": 337.845,
+            "max_overshoot_ms": 0.714,
+            "present_ms": 8.763
+          },
+          {
+            "elapsed": 9.234,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 329.895,
+            "actual_ms": 338.918,
+            "max_overshoot_ms": 0.542,
+            "present_ms": 9.634
+          },
+          {
+            "elapsed": 10.305,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 333.547,
+            "actual_ms": 343.619,
+            "max_overshoot_ms": 0.628,
+            "present_ms": 8.578
+          },
+          {
+            "elapsed": 11.376,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 344.028,
+            "actual_ms": 351.966,
+            "max_overshoot_ms": 0.961,
+            "present_ms": 8.774
+          },
+          {
+            "elapsed": 12.234,
+            "frames": 30,
+            "waited": 27,
+            "requested_ms": 327.904,
+            "actual_ms": 337.605,
+            "max_overshoot_ms": 0.709,
+            "present_ms": 9.83
+          },
+          {
+            "elapsed": 13.306,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 339.18,
+            "actual_ms": 348.372,
+            "max_overshoot_ms": 0.655,
+            "present_ms": 9.731
+          },
+          {
+            "elapsed": 14.377,
+            "frames": 29,
+            "waited": 27,
+            "requested_ms": 333.943,
+            "actual_ms": 342.671,
+            "max_overshoot_ms": 0.611,
+            "present_ms": 8.903
+          },
+          {
+            "elapsed": 15.234,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 339.893,
+            "actual_ms": 348.797,
+            "max_overshoot_ms": 0.601,
+            "present_ms": 9.313
+          },
+          {
+            "elapsed": 16.292,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 337.245,
+            "actual_ms": 345.669,
+            "max_overshoot_ms": 0.609,
+            "present_ms": 8.925
+          },
+          {
+            "elapsed": 17.364,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 337.153,
+            "actual_ms": 346.549,
+            "max_overshoot_ms": 0.585,
+            "present_ms": 9.003
+          },
+          {
+            "elapsed": 18.436,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 330.554,
+            "actual_ms": 339.201,
+            "max_overshoot_ms": 0.517,
+            "present_ms": 9.003
+          },
+          {
+            "elapsed": 19.297,
+            "frames": 29,
+            "waited": 27,
+            "requested_ms": 352.448,
+            "actual_ms": 360.289,
+            "max_overshoot_ms": 0.576,
+            "present_ms": 8.765
+          },
+          {
+            "elapsed": 20.367,
+            "frames": 30,
+            "waited": 29,
+            "requested_ms": 316.292,
+            "actual_ms": 327.322,
+            "max_overshoot_ms": 0.571,
+            "present_ms": 9.585
+          },
+          {
+            "elapsed": 21.44,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 332.49,
+            "actual_ms": 342.299,
+            "max_overshoot_ms": 0.558,
+            "present_ms": 8.827
+          },
+          {
+            "elapsed": 22.297,
+            "frames": 29,
+            "waited": 27,
+            "requested_ms": 333.358,
+            "actual_ms": 342.659,
+            "max_overshoot_ms": 0.523,
+            "present_ms": 8.511
+          },
+          {
+            "elapsed": 23.371,
+            "frames": 30,
+            "waited": 29,
+            "requested_ms": 347.009,
+            "actual_ms": 356.276,
+            "max_overshoot_ms": 0.612,
+            "present_ms": 8.415
+          },
+          {
+            "elapsed": 24.44,
+            "frames": 29,
+            "waited": 26,
+            "requested_ms": 344.245,
+            "actual_ms": 353.115,
+            "max_overshoot_ms": 0.59,
+            "present_ms": 7.957
+          },
+          {
+            "elapsed": 25.296,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 323.64,
+            "actual_ms": 332.042,
+            "max_overshoot_ms": 0.591,
+            "present_ms": 10.92
+          },
+          {
+            "elapsed": 26.355,
+            "frames": 30,
+            "waited": 29,
+            "requested_ms": 344.448,
+            "actual_ms": 352.821,
+            "max_overshoot_ms": 0.593,
+            "present_ms": 8.175
+          },
+          {
+            "elapsed": 27.424,
+            "frames": 30,
+            "waited": 28,
+            "requested_ms": 341.151,
+            "actual_ms": 351.753,
+            "max_overshoot_ms": 0.662,
+            "present_ms": 9.586
+          },
+          {
+            "elapsed": 28.496,
+            "frames": 30,
+            "waited": 29,
+            "requested_ms": 337.282,
+            "actual_ms": 347.066,
+            "max_overshoot_ms": 0.602,
+            "present_ms": 9.096
+          },
+          {
+            "elapsed": 29.353,
+            "frames": 30,
+            "waited": 27,
+            "requested_ms": 314.702,
+            "actual_ms": 323.551,
+            "max_overshoot_ms": 0.751,
+            "present_ms": 11.703
+          }
+        ],
+        "cpu_window_seconds": 30.2106075,
+        "cpu_threads": [
+          {
+            "tid": 31820,
+            "cpu_ms": 27000.0,
+            "average_cores": 0.8937
+          },
+          {
+            "tid": 100456,
+            "cpu_ms": 25500.0,
+            "average_cores": 0.8441
+          },
+          {
+            "tid": 96128,
+            "cpu_ms": 17718.75,
+            "average_cores": 0.5865
+          },
+          {
+            "tid": 66648,
+            "cpu_ms": 7546.875,
+            "average_cores": 0.2498
+          },
+          {
+            "tid": 38408,
+            "cpu_ms": 1078.125,
+            "average_cores": 0.0357
+          },
+          {
+            "tid": 81244,
+            "cpu_ms": 265.625,
+            "average_cores": 0.0088
+          },
+          {
+            "tid": 51068,
+            "cpu_ms": 265.625,
+            "average_cores": 0.0088
+          },
+          {
+            "tid": 86832,
+            "cpu_ms": 250.0,
+            "average_cores": 0.0083
+          },
+          {
+            "tid": 77616,
+            "cpu_ms": 140.625,
+            "average_cores": 0.0047
+          },
+          {
+            "tid": 70344,
+            "cpu_ms": 125.0,
+            "average_cores": 0.0041
+          },
+          {
+            "tid": 75332,
+            "cpu_ms": 109.375,
+            "average_cores": 0.0036
+          },
+          {
+            "tid": 70596,
+            "cpu_ms": 109.375,
+            "average_cores": 0.0036
+          },
+          {
+            "tid": 68300,
+            "cpu_ms": 93.75,
+            "average_cores": 0.0031
+          },
+          {
+            "tid": 66852,
+            "cpu_ms": 78.125,
+            "average_cores": 0.0026
+          },
+          {
+            "tid": 74316,
+            "cpu_ms": 62.5,
+            "average_cores": 0.0021
+          },
+          {
+            "tid": 45448,
+            "cpu_ms": 46.875,
+            "average_cores": 0.0016
+          },
+          {
+            "tid": 71976,
+            "cpu_ms": 46.875,
+            "average_cores": 0.0016
+          },
+          {
+            "tid": 28440,
+            "cpu_ms": 31.25,
+            "average_cores": 0.001
+          },
+          {
+            "tid": 14684,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0005
+          },
+          {
+            "tid": 69884,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0005
+          },
+          {
+            "tid": 95636,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0005
+          },
+          {
+            "tid": 69780,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0005
+          },
+          {
+            "tid": 49360,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 100984,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 4436,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 16636,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 65360,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 36852,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 86700,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 45420,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 66896,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 88408,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 37824,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 29852,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 13944,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 45444,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 35892,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 77296,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 55480,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 77052,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          }
+        ],
+        "count": 30,
+        "median": 30.0,
+        "min": 28.54,
+        "max": 30.0,
+        "paused_after": true
+      },
+      "frame_checks": [
+        {
+          "phase": "begin",
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-release-candidate-20261102-begin.jpg",
+          "sha256": "9b673e15306913e0e0e0849ed5ad8cb0a4700a4b561fcaa8d54d501f6a1cddb4",
+          "mean_pixel_difference_vs_prior_verified_board": 2.8653464988425927
+        },
+        {
+          "phase": "end",
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-release-candidate-20261102-end.jpg",
+          "sha256": "6458f41001ba3c09d0162b2200838523f2f2f0fd938487760f8e67c0aff17aa0",
+          "mean_pixel_difference_vs_prior_verified_board": 2.517933304398148
+        }
+      ]
+    },
+    {
+      "game": "System Override",
+      "selected_geometry_mode": 180,
+      "mean": 30.0,
+      "median": 30.0,
+      "range": [
+        30.0,
+        30.0
+      ],
+      "average_cpu_cores": 1.1578999999999995,
+      "measurement": {
+        "kind": "bounded hidden native presents; not visible FPS proof",
+        "scene_verified": false,
+        "verification": "Inspect both native final frames before accepting gameplay rates",
+        "session": {
+          "kind": "hidden-native-probe",
+          "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+          "executable_sha256": "f193114e6356500129387ab3da6b02888a65d5e575930a5d41a7fa0b3d383f56",
+          "pdb_sha256": "3f50ed956f1d1824296b3fdf37b2b3730e56c4c9816b59b1e0f8f2d7c10a0e3a",
+          "build_options": {
+            "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+            "PORT_DYNAMIC_KERNEL": "True",
+            "PORT_DYNAMIC_KERNEL_HOOK": "False",
+            "PORT_GEOMETRY_LEAF_REGS": "True",
+            "PORT_OPTIMIZE_GUEST": "True",
+            "PORT_PRECISE_GUEST_SLEEP": "True",
+            "PORT_PROFILE_RUNTIME": "True",
+            "PORT_RSX_VERTEX_SIMD": "False",
+            "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+            "PORT_SPURS_JOB_ENV_CACHE": "True",
+            "PORT_SPU_AVX2": "True",
+            "PORT_SPU_AVX512_RZ": "True",
+            "PORT_SPU_RUNTIME_SIMD": "False",
+            "PORT_SPU_VBMI": "True",
+            "PORT_SPU_VBMI_RUNTIME": "False",
+            "PORT_SPU_WIDE_REPAIR": "False",
+            "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False"
+          },
+          "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+          "flags": {
+            "D3D12_MASK_INPUTS": "0",
+            "D3D12_MASK_INPUTS_CONTROL": null,
+            "D3D12_VERTEX_SIMD": "0",
+            "D3D12_VERTEX_SIMD_CONTROL": null,
+            "D3D12_FP_ENV_CACHE": "1",
+            "D3D12_FP_ENV_CACHE_CONTROL": null,
+            "D3D12_PACE_STATS": "1",
+            "DSIGN_GEOMETRY_EXTRA": null,
+            "DSIGN_GEOMETRY_LEAF": "52",
+            "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-so-forwarded-precise-20261102.txt",
+            "DSIGN_GEOMETRY_CAPTURE": null,
+            "DSIGN_GEOMETRY_CAPTURE_PC": null,
+            "DSIGN_DYNAMIC_KERNEL": "0",
+            "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+            "SPU_INTERP_DECODE_CACHE": null,
+            "SPU_INTERP_STATS": null,
+            "SPU_INTERP_STATS_IMAGE": null,
+            "SPU_INTERP_CAPTURE": null,
+            "SPU_INTERP_CAPTURE_IMAGE": null,
+            "SPU_INTERP_CAPTURE_OWNER": null,
+            "SPU_INTERP_CAPTURE_PCMIN": null,
+            "PS3_SAMPLE": null,
+            "PS3_SAMPLE_MAIN": null,
+            "PS3_SAMPLE_DRAIN": null
+          },
+          "launcher": 6016,
+          "pid": 93880,
+          "stamp": "20261102-104215-861",
+          "profile": "so-forwarded-precise-ab-20261102",
+          "stage": "Gameplay",
+          "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-104215-861.stdout.log",
+          "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-104215-861.stderr.log",
+          "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-104215-861.txt",
+          "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104215-861",
+          "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104215-861.trigger",
+          "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-104215-861.txt",
+          "max_fps": 30,
+          "input": "internal PAD_FILE only",
+          "visible": false,
+          "performance_proof": false,
+          "boot_speed": 4,
+          "speed_reset_to_one": true,
+          "elapsed_seconds": 31.11,
+          "geometry_leaf_history": [
+            {
+              "enabled": 52,
+              "register_cache": false,
+              "vbmi": false,
+              "caller_cache": true,
+              "wide_repair": false,
+              "job_env_cache": true,
+              "direct_stage": true,
+              "workload_compare_cache": false,
+              "precise_sleep": false,
+              "utc": "2026-11-02T02:43:09.1552063Z",
+              "ack": "[ignition] geometry leaf control=52 eligible=1 vbmi=0 wide=0 jobenv=1 stage=1 workload=0 sleep=0"
+            },
+            {
+              "enabled": 180,
+              "register_cache": false,
+              "vbmi": false,
+              "caller_cache": true,
+              "wide_repair": false,
+              "job_env_cache": true,
+              "direct_stage": true,
+              "workload_compare_cache": false,
+              "precise_sleep": true,
+              "utc": "2026-11-02T02:43:32.4260732Z",
+              "ack": "[ignition] geometry leaf control=180 eligible=1 vbmi=0 wide=0 jobenv=1 stage=1 workload=0 sleep=1"
+            }
+          ]
+        },
+        "seconds": 20,
+        "process_priority": "BelowNormal",
+        "stderr_start_offset": 225233,
+        "stderr_end_offset": 248219,
+        "begin": {
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-forwarded-precise-ab-20261102-enabled-begin.jpg",
+          "bytes": 217976,
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104215-861\\frame_1003\\backbuffer.bmp",
+          "kind": "native-final-backbuffer",
+          "visible": false,
+          "performance_proof": false
+        },
+        "end": {
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-forwarded-precise-ab-20261102-enabled-end.jpg",
+          "bytes": 218202,
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-104215-861\\frame_1004\\backbuffer.bmp",
+          "kind": "native-final-backbuffer",
+          "visible": false,
+          "performance_proof": false
+        },
+        "samples": [
+          {
+            "elapsed": 0.22,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 1.292,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 2.149,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 3.236,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 4.322,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 5.187,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 6.265,
+            "presents": 30.0,
+            "batches": 61.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 7.12,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 8.204,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 9.274,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 10.138,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 11.207,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 12.271,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 13.123,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 14.19,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 15.265,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 16.138,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 17.204,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 18.273,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 19.131,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          },
+          {
+            "elapsed": 20.2,
+            "presents": 30.0,
+            "batches": 60.0,
+            "speed": 1.0
+          }
+        ],
+        "pacing_samples": [
+          {
+            "elapsed": 0.22,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 763.629,
+            "actual_ms": 772.599,
+            "max_overshoot_ms": 0.563,
+            "present_ms": 11.723
+          },
+          {
+            "elapsed": 1.292,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 772.244,
+            "actual_ms": 782.382,
+            "max_overshoot_ms": 0.591,
+            "present_ms": 11.295
+          },
+          {
+            "elapsed": 2.149,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 775.61,
+            "actual_ms": 785.136,
+            "max_overshoot_ms": 0.675,
+            "present_ms": 11.389
+          },
+          {
+            "elapsed": 3.236,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 783.813,
+            "actual_ms": 794.406,
+            "max_overshoot_ms": 0.796,
+            "present_ms": 10.154
+          },
+          {
+            "elapsed": 4.322,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 792.001,
+            "actual_ms": 802.181,
+            "max_overshoot_ms": 0.711,
+            "present_ms": 9.481
+          },
+          {
+            "elapsed": 5.187,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 775.667,
+            "actual_ms": 785.755,
+            "max_overshoot_ms": 0.621,
+            "present_ms": 11.026
+          },
+          {
+            "elapsed": 6.265,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 771.152,
+            "actual_ms": 781.468,
+            "max_overshoot_ms": 0.596,
+            "present_ms": 10.081
+          },
+          {
+            "elapsed": 7.12,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 778.332,
+            "actual_ms": 789.427,
+            "max_overshoot_ms": 0.775,
+            "present_ms": 10.385
+          },
+          {
+            "elapsed": 8.204,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 788.944,
+            "actual_ms": 800.607,
+            "max_overshoot_ms": 0.67,
+            "present_ms": 9.237
+          },
+          {
+            "elapsed": 9.274,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 783.254,
+            "actual_ms": 791.657,
+            "max_overshoot_ms": 0.619,
+            "present_ms": 10.812
+          },
+          {
+            "elapsed": 10.138,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 787.519,
+            "actual_ms": 796.631,
+            "max_overshoot_ms": 0.667,
+            "present_ms": 9.094
+          },
+          {
+            "elapsed": 11.207,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 761.277,
+            "actual_ms": 772.938,
+            "max_overshoot_ms": 0.811,
+            "present_ms": 10.38
+          },
+          {
+            "elapsed": 12.271,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 777.717,
+            "actual_ms": 787.692,
+            "max_overshoot_ms": 0.661,
+            "present_ms": 10.153
+          },
+          {
+            "elapsed": 13.123,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 787.275,
+            "actual_ms": 797.368,
+            "max_overshoot_ms": 0.659,
+            "present_ms": 10.052
+          },
+          {
+            "elapsed": 14.19,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 787.081,
+            "actual_ms": 798.299,
+            "max_overshoot_ms": 0.999,
+            "present_ms": 9.019
+          },
+          {
+            "elapsed": 15.265,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 783.489,
+            "actual_ms": 794.461,
+            "max_overshoot_ms": 0.556,
+            "present_ms": 9.376
+          },
+          {
+            "elapsed": 16.139,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 786.456,
+            "actual_ms": 795.718,
+            "max_overshoot_ms": 0.584,
+            "present_ms": 10.329
+          },
+          {
+            "elapsed": 17.204,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 772.814,
+            "actual_ms": 783.862,
+            "max_overshoot_ms": 0.573,
+            "present_ms": 10.254
+          },
+          {
+            "elapsed": 18.273,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 781.344,
+            "actual_ms": 791.619,
+            "max_overshoot_ms": 0.56,
+            "present_ms": 10.288
+          },
+          {
+            "elapsed": 19.131,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 777.207,
+            "actual_ms": 788.585,
+            "max_overshoot_ms": 0.738,
+            "present_ms": 9.65
+          },
+          {
+            "elapsed": 20.2,
+            "frames": 30,
+            "waited": 30,
+            "requested_ms": 780.589,
+            "actual_ms": 791.747,
+            "max_overshoot_ms": 0.817,
+            "present_ms": 9.893
+          }
+        ],
+        "cpu_window_seconds": 20.2002853,
+        "cpu_threads": [
+          {
+            "tid": 1528,
+            "cpu_ms": 14703.125,
+            "average_cores": 0.7279
+          },
+          {
+            "tid": 84524,
+            "cpu_ms": 3203.125,
+            "average_cores": 0.1586
+          },
+          {
+            "tid": 72680,
+            "cpu_ms": 2031.25,
+            "average_cores": 0.1006
+          },
+          {
+            "tid": 78724,
+            "cpu_ms": 1937.5,
+            "average_cores": 0.0959
+          },
+          {
+            "tid": 94752,
+            "cpu_ms": 406.25,
+            "average_cores": 0.0201
+          },
+          {
+            "tid": 60964,
+            "cpu_ms": 218.75,
+            "average_cores": 0.0108
+          },
+          {
+            "tid": 65220,
+            "cpu_ms": 218.75,
+            "average_cores": 0.0108
+          },
+          {
+            "tid": 72520,
+            "cpu_ms": 203.125,
+            "average_cores": 0.0101
+          },
+          {
+            "tid": 94992,
+            "cpu_ms": 93.75,
+            "average_cores": 0.0046
+          },
+          {
+            "tid": 87244,
+            "cpu_ms": 62.5,
+            "average_cores": 0.0031
+          },
+          {
+            "tid": 58104,
+            "cpu_ms": 46.875,
+            "average_cores": 0.0023
+          },
+          {
+            "tid": 12792,
+            "cpu_ms": 46.875,
+            "average_cores": 0.0023
+          },
+          {
+            "tid": 64548,
+            "cpu_ms": 46.875,
+            "average_cores": 0.0023
+          },
+          {
+            "tid": 34684,
+            "cpu_ms": 31.25,
+            "average_cores": 0.0015
+          },
+          {
+            "tid": 37776,
+            "cpu_ms": 31.25,
+            "average_cores": 0.0015
+          },
+          {
+            "tid": 80260,
+            "cpu_ms": 31.25,
+            "average_cores": 0.0015
+          },
+          {
+            "tid": 80552,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0008
+          },
+          {
+            "tid": 82496,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0008
+          },
+          {
+            "tid": 30916,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0008
+          },
+          {
+            "tid": 75576,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0008
+          },
+          {
+            "tid": 93456,
+            "cpu_ms": 15.625,
+            "average_cores": 0.0008
+          },
+          {
+            "tid": 103752,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 67872,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 74544,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 63108,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 98132,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 48476,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 86540,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 66296,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 37252,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 75488,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 99368,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 70648,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 80680,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 88296,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 79108,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 102248,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 83212,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 25212,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          },
+          {
+            "tid": 95796,
+            "cpu_ms": 0.0,
+            "average_cores": 0.0
+          }
+        ],
+        "count": 21,
+        "median": 30.0,
+        "min": 30.0,
+        "max": 30.0,
+        "paused_after": true
+      },
+      "frame_checks": [
+        {
+          "phase": "begin",
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-forwarded-precise-ab-20261102-enabled-begin.jpg",
+          "sha256": "25b6f1e548cdce6789addea2b9ce81cbde079b79f311302c1a9b7ecd28ccaf91"
+        },
+        {
+          "phase": "end",
+          "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-forwarded-precise-ab-20261102-enabled-end.jpg",
+          "sha256": "1cbee2be4c8ca37821a897d07faddfac8f2763d8ca204ab11c4a819f6a123002"
+        }
+      ]
+    }
+  ],
+  "story_ocr": [
+    {
+      "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\story-precise-candidate-1-20261102.jpg",
+      "input_sha256": "3da72d1bc6858311c5dd002c46d08bfa23fddcb21e1b48b7fa30f646805b202b",
+      "provider": "Windows.Media.Ocr zh-Hans",
+      "text": "不 個 一 ： ： 0 《 蒯",
+      "lines": [
+        {
+          "text": "不 個 一 ： ： 0 《 蒯",
+          "words": [
+            {
+              "text": "不",
+              "box": [
+                512,
+                598,
+                20,
+                18
+              ]
+            },
+            {
+              "text": "個",
+              "box": [
+                552,
+                596,
+                20,
+                20
+              ]
+            },
+            {
+              "text": "一",
+              "box": [
+                633,
+                606,
+                18,
+                4
+              ]
+            },
+            {
+              "text": "：",
+              "box": [
+                651,
+                606,
+                7,
+                4
+              ]
+            },
+            {
+              "text": "：",
+              "box": [
+                659,
+                606,
+                6,
+                4
+              ]
+            },
+            {
+              "text": "0",
+              "box": [
+                666,
+                596,
+                22,
+                19
+              ]
+            },
+            {
+              "text": "《",
+              "box": [
+                691,
+                598,
+                4,
+                16
+              ]
+            },
+            {
+              "text": "蒯",
+              "box": [
+                708,
+                596,
+                25,
+                20
+              ]
+            }
+          ]
+        }
+      ],
+      "reviewed": false
+    },
+    {
+      "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\story-precise-candidate-2-20261102.jpg",
+      "input_sha256": "f2df2cef984743b87d28e62d7fc5dfb9a538c02164652d0c513c0e63d56f9265",
+      "provider": "Windows.Media.Ocr zh-Hans",
+      "text": "",
+      "lines": [],
+      "reviewed": false
+    },
+    {
+      "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\story-precise-candidate-3-20261102.jpg",
+      "input_sha256": "8863458cda5c1a7be8211b8658ff6a21058807783687804868dd410dec394684",
+      "provider": "Windows.Media.Ocr zh-Hans",
+      "text": "我 拴 怀 ， 记 得 吗 2 别 担 心 一 一",
+      "lines": [
+        {
+          "text": "我 拴 怀 ， 记 得 吗 2",
+          "words": [
+            {
+              "text": "我",
+              "box": [
+                639,
+                599,
+                20,
+                19
+              ]
+            },
+            {
+              "text": "拴",
+              "box": [
+                658,
+                595,
+                21,
+                20
+              ]
+            },
+            {
+              "text": "怀",
+              "box": [
+                698,
+                590,
+                20,
+                19
+              ]
+            },
+            {
+              "text": "，",
+              "box": [
+                721,
+                598,
+                5,
+                8
+              ]
+            },
+            {
+              "text": "记",
+              "box": [
+                738,
+                583,
+                19,
+                19
+              ]
+            },
+            {
+              "text": "得",
+              "box": [
+                757,
+                579,
+                20,
+                20
+              ]
+            },
+            {
+              "text": "吗",
+              "box": [
+                777,
+                576,
+                19,
+                18
+              ]
+            },
+            {
+              "text": "2",
+              "box": [
+                796,
+                575,
+                9,
+                16
+              ]
+            }
+          ]
+        },
+        {
+          "text": "别 担 心 一 一",
+          "words": [
+            {
+              "text": "别",
+              "box": [
+                544,
+                614,
+                19,
+                20
+              ]
+            },
+            {
+              "text": "担",
+              "box": [
+                564,
+                612,
+                20,
+                19
+              ]
+            },
+            {
+              "text": "心",
+              "box": [
+                585,
+                610,
+                18,
+                17
+              ]
+            },
+            {
+              "text": "一",
+              "box": [
+                604,
+                613,
+                17,
+                6
+              ]
+            },
+            {
+              "text": "一",
+              "box": [
+                622,
+                611,
+                16,
+                5
+              ]
+            }
+          ]
+        }
+      ],
+      "reviewed": false,
+      "automatic_catalog_candidate": {
+        "similarity": 0.47619047619047616,
+        "id": "subtitles_proj_en:609905C5",
+        "machine": "别担心——我拴着你，记得吗？",
+        "scope": "Approximate OCR text match; not manual visual verification"
+      }
+    }
+  ],
+  "exact_packaged_payload_smoke": {
+    "kind": "hidden-native-probe",
+    "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-play-v2-smoke-20261102\\DSIgnitionProbe.exe",
+    "executable_sha256": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+    "pdb_sha256": "ce33ae4999beca8739edcc705ff5c250c64633699ed4a4a6262e4af794640f52",
+    "build_options": {
+      "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+      "PORT_DYNAMIC_KERNEL": "True",
+      "PORT_DYNAMIC_KERNEL_HOOK": "False",
+      "PORT_GEOMETRY_LEAF_REGS": "True",
+      "PORT_OPTIMIZE_GUEST": "True",
+      "PORT_PRECISE_GUEST_SLEEP": "True",
+      "PORT_PROFILE_RUNTIME": "True",
+      "PORT_RSX_VERTEX_SIMD": "False",
+      "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+      "PORT_SPURS_JOB_ENV_CACHE": "True",
+      "PORT_SPU_AVX2": "True",
+      "PORT_SPU_AVX512_RZ": "True",
+      "PORT_SPU_RUNTIME_SIMD": "False",
+      "PORT_SPU_VBMI": "True",
+      "PORT_SPU_VBMI_RUNTIME": "False",
+      "PORT_SPU_WIDE_REPAIR": "False",
+      "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False"
+    },
+    "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+    "flags": {
+      "D3D12_MASK_INPUTS": "0",
+      "D3D12_MASK_INPUTS_CONTROL": null,
+      "D3D12_VERTEX_SIMD": "0",
+      "D3D12_VERTEX_SIMD_CONTROL": null,
+      "D3D12_FP_ENV_CACHE": "1",
+      "D3D12_FP_ENV_CACHE_CONTROL": null,
+      "D3D12_PACE_STATS": "0",
+      "DSIGN_GEOMETRY_EXTRA": null,
+      "DSIGN_GEOMETRY_LEAF": "180",
+      "DSIGN_GEOMETRY_LEAF_CONTROL": null,
+      "DSIGN_GEOMETRY_CAPTURE": null,
+      "DSIGN_GEOMETRY_CAPTURE_PC": null,
+      "DSIGN_DYNAMIC_KERNEL": "0",
+      "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+      "SPU_INTERP_DECODE_CACHE": null,
+      "SPU_INTERP_STATS": null,
+      "SPU_INTERP_STATS_IMAGE": null,
+      "SPU_INTERP_CAPTURE": null,
+      "SPU_INTERP_CAPTURE_IMAGE": null,
+      "SPU_INTERP_CAPTURE_OWNER": null,
+      "SPU_INTERP_CAPTURE_PCMIN": null,
+      "PS3_SAMPLE": null,
+      "PS3_SAMPLE_MAIN": null,
+      "PS3_SAMPLE_DRAIN": null
+    },
+    "launcher": 22428,
+    "pid": 104328,
+    "stamp": "20261102-110359-616",
+    "profile": "play-v2-exact-payload-smoke-20261102",
+    "stage": "Story captured; own probe stopped",
+    "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-110359-616.stdout.log",
+    "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-110359-616.stderr.log",
+    "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-110359-616.txt",
+    "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-110359-616",
+    "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-110359-616.trigger",
+    "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-110359-616.txt",
+    "max_fps": 30,
+    "input": "internal PAD_FILE only",
+    "visible": false,
+    "performance_proof": false,
+    "boot_speed": 4,
+    "speed_reset_to_one": true,
+    "elapsed_seconds": 19.52
+  },
+  "packaged_executable_sha256": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+  "packaging": "DSIgnitionPlay was output-name-only relink; identical packaged bytes executed under isolated Probe filename, restored third-win save and entered Comic1_4.",
+  "old_release_preserved": true
+}

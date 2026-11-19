@@ -1,0 +1,35 @@
+{
+  "kind": "private SPURS job context/local-store reuse candidate",
+  "date": "2026-11-08",
+  "executable": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-v23/DSIgnitionProbe.exe",
+  "executable_sha256": "07ab6534ed6c16d6b9b1bbee43e56cb42a1dbb8620dfc9815096c0969daa84b2",
+  "formal_v5_sha256": "3f4e9ac7679420568f357b4592fbe9b7c670a952f318049ebd736ef1edbf0153",
+  "formal_entry_untouched": true,
+  "build_flags": {
+    "PORT_SPURS_JOB_CONTEXT_REUSE": "ON",
+    "PORT_SPURS_JOB_DIRECT_STAGE": "ON",
+    "PORT_SPU_WORKLOAD_COMPARE_CACHE_FORCE": "ON"
+  },
+  "correctness": {
+    "external_ls_discard_zero_test": "PASS",
+    "full_build": "PASS",
+    "gameplay_smoke_asset": "hack_1_1.hack",
+    "gameplay_smoke_capture_count": 4,
+    "gameplay_smoke_exit": "PASS",
+    "final_binary_session": "artifacts/probe-session-20261108-063231-392.json"
+  },
+  "single_candidate_diagnostic": {
+    "profile": "artifacts/spurs-context-reuse-hc-gpu-20261108.json",
+    "gameplay_asset": "hack_1_1.hack",
+    "seconds": 20,
+    "presents_median": 20.0,
+    "frame_gap_p50_ms": 49.187,
+    "frame_gap_p95_ms": 86.919,
+    "frame_gap_p99_ms": 107.767,
+    "frame_gap_max_ms": 158.21,
+    "frame_gap_ge50_count": 166,
+    "ab": false,
+    "acceptance": false,
+    "note": "Loaded-machine hidden diagnostic only; no adjacent baseline and no formal three-game real-play result."
+  }
+}

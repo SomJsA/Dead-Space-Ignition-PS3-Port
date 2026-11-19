@@ -1,0 +1,304 @@
+{
+  "scope": "Repeated private native benchmark, 1x cap30. Additional manual scene review pending because cumulative image budget was exceeded. No foreground FPS or completed visual acceptance claim.",
+  "benchmark": {
+    "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+    "scene_verified": false,
+    "feature": "Kernel",
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+      "executable_sha256": "03ba54e07678b8c8526cece6e99cd418b3f5802bc7bd50058a706f383e41a918",
+      "pdb_sha256": "e3abfd00c2d01e74857009604579903cb2d0d9257eef1fb9800d585b93ae949a",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+        "PORT_SPURS_JOB_ENV_CACHE": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "True",
+        "PORT_SPU_WIDE_REPAIR": "True"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "DSIGN_GEOMETRY_EXTRA": "0",
+        "DSIGN_GEOMETRY_LEAF": "22",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-job-direct-stage-20261102.txt",
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-job-direct-stage-20261102.txt",
+        "SPU_INTERP_DECODE_CACHE": "0",
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_IMAGE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null
+      },
+      "launcher": 78696,
+      "pid": 80784,
+      "stamp": "20261102-082644-127",
+      "profile": "hc-job-direct-stage-ab-20261102",
+      "stage": "Gameplay",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-082644-127.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-082644-127.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-082644-127.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-082644-127",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-082644-127.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-082644-127.txt",
+      "max_fps": 30,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "elapsed_seconds": 50.79,
+      "geometry_leaf_history": [
+        {
+          "enabled": 22,
+          "register_cache": false,
+          "vbmi": true,
+          "caller_cache": true,
+          "wide_repair": false,
+          "job_env_cache": true,
+          "direct_stage": false,
+          "utc": "2026-11-02T00:27:57.1332152Z",
+          "ack": "[ignition] geometry leaf control=22 eligible=1 vbmi=1 wide=0 jobenv=1 stage=0"
+        },
+        {
+          "enabled": 54,
+          "register_cache": false,
+          "vbmi": true,
+          "caller_cache": true,
+          "wide_repair": false,
+          "job_env_cache": true,
+          "direct_stage": true,
+          "utc": "2026-11-02T00:28:20.1514466Z",
+          "ack": "[ignition] geometry leaf control=54 eligible=1 vbmi=1 wide=0 jobenv=1 stage=1"
+        },
+        {
+          "enabled": 22,
+          "register_cache": false,
+          "vbmi": true,
+          "caller_cache": true,
+          "wide_repair": false,
+          "job_env_cache": true,
+          "direct_stage": false,
+          "utc": "2026-11-02T00:28:44.3641667Z",
+          "ack": "[ignition] geometry leaf control=22 eligible=1 vbmi=1 wide=0 jobenv=1 stage=0"
+        },
+        {
+          "enabled": 22,
+          "register_cache": false,
+          "vbmi": true,
+          "caller_cache": true,
+          "wide_repair": false,
+          "job_env_cache": true,
+          "direct_stage": false,
+          "utc": "2026-11-02T00:29:30.0105432Z",
+          "ack": "[ignition] geometry leaf control=22 eligible=1 vbmi=1 wide=0 jobenv=1 stage=0"
+        },
+        {
+          "enabled": 54,
+          "register_cache": false,
+          "vbmi": true,
+          "caller_cache": true,
+          "wide_repair": false,
+          "job_env_cache": true,
+          "direct_stage": true,
+          "utc": "2026-11-02T00:29:53.3232548Z",
+          "ack": "[ignition] geometry leaf control=54 eligible=1 vbmi=1 wide=0 jobenv=1 stage=1"
+        },
+        {
+          "enabled": 22,
+          "register_cache": false,
+          "vbmi": true,
+          "caller_cache": true,
+          "wide_repair": false,
+          "job_env_cache": true,
+          "direct_stage": false,
+          "utc": "2026-11-02T00:30:17.6463968Z",
+          "ack": "[ignition] geometry leaf control=22 eligible=1 vbmi=1 wide=0 jobenv=1 stage=0"
+        },
+        {
+          "enabled": 54,
+          "register_cache": false,
+          "vbmi": true,
+          "caller_cache": true,
+          "wide_repair": false,
+          "job_env_cache": true,
+          "direct_stage": true,
+          "utc": "2026-11-02T00:30:41.7959682Z",
+          "ack": "[ignition] geometry leaf control=54 eligible=1 vbmi=1 wide=0 jobenv=1 stage=1"
+        }
+      ]
+    },
+    "enabled_mode": 2,
+    "reference_mode": 0,
+    "windows": [
+      {
+        "mode": 0,
+        "measurement": "artifacts/hc-kernel-after-job-opt-ab-20261102-reference-a.json",
+        "count": 20,
+        "mean": 27.647499999999997,
+        "median": 28.0,
+        "min": 24.61,
+        "max": 29.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-kernel-after-job-opt-ab-20261102-reference-a-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-kernel-after-job-opt-ab-20261102-reference-a-end.jpg",
+        "top_cpu_threads": [
+          {
+            "tid": 44584,
+            "cpu_ms": 19609.375,
+            "average_cores": 0.9736
+          },
+          {
+            "tid": 98488,
+            "cpu_ms": 18890.625,
+            "average_cores": 0.9379
+          },
+          {
+            "tid": 98036,
+            "cpu_ms": 18078.125,
+            "average_cores": 0.8976
+          },
+          {
+            "tid": 89828,
+            "cpu_ms": 16593.75,
+            "average_cores": 0.8239
+          },
+          {
+            "tid": 52996,
+            "cpu_ms": 1734.375,
+            "average_cores": 0.0861
+          }
+        ]
+      },
+      {
+        "mode": 2,
+        "measurement": "artifacts/hc-kernel-after-job-opt-ab-20261102-enabled.json",
+        "count": 20,
+        "mean": 28.2615,
+        "median": 28.05,
+        "min": 27.0,
+        "max": 29.56,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-kernel-after-job-opt-ab-20261102-enabled-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-kernel-after-job-opt-ab-20261102-enabled-end.jpg",
+        "top_cpu_threads": [
+          {
+            "tid": 44584,
+            "cpu_ms": 19796.875,
+            "average_cores": 0.9806
+          },
+          {
+            "tid": 98488,
+            "cpu_ms": 19171.875,
+            "average_cores": 0.9497
+          },
+          {
+            "tid": 89828,
+            "cpu_ms": 16671.875,
+            "average_cores": 0.8258
+          },
+          {
+            "tid": 98036,
+            "cpu_ms": 12093.75,
+            "average_cores": 0.5991
+          },
+          {
+            "tid": 52996,
+            "cpu_ms": 8000.0,
+            "average_cores": 0.3963
+          }
+        ]
+      },
+      {
+        "mode": 0,
+        "measurement": "artifacts/hc-kernel-after-job-opt-ab-20261102-reference-b.json",
+        "count": 20,
+        "mean": 28.0015,
+        "median": 28.0,
+        "min": 27.0,
+        "max": 29.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-kernel-after-job-opt-ab-20261102-reference-b-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-kernel-after-job-opt-ab-20261102-reference-b-end.jpg",
+        "top_cpu_threads": [
+          {
+            "tid": 44584,
+            "cpu_ms": 19734.375,
+            "average_cores": 0.9838
+          },
+          {
+            "tid": 98488,
+            "cpu_ms": 18921.875,
+            "average_cores": 0.9433
+          },
+          {
+            "tid": 98036,
+            "cpu_ms": 18156.25,
+            "average_cores": 0.9051
+          },
+          {
+            "tid": 89828,
+            "cpu_ms": 16718.75,
+            "average_cores": 0.8335
+          },
+          {
+            "tid": 52996,
+            "cpu_ms": 1812.5,
+            "average_cores": 0.0904
+          }
+        ]
+      }
+    ],
+    "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+  },
+  "relative_percent": 1.5705583209042473,
+  "frame_checks": [
+    {
+      "mode": 0,
+      "phase": "begin",
+      "sha256": "f3ccd1db5594349b88f194397a526a3bcc192e6979c8d116933ada9dfc77a9f8",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.478683449074074
+    },
+    {
+      "mode": 0,
+      "phase": "end",
+      "sha256": "3733d413067dbbe48725dcde57d06b102e7ad6ab2ec81a0ff30ce79167c48a7c",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.8650759548611116
+    },
+    {
+      "mode": 2,
+      "phase": "begin",
+      "sha256": "b7f265134fa4a45fc7227ef37093f38552b8f2f74267d65d6dfb5322fed5aa3f",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.754281322337963
+    },
+    {
+      "mode": 2,
+      "phase": "end",
+      "sha256": "48a2df6e2debff5c5ffe5a537b47b60f2c0a4fa1973895330f5e59166972ff5f",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.7228584346064815
+    },
+    {
+      "mode": 0,
+      "phase": "begin",
+      "sha256": "65f423b071f254049e27365dedde58be8d7aee1f857469deecfc9cb67d82fe49",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.9656875723379628
+    },
+    {
+      "mode": 0,
+      "phase": "end",
+      "sha256": "1f9ce031ce2b65d4655278a83980ee40583e1345a9e8975c8413475dc3a159dc",
+      "mean_absolute_pixel_difference_vs_verified_board": 3.227910517939815
+    }
+  ],
+  "default_enabled": false
+}

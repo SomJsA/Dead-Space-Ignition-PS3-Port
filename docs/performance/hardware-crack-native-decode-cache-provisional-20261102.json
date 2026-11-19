@@ -1,0 +1,179 @@
+{
+  "kind": "provisional native Hardware Crack decode-cache off/on/off CPU comparison",
+  "date": "2026-11-02",
+  "original_elf_sha256": "9b912b568c105e18b51b22199d4e37a61e9859ef7f903e47fee4c28082c4c140",
+  "probe_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+  "pdb_sha256": "ca652922ddbb3a1d1c892d95d9d268bc0e385b113eec5077d28a2a565eef8aaa",
+  "level": "hack_1_5.crack",
+  "layout": {
+    "path": "artifacts/hc-decode-six-reflector-plan-20261102.json",
+    "bytes": 684,
+    "sha256": "a888907101bba62fd6624bf6c5656ddf427b05898e3d42d4eb875f549a667a89"
+  },
+  "reproduction_layout": {
+    "path": "scripts/fixtures/hc-hack-1-5-six-reflector-performance-plan.json",
+    "bytes": 646,
+    "sha256": "be281edd54b6f10e4e200e576a15f57440a06bef5e8e445a25f2ccc1c2409be8"
+  },
+  "original_user_checkpoint_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+  "fixed_settings": {
+    "geometry_mode": 180,
+    "fp_env_cache": 1,
+    "vsync": 0,
+    "logic_speed": 1,
+    "max_fps": 30,
+    "overlay": false,
+    "hidden": true
+  },
+  "runs": [
+    {
+      "measurement": {
+        "path": "artifacts/hc-decode0-a-playing-20261102.json",
+        "bytes": 14546,
+        "sha256": "29b2c49576a438d0c33dd0392d657db842978271a4d55f422c1bf354fb84f74a"
+      },
+      "cache": 0,
+      "profile": "hc-decode0-a-20261102",
+      "pid": 99520,
+      "display_buckets": 20,
+      "display_rate_arithmetic_mean": 29.9765,
+      "display_rate_min": 29.0,
+      "display_rate_max": 31.0,
+      "cpu_window_seconds": 20.1661433,
+      "process_cpu_average_cores": 2.608,
+      "top_thread_average_cores": 0.8709,
+      "backbuffer_begin": {
+        "path": "artifacts/hc-decode0-a-playing-20261102-begin.jpg",
+        "bytes": 159846,
+        "sha256": "7a437af386bbbeabdb86342067543e95d29ef27694b9883a6c818dd7203a19a2"
+      },
+      "backbuffer_end": {
+        "path": "artifacts/hc-decode0-a-playing-20261102-end.jpg",
+        "bytes": 159742,
+        "sha256": "208a1836cf17819d0b7c69e6875a13724b576c7e135b97071bce4c2fda1856f7"
+      },
+      "native_verification": [
+        {
+          "path": "artifacts/hc-decode0-a-paused1-20261102/report.json",
+          "bytes": 2091,
+          "sha256": "71a89a497d62bb6aa5bb9d0a270d360e29f131135e7f28483d1051a868355790"
+        },
+        {
+          "path": "artifacts/hc-decode0-a-paused2-20261102/report.json",
+          "bytes": 2088,
+          "sha256": "520c884178c1ac45fc8d57d584001241f3a369d98a41c1ef504e62000b200c14"
+        },
+        {
+          "path": "artifacts/hc-decode0-a-playing-before-20261102/report.json",
+          "bytes": 2910,
+          "sha256": "d7e984b99c858df348f103da8414f79c7fb9ec3f4a5b481aab29e3fdd2c443cd"
+        },
+        {
+          "path": "artifacts/hc-decode0-a-motion-before-20261102/report.json",
+          "bytes": 2116,
+          "sha256": "f82ddbcc541d8672deaf8ef79b6ccf943dcb5dff6bf9d9247949eaf29d6a29de"
+        },
+        {
+          "path": "artifacts/hc-decode0-a-paused-after-20261102/report.json",
+          "bytes": 2912,
+          "sha256": "45b9163bf164d23a75f08c3ab2a226a8862b0e1d127fdd062a821d84a99cb51b"
+        }
+      ],
+      "limitation": "Manual pilot: paired pause before, moving rotation, layout after; no second after-pause snapshot."
+    },
+    {
+      "measurement": {
+        "path": "artifacts/hc-decode1-a-measurement-20261102-playing.json",
+        "bytes": 14756,
+        "sha256": "3d857293f6d9f43b0c93f45a4e547e35d45863a5bd79e532aa7d2a262d57acb7"
+      },
+      "cache": 1,
+      "profile": "hc-decode1-a-20261102",
+      "pid": 36584,
+      "display_buckets": 20,
+      "display_rate_arithmetic_mean": 29.957,
+      "display_rate_min": 29.0,
+      "display_rate_max": 30.54,
+      "cpu_window_seconds": 20.2090635,
+      "process_cpu_average_cores": 2.4131,
+      "top_thread_average_cores": 0.8544,
+      "backbuffer_begin": {
+        "path": "artifacts/hc-decode1-a-measurement-20261102-playing-begin.jpg",
+        "bytes": 159948,
+        "sha256": "66825805dc95894d61c0edee8f498b8044c1eddf7e173759f31948fb9a548bdd"
+      },
+      "backbuffer_end": {
+        "path": "artifacts/hc-decode1-a-measurement-20261102-playing-end.jpg",
+        "bytes": 159926,
+        "sha256": "f992fd99d9a169778e1e2e2ab82fe80ac57059fb44a9335d1d9fd91a7b985261"
+      },
+      "native_verification": {
+        "path": "artifacts/hc-decode1-a-measurement-20261102/report.json",
+        "bytes": 22652,
+        "sha256": "e20eac439a9219d60cf44798103fbbdda63d1ab51cdc5709faed490c9fc9ccad"
+      },
+      "profile_before_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "profile_after_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "rotators_paused_before_and_after": true,
+      "all_four_rotators_moved_after_resume": true,
+      "six_planned_reflectors_verified": true
+    },
+    {
+      "measurement": {
+        "path": "artifacts/hc-decode0-b-measurement-20261102-playing.json",
+        "bytes": 14731,
+        "sha256": "da21c4fb49c8a585c229cd7f555b57e96fef07ef284af6bf57516a3187ff4312"
+      },
+      "cache": 0,
+      "profile": "hc-decode0-b-20261102",
+      "pid": 12344,
+      "display_buckets": 20,
+      "display_rate_arithmetic_mean": 29.981,
+      "display_rate_min": 29.53,
+      "display_rate_max": 31.0,
+      "cpu_window_seconds": 20.0350618,
+      "process_cpu_average_cores": 2.4676,
+      "top_thread_average_cores": 0.8735,
+      "backbuffer_begin": {
+        "path": "artifacts/hc-decode0-b-measurement-20261102-playing-begin.jpg",
+        "bytes": 160365,
+        "sha256": "f02c05b067c912a1c05196c53b45c6e0fe97d6ae03f469ccae5af7439a8af57d"
+      },
+      "backbuffer_end": {
+        "path": "artifacts/hc-decode0-b-measurement-20261102-playing-end.jpg",
+        "bytes": 160023,
+        "sha256": "082a0c8b87f3445dfab98452af2a501ec903cdeb1ee2ef1b372617611157548f"
+      },
+      "native_verification": {
+        "path": "artifacts/hc-decode0-b-measurement-20261102/report.json",
+        "bytes": 22637,
+        "sha256": "f2de8fbada9da43f5c75f76633a59919c4072b0eb4cd2ba81ec53a8103ef6e13"
+      },
+      "profile_before_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "profile_after_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "rotators_paused_before_and_after": true,
+      "all_four_rotators_moved_after_resume": true,
+      "six_planned_reflectors_verified": true
+    }
+  ],
+  "provisional_cpu_reduction_vs_mean_off_percent": 4.913704783670889,
+  "off_repeat_cpu_decrease_percent": 5.383435582822089,
+  "cache_reduction_vs_second_off_percent": 2.208623763981196,
+  "native_semantics": {
+    "manager_chain": "global2c8700+4 -> state-manager(vtable271848)+8 -> GameManager(vtable271e68)+3b0 -> HC(vtable2721c0)",
+    "grid": "root+518, column-major x*20+y pointers",
+    "current_angle": "part+30 f32; authored rotation+24 is constant and not used as a running test",
+    "auto_reflector": "v7 type10; original native update7c228",
+    "unit_identity": "type+54, owner+64=root+4f0, x/y bytes4/5",
+    "active_board": "31 authored parts + 6 placed mirrors = 37 occupied; final seventh mirror omitted, 2 receivers lit, puzzle unfinished"
+  },
+  "limitations": [
+    "Off-run CPU varied 5.38%; scene type3 decoration can vary and was not forced to a common seed. The cache delta is provisional, not a clean attributable HC speedup.",
+    "20-second capped windows cannot establish long-play stability or remove the known sporadic Trace Route hitch.",
+    "Native final-backbuffer files are captured on disk; no new inline images or foreground/manual visual acceptance in this turn.",
+    "Original console target or stable frame rate has not been established; 30 FPS is the port experiment cap."
+  ],
+  "production_defaults_changed": false,
+  "guest_memory_writes": false,
+  "new_native_win_claimed": false
+}

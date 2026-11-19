@@ -1,0 +1,1208 @@
+{
+  "state": "clean_cpu_gpu_path_baselines_and_ls_mechanism_verified",
+  "verified_hashes": 528,
+  "sha256": {
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\DSIgnitionProbe.exe": "176940ef084fd35b0499bee982ad3e0e64e64b8de3ab81fb131d9af36b020782",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\DSIgnitionProbe.pdb": "71fd31161fe4171f81f8da6938cccdb0d4d470243ee3a37766b9864446298633",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\manifest.json": "99fe63c569bea9a0770d982fc631af83d77b91b8618a71be63f6cde1aeec264b",
+    "port\\ds-ignition\\CMakeLists.txt": "7f88879c8b81b2533496ab013a64bfa799cbdc85ed451037e26c17adc63ab06e",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\port\\ds-ignition\\CMakeLists.txt": "7f88879c8b81b2533496ab013a64bfa799cbdc85ed451037e26c17adc63ab06e",
+    "scripts\\build-merged-performance-preview.ps1": "8ecf9bae79c3f6370d66bd4f00f4e023a8af464d684f007dee27ad4e21fe2e19",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\scripts\\build-merged-performance-preview.ps1": "8ecf9bae79c3f6370d66bd4f00f4e023a8af464d684f007dee27ad4e21fe2e19",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c": "df22bb434402866bd3e9af76ebd8de60b0955327ed482bd4e191e742386d11c9",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c": "df22bb434402866bd3e9af76ebd8de60b0955327ed482bd4e191e742386d11c9",
+    "tools\\ps3recomp\\libs\\video\\rsx_d3d12_backend.c": "4b372861e7967ca78c02db942dd0f3602a991d926150301ac6e8efee116d74bf",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_d3d12_backend.c": "4b372861e7967ca78c02db942dd0f3602a991d926150301ac6e8efee116d74bf",
+    "tools\\ps3recomp\\runtime\\spu\\spurs_job.c": "cba231ee5d7efc92f55816e8bcbeba9f8c502d525bd84d5803279f754b7a83d2",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\runtime\\spu\\spurs_job.c": "cba231ee5d7efc92f55816e8bcbeba9f8c502d525bd84d5803279f754b7a83d2",
+    "tools\\ps3recomp\\runtime\\spu\\spu_workload.c": "688c421445d8810e48ea1df2f833f390921469d49b410a78aa575427a090193b",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\runtime\\spu\\spu_workload.c": "688c421445d8810e48ea1df2f833f390921469d49b410a78aa575427a090193b",
+    "port\\ds-ignition\\dynamic-kernel-image2-33348-36498-36e58.json": "1db3c09efea8979b13af9db3ca60269fa56f9289ed63e68197d8ac524c74ceaf",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\port\\ds-ignition\\dynamic-kernel-image2-33348-36498-36e58.json": "1db3c09efea8979b13af9db3ca60269fa56f9289ed63e68197d8ac524c74ceaf",
+    "tools\\ps3recomp\\libs\\video\\rsx_d3d12_vertex_producer.inc": "2cd431d5b20cfd196fb77244252445b483107a92740445b890a832b2976645b6",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_d3d12_vertex_producer.inc": "2cd431d5b20cfd196fb77244252445b483107a92740445b890a832b2976645b6",
+    "tools\\ps3recomp\\libs\\video\\rsx_d3d12_vertex_compute.c": "390e9a8b6f2fd4b9eadc73a3dee45cbc4b89a0e79e87c3ef33c6cc67e1f441c1",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_d3d12_vertex_compute.c": "390e9a8b6f2fd4b9eadc73a3dee45cbc4b89a0e79e87c3ef33c6cc67e1f441c1",
+    "tools\\ps3recomp\\libs\\video\\rsx_d3d12_vertex_compute.h": "4036db83ae3d617eefe8b3d197fae7e684af9539fb0071f87daf8c017fb1783a",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_d3d12_vertex_compute.h": "4036db83ae3d617eefe8b3d197fae7e684af9539fb0071f87daf8c017fb1783a",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_packet.c": "7856e1022e4f956722c2e56c12f930bfebf06b1c1dcd3e2ec2b3a51e21115a0c",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_packet.c": "7856e1022e4f956722c2e56c12f930bfebf06b1c1dcd3e2ec2b3a51e21115a0c",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_packet.h": "bdfac7e80edbe8fe27d3a3190383cd33c253b3ca134e7467bad5d6c8643a0458",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_packet.h": "bdfac7e80edbe8fe27d3a3190383cd33c253b3ca134e7467bad5d6c8643a0458",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_batch.c": "25201a4434e4c9e0cb91ae99ec86109b99ce6fa347f2384b22ecb32e9a3d6fd0",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_batch.c": "25201a4434e4c9e0cb91ae99ec86109b99ce6fa347f2384b22ecb32e9a3d6fd0",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_batch.h": "c7699643e07a6fd9097a75720f65ca9c50633d04cedd71c8c0ec667627ec626c",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_batch.h": "c7699643e07a6fd9097a75720f65ca9c50633d04cedd71c8c0ec667627ec626c",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_decode.c": "f1bbc1d7aa4be53a1036746c1bf61bc40a8f3581747e849e6eb794cd8f354c76",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_decode.c": "f1bbc1d7aa4be53a1036746c1bf61bc40a8f3581747e849e6eb794cd8f354c76",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_decode.h": "255ced558dcaff7bd187d4f0a19e3fb8d29eb04197b9df3dc9a98b57327ff79c",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_decode.h": "255ced558dcaff7bd187d4f0a19e3fb8d29eb04197b9df3dc9a98b57327ff79c",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_snapshot_copy.c": "56ae5b26f8f70b66979b6d38b72fc292c352d621d3cea22d32ba7e8cf7708e1b",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_snapshot_copy.c": "56ae5b26f8f70b66979b6d38b72fc292c352d621d3cea22d32ba7e8cf7708e1b",
+    "tools\\ps3recomp\\libs\\video\\rsx_vertex_snapshot_copy.h": "9a38b431477414a6ccf372b92cb336fa79b8fd904a65565c41cd8f1c90dd05e2",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\tools\\ps3recomp\\libs\\video\\rsx_vertex_snapshot_copy.h": "9a38b431477414a6ccf372b92cb336fa79b8fd904a65565c41cd8f1c90dd05e2",
+    "scripts\\fixtures\\gpu-vertex-packet.hlsl": "04903100a41db96a11c6b1cb284ee58b136793f48187bc9ccb6cfa4e17be2a46",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\scripts\\fixtures\\gpu-vertex-packet.hlsl": "04903100a41db96a11c6b1cb284ee58b136793f48187bc9ccb6cfa4e17be2a46",
+    "scripts\\fixtures\\gpu-vertex-decode.hlsl": "4e6d3f408abf1bc75d81f2a92bc12f6cbf3fcd91160579720d17d9313698ab24",
+    "artifacts\\vertex-compute-game-avx2-20261113-r8\\source\\scripts\\fixtures\\gpu-vertex-decode.hlsl": "4e6d3f408abf1bc75d81f2a92bc12f6cbf3fcd91160579720d17d9313698ab24",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-061230-179.stdout.log": "a262f0fd739f4bd6dc3d0c682ea7bad3112e9e7633fef7b875ef43dee2feffc7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-061230-179.stderr.log": "d79f1528a2dea6a7b16aa04fdb6055b2716be428a41a91669a61594711ccd05e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-speed-20261113-061230-179.txt": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-pad-20261113-061230-179.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-child-20261113-061230-179.json": "1526433c77932768f2ddbc2eb15d1ca437b3cd419f69e8c190cb057ca725aecc",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-061230-179.launcher.stdout.log": "652056825d0a3e3543525652dc217341ebc88b87410a6948ce60b6154eb8f921",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-061230-179.launcher.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session.json": "bae661272c8ab8a1883f564eb9d58368a0ccd566eaf635cd9f87df504ebe565c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1000\\backbuffer.bmp": "98f2438cb3da734e4d4bd900b024540ea4ccde7b2f66f8e5e8d5b2e465036605",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1000\\manifest.txt": "621e3d22cc20cd1531d27901f3af2e63c2ecded8d5ce2a4e21e03cb516cbeb9f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1001\\backbuffer.bmp": "a456ba4eda856f8ae3c09feffc2ce827afd5b8fa2dfe691e35663028c7c2b365",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1001\\manifest.txt": "47242ee7278cfaf96f1b8098843a96537be72238fe17e0048ff7f61e3d0f3cad",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1002\\backbuffer.bmp": "714bbe576e4d666afb94226d08ee1f3428dcb7f4069b03f0bb7c7724ecc447e1",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1002\\manifest.txt": "3762e9f6c210bdddfacddad1aabe9d4758d435d421df6baaf919cf43ee49d6a9",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-all-cpu.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-all-cpu.stdout.log": "7666b92001e2bff564fd9c2beb3c780a3467841773014817da10c95566f03893",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-100452.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-100452.stdout.log": "0a67badc2830a2a5859eb8556caf504d59418f6f38ec37c8778f75ffd4e73789",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-102156.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-102156.stdout.log": "8271783d330a14b24aa03204a5535b08b945890c771353dafbd0bd37e0fb3321",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-43056.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-43056.stdout.log": "82a59fa7b400f1852c949e87627ba31730a2e6b420cb7e97fc4427c61200135d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-71624.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhc-20261113-measurement-thread-71624.stdout.log": "b504a8ad6a996a88607cbae6bf6f9e91ffc1694bbd871ecb9b10b8bce3c11a16",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement\\report.json": "51fd0116ed35f2e5baae619119fca8468f7431d8eb3956d668c50cc09e4a07c3",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100328.csv": "bbffb1696a9cc623ffb60807770f4044552f790491e64d0503f6610fdc984f90",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100328.json": "735a2542ac545e671a9f2c77f780135df724fae571c321505e4e131c46f35a61",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100348.csv": "898736a2be0f96b86a4646cd18f32e1012cc1601cbf976123d8baf8ef4c66f6a",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100348.json": "7aab1290e530e8db08ffe16166d551616e5be79b4ed11504504c1015834d8ad7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100452.csv": "430f728810a8abf7bb530efc81f5b19dd350b731b3a14ad0c066897d09a7e80c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100452.json": "0bd0514cfa9f3e3937a2d3eebcf42e837969da165b6aca8fb49286c698283ea4",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100972.csv": "df1cc52f75765261eb48eb6a638b6259c145f4e46e185c45311bc3626c1a8be0",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-100972.json": "e60085a8b03dd144d521960d943f43ed30ee8142225d86cd2ce9b4b2e5228d57",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-102156.csv": "1d932bdfca8a851628e6b60393870f7077faa559f493be5faccb86c6bcf68cc4",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-102156.json": "6c37f439eff5235a90642c336b17c46287a69a80bb358ab93548368a06f00a42",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-103344.csv": "fca35641c1f1f80922c430eda3f68bd9363097fdea13e7d633d96021152de817",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-103344.json": "3ba034f3fa8be19ef8e46ca492a1e38c94d663d86dfcb26cf7350991996b105c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-104168.csv": "11fc588bce446b2b8f252dfcc1db2d4f578f98b7bc82cff3434fba96b30ffffe",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-104168.json": "8213290b785c6a5f986398c275afd3e6b48f75babbb7cc22e62f02e2f14fd6de",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-104692.csv": "11787271b88a7498b0fb21ee503adc4710b27c283356c72e8438051e35f5fd6d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-104692.json": "b1d388c67834ae9ada46fdc29ebea13ef73e9fbf2cfb3a80e80da6dcc1a531ef",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-105008.csv": "7ecee5c03d3d572b9b50cb82206859ae5f04d102ddc6be6f08b4ce39a6a64c7d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-105008.json": "496c00bc01c4487cc5db1c1a1193838ca92404676f088ad01cb67b9ed32a281c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-105088.csv": "70fbd5b71a077586c0607b0d78a0a1b16c169284b70ee1a598fbd338c5a75be2",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-105088.json": "94f1e2a9d79d4d320889ff40cd21397e279ffe6910562a372dd3072d6b1d7c08",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-106548.csv": "ab94ab20101282712c1447bc161b3d4287f9f36f949a757f19988ce55e06376c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-106548.json": "0d808b469e986eb5f086b695d9d28adb35f876245a3695e7f7d7a00d77f7292a",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-106584.csv": "0d41d8caa05cd3ffc7a22beaef1ff69de312a22dda605adb1e7c5a4874272704",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-106584.json": "a075f65bd5e6a8a086e45f183eabbdec20d08c5a7d8f5e82b19341402c81c932",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-107144.csv": "19275c826ad57473a105fc362861b4ca0a11c8e2776178b81593b72414141eb2",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-107144.json": "66d67315b060dd13070e22b8a01ef8c880d20d5440497edaae77032c9f5640f8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-107232.csv": "6be6fd9ad0034803ab5543f741d370fb14d08aedde62032a4859b63c2ec13f6c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-107232.json": "87771cd901931479f65509a30011b94aecc8c1c86ad2b1d2c10ed88ff6dadd4e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-107504.csv": "7c935f940058aec78a20e45af3717d4cacb7cc90b56075b38d5524ccc4eb511f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-107504.json": "5da0e5d82c1c2c22c2aeaac738c85a15a635abccde9d70bea2a68502075a9aa3",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-16108.csv": "102f8ae71f624409d4f7382a68ef4824e49f23e2f77058a66ee6a3bf1b2068d4",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-16108.json": "fdb7a444856b173e1c6030924714284c990c5e4cbc4e9a19000748127e71fbde",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-20044.csv": "17635ef298b9932d77b468cbc521159acfd9994811f494560d3e9b90ca2bb569",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-20044.json": "8f1dfd41b09949497de4f3a1dbbd2564cc66fa390493204775fcfc263c632ac1",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-39368.csv": "f056dd970ff1500f4cb9652e943062ac54e4049ccc9a52287679239c19e41099",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-39368.json": "7396cd391816da910d8313e9731badd7a5e56293672fe6a4ebdeb053f5695a49",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-43056.csv": "ddcfac19bb68a60fea0598aa34b5f776018a7c80972a309d41b45266609928f4",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-43056.json": "bc7523e264fdfa0fb367ad95c121ee8e4e1080045e1a2ba2e459fed020269b0c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-44820.csv": "3e5fbff73886851bc0acc7cbd0ceb9bacdacfca521efa2c04c94be0b6d5379cb",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-44820.json": "605ebb0c60d098cebfdce7bcf9b6b2a6abb77619178b1cd58b8a5568375722e5",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-46296.csv": "5b5036e16ba43735b3109ef814974f01b4662cc3ab97d251a3c3b7f948654b00",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-46296.json": "9eb839d0f8460e7c619003a7066a4b4b5b7116b64cde087356f26694fce47fb7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-62504.csv": "6206987152f2c3473195b70bb39a92d1c7c77749d05e8ec1ab5bbc513f9ec03d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-62504.json": "8deeae56253fccf13bdb8800c10cad5306184b08060592c73ca63d437b9e548c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-65868.csv": "35b58441a5f09c974ab64a9f9f6b13f7e322db9c2bc880410d069251aa59b251",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-65868.json": "f8b768eaacd47130a43de806294c872d1b1c2f6ecdd3b39674dc19419bbf0621",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-67236.csv": "1fd656e3b4fc688ccc4a32b1a27cec1717a86fbf450e5c2df23602409a0f4c93",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-67236.json": "bd3829b0faf09d9fd9fda3ecd10108fc6c4df5e0487b41a39241ff3d8ff6b0bf",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-69352.csv": "3ccb489da7548dff10edaf9462afdf4c0e359cdf4e686d2d2bdce04987f50c9a",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-69352.json": "8e80f2320ce122009d455f5eecf2878110f6e69e54920d03d489f18cfa899ba8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-71624.csv": "bbde70274e683a26015b60c5eeb49ba445399bdce61b238cc62bbf808b4162fa",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-71624.json": "110a6067e5c45ed600745903ece776ff4624cfd4a0ba63d9d83260a303c6132a",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-76020.csv": "f21734febcd522d48d1c69dcf22d67ce95fbf92a3ab696f3c2af1de4c72098eb",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-76020.json": "706d0cd30643335657025fee15155c14ee42ebb35b29d5ec8a9f5c9f4a4069f5",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-77484.csv": "d91527a38606ebe3a05cca7698ff1579f946744c5c7a4a1886fee978be13216b",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-77484.json": "7b6a6036adb251754ddbac4aa0e3491ff91e0deea89209a0065997b4946dcbf2",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-81844.csv": "387212c9b369b15b39a5e3b5451f53420134ba0c42ab1f727f5f9a32236287e0",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-81844.json": "4238c041ca3475047b63bd04e56524c0a927d09b634daf9bcb0f3bb56dcd87b9",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-8204.csv": "4550c4eb1777b0b871e298d907bb86422b94f139fdc95ceab83573b4c0e44e39",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-8204.json": "3605a02af342058218cfb5fa6ada19e8702f5466af818f4870cbe704a322f573",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-83852.csv": "72059cc6769ec38fadf033bcac823d48c7d81253e0a9d2b283938b67097af8c8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-83852.json": "c1bffdc53b68cfcea8b0665c5a7104ba24ef2e399790df64c653ca86777a0811",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-84636.csv": "f8e3d85a9d2966c7ef437dc08f8fb8026d82da40f2f00af73e793761fa7bd802",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-84636.json": "86663982879155affae9585d26e02634690c35b0a9dc7eae74bb29c1107eadc6",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-85504.csv": "43ebdf8382d956ed9c88229f61ab4f384d31574fbd33f6aff9c7c15b4ad8ebd7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-85504.json": "1181a52c40a4aef3322e24dbfd148ae8cf1cb6f0b56eb146069ecad51793f30b",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-86164.csv": "b3b387abd28a299a1c11304669997831fab307e9bbd4fc1bccba997306d949d8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-86164.json": "73b683588e3af57551d2ffba541d1ae0276d5123d7c549a68c63dfb3e9627e92",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-86460.csv": "e8da244f095e8412170cd51e7944065e8aafaca6a8bc954c9b10a6d773626549",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-86460.json": "1b530925c2104770c03c7a92f073af2e00d802ffc387d511005069674eea0226",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-86984.csv": "35acba5160328a722526f34bfde9c3ea222aec1e00f281ad1d3c06ef8b03c6d7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-86984.json": "79b8fad33240f52e09a27239ab60110237472c53063dee86e0870119e696cfc4",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-87248.csv": "cbf0f573946d4b588c585f5b1ec2edefe2009d67e652c4f889b375ab4547ea31",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-87248.json": "dc82e27f1ad59be88daff0483bda221e380774021fb9769ad4a7e2ef05654ae8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-94300.csv": "36ac8f9eb9aaf0e0047aeb98955d9a198cd49e9bb27b5d7ebb89b1f5cc5e8733",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-94300.json": "ae6f94e0f388d98fa12cceabcf01a71cbbaa290368eb571300553dca724af2eb",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-96236.csv": "7187470803c7bf9aaee2df34f02d8330cb06a451b01b51036c162c7c23104214",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-96236.json": "b9b40d332cd9226cc89cff06ff97691cd5500ee1cda2b5b1cebe152400dc6b39",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-96592.csv": "5b26f31000577491008bf3be6ac283f7c924c2331439bc8156ee65e1a394b397",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-96592.json": "e57ee54bba596d10928235203eee2d6122647fdbf64e3de2bd5dbd7aa72aeb66",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-97232.csv": "b4cecadb43e5ede89e09fa861c3609a82084f6462347b8df03ea74e1ca2c3423",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-97232.json": "daccdd4979abe293dfd3dd9d449286ade25f4f54ee8700b85b5cdb5b0944a69e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-98076.csv": "89f578ca76772eceecb2315245a45ce93faa7770d7611999dc5f26cf55fe3391",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-98076.json": "d4aef5d61c9effa684565af62d59c754c44ec8df9df58f25f0182d596324b9a8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-98544.csv": "27fe2cfe2cad3dd804ff63d52bdd097be5750812dfe75eaa28699c6f1ae07709",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu-thread-98544.json": "7b88e2bc34b78d1f57a26022fc55e0c2c68f004a362b7ece78ba188b9d235ac7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu.json": "540cf2beafe8ef7dc4b1ebe7df2e19e6f111be35bf50959f3250a860420dd3e1",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-all-cpu.ready.json": "0548885c3ab049ca02b71d199054aad679bd37ba35383c8298f014ef58adb6b5",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-playing-begin.jpg": "1f2099f4d0846f09d4fc9229bf48c54a2844052be95bb6444b0ebb89024c7592",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-playing-end.jpg": "f6864e492efa60a52c7ae5a8937af14eecc6fd9be88f9e68eb3c6ccfbd2266c9",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-playing.json": "b9ea711468e83c6c191243ca3cb14259aec1d9c729507f21544f14d1a1fb0007",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-001.bin": "776129ad512fed1beb5e1c92b190f237edf12e47c687844a84a5771c2ee1b91e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-001.bin.json": "88298f04a346d8f5aa78a2bd119e06d05be10a270d2e8f4bd0f6adbb867dc9fa",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-002.bin": "8b77ecf3773f578c677e0275234d758172bddf13f751bab02233e3a96fdb2f51",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-002.bin.json": "681e967ac5000c180d058f0ba5e82e12024ba7208243c0f6cf492b9e2e70b9de",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-003.bin": "23b5c7aabe6015e4067322e50834820f279bb2b701bd34110c6298b098752d74",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-003.bin.json": "369a41efc5779590886c6648e8120735d885caa88489581831d5bb46d3477d80",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-004.bin": "a9f97cc4efaf4d0a31ef872fddb41ed84d9981800667ca354a599d0aebbec12d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-004.bin.json": "f91c54670f36d52bb7e076b0c5f72d3a545a4186618fa5308015f0de72848829",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-005.bin": "d96020f837324886d9b0b7cd0b26fc1aac5dce2b873ec4e501119dc1cf1094bf",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-005.bin.json": "9632d6944cb3babc6bcab02276e1176f74536638bc16dafafde829b2ec585fcb",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-006.bin": "71f19f060e27a79d0ba3713e1ec3898fb593f9b5e134e4020b28d701dfd455c1",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-006.bin.json": "035f47e43426810cb3b49c6db5f1f2b68ad275cd9eb59e47dded09cf2d59838d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-007.bin": "289834b5dd05651933575f9c0492e23d91f7f389c18dcfc9848d5b36b09adf59",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-007.bin.json": "fc0477bfae44bd850988c63f2c71063b5966b0c8fad0d90e59515b7818a3ab3f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-008.bin": "59f2fd070f9f25e571806dfee9c624853ff15d9379379f2f212fea40f0bf7159",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-008.bin.json": "2920c2143b6be4b20e48c2cdea20b334ad1eb36c1829411482c180c67db1f63f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-009.bin": "981981c25dc28c9b9dacc8560858ba026ad45502307afcbbfafc5655d7662676",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-009.bin.json": "957c12789b80a8dd8aee908a736b83462c8b4d9af45639dd98ac61c684605815",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-010.bin": "bbf6af8e4c19c32eb4fa0399d31d02312e000bd864f91227ba65a7ffffa5293c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-010.bin.json": "0ef060a013748ab56d509e1c7e7fe505433aee586c4e9b1f97cda3bc31f4d743",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-011.bin": "1182b0f9ac951b0f53079bbcf67a1027b475e9df14436cb04047226287fd3cea",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-011.bin.json": "4f1cecb8592395acc550ac545708da6d9b46f69a1f950eeef4d8198798ce339e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-012.bin": "16c42bf0b3ea8533241d886eba628fd7a8b777cab554758cfa2dab429c9b64b9",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-012.bin.json": "8900ee303f06cbe7403bb2242262047a2b1c772b76a614db6f19e23df94f150c",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-013.bin": "2380a99f0f8aa23a5684c1216c65a4fb59e18af9cf1b9648f77d1c32dcc0d372",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-013.bin.json": "39708d360576866044c865c7f8c89f6e454fd97a25490ca94ce6b0809eeb6c75",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-014.bin": "68468a723faa8a36a8d92fb968fdbc3e2e487378dadd991dd81c0d451d60cb14",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-014.bin.json": "66993ce142375b27a4aa2453d3a199144a3008e30b4e15648469ce6b0e144bfa",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-015.bin": "d06c24ea194ede8fbc922175c4c62322d77b04b1e6114bb785f3680694cc3209",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-015.bin.json": "bcff2a832ada613ad41c493f121889b552f6cff32c6d6aa145cee494ae6766a8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-016.bin": "ee995b32a798a691893bfed98e943485aad4b5cfa3bea168d85dc0c9d304433d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-016.bin.json": "bb81368b09cb27d45aa4c6cd167a813983ad332ad9a9ecc26f3e846bbae90c06",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-017.bin": "37fda39ec42973c7f9d22a3e25e98a6e12cdef4b1f7662c4e870185e98eb9d56",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-017.bin.json": "5f9696cd17039c331e762bf119453eca50d451726e08c7f393215b374dacee46",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-018.bin": "1294973ad455bed4a3b43c5286961e5dedec52e6c18708dd4ec6253bd4cd12e5",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-018.bin.json": "f4c11d3c1198febdffe3c5af950f85e606b01a6151ecf1ba46202f7488220c84",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-019.bin": "053ec9adb0136882f8d08d4865ee39531e7e154e6333dae1c2ecba77853bf23f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-019.bin.json": "71b29116a75fe93c3e5686ac4b360da4b8e2fa419e34272501c4f4017b696b18",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-020.bin": "24d0b4bfd1269981f2b61a4b6de79f0cf52b80c6b56de9ad983aec232f8a977d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-020.bin.json": "3a26eb73d93a4baa653a813ded0b91de908c96dad6e1a7a19b38df908d69a712",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-021.bin": "74ec4c2f34149e47161e1371d07e03dbbc5ee4b1c0825742608a40ccad21d25e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-021.bin.json": "a26d6ee16fcad0c0c30e32459aaa9769e45d1e20bada82bcfde174400d47ff82",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-022.bin": "545a90b484e144497f510f3bd81517f955f2f2237203e152d0644971b7725fc9",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-022.bin.json": "f47d78d8dc5aed14387d5b0c26334d4f4fc36552c72846c0d195fff4fdd45f1a",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-023.bin": "b8e9a7ef5f41f412bd93219b32a8550d63c3acc115e8433b96f2ac3e6ab1d401",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-023.bin.json": "a0583ff57e64d53744435494849841ac789d53e4e1336965f8a609f9b9118247",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-024.bin": "cfa406339c18d14f9e150799e2ed5a562cb748bc5ca2aad6b5a4826c160e2572",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-024.bin.json": "4f332d9812ce5c99f33c51fe8de1f341fd7bf2360c48eeef28daa2d0817ed0a3",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-025.bin": "97579c2513716c8a5bc18061c3a081d130b80966039187d5d06a4768bb4ff1fc",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-025.bin.json": "f676c44fc579fd3322b15f1cf49328fa29acb0e7e39c877a334e55ff3ca51c5b",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-026.bin": "39fd30b40036c630cae6ca1a7b711fb98f21ac74fda03fbee36a0292d50bb825",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-026.bin.json": "92127a8726c1fc11742111c7b27b6ff4d057aa052c4944e7ed7d2f491555a477",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-027.bin": "986c798391a58bb4c3abb239f4e775447d85e87dea2f58b3c0479e6d5445b423",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-027.bin.json": "33bf3c0180af2c1aee26471271b81d17c99d3343f5b8e0aa17e7f270eeb9b150",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-028.bin": "2ded62ed69801ae1539c787d0646230e8ad8a7fb51e7432f9fa7a706fcb6ec84",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-028.bin.json": "4d6eaeaa5a7fb47d860eb69044d016f38d9d691e2afe9793a1c6cd49e0d26cdb",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-029.bin": "df52bd087c8bd0bc4e66f5120adee7a34eafbccb4302131eaa21e4f4d9b403a1",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-029.bin.json": "f92bb2ea7b222bf508853f7b1b5901154cbdfabbdd414d93db33cc9f65e5b0ce",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-030.bin": "ca6e20948322cef5314bde1dab1dd490772d47ae545ae48fc90b5e5de6385551",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-030.bin.json": "b05f7da07b0127dc58db6b618d3ad82e96859a747a5a990168915a29821f6ee2",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-031.bin": "52c9834e424d54548ae072ee71402c8bccb936362af6733874360de9a1913ed6",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-031.bin.json": "84c93e499eb18606ab1b280a87682ae745d80058f99a871a976281c9627ccdc5",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-032.bin": "a9a2b4f3f405cf0304475227de126535be9bd4c037a685da649e4ec5b05d6d8f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-032.bin.json": "7f5a17cddc06c61943ade11c70cf12781655cec1c5b21f336eea7186a01fc5a8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-033.bin": "2d6a4359e38d3aa02511f899db6ab4be55e7084dea1ada5f5fd2e678183ff1d2",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-033.bin.json": "a66ed3e65d19287fba9279356aa8dbe433e61410bed41302811a775ed6cacb58",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-034.bin": "8ef752deed9c8192652adc2ae4f0fcd4052ce6551810a6d803e347d3db319e4a",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-034.bin.json": "9b64e364309c6f4cacc7162fb4519e3bf203b9848fadb05308313305f3ec25e8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-035.bin": "8ef752deed9c8192652adc2ae4f0fcd4052ce6551810a6d803e347d3db319e4a",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input-read-035.bin.json": "f7c224ee63b22db39a240d505554f6f60e3c4bb11a350e1bc6de8e312478e071",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input.json": "2df148228614f61fde537bbbb0f2d51179c985bdf64a795af79a9145cef3e749",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input.ready.json": "689b4478d9664ddeb0a9fd084ba33c2224fee40b09a4d6816b6b477ce90b0571",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-stress-input.stdout.log": "7634be6e7ff74d3b003769e4e49aec53abf3dc5272c5e05442a3e0ae2f3a32c0",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-100452-rvas.txt.ready.json": "83d9703b319e82cb04330fe3530b2eb7cd4323d0f6802e0e5ebabbc15c8e43d7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-100452-rvas.txt.sampling.json": "700e709bd3d7bebe2c7ee48ca4582deacc3b32ca476f1b5d775dcfff08631b18",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-100452-rvas.txt.timeline.csv": "4180f0fc8f577a1bf9cfb3797dda5ca79ca0d26a86c0be4ac6b75153dc460f0f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-100452.json": "607df8efbeac25429c2440c68c9752221b68e0549122c1b51b509856f2c8e987",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-102156-rvas.txt.ready.json": "b31fe8db8ba5d4c5e1b88d5b1cf17d5d3f1563d22b08dabd100ebe7558eff046",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-102156-rvas.txt.sampling.json": "5b19ac0114e9ec38455ad0046cc7e6a2672a7a78603ae5c6f9f3df96e02fa96f",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-102156-rvas.txt.timeline.csv": "f3921d9a5c7e7e51590e5f0d9c78c891e9ef3b6d43abf15769b3edef9b3d3f0d",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-102156.json": "bbbbc41f36a874c2987abf8f08f3c6cff8ca4afa54cfbdba2758e85cf1b6db2e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-43056-rvas.txt.ready.json": "8ced96840b21f97d0b31daa85f3c1789a0a94ead920f8206d56b173420abea02",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-43056-rvas.txt.sampling.json": "14c56392e5019f037e20c59ed9386a96f353df9e03e44a32f73e77244065acf6",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-43056-rvas.txt.timeline.csv": "2969ecefcd7640862dbc716edca8ccb56cedab34d73bd9febc9abd3f65512940",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-43056.json": "7637e398c6dce01b5a5f350841c4fbebe2f994f1e6ffcb3749329b5340b1a427",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-71624-rvas.txt.ready.json": "4c92131b2928dea662567267e6a711a047b489633c1832465c28dbb9c5863346",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-71624-rvas.txt.sampling.json": "84b0994212415345fc6ea97ae261d25647e39068eed2de8194a1c23f7a1c7a5e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-71624-rvas.txt.timeline.csv": "68bae3c0477fad58bfcd968b4b99bfe2453fd6327a753870299407de4be663a7",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhc-20261113-measurement-thread-71624.json": "3785f2ca248393f37fc1525e651d6b965f326b38b213f15dfce162c474472f3e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\hc-stress-120-vhc-20261113-saves.jsonl": "c387420dd90524ac49da3cd7790a3add056864a032ecd08ff43e069c989f92d3",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\session-files\\hc-stress-120-vhc-20261113-saves.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session\\report.json": "35c94d253023446d8945dac09f241a0c2ea628ecb08705859ae6f509d3eb9608",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\request.json": "6428b8de536b43e5bf8a2b6d8c052268f7eb55ce52ce423437382856f1af36fd",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\stacks.json": "9ddde945801f9ed390a9e970375e4e1819b3850cc7a0b31eb1b859cf3d04ce0e",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\symbolize\\stdout.log": "0faa115a35ef978ed5e377e99dd88cc4b5222d43aa8abd3f382a046c5b9b47ec",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\symbolize\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\symbolize\\result.json": "9a53aa398b09096f39a2d839308a9bfe9cf1e4ded36554d1f3e071ab93e8e2d5",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\symbolize\\command.json": "0384775d6b206ac38ecde76f63f185c0bd59d3a54a4fc2545a14641019545dec",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\baseline\\identity.json": "9c6a28463ae48dceb90d801e5c96710a008e07fe7dea04deae08736564243565",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\baseline\\probe_stack_sampler.exe": "d226406d0bf2bc49a36d493af023895bafd66c8ddc94108a101a69af41f0ed41",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\baseline\\probe_stack_sampler.pdb": "0a36729b734d2acc67f16e32b109474854fedf14ef244a0d5f185d599dd77ead",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\gameplay-stack\\stdout.log": "1fc3b91d3ffde748f84119d42bad2fae3c5c87f084c746fd22678d015f3ad834",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\gameplay-stack\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\gameplay-stack\\result.json": "a51ac90ac2e5ce1cc99373c3cd4f40554d10cd4a3112279ae73f5c34599696e8",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\gameplay-stack\\command.json": "10e62f1a8fb1cc1ba8635a7efb6795ed79c0faf95f8772913f8dc6c77ab88b28",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-062313-882.stdout.log": "3a9150202b37a2c21b60acfcf125be48c22c23d3de4b320737edeaed16ee735c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-062313-882.stderr.log": "225a5ac62596f068ad75df72a5af5b4545bc8f366882f49fdf8e0108194544f3",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-speed-20261113-062313-882.txt": "6b86b273ff34fce19d6b804eff5a3f5747ada4eaa22f1d49c01e52ddb7875b4b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-pad-20261113-062313-882.txt": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-child-20261113-062313-882.json": "7b570891a7b5dbab5dbbbf5c74df96e557e1601f99c6700368d2a0b028ef95e0",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-062313-882.launcher.stdout.log": "001e6017aa7de5c5a4e1f651e3fb924b37cc7a460c577d4d72c3060016261a11",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\probe-20261113-062313-882.launcher.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session.json": "3c22d7f9695af92ca51d2143e3c94e8747d715ee9e92c080a0a6f8437e5c5459",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1000\\backbuffer.bmp": "b9de26c6c2435b461793ea123e488757f69cda3fe3949fe079eda191bffa0d20",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1000\\manifest.txt": "1254645389224d14dd48d901dd5907879f7dc879f1d27105b28f914e51a7ad8c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1001\\backbuffer.bmp": "b5bfa1a347f2f1f73ffdb991d8087a449b05359badb01ae0fb1e4583f558370c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1001\\manifest.txt": "d0cd844ffe8f4d31ba067b7d9350c184c17b0713aa238fcaec3a9cb3dd667df1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1002\\backbuffer.bmp": "16dc7f8dd94251748aec674ddead4b75dc5da2099cd77b84606106bb469cf942",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\captures\\frame_1002\\manifest.txt": "d82503d6bf762c00f34559d8523db9725a028dcf94fd3f0603b9cbdd8e6b28f1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-all-cpu.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-all-cpu.stdout.log": "756d1adc6ca52452898954a32d491f423764174dc2f87165f2a8cdf1b9263345",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-14628.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-14628.stdout.log": "e3a353ca7249caae652330808146d248daf4aadeceb4503f8ae6ff1397f06f85",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-54804.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-54804.stdout.log": "e014696b2b34b334bd7c2fa3d43920548386e2d0e4bfd33af6b276592a04df1c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-67844.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-67844.stdout.log": "24866582d654577076669651c9f5879e051a0453cf86ad0123dbc9ea981dde4d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-72164.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\hc-stress-120-vhd-20261113-measurement-thread-72164.stdout.log": "7bd64d07056304497f2aec6151c9837b814f6a6efff4c1c1002cbdbc7e141ab4",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement\\report.json": "47f9f7a43580c33ce424a149cd64fd92b98e1c98a49fdc660fa252eb67c04b0e",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-100000.csv": "c5df5605563fd79b1a53f4785b4568fa6277db6bb9c2188882cd9ee4bf46b3c2",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-100000.json": "40679cc0c80f3b1490af0f52369681f69f62298546f2319428b3f373242346cc",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-101848.csv": "e8c8f63f77a12c247d21bf1f35dcd6b68016df82ba7a8a5658405ebfe564f811",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-101848.json": "2928aab80481ec2e40e3c6e18628300891939fd6c1f89443e4f14477ed94d764",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-102380.csv": "793e7a3acc61a1d12b98b5a3e33b6f8700767540b22a684dfa53b1229e00f408",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-102380.json": "fee2359d05230fc658ba9b00e4bfc06fffc82068dd026f4990ca09b05d23c076",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-102512.csv": "ba7a85275b5fcdefb7ca4080add0e8fa6f79f96d146d420d94320e185161ee6c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-102512.json": "1c464ef527c1dd7ddc494cc4ee26ef292d0f003ae0e1c7ee150687b2836fc212",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103284.csv": "d240ce4a6de554a9e3674aa59b659032d9dac39a09c963147bd84e06244a47c6",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103284.json": "1356360dfbcc49aedb5df2792f84ceb0f35bd3096ef0169b03b61ed87817af6e",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103392.csv": "f5387ec035729c2076b88bacca2120cd3861ea7a47eac2dd5c97956b92f30711",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103392.json": "98d89085e74aa911d81a9fdb7033b49f838f9cedf1be37478e4cedc36651487f",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103604.csv": "8809edd99fda4e0b1828d1e8a179a82a96cac5ef6d790c527988d69cae637dfe",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103604.json": "d48ba2aeeea42df9a126044c018a96c3202c60c829ad124a07a961fbf7cb6879",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103824.csv": "a2315b5dc53a961f90f1ee049c3311c2c5656ebafb1e18dfd7960b91c11735db",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-103824.json": "babaf0d4589ca69fefe79e127fa671784cf72de32bf3bb23a15230d0ae643080",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-105412.csv": "1bdd4764f1cbd8aedcb4d5b8d94fb50829b55d02453725137350dd589babb164",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-105412.json": "e390901cd17c2c7e490ed5b5ed6c21d906de8f8f15ec3ed3c25918d6743a1bb1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-106828.csv": "6df12dbe38e2e6d332e8464608dc5dd954bc3b6bdcf65fd81a6c72604cf22fc1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-106828.json": "891d49ac3a881ce0fa17f16533191891095c4a7360c064fa3cae5fb8fae5cf9c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-107160.csv": "84683f8f2f25f7e07ec4152c3055da34d812196dd9c8ae242f60bf5ce7a1d617",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-107160.json": "e567f0803faf98125e5500413d6e0d9ee11fbfc675ecc357eee56ce6db839a1d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-107516.csv": "f87a3e6fac8a3d1ce80494bddcd5aa1f0aeca79b187fa62b79bd2d67ee960c6c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-107516.json": "f9a3c062defcf31926cf03eae6e72c4375a99b911fec1f701dae9756e24ccee5",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-12888.csv": "db29b05e3aba5d730449ff83fe95cbbeb7596e72b81968eaf26fb2657b19d8fc",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-12888.json": "93e04bb1638233b7499d41892173872e5920b2bc544cd8bfe702c883adfdeaad",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-14628.csv": "380ec572564bcc5eb5ba5258f1b11d356bb4a4b4409ef97de0049d6ea5a84373",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-14628.json": "35247eec1b4459ee69a3c1988fc2e44bf200670eaeac4573704b5fd768480231",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-18544.csv": "dc3e20e760821266ab407c1175efd50d96178eaad299116f102d6d69edb85d5a",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-18544.json": "c8b3fdcee5a425861b60914496f9cbeb01b0f051d454988c1427bb4ad0a3bb9d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-21452.csv": "d49e0fdc74029462102f39bce03954351ab24b6be7897015a2e3063394225fd4",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-21452.json": "03d097e52d6f9f100b593858a203896bd7ec2f1a795ff06cb5311518093d3884",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-22388.csv": "3dbdc827aaf77e6863d860948af10e149f7f08e5c869a6ba9d150ce6de7bdd5d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-22388.json": "f5b29094737a5a4f2546533b021e3d2457fbbbbb9c549e4810f7ffb371d19827",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-3228.csv": "2d86a9ead437bedb95cfc13eea30b6a92b0b0b37a963385ad4ff5702adf79d6c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-3228.json": "0f157df54d1c500024b5ac98e6dcb15090476c7859e53c964050920a900e21bc",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-34520.csv": "5d68510ce72a8a4ae55eb5086e75115d48304c94c63b4dbb04c939fc166ef945",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-34520.json": "53431559af2db020191a7391d57c5c8d6daa7a724e840c639ed14dfc68c12166",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-44500.csv": "28d7042d4522b5b8884d773f426cc06b22401653884d1b9df6abe5c4084c4d33",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-44500.json": "8898a23459009c7e0caf3efa74a7fdb761f5abd6a0bdd0860178f7d06d1148b0",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-50144.csv": "efcc38523c492056758376eeee95a113c0c1fc8f52e53fb5c21590e4c3dc5de9",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-50144.json": "8c8f7c4ee4b5397f23f1410609510b5b30a3fb432be6ebe406d3dcdb9bf6c961",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-51296.csv": "74e095e0a5dd7946d2d4fb8c4d233c8e87f6d35f18761a0c690e083eb50415cc",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-51296.json": "f06aa7af6a915cdf3c7368353ed1c359dc3d0138daf06f75f7b9efe59d4ee78c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-54804.csv": "b1bbe0cbc003efd21f6ad5dd9a5b7a87d1a68bdac292b25bd174be10f6b781c1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-54804.json": "1051d717a6f6c2219b48669ce17a8846d388bcd05183c0d1bf6ec5049ddf32eb",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-55208.csv": "1a575236770623123421988c8126dab012577248915b43d8fc559d2c421d3e82",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-55208.json": "68b80bd90b3e5fe5bbd5dbbb0139baf6879bc8864c53b5d24711d1f8d5f520ee",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-57404.csv": "4ec52c8d44ba4ced2285d7850b180d887b0b2477fe44a986a937b8d15a9e8417",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-57404.json": "33d0c1b2ce911af1548ffe9b134cfe832f86c1cefc3cd02412512f8bea20f8c2",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-59924.csv": "1ed387d41a40f60c94d06c73dc554df68891a1f0583899d8917f2f40d3218220",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-59924.json": "b33327c49b8871c5970ed1352abbf9b234b2d6923c0014fbcd49dc953912e8b0",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-63536.csv": "ecb6ecd8d087e19071fb0f61300eb3c7ec076e6a4b7d3d17e01cdd7e3c6250d8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-63536.json": "ddace39e2d37821c3aca326ba25b460c40a4299d5be0bb929e0a6fe31da20404",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-67844.csv": "5f4fd7b77bf3c0bbf8e9648d84a5a775e0fb693dd90bde2a01b2ea3287e9dd6e",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-67844.json": "4a86d2e79d7b15dda26409d324010952fff5053d89cce9803fcfe35b0a87c803",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-70956.csv": "bfafc8195a5a61edce9506009d25a5c39baa9e0a89bcddd64a0e691d8fa4225b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-70956.json": "eb00f009ad8d54a0cdda0fffbb50881060368e588e9b8ebce47aff3d9eb5ab85",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-71584.csv": "39fe3d6f4f6c407f80a35b5f8a3fcdfe13679b9fc2d4c47745729b1033826750",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-71584.json": "acb6a74f727e98b3c009e058ee1eb93b3e86eb4206bd73df078f557cfaddd82c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-71804.csv": "89d55af94017b7ea3d1f37b4b5cd2caab403abba7faad1de44088dc25d575ffe",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-71804.json": "dacf4beef2fb4ee36c483fff1529703bfcdefefcc97731d6b64936f7e6708fa4",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-72164.csv": "1c919d0ccc5d3acb6182124bc6967ff94f2140a129472c9a62eb3082653d1cb8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-72164.json": "8dbffb30dfeff0172bfcabba530cb0dd27f49b904b9d819515d962ea504817d8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-75644.csv": "fa552cf13d8b468697f5eedf3448d655e345b1447234cf1e1bcd047f3ccce1a3",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-75644.json": "193b8be26057d649d4af8cbb5ad078b1536a0edc5273c5dad2c1f03bff69a866",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-79712.csv": "0eb307a64522032a3446803aa130937570d461e92407a2bd79b800ad01d1b471",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-79712.json": "f1d4aa07b28fe5b86c86258b4bfd623b33296f01bec4e19ca8216d9c500daf3a",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-87316.csv": "1d06ad160854c57c5eecaa45e8b1d23edbf663cb1c369e5c7f833b17bbec1572",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-87316.json": "54652443978b8180ac45b716503c62f0dff19172c52c20f040e5c024fa8cad1e",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-87688.csv": "d98aede4cb87de0f8e25340b78b8cc9619ffe7e4e54bea9475b50b0d4ea06264",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-87688.json": "6bf90dcfe7f5804056c666dc4ba02f44f3e59139836892135b156b147366de41",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-90828.csv": "a6203238a309e720b47a178e66dc71546f88f06fbb63fa72b441f808e94b4d3e",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-90828.json": "ce98316fd4a47cd58ab8fd7e068d9640087921bb15efbd31c73c25dc4afc3bc1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-91252.csv": "31365878d6ee8da486f81b82a65b23612b121f73cb192055476a7358edf7aa25",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-91252.json": "270756ed9bd198689881556805c46adb8a9c73475f26551535fb6d4eecdae5ca",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-93344.csv": "c67ea5dc90735dcfca5eff601b57241b619990371e8ff63c40783bd0a9e2c1cd",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-93344.json": "2f07c3c16e62748d2e4ad5a3d7bc91aab364e06fddf8afefe070be30ec4e5021",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-94432.csv": "18f38bb4beafb97f57470aa236e09ba818fd88f0653054e69439527afac265ce",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-94432.json": "5b459493e88323951a78168ec38a242d162527b41df784e76e1ebb1de63982e5",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-95240.csv": "05b946276650e0a1c9ec1784130d4dfce14571add40458aaacf95e814a13dc74",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-95240.json": "edc7812f00e14a7a05d17cc449306f453f00c1a6d7cae83d0bcfb0c12d484743",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-97336.csv": "ca6d2fefdc11314507e81baec69ca80e40e987f9d14a2420c6bb1dcd18f1372b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-97336.json": "0b5ec47284f9d6dc3875d1d50fae9fa1b0984f717d9c15781af7431adf72d7df",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-99408.csv": "7a7e06835da63765c8e63b3110edf0a7a63eaca924a7819f7001f625940d681c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu-thread-99408.json": "ec7daa2e1ed356e62d69a858a745ffc35c1bd9efc5c9bb8408dfacd936481c96",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu.json": "37db52085262782c76f6c6ec6d32ad8f27853747939c9049e464563f7f0a2f50",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-all-cpu.ready.json": "ba7f574a73329dba87a7c544086ffa9710ad2b7ce718928713068822cc093b5b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-playing-begin.jpg": "fcef2fb581a43c9d3ebcec0c0333d63abf26070ffd7a62d8aa56aaa1d18c4fd5",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-playing-end.jpg": "ab6c166766fd722ba5f497b2102917d4b8e40073d7e51f80cbc226b28f9955b4",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-playing.json": "def24db576db78380efdc987c1f95dde834246ec421466164bfac6ae763d5a35",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-001.bin": "3a608e0a20350053475a7672342138184b82be34fd168881418c670365fcf178",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-001.bin.json": "741a227e3e800b28d4208cb932d97a801fa2949c4d6af3f80f82562f990da2c0",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-002.bin": "69de9cee20eac156aef1038b7187262cbe0caf53a3adba904be68bc0332af1b1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-002.bin.json": "8bf38d3c7b617683d71d26e848270f140e136dadf5cf5edac17ea253cd8ae0c1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-003.bin": "bf9d57e37848fdcee3d21882d2a8e68389732b56625c880a5f01dd650dcc93d4",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-003.bin.json": "21d13058d5f6687e7a6b1ebf092988aff1210f293a01c8dba29f3eb5da75fd0b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-004.bin": "51d6ae271798de171f8a7d73346ddae46c13351648c3f0a77b37df6b535fab9b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-004.bin.json": "52ea4161472379e9277b5def68f059e107d6df73a5a134a524c177ebd68dfc74",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-005.bin": "6be27b6070ba7d0612aee175baa15dafe487e752091ca84ec629c980c0df9125",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-005.bin.json": "2a7ed4bac7cf62e0b79e16c76d323531d69dfe2b51c3b071de718ae389159ab6",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-006.bin": "9df8e1db706cecfeb656c993ecbc81978f3315d778f0f1c746cec3c01010e5bf",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-006.bin.json": "58e889af6f24464afd4172831ca057bec7315e313df3e19480335c85f425f465",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-007.bin": "78a7b2d2d72425c039af528e6e621ab5564efbd4512ceaf9b05b4fe383e4ff1c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-007.bin.json": "e7237ad20851d3c444ec488a8a158de8a8d6ac8ff8738cc966e49fd7d3f4d2e6",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-008.bin": "818095e2f2daa047c32f34e0e39d89e1f9df76cdeaf129614fc42b24cb10c89d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-008.bin.json": "444befe588b235e9df243536a091a5e001582d2d94279a88cb09a1f7fcf093b8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-009.bin": "c65402804cc52c961c8bbe970084a62a5e56ed63b0de6156d7aa41d791718168",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-009.bin.json": "af07a5887ca3e9b8c4c4ac1eedbc042a73cdca5aa044c60acf1fd10bc954856b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-010.bin": "369c6ff01be810dafb551ff8181a3b9145a4e67af3f14c8cced0778cd4fb9a8d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-010.bin.json": "b7945e6633cd1c7fc4e2f4728248cdf9b4139b1ac409d71a2c00044cd11cbaee",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-011.bin": "fd91c78261ae51a44fe53b856b2e2547ec1ba04c5064fc2e82a9d8585ca74cdc",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-011.bin.json": "c2f1745b622b3fcb7d8b5744e335b4e503b5cf9392252b58955295341e9b8ae8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-012.bin": "780ae8715c505b5e647eb9ee74b499bc48191ba1fb334629e4a0d430149b6dd5",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-012.bin.json": "d2d37999fe1640e81e5672ddb9f6d239550fbd35e31a91714220a8f2431c68e5",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-013.bin": "2700c5f3640c06efdadf16db779262874a15d38dbba2ee4e3e17fcf9e02bfe80",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-013.bin.json": "4aaae42b042b503e3f014b815dab416d85672a2e2741183b75d080b750cd8008",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-014.bin": "5677b62aaf23b79764961df12d68ab9a1921f84c8b0a05ebcab415d559791d11",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-014.bin.json": "5145db729b43b1f0d8d9438e2d4df11c0d8701a6d3c30fade2da0e5ba2bd350d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-015.bin": "b80b57dbaf8204e00e5e22bb04c2b078656265e9bfaf341c589895e5a00467d3",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-015.bin.json": "068150d70b2661f8b8b416cc1f01d38bf779c4a0652758b561adb9ede2115ded",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-016.bin": "7f82632b291673aa3533cd147e04d7a4ef1fdab676976d7cbf0e9d4805841675",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-016.bin.json": "b39cb6a82e20fd1fee5d9aff738e61184b3367b084606c545c26d499595ef9e6",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-017.bin": "b57ce47f4190177b8dafe6635049b04a1999d4cbb910a1bf92e258e999ce3fbb",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-017.bin.json": "33ccc0ed2cda37f6ffc947e864bb17874561144737ec55ac091d5e4f84235239",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-018.bin": "02bd36f0c8f530c36773319771967d479ce816b703aa183cf6051543098fa671",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-018.bin.json": "d481cdbe2b89ef1cbd8c31ad3ca85abeec72c325286280dc03edde153aaa9394",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-019.bin": "bc17104683ebb319d78ab84becc6758db12f9456649294655c2c20724dbacd26",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-019.bin.json": "15b3057d6b6a5253ae2ea1f99638ba1e91960da987a922c8f29426fe820e163f",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-020.bin": "ae253c3b257f721ab7ca0c108431c7c0a4819eb3d6438725800df43c170bfc7b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-020.bin.json": "46f712f6fa83e264d7a8f3375edd049e4b960e6619ead5c32e4ca2e765559403",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-021.bin": "704101d587002133cbe5f3902117d4e5676fa7f8895fdc8234a9a6b0e33c582a",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-021.bin.json": "7e6653f01050ea887c1cf619d0fe76ce42021d3ec0d669a228b816dce2a1a10d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-022.bin": "b35f82446b328502b9d2fbeb4c438554f46254dad6ad0d4fcf81b384f43c03d7",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-022.bin.json": "d78b0953d2fd133e7d84ea9e742469e1c75fea29da6d8fbbdec322b3cb03c961",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-023.bin": "aef061a7b952bd770e4a39541dfdc48e296c852a51ebf0012342202cd6710d96",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-023.bin.json": "dd8ac86e0255882beada8ad66f5f9ebea0c361149bbe1e3c4f25af21b6d72199",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-024.bin": "712210a9cc6451802aa9f9bd4af11cffe375bc736bbfb95975c0560f7a70229a",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-024.bin.json": "23077f4bb0943259a574496a31068915c1067ed41d5d32bfef8ef0014f54fcba",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-025.bin": "384904b8c4367dfcc20f8bb6606f05df1886c08a239f45a4f5973850bc01ed6a",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-025.bin.json": "d4f7c55085a6eebf330de9d5df4b06a5b919f81c95b380e3e284ab1f7b741cb9",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-026.bin": "a5f6ae10ceb1fbec5b7120c2831301dc7384e7815cb8c09fcf37c6b885f5c13c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-026.bin.json": "0bea9342d27b0df3dba49104be125f353454faf46f38d9856ff264b5575b0066",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-027.bin": "02168de12fdc5ba70f17a354fd8bc5e5bd0f0532261e5652c50dbd5e4823ce00",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-027.bin.json": "92884879fa22917796240175fbeae19571be73078625ca61bbab075a3146c0a1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-028.bin": "e15af934320a773563874e678562a8d74ed76be907eb06443f137b6118fba56f",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-028.bin.json": "f527ef63059df47e3bc82fa5763ea14d48d5f2146c8f3b194636f4183c57ac29",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-029.bin": "59154ff5a46a5490d1a063aa299bb0436fd626e42a92e9dad58d81781a3a9e04",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-029.bin.json": "d50f49a378982962607a12f2bd264792615bb86627621c79e1ab2cc64a3f87c4",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-030.bin": "3679db53aebb3cec9b1f875cd8eb89eb253c660198fe8d1edf5714d5e2f042d8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-030.bin.json": "21568172441eee73f09c6db3fee0429ca65bcf5b1cd88affe3bdeda14791f090",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-031.bin": "08a20475d2de2becc4d4e0a07857868393a1d06deac570b434b8403899610dfd",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-031.bin.json": "fccde1a414b98c452b6859b2abff44c3cdcd53eff8c1478fb8d698d6fd4df48d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-032.bin": "ada1f985b5aa5193ecde4107e24862cb0e7c33908b2dfd465f3c5d5d10bdceea",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-032.bin.json": "eaa3226efa38804e2de52d8b8e9d82ff178ccc8597e94dd368d042eec22a89b0",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-033.bin": "a4856adb7e4b7a451cdae523fa9ee5e54675ff8d94ae016f10d4209b63e51649",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-033.bin.json": "36054586115b61a7b58a26b2ebc7ce931da82f76427e79539dc4052ad5d7d68c",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-034.bin": "51cb3545c686f8f3e0730504375d45d57a58bdaec68e9b129f6c1250cb9c3aa8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-034.bin.json": "7af5bab595ca67f2b3c5306845beec6f46797013eeeaaf2271c52815d9bd82dc",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-035.bin": "51cb3545c686f8f3e0730504375d45d57a58bdaec68e9b129f6c1250cb9c3aa8",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input-read-035.bin.json": "9c0f1d0558114cf461b38717828c3f0410c6435305ee183d74d7a167a161aaec",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input.json": "db1154929375b68ec16ec86893f7d8f60ea5170369591ff3e9c36356d135c49e",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input.ready.json": "2e2d2a4e175808469a9f91aaa94c131c837b31112aa02ffad0a5ef20f5b962a1",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-stress-input.stdout.log": "dca914ac2c5b922c03fdb0cadbc912fa72f275b676d08fff29b16288a79bdd14",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-14628-rvas.txt.ready.json": "03a625006f279a318ca198f1364bec0bc832381e05fd2ad153a44c33d5df33b3",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-14628-rvas.txt.sampling.json": "297733fa4d2ab700a0c10b2508f7ce2b137bdd8c77cdd2d3ff3b4783a9340360",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-14628-rvas.txt.timeline.csv": "6072e91555a1ac37db501465c2a91714670f0404a06f9ed6cd3d854717dfa488",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-14628.json": "5e0b60ed41caf0d2be33f467715a4ad96b7cefde9e4ed9ca520a06c381137a41",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-54804-rvas.txt.ready.json": "1aefca36c73709bdc38a35426275a6709a1d8e8ff149025ceae22de8d539a071",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-54804-rvas.txt.sampling.json": "05ef9cbea217b14502dc647b65ec6778ba4dffea8d441fc3e4f6baa8f24f1d79",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-54804-rvas.txt.timeline.csv": "1c223a7745999e0ef20a9223406d53688b9196da1d8a92640076a6e0ac88ee5b",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-54804.json": "f339ef8232c656f448cbe3c7bf15f9fd0323b0e5cfd98f8e34a78909d35a4c63",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-67844-rvas.txt.ready.json": "7b0356bf19db49db496421a84fcdeb36a552b53ecc2a99e346c7931c6ba9a8a9",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-67844-rvas.txt.sampling.json": "4bc576148075d63b34ef90f2f9b329f7f2c0d2a71c89a9160739de6266b2731d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-67844-rvas.txt.timeline.csv": "27461f295adf2b9df540f6b53d03ed7e8b507dba1f8bc72d9917ba03814a7cb9",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-67844.json": "eeaa7829b8f98befe40052229528a4b29b40a7314820af543ed7c3cfdb4ba610",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-72164-rvas.txt.ready.json": "4c0776afd0a1d8cea5c9e782884de84f17aaff92240a56d6bc93f3bcc007270d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-72164-rvas.txt.sampling.json": "71a72d040b9eea96ed95be080b19387daffde1746eda0a4dfe9f9c2ecb7b9e72",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-72164-rvas.txt.timeline.csv": "94a190079ea4a7fc54e46bd749c86de9920d9dfb8845e68129758a61555d7ba5",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\measurement-inputs\\hc-stress-120-vhd-20261113-measurement-thread-72164.json": "c5bca9bb9cfee12ec2f64e0b81da7411f1bdca4cd10e5dd490dc5a2a3bfb0676",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\hc-stress-120-vhd-20261113-saves.jsonl": "6e1ee17b37ead8f10e958e88b12e4f071e00c8a00a2acdb52ad6b7f66062609d",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\session-files\\hc-stress-120-vhd-20261113-saves.stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session\\report.json": "5554be9e501c12040605b8abf9c8a8002502ad278ab83e7c9e3119bfa3847f75",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\request.json": "17a5b10aa3744205867c001947f1908de7496b5a853a73d8811a5e55536a0590",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\stacks.json": "8c969479c0893b4133deb1ae7e9b121fb10f83c20b0b955f675bf6a3e54d1464",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\symbolize\\stdout.log": "d120dae69c6144a69e9ab0f6b8a3a88547d70817a4e8a85ad381c4d9427820a9",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\symbolize\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\symbolize\\result.json": "a1a7d68acc14ed0fc17377bd13d5b9bf21477d3f56a0e3973b4b71c8dce9b7d2",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\symbolize\\command.json": "dbf1d964dbaf832f8e3999076cdec3847a8b4b8a3713beb16dce4895b2d530b7",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\baseline\\identity.json": "6d2772c4827e4193127bba7a05c6363a2ba004d0eea7d94a8c27f91067d056af",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\baseline\\probe_stack_sampler.exe": "d226406d0bf2bc49a36d493af023895bafd66c8ddc94108a101a69af41f0ed41",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\baseline\\probe_stack_sampler.pdb": "0a36729b734d2acc67f16e32b109474854fedf14ef244a0d5f185d599dd77ead",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\gameplay-stack\\stdout.log": "db2326c342319f4a7ad0b598361c2039d6a8abccea7f46a29161a42f894a4ea5",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\gameplay-stack\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\gameplay-stack\\result.json": "9c4555a3a85b8c67385a484fa4e0079854155280613e70129ac98995d5734163",
+    "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\runs\\gameplay-stack\\command.json": "5567398c91c6846df54f4373eff7ca6f79a507a60ce03c1ffd2e4d84199a0de9",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\debug-scope-regression\\stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\debug-scope-regression\\stderr.log": "6f4b69226e1da006d05172474adec2d1085ecb4b09fb9f8ec664793bb37db5f4",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\debug-scope-regression\\result.json": "b6fc7fb5b7a33231c0c24331e15cde18899cc7669f83a1f964a289dae77e9ef3",
+    "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\runs\\debug-scope-regression\\command.json": "ecce5c4af79e0a8a2eb0475a28215d9c675941ddcf2f183990db2612ed1b9cae",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\compile-command.json": "3d3306558157a3d9d4344fba41a1f1a1d3b5b333e6040d385611de09d6de8a86",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\model.obj": "9aa996ca16c277837dd940f81edb52ab39eb773a83d748e5d32a9c621c8b2dca",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\spu-ls-reset-model.exe": "ddeaf35b2aea8f5be21472998c275ca22549e27bdef020ddbb2ce6f4d66847ce",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\spu-ls-reset-model.pdb": "ceee02a049b50330898d6f49490d6265257a26cdd59912d1b89848d2c210b249",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\stdout.jsonl": "02d09a895f6a20ef489704722cbd68cdf2a7091faf9cc6863d2ab3a3ed25e91d",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\test-spu-ls-reset-model.c": "3eb836ac040e24b8d0fee185ce96c1901fd473067b56d79347da614ef471276f",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\sdk\\include\\ps3emu\\log_first.h": "c2c584f55de363a54cf605dd62591411461b051192c3d463a4ef140b11459298",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\sdk\\include\\ps3emu\\ps3types.h": "e768910ac8c2caa6390dca7271af3d3f7e8c105a6c6e43a3c5e516474932119a",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\sdk\\runtime\\spu\\spu_context.h": "c00b9d8101517ca8d9a3f9b28fee5f586425c603bc54eed2f58b027ff79fc406",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\model\\report.json": "e0190207c5f5a1e08a2b69fc1f3bcac486dae0dd32377b0a6149bc4de79427e6",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\candidate\\identity.json": "00b12fb8c1bc5b31a978f0fdcfee95b0d8114e399e31b26c719c54de91621399",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\candidate\\spu-ls-reset-model.exe": "ddeaf35b2aea8f5be21472998c275ca22549e27bdef020ddbb2ce6f4d66847ce",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\candidate\\spu-ls-reset-model.pdb": "ceee02a049b50330898d6f49490d6265257a26cdd59912d1b89848d2c210b249",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\runs\\model\\stdout.log": "fb5736fe0c213624eaedf8978938045943074592b570b95e1227a413b5eeed2c",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\runs\\model\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\runs\\model\\result.json": "85ba6481c6178f480112148a239e8539e74027e3a346bb114b1494018de59530",
+    "artifacts\\performance-research\\spu-ls-reset-model-20261113-01\\runs\\model\\command.json": "f8692432a2d5036e8029e9fa0b7dd8adb13ad5da4ce3cd991e52ec838ed7ac5e",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\recorder-regression\\stdout.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\recorder-regression\\stderr.log": "f5d4de0af80a805fdd7c98bbd79897cf9f74f740d51e623907a3001a8aa7f1fd",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\recorder-regression\\result.json": "b6a383de9b888dd3c80828746b0e3ee85379e9a2113571bc57b94c82769d6322",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\recorder-regression\\command.json": "c3b92ceb0ccb926f6d5ac57bd5859ceefdbdeed325a3ffd4978218a7ceb57b6f",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\source-check\\stdout.log": "cd4dba710b0de53795ae535693e40cf5c7e9c467d75f6db6159d333a4fe77f81",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\source-check\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\source-check\\result.json": "9125fb743ff3a2c05da4529397782e66fb8115e6962ffb8a90605cbc2bd628ef",
+    "artifacts\\performance-research\\native-path-baseline-evidence-20261113-01\\runs\\source-check\\command.json": "dd5196b4361692c41ec1f5266b10e360b0861c2b31fc86605c440bfe0504ee7c",
+    "tools\\ps3recomp\\runtime\\memory\\vm.h": "20f1faed123264b3e417f3575ad16e31b02618bae21aa4ab741e889d4f5a2b82",
+    "tools\\ps3recomp\\runtime\\spu\\spu_dma.h": "e6d58b8ca92f069453e97894629dffb84b887f1d819a04eaa782bc9cc0224e34",
+    "tools\\ps3recomp\\runtime\\ppu\\ppu_loader.cpp": "9691038b9e7407074f0a5ffbb62fdd0e0385c8d6a4cb2fbc6bdff10060bd8eb1",
+    "docs\\performance\\120hz-research\\vertex-fresh-job-budget-20261113.json": "1016223292982a7b5811183fd78008262e28f0761d9f83574e34a387e6267d78",
+    "artifacts\\merged-performance-preserved-identities-20261112.json": "2d6dda37aa027f0f2934758f27eac153b5d7dccd178e2341079ebfe845f8d3f9",
+    "launcher\\release.json": "2de8fb43d910fb8d0782f9734853b52c01ea1656d9302b4377413c61f0ee5b94",
+    "artifacts\\optimized-play-release-audio-fixed-4k-v2-20261104\\DSIgnitionPlay.exe": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c",
+    "artifacts\\optimized-play-release-perf4k-o3-geometry-v5-20261105\\DSIgnitionPlay.exe": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+    "gamedata\\dev_hdd0\\home\\00000001\\savedata\\NPUB30269-SAVEDATA\\PROFILE.DAT": "3f0f301818c76f28b630040978b52c22d0fad0f78e8456ac14b6d5e83c4815cf",
+    "artifacts\\merged-performance-avx2-20261112\\DSIgnitionProbe.exe": "e4bf623556276c2be3f16296965d3e221f548c8c74dce76ca0c1628fb84f315f"
+  },
+  "executable_sha256": "176940ef084fd35b0499bee982ad3e0e64e64b8de3ab81fb131d9af36b020782",
+  "native_binary_and_runtime_unchanged": true,
+  "profiles": [
+    {
+      "bundle": "vertex-runtime-clean-hc-20261113-01",
+      "mode": "RuntimeClean",
+      "experimental_compute": true,
+      "host_idle_screen": "failed",
+      "hotspots": [
+        {
+          "tid": 100452,
+          "cpu": {
+            "tid": 100452,
+            "cpu_ms": 8937.5,
+            "average_cores": 0.8851
+          },
+          "samples": 643,
+          "max_suspend_ms": 0.3711,
+          "leaf": [
+            {
+              "function": "rsx_vertex_snapshot_copy",
+              "samples": 220
+            },
+            {
+              "function": "vcomp_upload_inner",
+              "samples": 58
+            },
+            {
+              "function": "frame_clock",
+              "samples": 41
+            },
+            {
+              "function": "wait_for_gpu_impl",
+              "samples": 40
+            },
+            {
+              "function": "append",
+              "samples": 35
+            },
+            {
+              "function": "rsx_vertex_compute_prepare",
+              "samples": 26
+            },
+            {
+              "function": "rsx_fetch_attrib",
+              "samples": 23
+            },
+            {
+              "function": "render_frame",
+              "samples": 21
+            },
+            {
+              "function": "vertex_valid",
+              "samples": 19
+            },
+            {
+              "function": "srv_write_ex",
+              "samples": 14
+            }
+          ],
+          "source_copy_chain_samples": 162,
+          "index_copy_chain_samples": 58
+        },
+        {
+          "tid": 102156,
+          "cpu": {
+            "tid": 102156,
+            "cpu_ms": 2500.0,
+            "average_cores": 0.2476
+          },
+          "samples": 560,
+          "max_suspend_ms": 0.4431,
+          "leaf": [
+            {
+              "function": "precise_host_wait",
+              "samples": 406
+            },
+            {
+              "function": "vm_read32_mm",
+              "samples": 14
+            },
+            {
+              "function": "vm_mm_st_ok",
+              "samples": 12
+            },
+            {
+              "function": "vmx_vmaddfp",
+              "samples": 10
+            },
+            {
+              "function": "vmx_w",
+              "samples": 8
+            },
+            {
+              "function": "vmx_isnan",
+              "samples": 7
+            },
+            {
+              "function": "vm_mm_in",
+              "samples": 7
+            },
+            {
+              "function": "spu_taskset_wake_written",
+              "samples": 6
+            },
+            {
+              "function": "ps3_nid_table_find",
+              "samples": 4
+            },
+            {
+              "function": "vm_write64_mm",
+              "samples": 3
+            }
+          ],
+          "source_copy_chain_samples": 0,
+          "index_copy_chain_samples": 0
+        },
+        {
+          "tid": 71624,
+          "cpu": {
+            "tid": 71624,
+            "cpu_ms": 7765.625,
+            "average_cores": 0.769
+          },
+          "samples": 652,
+          "max_suspend_ms": 0.5915,
+          "leaf": [
+            {
+              "function": "jg_wait",
+              "samples": 156
+            },
+            {
+              "function": "spu_run_spurs_job",
+              "samples": 52
+            },
+            {
+              "function": "spu__x8_trunc0",
+              "samples": 31
+            },
+            {
+              "function": "spu_context_init",
+              "samples": 26
+            },
+            {
+              "function": "spu__x8_narrow",
+              "samples": 20
+            },
+            {
+              "function": "spu_x86_float_rz_active",
+              "samples": 20
+            },
+            {
+              "function": "spu__x8_fma",
+              "samples": 19
+            },
+            {
+              "function": "spu__x8_fa",
+              "samples": 15
+            },
+            {
+              "function": "jc_execute",
+              "samples": 15
+            },
+            {
+              "function": "dsign_geometry_leaf_reference",
+              "samples": 15
+            }
+          ],
+          "source_copy_chain_samples": 0,
+          "index_copy_chain_samples": 0
+        },
+        {
+          "tid": 43056,
+          "cpu": {
+            "tid": 43056,
+            "cpu_ms": 234.375,
+            "average_cores": 0.0232
+          },
+          "samples": 652,
+          "max_suspend_ms": 0.5071,
+          "leaf": [
+            {
+              "function": "precise_host_wait",
+              "samples": 474
+            },
+            {
+              "function": "ef_wait_timed",
+              "samples": 146
+            },
+            {
+              "function": "ppu_prof_resolve_host",
+              "samples": 6
+            },
+            {
+              "function": "clock_host_ns",
+              "samples": 3
+            },
+            {
+              "function": "vm_write64_mm",
+              "samples": 2
+            },
+            {
+              "function": "vm_read32_mm",
+              "samples": 2
+            },
+            {
+              "function": "vm_read64_mm",
+              "samples": 2
+            },
+            {
+              "function": "ppu_gcm_pump",
+              "samples": 2
+            },
+            {
+              "function": "lv2_try_syscall",
+              "samples": 2
+            },
+            {
+              "function": "spu_taskset_wake_written",
+              "samples": 2
+            }
+          ],
+          "source_copy_chain_samples": 0,
+          "index_copy_chain_samples": 0
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "scope": "shader_error_word_without_debug_layer",
+      "archive": "artifacts\\performance-research\\vertex-runtime-clean-hc-20261113-01\\cohort\\session"
+    },
+    {
+      "bundle": "vertex-cpu-control-clean-hc-20261113-01",
+      "mode": "ControlClean",
+      "experimental_compute": false,
+      "host_idle_screen": "failed",
+      "hotspots": [
+        {
+          "tid": 67844,
+          "cpu": {
+            "tid": 67844,
+            "cpu_ms": 9937.5,
+            "average_cores": 0.9785
+          },
+          "samples": 653,
+          "max_suspend_ms": 0.6732,
+          "leaf": [
+            {
+              "function": "spu_run_spurs_job",
+              "samples": 97
+            },
+            {
+              "function": "spu_context_init",
+              "samples": 40
+            },
+            {
+              "function": "spu__x8_narrow",
+              "samples": 33
+            },
+            {
+              "function": "spu__x8_trunc0",
+              "samples": 33
+            },
+            {
+              "function": "dsign_geometry_leaf_reference",
+              "samples": 22
+            },
+            {
+              "function": "spu_ls_read128",
+              "samples": 22
+            },
+            {
+              "function": "spu__x8_st",
+              "samples": 21
+            },
+            {
+              "function": "spu_x86_float_rz_active",
+              "samples": 20
+            },
+            {
+              "function": "spu_workload_compare_get",
+              "samples": 19
+            },
+            {
+              "function": "spu__x8_fma_fix",
+              "samples": 18
+            }
+          ],
+          "source_copy_chain_samples": 0,
+          "index_copy_chain_samples": 0
+        },
+        {
+          "tid": 54804,
+          "cpu": {
+            "tid": 54804,
+            "cpu_ms": 2906.25,
+            "average_cores": 0.2862
+          },
+          "samples": 571,
+          "max_suspend_ms": 0.8695,
+          "leaf": [
+            {
+              "function": "precise_host_wait",
+              "samples": 375
+            },
+            {
+              "function": "vmx_w",
+              "samples": 13
+            },
+            {
+              "function": "vmx_vmaddfp",
+              "samples": 13
+            },
+            {
+              "function": "vm_mm_st_ok",
+              "samples": 10
+            },
+            {
+              "function": "ps3_hle_call",
+              "samples": 10
+            },
+            {
+              "function": "vm_read32_mm",
+              "samples": 8
+            },
+            {
+              "function": "vm_mm_in",
+              "samples": 5
+            },
+            {
+              "function": "vm_raw_st16",
+              "samples": 5
+            },
+            {
+              "function": "vmx_flush",
+              "samples": 5
+            },
+            {
+              "function": "ppu_gcm_pump",
+              "samples": 5
+            }
+          ],
+          "source_copy_chain_samples": 0,
+          "index_copy_chain_samples": 0
+        },
+        {
+          "tid": 14628,
+          "cpu": {
+            "tid": 14628,
+            "cpu_ms": 5171.875,
+            "average_cores": 0.5092
+          },
+          "samples": 644,
+          "max_suspend_ms": 0.2582,
+          "leaf": [
+            {
+              "function": "frame_clock",
+              "samples": 206
+            },
+            {
+              "function": "rsx_fetch_attrib",
+              "samples": 127
+            },
+            {
+              "function": "wait_for_gpu_impl",
+              "samples": 70
+            },
+            {
+              "function": "render_frame",
+              "samples": 33
+            },
+            {
+              "function": "srv_write_ex",
+              "samples": 27
+            },
+            {
+              "function": "rsx_process_method",
+              "samples": 19
+            },
+            {
+              "function": "d3d12_draw_arrays",
+              "samples": 14
+            },
+            {
+              "function": "upload_tris_vp_ix",
+              "samples": 14
+            },
+            {
+              "function": "rsx_rd_half_be_inline",
+              "samples": 10
+            },
+            {
+              "function": "rsx_rd_bef_inline",
+              "samples": 9
+            }
+          ],
+          "source_copy_chain_samples": 0,
+          "index_copy_chain_samples": 0
+        },
+        {
+          "tid": 72164,
+          "cpu": {
+            "tid": 72164,
+            "cpu_ms": 156.25,
+            "average_cores": 0.0154
+          },
+          "samples": 652,
+          "max_suspend_ms": 0.4692,
+          "leaf": [
+            {
+              "function": "precise_host_wait",
+              "samples": 472
+            },
+            {
+              "function": "ef_wait_timed",
+              "samples": 156
+            },
+            {
+              "function": "ppu_prof_resolve_host",
+              "samples": 4
+            },
+            {
+              "function": "clock_host_ns",
+              "samples": 3
+            },
+            {
+              "function": "spu_taskset_wake_written",
+              "samples": 3
+            },
+            {
+              "function": "func_0017C850(struct ppu_context *)",
+              "samples": 2
+            },
+            {
+              "function": "vm_mm_in",
+              "samples": 1
+            },
+            {
+              "function": "vm_mm_st_ok",
+              "samples": 1
+            },
+            {
+              "function": "func_00182198(struct ppu_context *)",
+              "samples": 1
+            },
+            {
+              "function": "_alloca_probe",
+              "samples": 1
+            }
+          ],
+          "source_copy_chain_samples": 0,
+          "index_copy_chain_samples": 0
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "scope": "legacy_cpu_without_debug_layer",
+      "archive": "artifacts\\performance-research\\vertex-cpu-control-clean-hc-20261113-01\\cohort\\session"
+    }
+  ],
+  "ls_model": {
+    "state": "mechanism_model_correctness_passed_performance_unvalidated",
+    "correctness": {
+      "correctness": true,
+      "generations": 256,
+      "full_ls_and_arch_state": true,
+      "previous_snapshot_lifetime": true,
+      "external_embedded_ls_untouched": true
+    },
+    "timings": [
+      {
+        "mode": "baseline_clear_and_snapshot",
+        "footprint": 65536,
+        "iterations": 3000,
+        "round": 0,
+        "context_bytes": 268848,
+        "wall_ms": 10.603,
+        "thread_cpu_ms": 15.625,
+        "thread_cycles": 45582150,
+        "page_faults": 2,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_discard",
+        "footprint": 65536,
+        "iterations": 3000,
+        "round": 0,
+        "context_bytes": 268848,
+        "wall_ms": 106.196,
+        "thread_cpu_ms": 109.375,
+        "thread_cycles": 455209180,
+        "page_faults": 48000,
+        "discard_calls": 3016,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_memset",
+        "footprint": 65536,
+        "iterations": 3000,
+        "round": 0,
+        "context_bytes": 268848,
+        "wall_ms": 5.389,
+        "thread_cpu_ms": 0.0,
+        "thread_cycles": 23157220,
+        "page_faults": 0,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_memset",
+        "footprint": 65536,
+        "iterations": 3000,
+        "round": 1,
+        "context_bytes": 268848,
+        "wall_ms": 5.635,
+        "thread_cpu_ms": 0.0,
+        "thread_cycles": 24220610,
+        "page_faults": 0,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_discard",
+        "footprint": 65536,
+        "iterations": 3000,
+        "round": 1,
+        "context_bytes": 268848,
+        "wall_ms": 103.922,
+        "thread_cpu_ms": 93.75,
+        "thread_cycles": 446223470,
+        "page_faults": 48004,
+        "discard_calls": 3016,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "baseline_clear_and_snapshot",
+        "footprint": 65536,
+        "iterations": 3000,
+        "round": 1,
+        "context_bytes": 268848,
+        "wall_ms": 10.773,
+        "thread_cpu_ms": 15.625,
+        "thread_cycles": 46188880,
+        "page_faults": 0,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "baseline_clear_and_snapshot",
+        "footprint": 196608,
+        "iterations": 3000,
+        "round": 0,
+        "context_bytes": 268848,
+        "wall_ms": 13.787,
+        "thread_cpu_ms": 15.625,
+        "thread_cycles": 59121560,
+        "page_faults": 0,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_discard",
+        "footprint": 196608,
+        "iterations": 3000,
+        "round": 0,
+        "context_bytes": 268848,
+        "wall_ms": 165.655,
+        "thread_cpu_ms": 171.875,
+        "thread_cycles": 710537590,
+        "page_faults": 144000,
+        "discard_calls": 3016,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_memset",
+        "footprint": 196608,
+        "iterations": 3000,
+        "round": 0,
+        "context_bytes": 268848,
+        "wall_ms": 9.678,
+        "thread_cpu_ms": 0.0,
+        "thread_cycles": 41465330,
+        "page_faults": 0,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_memset",
+        "footprint": 196608,
+        "iterations": 3000,
+        "round": 1,
+        "context_bytes": 268848,
+        "wall_ms": 9.729,
+        "thread_cpu_ms": 15.625,
+        "thread_cycles": 41754720,
+        "page_faults": 0,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "reuse_discard",
+        "footprint": 196608,
+        "iterations": 3000,
+        "round": 1,
+        "context_bytes": 268848,
+        "wall_ms": 165.301,
+        "thread_cpu_ms": 156.25,
+        "thread_cycles": 708092610,
+        "page_faults": 144000,
+        "discard_calls": 3016,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      },
+      {
+        "mode": "baseline_clear_and_snapshot",
+        "footprint": 196608,
+        "iterations": 3000,
+        "round": 1,
+        "context_bytes": 268848,
+        "wall_ms": 14.556,
+        "thread_cpu_ms": 0.0,
+        "thread_cycles": 62516840,
+        "page_faults": 0,
+        "discard_calls": 0,
+        "discard_fallbacks": 0,
+        "performance_validated": false
+      }
+    ],
+    "sha256": {
+      "build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "compile-command.json": "3d3306558157a3d9d4344fba41a1f1a1d3b5b333e6040d385611de09d6de8a86",
+      "model.obj": "9aa996ca16c277837dd940f81edb52ab39eb773a83d748e5d32a9c621c8b2dca",
+      "spu-ls-reset-model.exe": "ddeaf35b2aea8f5be21472998c275ca22549e27bdef020ddbb2ce6f4d66847ce",
+      "spu-ls-reset-model.pdb": "ceee02a049b50330898d6f49490d6265257a26cdd59912d1b89848d2c210b249",
+      "stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stdout.jsonl": "02d09a895f6a20ef489704722cbd68cdf2a7091faf9cc6863d2ab3a3ed25e91d",
+      "test-spu-ls-reset-model.c": "3eb836ac040e24b8d0fee185ce96c1901fd473067b56d79347da614ef471276f",
+      "sdk\\include\\ps3emu\\log_first.h": "c2c584f55de363a54cf605dd62591411461b051192c3d463a4ef140b11459298",
+      "sdk\\include\\ps3emu\\ps3types.h": "e768910ac8c2caa6390dca7271af3d3f7e8c105a6c6e43a3c5e516474932119a",
+      "sdk\\runtime\\spu\\spu_context.h": "c00b9d8101517ca8d9a3f9b28fee5f586425c603bc54eed2f58b027ff79fc406"
+    },
+    "production_spurs_changed": false,
+    "performance_validated": false,
+    "limitations": [
+      "Deterministic staging/reset/snapshot model; no SPURS/MFC or geometry execution.",
+      "Two footprints and forward/reverse orders; timings and page faults do not establish whole-game FPS or old regression causality."
+    ]
+  },
+  "permission_audit_sources": [
+    "tools/ps3recomp/runtime/memory/vm.h",
+    "tools/ps3recomp/runtime/spu/spu_dma.h",
+    "tools/ps3recomp/runtime/ppu/ppu_loader.cpp"
+  ],
+  "prior_r8_evidence": "docs\\performance\\120hz-research\\vertex-fresh-job-budget-20261113.json",
+  "performance_validated": false,
+  "unique_game_frames_proven": false,
+  "goal_complete": false,
+  "limitations": [
+    "Two actual clean functional/profiling runs, not stable-host alternating A/B or unique game frame proof.",
+    "Stack counts include waits and brief suspension; CPU core averages are thread-window observations, not function CPU percentages.",
+    "The LS model uses actual initializers with a mock staging workload, not SPURS/MFC/geometry execution or proof of old regression causality.",
+    "GetThreadTimes granularity produces some zero/small CPU-ms rows; positive cycles/wall times and page faults are recorded without whole-game inference.",
+    "Timed discard_calls include 16 warmups; timing deltas exclude warmups. No production context-reuse change was made.",
+    "No permission cache or committed-bitmap fast copy was enabled; distributed protection paths still require a complete synchronization design."
+  ]
+}

@@ -1,0 +1,205 @@
+{
+  "scope": "Read-only validation of latest delivered XLSX and actual staged Chinese resources. No user workbook/source edits overwritten.",
+  "workbook_sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+  "native_records": 1903,
+  "human_references": 708,
+  "strict_reimport_matches_native_build_input": true,
+  "human_reference_text_style_reimport_supported": true,
+  "human_reference_identity_timing_guarded": true,
+  "native_build_input_catalog_sha256": "435d86f5900537cee3976dc05db15b186914f342a8701597bc7fc2671d6291e4",
+  "asset_review_counts": {
+    "图片英文核对": 15,
+    "脚本英文候选": 145,
+    "视频英文核对": 11
+  },
+  "asset_editable_fields_preserved": true,
+  "resources": [
+    {
+      "resource": "resource/sumotool/bgframes001_en.stz",
+      "bytes": 1012512,
+      "sha256": "61243c5119084a28ceda01b031f7d5f64c8da580006fba9419cb5813277ba23b"
+    },
+    {
+      "resource": "resource/sumotool/bgframes002_en.stz",
+      "bytes": 962848,
+      "sha256": "4c70766b718f356a59535fcb0f13012d796872c60b2caac06b4536aa7d7582c3"
+    },
+    {
+      "resource": "resource/sumotool/bgframes003_en.stz",
+      "bytes": 716640,
+      "sha256": "9527463ed9509fa4cc232e22cdf6e6abdad8d2ffaef43e9038e74cf36d92dc77"
+    },
+    {
+      "resource": "resource/sumotool/bgframes004_en.stz",
+      "bytes": 623648,
+      "sha256": "107eeaf8625b7120de551c41572ec37e41ebc67c6398e0973f87242333e2b482"
+    },
+    {
+      "resource": "resource/sumotool/bgframes005_en.stz",
+      "bytes": 788896,
+      "sha256": "02d511bf7f6313d19fb72059490c16d8bbd2b06210a987f310cc000c16c18ab8"
+    },
+    {
+      "resource": "resource/sumotool/bgframes006_en.stz",
+      "bytes": 1082528,
+      "sha256": "7316da1505722a9764416d5e88459ed7bf22aa9b17252978fa9f958472379f79"
+    },
+    {
+      "resource": "resource/sumotool/bgframes007_en.stz",
+      "bytes": 988896,
+      "sha256": "7a4bf3728807157da5ba22e1b8ef1a82d989c53255b27f89848e61c941e380bb"
+    },
+    {
+      "resource": "resource/sumotool/bgframes008_en.stz",
+      "bytes": 985184,
+      "sha256": "71b22e8db57c755d8e74228935ea7e5bbe86a7a44bf906952a5f43a9e8d58b35"
+    },
+    {
+      "resource": "resource/sumotool/bgframes009_en.stz",
+      "bytes": 856032,
+      "sha256": "445adcc86a7b5ab7a03569707258e62e2dd9976ff805bf0364ba128e1807749f"
+    },
+    {
+      "resource": "resource/sumotool/bgframes010_en.stz",
+      "bytes": 907808,
+      "sha256": "e6156b5366406577f806321b7f13ff5bdbedeada8d371e19e5ecb5c193ea2bee"
+    },
+    {
+      "resource": "resource/sumotool/bgframes011_en.stz",
+      "bytes": 579296,
+      "sha256": "ace49dd6d57c9bac3f4218004ee72cd305a36534cc462d04a75636fc45204f9e"
+    },
+    {
+      "resource": "resource/sumotool/bgframes012_en.stz",
+      "bytes": 1105376,
+      "sha256": "3826e033c35a2b424db9745ae121e68935a1780f3692c54bc12c742055ba6998"
+    },
+    {
+      "resource": "resource/sumotool/bgframes013_en.stz",
+      "bytes": 765152,
+      "sha256": "a0c65a26a00bff5d369bd924f05caa905f72afddbec2b31dfa1717a87d18419a"
+    },
+    {
+      "resource": "resource/sumotool/bgframes014_en.stz",
+      "bytes": 772064,
+      "sha256": "602e5276ce1fab5848f8f8eef4542fa5c46dbe8dc73eee69bc9846dae80ed7df"
+    },
+    {
+      "resource": "resource/sumotool/bgframes015_en.stz",
+      "bytes": 948960,
+      "sha256": "41320db24ab98480f14e288d963a8348766b6fa4a9f8b32d353a431281d02622"
+    },
+    {
+      "resource": "resource/sumotool/bgframes016_en.stz",
+      "bytes": 999648,
+      "sha256": "2df7e7a2c874335095414798f389dd4b9fa2086870f45940040ce04df41148d0"
+    },
+    {
+      "resource": "resource/sumotool/bgframes017_en.stz",
+      "bytes": 1031904,
+      "sha256": "17880c9cdaf05407b24e7c87cd32822889baa2b91a90a124052fc0831a74ad78"
+    },
+    {
+      "resource": "resource/sumotool/bgframes018_en.stz",
+      "bytes": 775072,
+      "sha256": "963556de152542f2fe54520ea693f5c6237f74a8cdd8d0d582ff1a26b0049503"
+    },
+    {
+      "resource": "resource/sumotool/bgframes019_en.stz",
+      "bytes": 903520,
+      "sha256": "8d58ba3e44b1a868198fc78a5bf86a11f3b0ae103d6564aebfde583275ca3fb9"
+    },
+    {
+      "resource": "resource/sumotool/bgframes020_en.stz",
+      "bytes": 853408,
+      "sha256": "2b7cd571f5fdaa3f4fdb0f706eb4c170ac67e7d29d3bec0f3582d1d88b8061d2"
+    },
+    {
+      "resource": "resource/sumotool/bgframes021_en.stz",
+      "bytes": 887648,
+      "sha256": "ec3b8c6a2493362542a56ab792082916f687517fef829f402320f7c742137f19"
+    },
+    {
+      "resource": "resource/sumotool/bgframes022_en.stz",
+      "bytes": 983456,
+      "sha256": "2d3f277909e7568abae80ace5312598169af8bda8dedcbe9907c1d94e8fce58b"
+    },
+    {
+      "resource": "resource/sumotool/bgframes023_en.stz",
+      "bytes": 858336,
+      "sha256": "70042b04f9cf31cb54267c392fff4593f6828c5c2451291081acebec2c7d5f1d"
+    },
+    {
+      "resource": "resource/sumotool/bgframes024_en.stz",
+      "bytes": 807968,
+      "sha256": "625cecc3fc011ae2e23a1465c8381c6fdb58491fb8060e4e303db1478f3a7246"
+    },
+    {
+      "resource": "resource/sumotool/bgframes025_en.stz",
+      "bytes": 960800,
+      "sha256": "d6152d644827647e36fb27e9b8eabb3901715227b9c3a7a5d0e5bc31254ca343"
+    },
+    {
+      "resource": "resource/sumotool/bgframes026_en.stz",
+      "bytes": 961952,
+      "sha256": "0ec7f971d17f11625d14e8e704bdc97903962b175c8c751dfe2c5f6a4a8939ba"
+    },
+    {
+      "resource": "resource/sumotool/esrb_en.stz",
+      "bytes": 31917,
+      "sha256": "94730bd6c79de890adcf2dbb55156fbdc9b960829339db52f0c6d41a8219c333"
+    },
+    {
+      "resource": "resource/sumotool/frontend_en.stz",
+      "bytes": 6844277,
+      "sha256": "b7f991f4f2be365e5358c16c288fedbccfa6b09934f93bd5274704fa2d10521d"
+    },
+    {
+      "resource": "resource/sumotool/mcmsgs_en.stz",
+      "bytes": 5232,
+      "sha256": "1c51e03b3fc1e0b2db9e92013c8737339f923e5f8ba8ac2da3c513177a28940c"
+    },
+    {
+      "resource": "resource/sumotool/multi_timers_en.stz",
+      "bytes": 422274,
+      "sha256": "685f46bceb4afe8ecd15ef9ad9be423efd42c57ee7a9cb62ef32d5840d97aa1e"
+    },
+    {
+      "resource": "resource/packetattack/paassets_en.dat",
+      "bytes": 128,
+      "sha256": "3c3125dccd4db6182eb497d7b57e2764b706fb1b34b82db4d12344f907c41c62"
+    },
+    {
+      "resource": "resource\\packetattack\\paassets_en.gpu",
+      "bytes": 65536,
+      "sha256": "4a5d834ed5e17fb23fc41f9430c20f2115791d093369e967943b8685c308b485"
+    },
+    {
+      "resource": "resource\\packetattack\\paassets_en.rel",
+      "bytes": 128,
+      "sha256": "6e43b0661c9a34241c23c20f705dba2bb5abfd85c9acadc546bff27b6b3d2ff7"
+    },
+    {
+      "resource": "resource/sumotool/popups_en.stz",
+      "bytes": 555474,
+      "sha256": "817a219ddee7c4102407e88065a5e9afed8454aab71466cd362ca646be289d69"
+    },
+    {
+      "resource": "resource/sumotool/software_hacking_en.stz",
+      "bytes": 1809033,
+      "sha256": "d35daaf2db5dd78e89825bcd2397fe113ec5e9f32033a25987de795198e1913c"
+    },
+    {
+      "resource": "resource/sumotool/subtitles_proj_en.stz",
+      "bytes": 509868,
+      "sha256": "f3ca9f22d972fadfcb19236f99ddc5c7f7869c9af4aae024a897527244cdc3cf"
+    },
+    {
+      "resource": "resource/sumotool/upsell_en.stz",
+      "bytes": 1258218,
+      "sha256": "0eae0cec719a41c285be6524fcc4731925ab10917278666806ce8aa062ec8fb9"
+    }
+  ],
+  "all_staged_resources_match_verified_build": true,
+  "game_resources_modified": false
+}

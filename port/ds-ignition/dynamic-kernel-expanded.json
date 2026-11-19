@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x36498",
+  "end": "0x36E58",
+  "snapshot_sha256": "ef7c9822471108c5381991b353a44952f8c1564c0bbe7fa6f5019f3cc311ce0b",
+  "code_sha256": "aac0ceddc002da02c0126985cb0d4a0cd77209848c9ad6b491974677f265247a",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": [
+    "0x37DB0"
+  ],
+  "evidence": "Private expanded byte guard including the real direct callee, still entered at 36498. Requires new oracle and native audio off/on verification; not selected for play.",
+  "code_start": "0x33348"
+}

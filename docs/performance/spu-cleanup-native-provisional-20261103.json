@@ -1,0 +1,995 @@
+{
+  "date": "2026-11-03",
+  "kind": "SPU private-job teardown cleanup; correctness passed, performance provisional and not promoted",
+  "sdk_commit": "3ebacc74da87f82bf0ac72a24cb0c5fc48395d9b",
+  "frozen_build": {
+    "kind": "Frozen SPU teardown cleanup probe; vertex preparation remains opt-in",
+    "sdk_commit": "3ebacc74da87f82bf0ac72a24cb0c5fc48395d9b",
+    "root_before": "db8ce5964f3e333aba38f48bb3ddfd5b96e3a187",
+    "files": [
+      {
+        "file": "DSIgnitionProbe.exe",
+        "bytes": 55988736,
+        "sha256": "ab1e0a0048036072cf47eb20589fd5e796c5007e99f1e2db52bde85dddd7ea61"
+      },
+      {
+        "file": "DSIgnitionProbe.pdb",
+        "bytes": 162672640,
+        "sha256": "55ddaa223078ae73863a192fe21e79bd5a7d4d4f85cfe53da0a37b1f37e8c67c"
+      },
+      {
+        "file": "CMakeCache.txt",
+        "bytes": 21885,
+        "sha256": "260900475307791905bfcffd73d39fc002fe94389b0cb6d60f736181c4709ca4"
+      }
+    ],
+    "sources": [
+      {
+        "file": "tools/ps3recomp/runtime/spu/spu_coherency.c",
+        "sha256": "06eec794cf78bdfa384aab2f9839aa26ac8005ee7e029a33cda28677626d3a4c"
+      },
+      {
+        "file": "tools/ps3recomp/runtime/spu/spu_coherency.h",
+        "sha256": "be6213fd74e24ed38f218ad3d04bf918771e04e3675d4e3cef7a22bd2c0f83de"
+      },
+      {
+        "file": "tools/ps3recomp/runtime/spu/spu_lifted_job.h",
+        "sha256": "ab85b6f7a2e9d933b005f86ccd5af22f5bdb57865bf22285a804275cf7f24809"
+      },
+      {
+        "file": "tools/ps3recomp/runtime/spu/spurs_job.c",
+        "sha256": "f9497a7edf52a9b8c06f09e404ea5d8140e20aed66ae14bb262aab5d0801562b"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_vertex_fetch.c",
+        "sha256": "a378171cd18d9baf2c307e1bcb4ddb193bf0d1fdab91fac102f747f516cc7752"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_vertex_fetch.h",
+        "sha256": "c2a751d6a487a4e6b617da512d96b059075ed4dbf6074b164547801ad312aa7a"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_backend.c",
+        "sha256": "1261077f8d8bf2d1bf9a0ae7950d205b1269df90878302f31b9843e56a7262c7"
+      },
+      {
+        "file": "port/ds-ignition/main.cpp",
+        "sha256": "c8a8dca346938c66e9ce6b3bfb711cd231d02724f203b068fd91a73f9ed86d7f"
+      }
+    ]
+  },
+  "changes": [
+    "Unlisted contexts skip the global reservation lock at teardown. Only the owner can add that context to the holder list, and teardown requires execution to have stopped. Listed contexts retain the lock and wait for in-flight notifications before removal.",
+    "Remove duplicate MFC release from the SPURS and both lifted job cleanup paths; retain one release after coherence unregister."
+  ],
+  "caller_lifecycle_audit": [
+    {
+      "file": "runtime/spu/spurs_policy.c",
+      "evidence": "Workload release requires no workload users; instance release joins scheduler workers and drains users/slot locks. Dispatch cleanup occurs after execution."
+    },
+    {
+      "file": "runtime/spu/spu_raw.c",
+      "evidence": "Unregister is on the same raw SPU thread after spu_run_with_halt returns for an external stop."
+    },
+    {
+      "file": "runtime/spu/spu_lifted_thread.c",
+      "evidence": "Unregister follows execution result classification on the same worker."
+    },
+    {
+      "file": "runtime/spu/spu_lifted_job.h and spurs_job.c",
+      "evidence": "Stack-local context is retired only after run/mailbox/copyback operations; unregister contains no MFC engine creation."
+    }
+  ],
+  "units": {
+    "kind": "SPU teardown cleanup unit and concurrent lifetime regressions",
+    "sdk_commit": "3ebacc74da87f82bf0ac72a24cb0c5fc48395d9b",
+    "date": "2026-11-03",
+    "tests": [
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\coherency-windows.log",
+        "sha256": "2eadf2b46f642c76c98e803334db10308d05fc1626814f53993e68f80b845723",
+        "summary": "SPU lock-line coherence tests: 454 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\coherency.log",
+        "sha256": "568a7cc201c413534293679708f0ceec35192e0ad6833b73673b38fcb5573c5c",
+        "summary": "SPU lock-line coherence tests: 454 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\test_spu_lockline_peer.log",
+        "sha256": "706de890fa807260e394934ec5407b6d5d0725b14d529acd640e268dbc3fad18",
+        "summary": "SPU-to-SPU lock-line coherence tests: 78 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\test_spu_mfc_slots.log",
+        "sha256": "a5229ee2c6aa67ff705e634222b75574c488ace7dcb21b821cf329f4e29f8c28",
+        "summary": "SPU MFC engine slots: 558 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\test_spurs_job_stack.log",
+        "sha256": "63ef96af8437df220e1599f947a2d8c66d69f4ab1c29f114926547c171503acb",
+        "summary": "spurs job stack: 24 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\test_spu_drain_launch.log",
+        "sha256": "9bc9332840f45de9d4c3412dc843684dfb2a0c0f3c0dab181b4b0b13539eaaaa",
+        "summary": "DRAIN_LAUNCH passed=75 failed=0"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\coherency-asan-1.log",
+        "sha256": "27b4327827a9ae6de4537a2297ea3e16a8f6a541bda6177c5fc5b053872a10a7",
+        "summary": "SPU lock-line coherence tests: 454 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\coherency-asan-2.log",
+        "sha256": "441e3be135b925d29ee913f6643023863e87642342df4fd58a66724d4101515f",
+        "summary": "SPU lock-line coherence tests: 454 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\coherency-asan-3.log",
+        "sha256": "34bc08f87f9b8c44b219af343f1233ae1fa9fb7bd5868fb7f0722b091415f49d",
+        "summary": "SPU lock-line coherence tests: 454 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\coherency-asan-4.log",
+        "sha256": "f61c9757c6340b81248cc8bfc30f22afa733d79399281e3b2f25cb001dea1cc5",
+        "summary": "SPU lock-line coherence tests: 454 passed, 0 failed"
+      },
+      {
+        "path": "artifacts\\spu-cleanup-oracle-20261103\\coherency-asan-5.log",
+        "sha256": "ed8d98b2a097923b00f13dda1525f86e2f3fc2a2973e5c790f3ceb0b54b07c2b",
+        "summary": "SPU lock-line coherence tests: 454 passed, 0 failed"
+      }
+    ],
+    "commands": [
+      "artifacts/spu-cleanup-oracle-20261103/run-posix.sh",
+      "artifacts/spu-cleanup-oracle-20261103/run-asan.sh"
+    ],
+    "windows_compiler_flags": [
+      "clang-cl",
+      "/TC",
+      "/std:c17",
+      "/O2",
+      "/Ob1",
+      "/clang:-msse4.1",
+      "/clang:-ffp-contract=off"
+    ],
+    "sources": [
+      {
+        "path": "tools\\ps3recomp\\runtime\\spu\\spu_coherency.c",
+        "sha256": "06eec794cf78bdfa384aab2f9839aa26ac8005ee7e029a33cda28677626d3a4c"
+      },
+      {
+        "path": "tools\\ps3recomp\\runtime\\spu\\spu_coherency.h",
+        "sha256": "be6213fd74e24ed38f218ad3d04bf918771e04e3675d4e3cef7a22bd2c0f83de"
+      },
+      {
+        "path": "tools\\ps3recomp\\runtime\\spu\\spu_lifted_job.h",
+        "sha256": "ab85b6f7a2e9d933b005f86ccd5af22f5bdb57865bf22285a804275cf7f24809"
+      },
+      {
+        "path": "tools\\ps3recomp\\runtime\\spu\\spurs_job.c",
+        "sha256": "f9497a7edf52a9b8c06f09e404ea5d8140e20aed66ae14bb262aab5d0801562b"
+      },
+      {
+        "path": "tools\\ps3recomp\\runtime\\spu\\tests\\test_spu_coherency.c",
+        "sha256": "499eba50187ce15f1de6bc1561ff3b1427d4a1bbdbecbc3b3837ca2de3c260ed"
+      }
+    ]
+  },
+  "native_cap30": [
+    {
+      "profile": "hc-stress-30-i-20261103",
+      "wrapper": "artifacts\\hc-stress-30-i-20261103-measurement\\report.json",
+      "wrapper_sha256": "681c4b4565452a8084e687d5f7b90e14e5705a4b9586c63f4ad3f46420d1920d",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-i-20261103-measurement-playing.json",
+      "measurement_sha256": "96a7370e0dcdc8dee3867cc287e28a50b52c6d77c441f1e130aa340516bc1e1c",
+      "stamp": "20261103-071239-857",
+      "executable_sha256": "ab1e0a0048036072cf47eb20589fd5e796c5007e99f1e2db52bde85dddd7ea61",
+      "pdb_sha256": "55ddaa223078ae73863a192fe21e79bd5a7d4d4f85cfe53da0a37b1f37e8c67c",
+      "prepared": false,
+      "checking": false,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 10664,
+        "mean_ms": 0.385527,
+        "max_ms": 2.444288,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 2.4310763103400745,
+      "cpu_core_ms_per_present_estimate": 81.03587701133581,
+      "render_thread_id": 7420,
+      "render_average_cores": 0.46024222456438163,
+      "render_cpu_ms_per_present_estimate": 15.341407485479387,
+      "top_cpu_threads": [
+        {
+          "tid": 54512,
+          "cpu_ms": 25859.375,
+          "average_cores": 0.8597
+        },
+        {
+          "tid": 42280,
+          "cpu_ms": 20234.375,
+          "average_cores": 0.6727
+        },
+        {
+          "tid": 7420,
+          "cpu_ms": 13843.75,
+          "average_cores": 0.4602
+        },
+        {
+          "tid": 54536,
+          "cpu_ms": 8078.125,
+          "average_cores": 0.2686
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "cumulative_vertex_counts": null,
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "e7be7c92e93bb5dbb4d9138c8c6de91eedec85b32a49c21ae0e847fb48f71ba8"
+    },
+    {
+      "profile": "so-stress-30-i-20261103",
+      "wrapper": "artifacts\\so-stress-30-i-20261103-measurement\\report.json",
+      "wrapper_sha256": "c4c66d466ccafcfbeecf610fe56bb75583bd5cd4330aef5da7468d13183e963c",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-i-20261103-measurement-playing.json",
+      "measurement_sha256": "fa9dba28248a519da8ac40dbcdbcf2f2cccad183ccd257f56cbd1ce839545e30",
+      "stamp": "20261103-071436-205",
+      "executable_sha256": "ab1e0a0048036072cf47eb20589fd5e796c5007e99f1e2db52bde85dddd7ea61",
+      "pdb_sha256": "55ddaa223078ae73863a192fe21e79bd5a7d4d4f85cfe53da0a37b1f37e8c67c",
+      "prepared": false,
+      "checking": false,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 10189,
+        "mean_ms": 0.088105,
+        "max_ms": 1.461248,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 1.5148473110826048,
+      "cpu_core_ms_per_present_estimate": 50.49491036942016,
+      "render_thread_id": 51160,
+      "render_average_cores": 0.11836366926896297,
+      "render_cpu_ms_per_present_estimate": 3.9454556422987657,
+      "top_cpu_threads": [
+        {
+          "tid": 55580,
+          "cpu_ms": 26703.125,
+          "average_cores": 0.8872
+        },
+        {
+          "tid": 11908,
+          "cpu_ms": 6312.5,
+          "average_cores": 0.2097
+        },
+        {
+          "tid": 46960,
+          "cpu_ms": 4265.625,
+          "average_cores": 0.1417
+        },
+        {
+          "tid": 51160,
+          "cpu_ms": 3562.5,
+          "average_cores": 0.1184
+        }
+      ],
+      "native_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "cumulative_vertex_counts": null,
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "4ffab35571d075ec45b514422406c887fdc84e1f7973784d9ae9ae49ee639021"
+    },
+    {
+      "profile": "tr-stress-30-i-20261103",
+      "wrapper": "artifacts\\tr-stress-30-i-20261103-measurement\\report.json",
+      "wrapper_sha256": "aba7c04b58177c679a3131a776ee8b3f93ebc0aa5bbc18b6d6dd3ff7f9d37db9",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-i-20261103-measurement-playing.json",
+      "measurement_sha256": "79de9343170b3a6ea53d0121cf2feed45fa4108f1ceb0e426881721a2aa59e73",
+      "stamp": "20261103-071612-771",
+      "executable_sha256": "ab1e0a0048036072cf47eb20589fd5e796c5007e99f1e2db52bde85dddd7ea61",
+      "pdb_sha256": "55ddaa223078ae73863a192fe21e79bd5a7d4d4f85cfe53da0a37b1f37e8c67c",
+      "prepared": false,
+      "checking": false,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 8740,
+        "mean_ms": 0.175375,
+        "max_ms": 1.37216,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 1.8634446156236517,
+      "cpu_core_ms_per_present_estimate": 62.11482052078839,
+      "render_thread_id": 56856,
+      "render_average_cores": 0.26383680371416934,
+      "render_cpu_ms_per_present_estimate": 8.794560123805644,
+      "top_cpu_threads": [
+        {
+          "tid": 46784,
+          "cpu_ms": 23437.5,
+          "average_cores": 0.7775
+        },
+        {
+          "tid": 54592,
+          "cpu_ms": 11015.625,
+          "average_cores": 0.3654
+        },
+        {
+          "tid": 42456,
+          "cpu_ms": 8234.375,
+          "average_cores": 0.2732
+        },
+        {
+          "tid": 56856,
+          "cpu_ms": 7953.125,
+          "average_cores": 0.2638
+        }
+      ],
+      "native_outcome": "Native course interval measured; stress input and requested samplers completed",
+      "cumulative_vertex_counts": null,
+      "private_profile_unchanged": null,
+      "gpu_log_sha256": "3ee069f7fb8a58209fd001749e32905356f40fed0a2ba88033e4da78ce6e55cf"
+    }
+  ],
+  "native_cap60_abba": {
+    "kind": "SPU teardown cleanup native cap60 ABBA; all vertex preparation disabled",
+    "date": "2026-11-03",
+    "trials": [
+      {
+        "profile": "hc-stress-60-h-20261103",
+        "wrapper": "artifacts\\hc-stress-60-h-20261103-measurement\\report.json",
+        "wrapper_sha256": "304e43ecccd2b716a23ef2082d9904365c91d6ffd1414cda8059be15f390f069",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-h-20261103-measurement-playing.json",
+        "measurement_sha256": "40ddb2d5217669caa7b918601b37b22ae7660f9e7f7adb6529d7b8a9934d6a52",
+        "stamp": "20261103-071812-555",
+        "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+        "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+        "prepared": false,
+        "checking": false,
+        "max_fps": 60,
+        "mean_fps": 40.224666666666664,
+        "min_bucket_fps": 37.0,
+        "buckets": 30,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "gaps": [],
+        "cumulative_gpu": {
+          "collected": 19131,
+          "mean_ms": 0.296666,
+          "max_ms": 2.598912,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "cpu_average_cores": 2.9930336610241133,
+        "cpu_core_ms_per_present_estimate": 74.40791705812636,
+        "render_thread_id": 21488,
+        "render_average_cores": 0.638804685590779,
+        "render_cpu_ms_per_present_estimate": 15.880919309646957,
+        "top_cpu_threads": [
+          {
+            "tid": 48360,
+            "cpu_ms": 28296.875,
+            "average_cores": 0.9405
+          },
+          {
+            "tid": 56952,
+            "cpu_ms": 26453.125,
+            "average_cores": 0.8793
+          },
+          {
+            "tid": 21488,
+            "cpu_ms": 19218.75,
+            "average_cores": 0.6388
+          },
+          {
+            "tid": 18592,
+            "cpu_ms": 10531.25,
+            "average_cores": 0.35
+          }
+        ],
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "cumulative_vertex_counts": null,
+        "private_profile_unchanged": true,
+        "gpu_log_sha256": "18166f821274df1a08e34c75767528befbd30f2323ed3f811f52f6e5c00033ac"
+      },
+      {
+        "profile": "hc-stress-60-i-20261103",
+        "wrapper": "artifacts\\hc-stress-60-i-20261103-measurement\\report.json",
+        "wrapper_sha256": "f5ff2db9a894737035e41d43e2b7a303b2ebb3ec95e3bb436984dfedbefd4069",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-i-20261103-measurement-playing.json",
+        "measurement_sha256": "b75f962ff8e24979f33aba3b2442ce730900f86e16cb8000a704ceae823e6de4",
+        "stamp": "20261103-072008-710",
+        "executable_sha256": "ab1e0a0048036072cf47eb20589fd5e796c5007e99f1e2db52bde85dddd7ea61",
+        "pdb_sha256": "55ddaa223078ae73863a192fe21e79bd5a7d4d4f85cfe53da0a37b1f37e8c67c",
+        "prepared": false,
+        "checking": false,
+        "max_fps": 60,
+        "mean_fps": 37.361333333333334,
+        "min_bucket_fps": 33.5,
+        "buckets": 30,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "gaps": [],
+        "cumulative_gpu": {
+          "collected": 18877,
+          "mean_ms": 0.28953,
+          "max_ms": 2.551808,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "cpu_average_cores": 3.0721636348980983,
+        "cpu_core_ms_per_present_estimate": 82.22842604380907,
+        "render_thread_id": 56652,
+        "render_average_cores": 0.6677036394252077,
+        "render_cpu_ms_per_present_estimate": 17.871515276717666,
+        "top_cpu_threads": [
+          {
+            "tid": 57160,
+            "cpu_ms": 28562.5,
+            "average_cores": 0.9491
+          },
+          {
+            "tid": 19748,
+            "cpu_ms": 26265.625,
+            "average_cores": 0.8728
+          },
+          {
+            "tid": 56652,
+            "cpu_ms": 20093.75,
+            "average_cores": 0.6677
+          },
+          {
+            "tid": 53504,
+            "cpu_ms": 10937.5,
+            "average_cores": 0.3634
+          }
+        ],
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "cumulative_vertex_counts": null,
+        "private_profile_unchanged": true,
+        "gpu_log_sha256": "ed6b7f05fb92072f217eaa61af4f7938f38e50a35f578feda2e3439d88e90153"
+      },
+      {
+        "profile": "hc-stress-60-j-20261103",
+        "wrapper": "artifacts\\hc-stress-60-j-20261103-measurement\\report.json",
+        "wrapper_sha256": "48212a1912f8543c41081f717d136f11929a2746f4176ac835709a19f71faa1a",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-j-20261103-measurement-playing.json",
+        "measurement_sha256": "27764cda8463912e9a2c1d6042b5ac03bc9993386ab5279189367996c899997b",
+        "stamp": "20261103-072204-499",
+        "executable_sha256": "ab1e0a0048036072cf47eb20589fd5e796c5007e99f1e2db52bde85dddd7ea61",
+        "pdb_sha256": "55ddaa223078ae73863a192fe21e79bd5a7d4d4f85cfe53da0a37b1f37e8c67c",
+        "prepared": false,
+        "checking": false,
+        "max_fps": 60,
+        "mean_fps": 40.416,
+        "min_bucket_fps": 39.0,
+        "buckets": 30,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "gaps": [],
+        "cumulative_gpu": {
+          "collected": 19336,
+          "mean_ms": 0.296309,
+          "max_ms": 2.2528,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "cpu_average_cores": 3.0092322689245505,
+        "cpu_core_ms_per_present_estimate": 74.45645954385765,
+        "render_thread_id": 56632,
+        "render_average_cores": 0.6409031100885219,
+        "render_cpu_ms_per_present_estimate": 15.857658107890982,
+        "top_cpu_threads": [
+          {
+            "tid": 49292,
+            "cpu_ms": 28718.75,
+            "average_cores": 0.9546
+          },
+          {
+            "tid": 54592,
+            "cpu_ms": 26468.75,
+            "average_cores": 0.8798
+          },
+          {
+            "tid": 56632,
+            "cpu_ms": 19281.25,
+            "average_cores": 0.6409
+          },
+          {
+            "tid": 58312,
+            "cpu_ms": 10375.0,
+            "average_cores": 0.3449
+          }
+        ],
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "cumulative_vertex_counts": null,
+        "private_profile_unchanged": true,
+        "gpu_log_sha256": "a1ffe683e7ff090d2f0f072db2702eb248a225f3cafd807afddca8a4a150c391"
+      },
+      {
+        "profile": "hc-stress-60-k-20261103",
+        "wrapper": "artifacts\\hc-stress-60-k-20261103-measurement\\report.json",
+        "wrapper_sha256": "55ff3280f3f7da7bc99ddddeb242e8f40a5e2dde826f7b3cd4302e187a66de4b",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-k-20261103-measurement-playing.json",
+        "measurement_sha256": "f530d24a84b66c270ea2f029c0de446297b3b61733ac87a194946a9a6e500af1",
+        "stamp": "20261103-072359-119",
+        "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+        "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+        "prepared": false,
+        "checking": false,
+        "max_fps": 60,
+        "mean_fps": 34.743,
+        "min_bucket_fps": 12.81,
+        "buckets": 30,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 13,
+        "gaps": [
+          {
+            "reader_elapsed": 4.902,
+            "gap_ms": 197.047,
+            "native_qpc_seconds": 2747.009269,
+            "native_elapsed": 4.854019100000187,
+            "pace_ms": 0.0,
+            "present_ms": 169.254,
+            "prior_fence_ms": 0.032,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 2.109,
+            "signal_ms": 0.057,
+            "event_ms": 0.014,
+            "wait_ms": 2.035,
+            "batch": 14840.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 14839.0,
+            "gpu_ms": 0.223232,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 5.206,
+            "gap_ms": 103.858,
+            "native_qpc_seconds": 2747.154748,
+            "native_elapsed": 4.9994980999999825,
+            "pace_ms": 0.0,
+            "present_ms": 83.454,
+            "prior_fence_ms": 0.018,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.562,
+            "signal_ms": 0.037,
+            "event_ms": 0.005,
+            "wait_ms": 1.518,
+            "batch": 14844.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 14843.0,
+            "gpu_ms": 1.338368,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 5.441,
+            "gap_ms": 177.672,
+            "native_qpc_seconds": 2747.566219,
+            "native_elapsed": 5.410969099999875,
+            "pace_ms": 0.0,
+            "present_ms": 147.712,
+            "prior_fence_ms": 0.055,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 3.974,
+            "signal_ms": 0.093,
+            "event_ms": 0.024,
+            "wait_ms": 3.851,
+            "batch": 14880.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 14879.0,
+            "gpu_ms": 0.22528,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 16.631,
+            "gap_ms": 256.76,
+            "native_qpc_seconds": 2758.750985,
+            "native_elapsed": 16.595735100000184,
+            "pace_ms": 0.0,
+            "present_ms": 0.278,
+            "prior_fence_ms": 0.436,
+            "prior_title_ms": 0.086,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 14.699,
+            "signal_ms": 0.757,
+            "event_ms": 0.264,
+            "wait_ms": 13.628,
+            "batch": 16471.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16470.0,
+            "gpu_ms": 0.268288,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.017408,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 20.242,
+            "gap_ms": 215.225,
+            "native_qpc_seconds": 2762.353801,
+            "native_elapsed": 20.19855110000026,
+            "pace_ms": 0.0,
+            "present_ms": 190.197,
+            "prior_fence_ms": 0.04,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 2.507,
+            "signal_ms": 0.065,
+            "event_ms": 0.017,
+            "wait_ms": 2.42,
+            "batch": 16945.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16944.0,
+            "gpu_ms": 0.3584,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 20.457,
+            "gap_ms": 99.768,
+            "native_qpc_seconds": 2762.492404,
+            "native_elapsed": 20.337154100000134,
+            "pace_ms": 0.0,
+            "present_ms": 81.747,
+            "prior_fence_ms": 0.02,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.564,
+            "signal_ms": 0.036,
+            "event_ms": 0.005,
+            "wait_ms": 1.521,
+            "batch": 16949.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16948.0,
+            "gpu_ms": 1.343488,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 20.695,
+            "gap_ms": 184.58,
+            "native_qpc_seconds": 2762.812772,
+            "native_elapsed": 20.65752210000028,
+            "pace_ms": 0.0,
+            "present_ms": 157.67,
+            "prior_fence_ms": 0.023,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.653,
+            "signal_ms": 0.046,
+            "event_ms": 0.011,
+            "wait_ms": 1.592,
+            "batch": 16968.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16967.0,
+            "gpu_ms": 0.110592,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 21.052,
+            "gap_ms": 95.451,
+            "native_qpc_seconds": 2762.938915,
+            "native_elapsed": 20.783665100000235,
+            "pace_ms": 0.0,
+            "present_ms": 74.436,
+            "prior_fence_ms": 0.026,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.572,
+            "signal_ms": 0.045,
+            "event_ms": 0.005,
+            "wait_ms": 1.52,
+            "batch": 16972.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16971.0,
+            "gpu_ms": 1.343488,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 21.054,
+            "gap_ms": 183.007,
+            "native_qpc_seconds": 2763.174581,
+            "native_elapsed": 21.019331100000272,
+            "pace_ms": 0.0,
+            "present_ms": 164.007,
+            "prior_fence_ms": 0.019,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.579,
+            "signal_ms": 0.045,
+            "event_ms": 0.008,
+            "wait_ms": 1.523,
+            "batch": 16978.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16977.0,
+            "gpu_ms": 1.342464,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.016384,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 21.384,
+            "gap_ms": 89.598,
+            "native_qpc_seconds": 2763.289892,
+            "native_elapsed": 21.134642099999837,
+            "pace_ms": 0.0,
+            "present_ms": 70.545,
+            "prior_fence_ms": 0.018,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.572,
+            "signal_ms": 0.034,
+            "event_ms": 0.006,
+            "wait_ms": 1.53,
+            "batch": 16982.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16981.0,
+            "gpu_ms": 1.34144,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 21.384,
+            "gap_ms": 181.167,
+            "native_qpc_seconds": 2763.505093,
+            "native_elapsed": 21.34984310000027,
+            "pace_ms": 0.0,
+            "present_ms": 158.814,
+            "prior_fence_ms": 0.02,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.555,
+            "signal_ms": 0.034,
+            "event_ms": 0.005,
+            "wait_ms": 1.514,
+            "batch": 16986.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16985.0,
+            "gpu_ms": 1.34144,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 21.668,
+            "gap_ms": 88.904,
+            "native_qpc_seconds": 2763.622619,
+            "native_elapsed": 21.46736910000027,
+            "pace_ms": 0.0,
+            "present_ms": 70.783,
+            "prior_fence_ms": 0.021,
+            "prior_title_ms": 0.0,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.556,
+            "signal_ms": 0.037,
+            "event_ms": 0.006,
+            "wait_ms": 1.511,
+            "batch": 16990.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16989.0,
+            "gpu_ms": 1.342464,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          },
+          {
+            "reader_elapsed": 21.668,
+            "gap_ms": 53.914,
+            "native_qpc_seconds": 2763.676533,
+            "native_elapsed": 21.52128309999989,
+            "pace_ms": 0.0,
+            "present_ms": 25.075,
+            "prior_fence_ms": 0.02,
+            "prior_title_ms": 11.285,
+            "tid": 52048,
+            "window_tid": 52048,
+            "speed": 1,
+            "sync_ms": 1.569,
+            "signal_ms": 0.035,
+            "event_ms": 0.005,
+            "wait_ms": 1.527,
+            "batch": 16992.0,
+            "gpu_valid": 1.0,
+            "gpu_batch": 16991.0,
+            "gpu_ms": 1.339392,
+            "gpu_pending": 3.0,
+            "whole_interval_inside_measurement": true,
+            "matching_gpu_batch_ms": 0.01536,
+            "long_sync_calls": []
+          }
+        ],
+        "cumulative_gpu": {
+          "collected": 19570,
+          "mean_ms": 0.276084,
+          "max_ms": 2.208768,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "cpu_average_cores": 2.8784579245977193,
+        "cpu_core_ms_per_present_estimate": 82.85001078196238,
+        "render_thread_id": 52048,
+        "render_average_cores": 0.5994185699813038,
+        "render_cpu_ms_per_present_estimate": 17.252930661753556,
+        "top_cpu_threads": [
+          {
+            "tid": 3428,
+            "cpu_ms": 27312.5,
+            "average_cores": 0.9095
+          },
+          {
+            "tid": 49288,
+            "cpu_ms": 26265.625,
+            "average_cores": 0.8747
+          },
+          {
+            "tid": 52048,
+            "cpu_ms": 18000.0,
+            "average_cores": 0.5994
+          },
+          {
+            "tid": 38092,
+            "cpu_ms": 9437.5,
+            "average_cores": 0.3143
+          }
+        ],
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "cumulative_vertex_counts": null,
+        "private_profile_unchanged": true,
+        "gpu_log_sha256": "f8385fa5b3442435c491fff5ff239f59918b1b9a746b34792fddd6fc33ced7ce"
+      }
+    ],
+    "groups": {
+      "before": {
+        "mean_fps": 37.48383333333334,
+        "min_buckets": [
+          37.0,
+          12.81
+        ],
+        "cpu_average_cores": 2.9357457928109163,
+        "gaps_over_50ms": 13
+      },
+      "after": {
+        "mean_fps": 38.888666666666666,
+        "min_buckets": [
+          33.5,
+          39.0
+        ],
+        "cpu_average_cores": 3.0406979519113246,
+        "gaps_over_50ms": 0
+      }
+    },
+    "fps_mean_change_percent": 3.747837956808042,
+    "promoted": false,
+    "interpretation": "No demonstrated FPS gain in these four trials; retain experimental build and preserve current playable releases."
+  },
+  "stalls_unresolved": {
+    "old_final_profile": "hc-stress-60-k-20261103",
+    "long_frames_over_50ms": 13,
+    "largest": [
+      {
+        "gap_ms": 256.76,
+        "present_ms": 0.278,
+        "sync_ms": 14.699,
+        "matching_gpu_batch_ms": 0.017408
+      },
+      {
+        "gap_ms": 215.225,
+        "present_ms": 190.197,
+        "sync_ms": 2.507,
+        "matching_gpu_batch_ms": 0.01536
+      },
+      {
+        "gap_ms": 197.047,
+        "present_ms": 169.254,
+        "sync_ms": 2.109,
+        "matching_gpu_batch_ms": 0.01536
+      },
+      {
+        "gap_ms": 184.58,
+        "present_ms": 157.67,
+        "sync_ms": 1.653,
+        "matching_gpu_batch_ms": 0.01536
+      },
+      {
+        "gap_ms": 183.007,
+        "present_ms": 164.007,
+        "sync_ms": 1.579,
+        "matching_gpu_batch_ms": 0.016384
+      }
+    ],
+    "interpretation": "Several intervals contain 157-190ms Present calls despite small current GPU batch intervals. Largest 256.76ms frame is not accounted for by Present or measured sync alone. No suspended-stack sampler ran. Do not claim a single cause or stable long-run frame pacing."
+  },
+  "promoted": false,
+  "protected_files_check": {
+    "path": "artifacts\\prepared-vertex-protected-check-20261103.json",
+    "sha256": "41f1a35a38e57d662c89b0fad859119accf4f2a46c4ff4f66cb032af6c92796f",
+    "bytes": 5224
+  },
+  "next_hotspot": {
+    "evidence": "artifacts/hc-stress-60-a-20261103-unwound-gaps.json",
+    "thread": 82152,
+    "chain": "spu_0001_at_0023FF80_spu_func_000070EC -> spu_indirect_branch -> spu_interp_run_until -> spu_step / spu_lifted_lookup",
+    "notes": [
+      "Existing sample counts include waits, not CPU percentages.",
+      "Investigate the audio/task interpreter and repeated unavailable-lift lookup. A global address-presence filter would need to preserve resident-region byte verification and project hooks; no such change is implemented.",
+      "Capture interpreter entry/owner/LS in a separate diagnostic run before adding more lifted code; do not use instrumented diagnostic rates as gameplay FPS."
+    ]
+  },
+  "limits": [
+    "Selected stages only, private hidden-window internal PAD inputs, no foreground pixel/controller acceptance.",
+    "TR wrapper lacks before/after profile hashes; protected source checkpoints checked separately.",
+    "Mean cap60 after/before difference is not causal proof: only two trials per build and old final trial includes 13 long frames.",
+    "Existing releases, original movies, workbook and protected player progress are preserved."
+  ]
+}

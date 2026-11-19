@@ -1,0 +1,118 @@
+{
+  "scope": "Read-only native decoder timing, original BIK header identities and later Hardware Crack hidden performance. No translated movie pixels or overlay deployment.",
+  "native_executable_sha256": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+  "source_elf_sha256": "9b912b568c105e18b51b22199d4e37a61e9859ef7f903e47fee4c28082c4c140",
+  "manager_address": "0x002C6F10",
+  "toc_reference": "BE32 at 0x0027C408",
+  "manager_active_byte": 8,
+  "manager_handle_pointer_offset": 12,
+  "handle_fields": {
+    "width": 0,
+    "height": 4,
+    "total_frames": 8,
+    "frame_number": 12,
+    "previous_frame_number_raw": 16,
+    "rate_numerator": 20,
+    "rate_denominator": 24,
+    "file_bytes_minus_8": 40
+  },
+  "evidence": "artifacts\\movie-clock-native-mapping-guarded-20261102.json",
+  "bik_movies": 45,
+  "unique_bik_header_signatures": 45,
+  "native_samples": [
+    {
+      "observation": "artifacts\\movie-clock-v2-1x-20261102.json",
+      "decoder_frames_per_wall_second": 23.845722973513645,
+      "mapped_movies": [
+        "comic1_4.bik"
+      ]
+    },
+    {
+      "observation": "artifacts\\movie-clock-v2-paused-20261102.json",
+      "decoder_frames_per_wall_second": 0.0,
+      "mapped_movies": [
+        "comic1_4.bik"
+      ]
+    },
+    {
+      "observation": "artifacts\\movie-clock-v2-2x-20261102.json",
+      "decoder_frames_per_wall_second": 0.0,
+      "mapped_movies": [
+        "comic1_4.bik"
+      ]
+    },
+    {
+      "observation": "artifacts\\movie-clock-v2-resume-start-2x-20261102.json",
+      "decoder_frames_per_wall_second": 48.83636802122272,
+      "mapped_movies": [
+        "comic1_4.bik"
+      ]
+    },
+    {
+      "observation": "artifacts\\movie-clock-v2-after-end-20261102.json",
+      "decoder_frames_per_wall_second": null,
+      "mapped_movies": []
+    },
+    {
+      "observation": "artifacts\\movie-clock-v2-guarded-1x-20261102.json",
+      "decoder_frames_per_wall_second": null,
+      "mapped_movies": []
+    },
+    {
+      "observation": "artifacts\\movie-clock-v2-positive-1x-20261102.json",
+      "decoder_frames_per_wall_second": 24.191987613702345,
+      "mapped_movies": [
+        "comic1_4.bik"
+      ]
+    }
+  ],
+  "control_findings": [
+    "Comic1_4 matches original 1280x720, 1527 frames, 24/1 fps, file length minus 8 = 31823160.",
+    "Start paused frame 1344; Cross did not resume this movie pause. Another Start resumed.",
+    "While paused, both 1x and 2x requests left the decoder frame unchanged.",
+    "Native manager becomes inactive and clears handle to zero after movie completion.",
+    "Guarded observer checks original EBOOT and Probe hashes and exact launch-time memory trigger; active and inactive reads verified."
+  ],
+  "presented_frame_alignment_verified": false,
+  "translated_video_overlay_implemented": false,
+  "user_foreground_feedback": "User currently unavailable; pending acceptance. Independent work continues; overall goal active.",
+  "tests_passed": 19,
+  "frozen_presented_frame_alignment": {
+    "cases": [
+      {
+        "evidence": "artifacts/movie-clock-alignment1-reproduced-20261102/report.json",
+        "native_frame_number": 1344,
+        "previous_frame_number_raw": [
+          1343
+        ],
+        "best_source_zero_based_frame": 1342,
+        "rgb_mad": 2.4984285831451416,
+        "centered_rgb_mad": 1.6470285654067993,
+        "edge_mad": 0.5478894710540771,
+        "runner_up_rgb_mad": 7.097309589385986,
+        "all_three_metrics_same_best_frame": true,
+        "best_frame_unique_for_all_metrics": null,
+        "native_pause_flag_one": null,
+        "observed_frame_number_minus_source_index": 2
+      },
+      {
+        "evidence": "artifacts/movie-clock-alignment2-final-20261102/report.json",
+        "native_frame_number": 113,
+        "previous_frame_number_raw": [
+          112
+        ],
+        "best_source_zero_based_frame": 111,
+        "rgb_mad": 2.202009439468384,
+        "centered_rgb_mad": 1.2754048109054565,
+        "edge_mad": 0.5608645677566528,
+        "runner_up_rgb_mad": 2.741511821746826,
+        "all_three_metrics_same_best_frame": true,
+        "best_frame_unique_for_all_metrics": true,
+        "native_pause_flag_one": true,
+        "observed_frame_number_minus_source_index": 2
+      }
+    ],
+    "conclusion": "Two frozen Comic1_4 final frames match source zero-based frame_number-2, equivalently previous_frame_number_raw-1. First observer did not record pause flags; second recorded native pause=1. This does not establish all running-renderer queue states.",
+    "new_manual_visual_acceptance": false
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "scope": "CPU parity of runtime public RSX fetch; no native FPS claim.",
+  "default_enabled": false,
+  "comparisons_per_compiler": 8388616,
+  "compilers": [
+    "Windows clang-cl",
+    "GCC"
+  ],
+  "cases": [
+    "every 16-bit half value per lane",
+    "float word patterns",
+    "all 16 source alignments",
+    "sizes 1/2/3/4 with constant tails",
+    "protected page immediately after required source bytes"
+  ],
+  "logs": {
+    "artifacts/vertex-decode-simd-windows-01.log": "3c238633493c20a7a4d1f80834fa5ff94ab4cf56547d305e7c6a6618e355fcf6",
+    "artifacts/vertex-decode-simd-gcc-01.log": "3c238633493c20a7a4d1f80834fa5ff94ab4cf56547d305e7c6a6618e355fcf6"
+  },
+  "rejected_first_native_report": "docs/performance/vertex-decode-first-rejected-20261102.json",
+  "fixed_access_logs": {
+    "artifacts/vertex-decode-simd-windows-02.log": "3c238633493c20a7a4d1f80834fa5ff94ab4cf56547d305e7c6a6618e355fcf6",
+    "artifacts/vertex-decode-simd-gcc-02.log": "3c238633493c20a7a4d1f80834fa5ff94ab4cf56547d305e7c6a6618e355fcf6"
+  },
+  "current_implementation": "Forced-inline fixed-size bounded access; variable-size memcpy experiment was rejected for regression."
+}

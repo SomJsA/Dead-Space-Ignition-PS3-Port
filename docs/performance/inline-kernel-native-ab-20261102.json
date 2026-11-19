@@ -1,0 +1,303 @@
+{
+  "scope": "Verified same-process Hardware Crack A/B/A; hidden presents, not foreground FPS. No overall speed improvement. Inline guarded kernel remains opt-in, default OFF.",
+  "session": {
+    "kind": "hidden-native-probe",
+    "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+    "executable_sha256": "f1d2b4fe812ce02772e3f6421c83f2b505d2c2ff29cf00dc90c242e6eada5e01",
+    "pdb_sha256": "c076073ec2aebfb3b687c4aa6259b924cd9ebf64e54e293cffb065751187774a",
+    "build_options": {
+      "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+      "PORT_DYNAMIC_KERNEL": "True",
+      "PORT_GEOMETRY_LEAF_REGS": "True",
+      "PORT_OPTIMIZE_GUEST": "True",
+      "PORT_PROFILE_RUNTIME": "True",
+      "PORT_SPU_AVX2": "True",
+      "PORT_SPU_AVX512_RZ": "True",
+      "PORT_SPU_RUNTIME_SIMD": "False",
+      "PORT_SPU_VBMI": "True",
+      "PORT_SPU_VBMI_RUNTIME": "True"
+    },
+    "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+    "flags": {
+      "D3D12_MASK_INPUTS": "0",
+      "DSIGN_GEOMETRY_EXTRA": "0",
+      "DSIGN_GEOMETRY_LEAF": "2",
+      "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-inline-kernel-20261102.txt",
+      "DSIGN_GEOMETRY_CAPTURE": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\dynamic-kernel-inline-native-01",
+      "DSIGN_GEOMETRY_CAPTURE_PC": "0x36498",
+      "DSIGN_DYNAMIC_KERNEL": "1",
+      "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-inline-20261102.txt",
+      "SPU_INTERP_DECODE_CACHE": "0",
+      "SPU_INTERP_STATS": null,
+      "SPU_INTERP_STATS_IMAGE": null,
+      "SPU_INTERP_CAPTURE": null,
+      "SPU_INTERP_CAPTURE_IMAGE": null,
+      "SPU_INTERP_CAPTURE_OWNER": null,
+      "SPU_INTERP_CAPTURE_PCMIN": null,
+      "PS3_SAMPLE": null,
+      "PS3_SAMPLE_MAIN": null,
+      "PS3_SAMPLE_DRAIN": null
+    },
+    "launcher": 99552,
+    "pid": 35020,
+    "stamp": "20261102-070857-808",
+    "profile": "hc-inline-kernel-20261102",
+    "stage": "Gameplay",
+    "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-070857-808.stdout.log",
+    "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-070857-808.stderr.log",
+    "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-070857-808.txt",
+    "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-070857-808",
+    "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-070857-808.trigger",
+    "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-070857-808.txt",
+    "max_fps": 30,
+    "input": "internal PAD_FILE only",
+    "visible": false,
+    "performance_proof": false,
+    "elapsed_seconds": 54.2,
+    "dynamic_kernel_history": [
+      {
+        "mode": 0,
+        "utc": "2026-11-01T23:10:40.9120233Z",
+        "ack": "[ignition] dynamic kernel control=0 verified=1 pc=36498 int=0 ret=37300"
+      },
+      {
+        "mode": 2,
+        "utc": "2026-11-01T23:11:03.4464062Z",
+        "ack": "[ignition] dynamic kernel control=2 verified=1 pc=36498 int=0 ret=37300"
+      },
+      {
+        "mode": 0,
+        "utc": "2026-11-01T23:12:41.7026429Z",
+        "ack": "[ignition] dynamic kernel control=0 verified=1 pc=36498 int=0 ret=37300"
+      }
+    ]
+  },
+  "scene_verified": true,
+  "windows": [
+    {
+      "mode": 0,
+      "measurement": "artifacts/hc-inline-kernel-ab-02-20261102-reference-a.json",
+      "count": 20,
+      "mean": 14.85,
+      "median": 15.0,
+      "min": 14.0,
+      "max": 16.0,
+      "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-inline-kernel-ab-02-20261102-reference-a-begin.jpg",
+      "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-inline-kernel-ab-02-20261102-reference-a-end.jpg",
+      "top_cpu_threads": [
+        {
+          "tid": 51292,
+          "cpu_ms": 19906.25,
+          "average_cores": 0.9903
+        },
+        {
+          "tid": 97836,
+          "cpu_ms": 19765.625,
+          "average_cores": 0.9833
+        },
+        {
+          "tid": 98732,
+          "cpu_ms": 18093.75,
+          "average_cores": 0.9002
+        },
+        {
+          "tid": 100832,
+          "cpu_ms": 11046.875,
+          "average_cores": 0.5496
+        }
+      ],
+      "begin_sha256": "e4a7fce2736234c838cf38b5ab2ce662ec02722a19e32fa10ab437ad987f9ab3",
+      "end_sha256": "b84f31c5ad59c27f71fcbbfd4bee3aed0f33f283f94aa44aa30f057c726ad941"
+    },
+    {
+      "mode": 2,
+      "measurement": "artifacts/hc-inline-kernel-ab-02-20261102-enabled.json",
+      "count": 20,
+      "mean": 14.45,
+      "median": 14.5,
+      "min": 13.0,
+      "max": 16.0,
+      "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-inline-kernel-ab-02-20261102-enabled-begin.jpg",
+      "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-inline-kernel-ab-02-20261102-enabled-end.jpg",
+      "top_cpu_threads": [
+        {
+          "tid": 51292,
+          "cpu_ms": 19812.5,
+          "average_cores": 0.9854
+        },
+        {
+          "tid": 97836,
+          "cpu_ms": 19593.75,
+          "average_cores": 0.9745
+        },
+        {
+          "tid": 98732,
+          "cpu_ms": 12500.0,
+          "average_cores": 0.6217
+        },
+        {
+          "tid": 100832,
+          "cpu_ms": 11609.375,
+          "average_cores": 0.5774
+        }
+      ],
+      "begin_sha256": "d06d4402c1f4bae9f8d197d41762b7789933c9f7ac66725022849ca8d0e62db4",
+      "end_sha256": "099262c5040dcf25d68e796bb73db61203e9faed2755979af0e577ea40bb8ae5"
+    },
+    {
+      "mode": 0,
+      "measurement": "artifacts/hc-inline-kernel-ab-02-20261102-reference-b.json",
+      "count": 20,
+      "mean": 14.35,
+      "median": 14.0,
+      "min": 13.0,
+      "max": 15.0,
+      "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-inline-kernel-ab-02-20261102-reference-b-begin.jpg",
+      "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-inline-kernel-ab-02-20261102-reference-b-end.jpg",
+      "top_cpu_threads": [
+        {
+          "tid": 51292,
+          "cpu_ms": 19828.125,
+          "average_cores": 0.9909
+        },
+        {
+          "tid": 97836,
+          "cpu_ms": 19484.375,
+          "average_cores": 0.9737
+        },
+        {
+          "tid": 98732,
+          "cpu_ms": 17296.875,
+          "average_cores": 0.8644
+        },
+        {
+          "tid": 100832,
+          "cpu_ms": 11578.125,
+          "average_cores": 0.5786
+        }
+      ],
+      "begin_sha256": "7826332380a4a9e00d9afefb3448bdfab40bd3755c2c08c9f1aa5e4bf4645b76",
+      "end_sha256": "20aaae82393ee0d6466ae0e6a4694304ebf7bbd9d9b179fba523b08aeb6403df"
+    }
+  ],
+  "baseline_mean": 14.6,
+  "relative_percent": -1.0273972602739767,
+  "oracle": {
+    "before": {
+      "phase": "entry",
+      "image": 2,
+      "entry": 222360,
+      "pc": 222360,
+      "r0": 226048,
+      "r1": 261184,
+      "status": 1,
+      "host_depth": 1,
+      "int_enable": 0,
+      "event_status": 0,
+      "event_mask": 0,
+      "srr0": 0,
+      "stop_code": 0,
+      "drain_ret_pc": 0,
+      "trampoline_pending": 0,
+      "ls_bytes": 262144,
+      "gpr_format": "host u128[128]",
+      "guest_state_modified": false
+    },
+    "after": {
+      "phase": "return",
+      "image": 2,
+      "entry": 222360,
+      "pc": 226048,
+      "r0": 226048,
+      "r1": 261184,
+      "status": 1,
+      "host_depth": 1,
+      "int_enable": 0,
+      "event_status": 0,
+      "event_mask": 0,
+      "srr0": 0,
+      "stop_code": 0,
+      "drain_ret_pc": 0,
+      "trampoline_pending": 0,
+      "ls_bytes": 262144,
+      "gpr_format": "host u128[128]",
+      "guest_state_modified": false
+    },
+    "hashes": {
+      ".json": "3142d5b13c4d0513d447d32833a06996dbc76f70cf57058f3bc08fd778b7ea33",
+      ".ls.bin": "9178d531af71246731940735355b381da6d3d77443f426daed631465bf3dc386",
+      ".gpr.bin": "5da99867d1a06175513b72b1eccc3a2b8c74eb697dc200bef410661a48d2dd1b",
+      ".after.json": "4f69d1834af9c0c013b038ae853d9f1bd9c55a1e83833e7ccc9bd1b010b13986",
+      ".after.ls.bin": "d3b81c869a1e5407689de3bd62741ad4da4e376595134dc26c69c0994fe412da",
+      ".after.gpr.bin": "a31c5fcfce3baa38ec6a2df1e3bbd1394f0c20e0f9d85e047721432d4985e6d3"
+    },
+    "results": [
+      {
+        "variant": "reference",
+        "register_byte_differences": 0,
+        "local_store_byte_differences": 0,
+        "control_field_differences": 0,
+        "return_pc": 226048,
+        "external_channels_allowed": false
+      },
+      {
+        "variant": "compiled",
+        "register_byte_differences": 0,
+        "local_store_byte_differences": 0,
+        "control_field_differences": 0,
+        "return_pc": 226048,
+        "external_channels_allowed": false
+      }
+    ],
+    "generation": {
+      "format": 1,
+      "image": 2,
+      "entry": "0x36498",
+      "end": "0x36E58",
+      "snapshot_sha256": "ef7c9822471108c5381991b353a44952f8c1564c0bbe7fa6f5019f3cc311ce0b",
+      "code_sha256": "37645dc62a1ff732b381348caa727a8f2940a7cb0c72eadef068f9d5384403e4",
+      "symbol_prefix": "dsign_dynamic_kernel_",
+      "external_call_targets": [
+        "0x33348"
+      ],
+      "evidence": "Actual image-2 LS snapshot and current native interpreter statistics identify 0x36800 as a hot loop. 0x36498 is called at 0x372FC. The one real direct callee, 0x33348, must retain live interpreter semantics. The old snapshot filename edge-inflate-interpreted does not establish what this kernel does. No native return oracle or speed claim is implied by this manifest.",
+      "generated_sha256": "ab7bdf5e273b932bbf75e1012fe90877c163053e9b77d6e6634852e7a10c51ed",
+      "byte_guard_sha256": "d546d84553e47092d0f2e2d34cac5cc4ef6bf069943205eb4790c671dee9699c",
+      "code_bytes": 2496,
+      "no_global_registration": true,
+      "external_calls": "live interpreter with explicit return boundary",
+      "command": [
+        "C:\\Users\\somjs\\AppData\\Local\\Microsoft\\WindowsApps\\PythonSoftwareFoundation.Python.3.11_qbz5n2kfra8p0\\python.exe",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\tools\\spu_lifter.py",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\generated_dynamic_kernel\\kernel.bin",
+        "--base",
+        "0x36498",
+        "--symbol-prefix",
+        "dsign_dynamic_kernel_",
+        "--output",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\generated_dynamic_kernel",
+        "--report",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\generated_dynamic_kernel\\lifter-report.json"
+      ]
+    },
+    "spu_vbmi": true,
+    "inline": true,
+    "scope": "Both real interpreter and compiled kernel against actual native reference return: full LS, 128 GPR, ten control fields and trampoline state; external channels abort immediately."
+  },
+  "tests": {
+    "default_modes": 32,
+    "step_hook_modes": 40,
+    "combined_hook_modes": 42,
+    "capture_filter_cases_each": 4
+  },
+  "rejected_runs": [
+    "hc-dynamic-kernel-ab-20261102: incomplete mode return; unreliable single-report pause/resume; old lookup rejoin discarded interpreter frame",
+    "hc-inline-kernel-ab-20261102: incomplete last resume with one report; not a valid A/B/A"
+  ],
+  "input_fix": "Pause/resume now use 4 reports, 550ms plus settle; playing/pause/resume contact visually verified.",
+  "video_inventory": {
+    "files": 45,
+    "minutes": 46.41,
+    "audit_pending": true
+  }
+}

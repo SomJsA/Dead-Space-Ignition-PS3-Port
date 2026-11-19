@@ -1,0 +1,13 @@
+# Image-2 wide native candidate (rejected pending oracle)
+
+2026-11-07. Private SPU-cost candidate; formal entry unchanged and no gameplay acceptance.
+
+The clean 4K hidden probe with the current NID/SHUFB/RZ/vertex-SIMD candidate entered `softwarehack/hack_1_1.hack` and showed the remaining image-2 interpreter cost. After the softwarehack was loaded, `SPU_INTERP_STATS=5` reported about 0.9–2.1M interpreted steps/s, concentrated in LS pages `0x37C00`, `0x37000`, and `0x37400`; the same intervals fell into roughly 20–50 presents/s. This is the workload that the original guarded kernel stopped before `0x36E58`.
+
+The current snapshot was captured at `artifacts/spu-image2-softwarehack-20261107.ls.bin`. Its full SHA256 is `35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc`; the live code slice `0x33348..0x37F44` is `adc74f0477ca0bdd0b1199b8519b1fbb8853a1066ed982be37a9ae22dfd81566`. The generated guarded source covers 19,452 bytes and has SHA256 `f163878bc5cb3200df5c83820aac301d4317d57c8254935e1b9b1b3306249d70`.
+
+The isolated executable is `port/ds-ignition/build-spu-image2-wide-20261107/DSIgnitionProbe.exe` with SHA256 `9ea63dfed947354e47018d8a310b63f71fbfca79fe1e602bce3ae926e46534fb`; its PDB SHA256 is `ae262899c07f11ef5fbd2491d73042c9b99d6f07392e18e700e0cb47fa23daa6`. It was built with the existing NID/SHUFB/RZ/vertex-SIMD settings plus `PORT_DYNAMIC_KERNEL_MANIFEST=artifacts/image2-softwarehack-kernel-manifest-20261107.json` and the current snapshot.
+
+In the wide candidate log `artifacts/probe-20261107-185814-976.stderr.log`, the pre-gameplay boot still reports the unrelated 8.5M-step interpreter window. After `softwarehack/hack_1_1.hack` opens, no further `[spu-interp]` snapshots appear, while the dynamic hook reports `verified=1` and dispatches at `0x36E58`. A required **native** oracle run wrote the entry snapshot but never wrote the return snapshot and never logged `dynamic kernel returned`; the process remained alive on other threads until it was stopped. A later reference-mode run with the same live bytes, `artifacts/image2-wide-reference-20261108`, confirms that the original interpreter returns to `0x0711C`, but offline replay stops at an uncaptured channel-16 write at `0x3324C`. Therefore the wide native candidate is still rejected: the reference path crosses an external channel boundary that the wide native path has not proven equivalent. Presents also fall into the teens and 30–50 range.
+
+Audio remains outside this validation. The candidate is isolated and must not be packaged or called accepted. The stable narrow kernel remains the only usable runtime candidate; the next SPU work must split the long entry into verified returning regions or capture the real SPURS job boundary before lifting it.

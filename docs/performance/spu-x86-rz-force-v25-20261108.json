@@ -1,0 +1,28 @@
+{
+  "kind": "private x86 RZ forced hot-path candidate",
+  "date": "2026-11-08",
+  "superseded_by": "docs/performance/spu-context-heap-v26-20261108.json",
+  "artifact_path_reused_by_later_build": true,
+  "executable": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-v25/DSIgnitionProbe.exe",
+  "executable_sha256": "fea63f5118c91563a0195989b011829986c34e9c67e20a4414380af6502aecfc",
+  "pdb_sha256": "e1f90c110acf3c23f780ee2b9a782191b4df3e862d6e196f5c526877ed3f56c5",
+  "formal_v5_sha256": "3f4e9ac7679420568f357b4592fbe9b7c670a952f318049ebd736ef1edbf0153",
+  "formal_entry_untouched": true,
+  "build_flags": {
+    "PORT_SPU_X86_FLOAT_RZ": "ON",
+    "PORT_SPU_X86_FLOAT_RZ_FORCE": "ON",
+    "PORT_SPURS_JOB_CONTEXT_REUSE": "ON",
+    "PORT_SPURS_JOB_DIRECT_STAGE": "ON"
+  },
+  "correctness": {
+    "dynamic_kernel_oracle": "0 GPR/LS/control differences for reference and compiled",
+    "forced_rz_float_cases": "PASS: 4M random + 2M boundary + 2M zero-lane",
+    "gameplay_smoke": "hack_1_1.hack, 4 captures, normal exit"
+  },
+  "performance": {
+    "ab": false,
+    "three_game_real_play": false,
+    "acceptance": false,
+    "required_next": "idle-machine v5/v16/v22/v24/v25 20-second gameplay A/B with frame-gap and GPU/Present telemetry"
+  }
+}

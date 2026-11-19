@@ -1,0 +1,93 @@
+{
+  "scope": "One actual native image-2 kernel entry/return: full 128 GPR, 256 KB LS, ten control fields and trampoline. No claim of all inputs or gameplay speed.",
+  "capture": {
+    "phase": "entry",
+    "image": 2,
+    "entry": 222360,
+    "pc": 222360,
+    "r0": 226048,
+    "r1": 261184,
+    "status": 1,
+    "host_depth": 0,
+    "int_enable": 0,
+    "event_status": 0,
+    "event_mask": 0,
+    "srr0": 0,
+    "stop_code": 0,
+    "drain_ret_pc": 0,
+    "trampoline_pending": 0,
+    "ls_bytes": 262144,
+    "gpr_format": "host u128[128]",
+    "guest_state_modified": false
+  },
+  "results": [
+    {
+      "variant": "reference",
+      "register_byte_differences": 0,
+      "local_store_byte_differences": 0,
+      "control_field_differences": 0,
+      "return_pc": 226048,
+      "external_channels_allowed": false
+    },
+    {
+      "variant": "compiled",
+      "register_byte_differences": 0,
+      "local_store_byte_differences": 0,
+      "control_field_differences": 0,
+      "return_pc": 226048,
+      "external_channels_allowed": false
+    }
+  ],
+  "hashes": {
+    ".json": "48c7f945de93931f4051c4b59a1918026553cb5d7595e4333946ca6938fe9764",
+    ".ls.bin": "b5e91d63c0a6243238787d615ee25a274dc8d805199fd8db66db4626c8c5550f",
+    ".gpr.bin": "4004bcdb79f095fe59197dc0647264ad9054fc1ab46adb7249d2f180fad90a83",
+    ".after.json": "31a7bf5ef5b6ee109644ccbe09b45feeacbd14a1ca8c04db7b7803bbea50bde3",
+    ".after.ls.bin": "951a6a6faa5c1e6675da88566248d66d59c91d723242c9cdfd04f68d26ca6a21",
+    ".after.gpr.bin": "e2c9b5c9f8a7995dde4a76bc1e168138fc2a809d840a61b7dee75916e6475409"
+  },
+  "generation": {
+    "format": 1,
+    "image": 2,
+    "entry": "0x36498",
+    "end": "0x36E58",
+    "snapshot_sha256": "ef7c9822471108c5381991b353a44952f8c1564c0bbe7fa6f5019f3cc311ce0b",
+    "code_sha256": "37645dc62a1ff732b381348caa727a8f2940a7cb0c72eadef068f9d5384403e4",
+    "symbol_prefix": "dsign_dynamic_kernel_",
+    "external_call_targets": [
+      "0x33348"
+    ],
+    "evidence": "Actual image-2 LS snapshot and current native interpreter statistics identify 0x36800 as a hot loop. 0x36498 is called at 0x372FC. The one real direct callee, 0x33348, must retain live interpreter semantics. The old snapshot filename edge-inflate-interpreted does not establish what this kernel does. No native return oracle or speed claim is implied by this manifest.",
+    "generated_sha256": "ab7bdf5e273b932bbf75e1012fe90877c163053e9b77d6e6634852e7a10c51ed",
+    "byte_guard_sha256": "d546d84553e47092d0f2e2d34cac5cc4ef6bf069943205eb4790c671dee9699c",
+    "code_bytes": 2496,
+    "no_global_registration": true,
+    "external_calls": "live interpreter with explicit return boundary",
+    "command": [
+      "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\.venv\\Scripts\\python.exe",
+      "tools\\ps3recomp\\tools\\spu_lifter.py",
+      "port\\ds-ignition\\build-release-probe\\generated_dynamic_kernel\\kernel.bin",
+      "--base",
+      "0x36498",
+      "--symbol-prefix",
+      "dsign_dynamic_kernel_",
+      "--output",
+      "port\\ds-ignition\\build-release-probe\\generated_dynamic_kernel",
+      "--report",
+      "port\\ds-ignition\\build-release-probe\\generated_dynamic_kernel\\lifter-report.json"
+    ]
+  },
+  "oracle_report": "artifacts\\dynamic-kernel-native-oracle-02\\report.json",
+  "oracle_report_sha256": "c14b8e2fa801b2e662f556e328ba91565d7eb42b4fe78e4113df144e73cb1cfe",
+  "external_calls": "Live interpreter with explicit return boundary; all channel read/write/count operations abort.",
+  "native_gameplay_test": {
+    "session": "20261102-065830-331",
+    "board_verified": true,
+    "reference_mean": 16.0,
+    "enabled_mean": 16.15,
+    "comparison_complete": false,
+    "reason": "Lookup-rejoin integration lost the containing interpreter continuation. No later kernel entry or mode-0 ACK; interpreted thread stopped. Both old windows are rejected as optimization evidence. Replaced by an opt-in inline step hook; validation pending.",
+    "contact": "artifacts/hc-dynamic-kernel-ab-20261102-contact.jpg",
+    "valid_performance_evidence": false
+  }
+}

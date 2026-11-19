@@ -1,0 +1,3199 @@
+﻿1
+00:00:09,760 --> 00:00:12,100
+damnit
+
+2
+00:00:12,100 --> 00:00:15,770
+gotcha see that wasn't so hard that's
+
+3
+00:00:15,770 --> 00:00:16,780
+what she said
+
+4
+00:00:16,780 --> 00:00:18,980
+careful officer Anderson I might report
+
+5
+00:00:18,980 --> 00:00:21,580
+you for sexual harassment promises
+
+6
+00:00:21,580 --> 00:00:22,270
+promises
+
+7
+00:00:22,270 --> 00:00:23,720
+what are you doing here this early
+
+8
+00:00:23,720 --> 00:00:25,750
+anyway got a remote alert that my
+
+9
+00:00:25,750 --> 00:00:27,710
+terminal crashed wanted to fix it before
+
+10
+00:00:27,710 --> 00:00:29,680
+my shift starts the way things have been
+
+11
+00:00:29,680 --> 00:00:32,470
+lately you needn't have bothered I'm
+
+12
+00:00:32,470 --> 00:00:34,400
+sending you out Franco we've got a
+
+13
+00:00:34,400 --> 00:00:36,230
+malfunctioning heavy-duty door over at
+
+14
+00:00:36,230 --> 00:00:39,050
+the CEC facility in Europe I should be
+
+15
+00:00:39,050 --> 00:00:41,000
+able to do that from here if we could
+
+16
+00:00:41,000 --> 00:00:42,730
+reach it remotely I would have dealt
+
+17
+00:00:42,730 --> 00:00:45,410
+with it already smart ass pack your bag
+
+18
+00:00:45,410 --> 00:00:47,210
+and get over there ask for supervisor
+
+19
+00:00:47,210 --> 00:00:49,100
+birkoff in processing you want me to
+
+20
+00:00:49,100 --> 00:00:50,980
+come with like you said things have been
+
+21
+00:00:50,980 --> 00:00:53,050
+pretty hairy out there lately not a bad
+
+22
+00:00:53,050 --> 00:00:55,600
+idea Anderson while you're at it pack a
+
+23
+00:00:55,600 --> 00:00:57,350
+lunch or it's already lightened up
+
+24
+00:00:57,350 --> 00:01:00,160
+you'll probably be out most of the day
+
+25
+00:01:00,160 --> 00:01:02,870
+keep your comm active I'll update you
+
+26
+00:01:02,870 --> 00:01:04,640
+with anything else that comes in you got
+
+27
+00:01:04,640 --> 00:01:07,100
+it boss you think you could have been
+
+28
+00:01:07,100 --> 00:01:10,700
+any less subtle I'm sure I could try you
+
+29
+00:01:10,700 --> 00:01:13,520
+complaining hell no you know I'd tell
+
+30
+00:01:13,520 --> 00:01:16,060
+the world if I didn't fear your wrath
+
+31
+00:01:16,060 --> 00:01:19,610
+not that again please I told you already
+
+32
+00:01:19,610 --> 00:01:23,060
+I'm I just need time it's been almost
+
+33
+00:01:23,060 --> 00:01:26,660
+six months Sarah I know please not today
+
+34
+00:01:26,660 --> 00:01:28,460
+sounds like it's going to be hectic
+
+35
+00:01:28,460 --> 00:01:31,940
+enough supervisor Birkhoff Frankel de
+
+36
+00:01:31,940 --> 00:01:33,590
+lisle CPD he said you got a
+
+37
+00:01:33,590 --> 00:01:35,780
+malfunctioning door malfunctioning is
+
+38
+00:01:35,780 --> 00:01:38,090
+one way to put it sure you ask me
+
+39
+00:01:38,090 --> 00:01:40,970
+somebody hammered it you mean
+
+40
+00:01:40,970 --> 00:01:43,520
+sabotage one minute it's working the
+
+41
+00:01:43,520 --> 00:01:46,250
+next it isn't and when I open the door
+
+42
+00:01:46,250 --> 00:01:48,980
+bad yeah I see what you mean
+
+43
+00:01:48,980 --> 00:01:51,260
+someone did a number on this and not
+
+44
+00:01:51,260 --> 00:01:54,620
+just the wires but you can fix it right
+
+45
+00:01:54,620 --> 00:01:56,930
+I got a few hundred tons of ore
+
+46
+00:01:56,930 --> 00:01:58,550
+scheduled to pass through here today
+
+47
+00:01:58,550 --> 00:02:01,300
+I'll certainly do my best
+
+48
+00:02:01,300 --> 00:02:03,550
+that don't sweat if it's made of
+
+49
+00:02:03,550 --> 00:02:07,200
+circuits and wires he can make it work
+
+50
+00:02:12,260 --> 00:02:15,210
+[Music]
+
+51
+00:02:15,210 --> 00:02:19,590
+basic connection approved
+
+52
+00:02:23,250 --> 00:02:29,180
+[Music]
+
+53
+00:02:33,000 --> 00:02:36,060
+[Music]
+
+54
+00:02:40,850 --> 00:02:43,910
+[Music]
+
+55
+00:02:45,380 --> 00:02:48,200
+vandalism detected in primary control
+
+56
+00:02:48,200 --> 00:02:52,440
+grill CPG security has been notified
+
+57
+00:02:52,440 --> 00:03:13,930
+[Music]
+
+58
+00:03:15,530 --> 00:03:19,060
+warning system security compromised
+
+59
+00:03:19,060 --> 00:03:22,790
+initiating system defenses CBT
+
+60
+00:03:22,790 --> 00:03:25,430
+authorized engineer access detailing
+
+61
+00:03:25,430 --> 00:03:30,190
+shutting down fatal Security Response
+
+62
+00:03:30,420 --> 00:03:34,330
+great thanks no problem it happens again
+
+63
+00:03:34,330 --> 00:03:37,200
+just give us a call hey before you head
+
+64
+00:03:37,200 --> 00:03:40,270
+back can you stop by logistics friend of
+
+65
+00:03:40,270 --> 00:03:42,060
+mine over there was saying they got
+
+66
+00:03:42,060 --> 00:03:44,410
+computer problems did he call it in
+
+67
+00:03:44,410 --> 00:03:47,520
+beats me but you're already here right
+
+68
+00:03:47,520 --> 00:03:50,560
+Weaver this is de lisle fix that door
+
+69
+00:03:50,560 --> 00:03:52,200
+but the super is asking about an issue
+
+70
+00:03:52,200 --> 00:03:55,000
+in logistics yeah I was gonna ask you to
+
+71
+00:03:55,000 --> 00:03:56,010
+head over that way while you're there
+
+72
+00:03:56,010 --> 00:03:58,060
+they've got a supply logging terminal
+
+73
+00:03:58,060 --> 00:04:00,910
+that keeps sending bad data so this is
+
+74
+00:04:00,910 --> 00:04:03,760
+how he knew we'd be out all day nice of
+
+75
+00:04:03,760 --> 00:04:05,650
+him to give us some notice that's Weaver
+
+76
+00:04:05,650 --> 00:04:08,860
+what can you do anyway assuming he's
+
+77
+00:04:08,860 --> 00:04:11,040
+right you want to get drinks after shift
+
+78
+00:04:11,040 --> 00:04:11,930
+sure
+
+79
+00:04:11,930 --> 00:04:13,310
+[Music]
+
+80
+00:04:13,310 --> 00:04:16,200
+Dalila this is Weaver got another flag
+
+81
+00:04:16,200 --> 00:04:18,510
+for you we're not even at that second
+
+82
+00:04:18,510 --> 00:04:21,260
+job yet the sky panel on the cec sector
+
+83
+00:04:21,260 --> 00:04:23,550
+is on the fritz likely a power routing
+
+84
+00:04:23,550 --> 00:04:28,020
+problem can't someone else take that get
+
+85
+00:04:28,020 --> 00:04:30,330
+it closest officer to the field don't
+
+86
+00:04:30,330 --> 00:04:32,850
+worry boss I'll look after him he's safe
+
+87
+00:04:32,850 --> 00:04:36,060
+in my hands good to know whose side are
+
+88
+00:04:36,060 --> 00:04:39,210
+you on anyway uh it's kind of cute you
+
+89
+00:04:39,210 --> 00:04:41,670
+can hold my hand if you get scared are
+
+90
+00:04:41,670 --> 00:04:42,450
+you cops
+
+91
+00:04:42,450 --> 00:04:45,360
+I reported this two days ago sorry
+
+92
+00:04:45,360 --> 00:04:46,620
+we're stretched pretty thin right now
+
+93
+00:04:46,620 --> 00:04:48,750
+half the sprawl seems to be falling
+
+94
+00:04:48,750 --> 00:04:49,290
+apart
+
+95
+00:04:49,290 --> 00:04:51,120
+well I hope you can put this back
+
+96
+00:04:51,120 --> 00:04:53,340
+together it keeps sending the wrong
+
+97
+00:04:53,340 --> 00:04:54,990
+figures and half a ton here and there
+
+98
+00:04:54,990 --> 00:04:59,990
+adds up you know huh maybe a bug glitch
+
+99
+00:04:59,990 --> 00:05:03,620
+I'll see what I can do
+
+100
+00:05:05,690 --> 00:05:09,420
+Franco brand new software is online this
+
+101
+00:05:09,420 --> 00:05:12,240
+is your slave er virus to send it a
+
+102
+00:05:12,240 --> 00:05:15,540
+slaver tap the Y button this confuses
+
+103
+00:05:15,540 --> 00:05:17,460
+antivirus systems so they'll attack each
+
+104
+00:05:17,460 --> 00:05:19,740
+other now the effect doesn't last
+
+105
+00:05:19,740 --> 00:05:22,130
+forever and they have a limited range
+
+106
+00:05:22,130 --> 00:05:24,510
+mix them up with some corruption units
+
+107
+00:05:24,510 --> 00:05:27,210
+and you can cause some real damage now
+
+108
+00:05:27,210 --> 00:05:30,080
+get back to work
+
+109
+00:05:33,980 --> 00:05:38,210
+link initiated
+
+110
+00:06:13,480 --> 00:06:16,910
+[Music]
+
+111
+00:06:42,320 --> 00:06:45,320
+detective
+
+112
+00:06:51,820 --> 00:06:54,930
+[Music]
+
+113
+00:06:56,200 --> 00:06:58,100
+there was some corruption in the
+
+114
+00:06:58,100 --> 00:07:01,190
+terminal I Oh weird almost looked like
+
+115
+00:07:01,190 --> 00:07:02,990
+it could have been infected you mean
+
+116
+00:07:02,990 --> 00:07:03,950
+like a virus
+
+117
+00:07:03,950 --> 00:07:06,260
+possibly and I'll check it out when I
+
+118
+00:07:06,260 --> 00:07:08,570
+get back downtown either way you should
+
+119
+00:07:08,570 --> 00:07:09,410
+be good now
+
+120
+00:07:09,410 --> 00:07:14,510
+thanks a million so weird - no don't
+
+121
+00:07:14,510 --> 00:07:16,730
+pretend you forgot we're going REM word
+
+122
+00:07:16,730 --> 00:07:20,330
+to the sky panel I didn't forget I was
+
+123
+00:07:20,330 --> 00:07:23,330
+hoping you had I'll never get why you
+
+124
+00:07:23,330 --> 00:07:26,330
+don't like spacewalks anyway look some
+
+125
+00:07:26,330 --> 00:07:27,980
+of us were born on a planet okay
+
+126
+00:07:27,980 --> 00:07:29,690
+I like having some gravity holding me
+
+127
+00:07:29,690 --> 00:07:33,980
+down you're not filling me with
+
+128
+00:07:33,980 --> 00:07:41,180
+confidence Sarah hello yawning blackness
+
+129
+00:07:41,180 --> 00:07:45,230
+of space you should fear when you're
+
+130
+00:07:45,230 --> 00:07:45,650
+nervous
+
+131
+00:07:45,650 --> 00:07:47,540
+can we please just get this over with
+
+132
+00:07:47,540 --> 00:07:49,970
+less what the talking was he not falling
+
+133
+00:07:49,970 --> 00:07:53,300
+off I'm no engineer but I'd say that
+
+134
+00:07:53,300 --> 00:07:55,790
+shouldn't be happening as a fully
+
+135
+00:07:55,790 --> 00:07:58,280
+qualified and highly trained engineer I
+
+136
+00:07:58,280 --> 00:08:03,530
+find your input invaluable yeah
+
+137
+00:08:03,530 --> 00:08:06,020
+definitely a hardware problem telling me
+
+138
+00:08:06,020 --> 00:08:08,060
+up would you walking up to Team Magma
+
+139
+00:08:08,060 --> 00:08:19,010
+level think shorter de Lisle its Weaver
+
+140
+00:08:19,010 --> 00:08:21,530
+here's something you need to remember if
+
+141
+00:08:21,530 --> 00:08:23,480
+you really know your stuff you can break
+
+142
+00:08:23,480 --> 00:08:25,670
+off some of those components pick one
+
+143
+00:08:25,670 --> 00:08:27,650
+that's in the way to break a component
+
+144
+00:08:27,650 --> 00:08:30,260
+tap the Y button once you've removed a
+
+145
+00:08:30,260 --> 00:08:32,410
+component the beams can pass over where
+
+146
+00:08:32,410 --> 00:08:33,700
+it was
+
+147
+00:08:33,700 --> 00:08:37,050
+you'll also come across capacitors if
+
+148
+00:08:37,050 --> 00:08:39,150
+you get an energy being too close these
+
+149
+00:08:39,150 --> 00:08:41,620
+will start to charge if it reaches the
+
+150
+00:08:41,620 --> 00:08:45,280
+top the thing will explode and not loose
+
+151
+00:08:45,280 --> 00:08:48,400
+any pieces you placed so be careful now
+
+152
+00:08:48,400 --> 00:08:50,050
+get moving those things won't fix
+
+153
+00:08:50,050 --> 00:08:58,540
+themselves panel operation is off lying
+
+154
+00:08:58,540 --> 00:09:03,090
+please advise station maintenance
+
+155
+00:09:03,200 --> 00:09:11,600
+[Music]
+
+156
+00:09:11,600 --> 00:09:14,970
+energy instability detected in finery
+
+157
+00:09:14,970 --> 00:09:17,540
+hybrid
+
+158
+00:09:19,350 --> 00:09:28,760
+[Music]
+
+159
+00:09:28,760 --> 00:09:31,860
+got it you should hold it up and get a
+
+160
+00:09:31,860 --> 00:09:42,480
+crew out here at least Franco's don't
+
+161
+00:09:42,480 --> 00:09:44,990
+sweat it
+
+162
+00:09:45,500 --> 00:09:57,420
+come here you big baby you all right I'm
+
+163
+00:09:57,420 --> 00:09:57,990
+fine
+
+164
+00:09:57,990 --> 00:10:04,680
+let's just get out of here all right
+
+165
+00:10:04,680 --> 00:10:07,010
+let's get you inside
+
+166
+00:10:07,010 --> 00:10:13,730
+gotcha i'ma walk in three two one mark
+
+167
+00:10:13,730 --> 00:10:18,380
+are we cool now yeah I just need a
+
+168
+00:10:18,380 --> 00:10:19,850
+minute
+
+169
+00:10:19,850 --> 00:10:23,010
+well what the hell was that meteorite
+
+170
+00:10:23,010 --> 00:10:24,600
+strike on the outer door seal we're
+
+171
+00:10:24,600 --> 00:10:27,300
+losing it gotta get out grab a mask I'll
+
+172
+00:10:27,300 --> 00:10:30,320
+lock it down before we leave
+
+173
+00:10:35,490 --> 00:10:39,900
+error in system operations
+
+174
+00:10:54,910 --> 00:10:58,250
+energy instability detected from primary
+
+175
+00:10:58,250 --> 00:11:14,290
+power grid power lost
+
+176
+00:11:26,220 --> 00:11:30,060
+energy instability
+
+177
+00:11:44,080 --> 00:11:47,260
+energy instability detected in primary
+
+178
+00:11:47,260 --> 00:11:49,920
+power grid
+
+179
+00:12:21,910 --> 00:12:25,760
+the energy instability detected in every
+
+180
+00:12:25,760 --> 00:12:28,360
+Power Grid
+
+181
+00:12:35,480 --> 00:12:38,590
+[Music]
+
+182
+00:12:47,170 --> 00:12:50,620
+[Music]
+
+183
+00:12:56,520 --> 00:12:59,710
+[Music]
+
+184
+00:13:07,770 --> 00:13:11,110
+energy instability detected in primary
+
+185
+00:13:11,110 --> 00:13:13,740
+power grid
+
+186
+00:13:22,170 --> 00:13:25,280
+[Music]
+
+187
+00:13:38,690 --> 00:13:41,690
+control
+
+188
+00:13:44,360 --> 00:13:47,480
+[Music]
+
+189
+00:14:07,860 --> 00:14:10,730
+alert
+
+190
+00:14:24,690 --> 00:14:30,050
+the energy instability detected by me
+
+191
+00:14:30,050 --> 00:14:38,410
+[Music]
+
+192
+00:15:06,590 --> 00:15:09,590
+lost
+
+193
+00:15:15,370 --> 00:15:23,350
+[Music]
+
+194
+00:15:27,010 --> 00:15:30,130
+[Music]
+
+195
+00:15:36,940 --> 00:15:40,310
+energy instability detected in primary
+
+196
+00:15:40,310 --> 00:15:42,550
+pattern
+
+197
+00:15:45,570 --> 00:15:49,000
+[Music]
+
+198
+00:15:50,750 --> 00:15:52,810
+you
+
+199
+00:15:59,130 --> 00:16:03,660
+Sasa connection approved
+
+200
+00:16:22,230 --> 00:16:26,250
+transpiring to some 13
+
+201
+00:16:41,700 --> 00:16:46,360
+[Music]
+
+202
+00:16:54,260 --> 00:16:58,190
+[Music]
+
+203
+00:17:01,930 --> 00:17:05,330
+aspiring to subroutine
+
+204
+00:17:09,270 --> 00:17:11,790
+[Applause]
+
+205
+00:17:11,790 --> 00:17:19,340
+[Music]
+
+206
+00:17:31,250 --> 00:17:34,540
+if you continue I won't let you have any
+
+207
+00:17:34,540 --> 00:17:36,760
+cake
+
+208
+00:17:46,300 --> 00:17:50,250
+sub-routine quarantine
+
+209
+00:17:50,260 --> 00:17:52,320
+you
+
+210
+00:17:55,540 --> 00:18:02,190
+go go all this and it's not even
+
+211
+00:18:02,190 --> 00:18:07,230
+lunchtime hey boss what's up I've been
+
+212
+00:18:07,230 --> 00:18:08,760
+trying to read you having some problems
+
+213
+00:18:08,760 --> 00:18:10,890
+with conflict I need you to stay in the
+
+214
+00:18:10,890 --> 00:18:13,520
+field another job there will be
+
+215
+00:18:13,520 --> 00:18:15,530
+something weird happened while you're
+
+216
+00:18:15,530 --> 00:18:17,160
+out on the sky panel some kind of
+
+217
+00:18:17,160 --> 00:18:21,280
+outbreak a lot of folks are freaking out
+
+218
+00:18:21,470 --> 00:18:23,580
+hold on I got a message
+
+219
+00:18:23,580 --> 00:18:25,710
+what kind of outbreak are we talking
+
+220
+00:18:25,710 --> 00:18:29,070
+disease of what details unknown Anderson
+
+221
+00:18:29,070 --> 00:18:30,780
+hopefully we'll get some good Intel soon
+
+222
+00:18:30,780 --> 00:18:33,120
+till then head for the nearest tram Ivan
+
+223
+00:18:33,120 --> 00:18:35,300
+wait to city where we need you copy that
+
+224
+00:18:35,300 --> 00:18:39,470
+bus what was that
+
+225
+00:18:39,470 --> 00:18:42,690
+wrong number that Weaver said we're
+
+226
+00:18:42,690 --> 00:18:44,640
+having comm trouble unless I got lines
+
+227
+00:18:44,640 --> 00:18:47,400
+crossed somewhere oz wants us to hang
+
+228
+00:18:47,400 --> 00:18:49,140
+out at the tram hub wait for directions
+
+229
+00:18:49,140 --> 00:18:51,720
+great we get something to eat on the way
+
+230
+00:18:51,720 --> 00:18:54,790
+I'm starving
+
+231
+00:18:57,360 --> 00:19:00,400
+sure you don't want something I'll pass
+
+232
+00:19:00,400 --> 00:19:02,710
+thanks I don't know how you eat that
+
+233
+00:19:02,710 --> 00:19:05,860
+[ __ ] Sarah we're on a space station it's
+
+234
+00:19:05,860 --> 00:19:10,690
+not like anything we eat is fresh hold
+
+235
+00:19:10,690 --> 00:19:23,800
+on what's all that about hmm holy [ __ ]
+
+236
+00:19:23,800 --> 00:19:25,090
+what is that
+
+237
+00:19:25,090 --> 00:19:32,320
+CPD get out of the way move you missed I
+
+238
+00:19:32,320 --> 00:19:34,390
+didn't miss that thing's took out three
+
+239
+00:19:34,390 --> 00:19:36,870
+bullets
+
+240
+00:19:37,170 --> 00:19:39,970
+watch it I'm armed
+
+241
+00:19:39,970 --> 00:19:44,280
+oh crap Sarah do something I lost my gun
+
+242
+00:19:44,280 --> 00:19:45,960
+let's try something else
+
+243
+00:19:45,960 --> 00:19:48,960
+wait
+
+244
+00:19:53,120 --> 00:19:56,390
+it worked
+
+245
+00:19:59,590 --> 00:20:04,030
+man what the hell is that
+
+246
+00:20:06,250 --> 00:20:11,000
+related to these guys maybe everybody on
+
+247
+00:20:11,000 --> 00:20:13,690
+the tram now
+
+248
+00:20:18,110 --> 00:20:23,170
+it's doping Tara come on
+
+249
+00:20:25,340 --> 00:20:30,110
+whoa everybody all right okay then
+
+250
+00:20:30,110 --> 00:20:32,480
+let's get out of here
+
+251
+00:20:32,480 --> 00:20:36,240
+de Lisle you there barely I think we
+
+252
+00:20:36,240 --> 00:20:38,430
+found your outbreak big thing sharp
+
+253
+00:20:38,430 --> 00:20:40,860
+teeth shrugs off bullets that's what I
+
+254
+00:20:40,860 --> 00:20:41,820
+was gonna tell you
+
+255
+00:20:41,820 --> 00:20:43,260
+we've had several reports from across
+
+256
+00:20:43,260 --> 00:20:45,630
+the hall lighting is down in public
+
+257
+00:20:45,630 --> 00:20:48,090
+sector 45 get over there and fix it
+
+258
+00:20:48,090 --> 00:20:48,630
+quick
+
+259
+00:20:48,630 --> 00:20:50,400
+if this outbreak reaches that objective
+
+260
+00:20:50,400 --> 00:20:52,110
+losing the lights will seriously hamper
+
+261
+00:20:52,110 --> 00:21:00,680
+security who's that it's Hodgkins
+
+262
+00:21:00,680 --> 00:21:03,900
+hostage situation in public sector 27
+
+263
+00:21:03,900 --> 00:21:06,210
+really use your help I'll try but no
+
+264
+00:21:06,210 --> 00:21:07,860
+promises it's got a situation of my own
+
+265
+00:21:07,860 --> 00:21:11,520
+here come on we're heading to 45 we've
+
+266
+00:21:11,520 --> 00:21:13,530
+got a sector-wide lighting failure no
+
+267
+00:21:13,530 --> 00:21:14,250
+wait
+
+268
+00:21:14,250 --> 00:21:16,050
+my old partner just called wants me to
+
+269
+00:21:16,050 --> 00:21:18,120
+help with a hostage situation in 27
+
+270
+00:21:18,120 --> 00:21:25,410
+where first what the hell happened while
+
+271
+00:21:25,410 --> 00:21:28,650
+we were outside I have no idea but I do
+
+272
+00:21:28,650 --> 00:21:31,350
+know this I'm hanging onto this plasma
+
+273
+00:21:31,350 --> 00:21:33,550
+cutter
+
+274
+00:21:38,420 --> 00:21:41,280
+did you see where it came from no idea
+
+275
+00:21:41,280 --> 00:21:42,810
+we just finished our shift and we're
+
+276
+00:21:42,810 --> 00:21:44,670
+walking to the tram it's like it came
+
+277
+00:21:44,670 --> 00:21:47,040
+out of the wall man what was it all they
+
+278
+00:21:47,040 --> 00:21:49,020
+told us was it's an outbreak of some
+
+279
+00:21:49,020 --> 00:21:50,520
+kind which is a hell of an
+
+280
+00:21:50,520 --> 00:21:51,180
+understatement
+
+281
+00:21:51,180 --> 00:21:52,470
+well they probably don't want to panic
+
+282
+00:21:52,470 --> 00:21:54,930
+people yeah well maybe that wouldn't be
+
+283
+00:21:54,930 --> 00:21:58,610
+so bad words gonna spread regardless
+
+284
+00:21:58,610 --> 00:22:06,060
+this is our sector stop no I weren't
+
+285
+00:22:06,060 --> 00:22:07,920
+kidding about the lights even half the
+
+286
+00:22:07,920 --> 00:22:10,650
+auxiliaries are down so we better not
+
+287
+00:22:10,650 --> 00:22:13,170
+hang around where do you need to go the
+
+288
+00:22:13,170 --> 00:22:15,120
+sector power hub it won't be easy to
+
+289
+00:22:15,120 --> 00:22:17,310
+locate with the lights off it could be
+
+290
+00:22:17,310 --> 00:22:19,380
+faster to take a maintenance vent no
+
+291
+00:22:19,380 --> 00:22:20,010
+thanks
+
+292
+00:22:20,010 --> 00:22:21,750
+if we're gonna get lost I'd prefer to be
+
+293
+00:22:21,750 --> 00:22:28,670
+out in the open hold on what's that oh
+
+294
+00:22:28,670 --> 00:22:33,120
+this doesn't sound good you're already
+
+295
+00:22:33,120 --> 00:22:35,510
+here
+
+296
+00:22:35,590 --> 00:22:37,480
+maybe that maintenance of it wasn't such
+
+297
+00:22:37,480 --> 00:22:39,340
+a bad idea yeah I hear you
+
+298
+00:22:39,340 --> 00:22:43,090
+just hold on found one hold them off
+
+299
+00:22:43,090 --> 00:22:45,800
+while I get it open
+
+300
+00:22:46,410 --> 00:22:49,500
+[Music]
+
+301
+00:22:54,510 --> 00:22:57,720
+[Music]
+
+302
+00:23:06,150 --> 00:23:09,900
+how lost
+
+303
+00:23:20,660 --> 00:23:23,750
+[Music]
+
+304
+00:23:23,770 --> 00:23:27,890
+laser radiation and high voltages ensure
+
+305
+00:23:27,890 --> 00:23:33,460
+privacy is used before panel maintenance
+
+306
+00:23:37,360 --> 00:23:43,600
+energy instability detected environment
+
+307
+00:24:18,790 --> 00:24:21,890
+[Music]
+
+308
+00:24:25,500 --> 00:24:29,780
+[Music]
+
+309
+00:24:36,040 --> 00:24:39,290
+[Music]
+
+310
+00:24:44,420 --> 00:24:48,230
+energy instability
+
+311
+00:24:59,650 --> 00:25:02,810
+[Music]
+
+312
+00:25:24,710 --> 00:25:27,770
+[Music]
+
+313
+00:25:30,190 --> 00:25:32,900
+Oh death or blindness
+
+314
+00:25:32,900 --> 00:25:35,570
+only authorized engineers should access
+
+315
+00:25:35,570 --> 00:25:38,200
+this panel
+
+316
+00:26:05,130 --> 00:26:08,190
+[Music]
+
+317
+00:26:15,270 --> 00:26:18,920
+power lost
+
+318
+00:26:33,230 --> 00:26:36,600
+energy instability detected in five new
+
+319
+00:26:36,600 --> 00:26:39,410
+hospitals
+
+320
+00:27:08,450 --> 00:27:11,820
+energy instability detected in finally
+
+321
+00:27:11,820 --> 00:27:14,390
+progress
+
+322
+00:27:24,310 --> 00:27:27,410
+[Music]
+
+323
+00:27:38,520 --> 00:27:41,770
+[Music]
+
+324
+00:27:42,030 --> 00:27:46,670
+energy instability in primary power grid
+
+325
+00:27:46,670 --> 00:27:50,820
+[Music]
+
+326
+00:27:56,670 --> 00:28:00,660
+energy insta
+
+327
+00:28:02,600 --> 00:28:04,330
+you
+
+328
+00:28:04,330 --> 00:28:07,450
+[Music]
+
+329
+00:28:08,370 --> 00:28:09,850
+it's open
+
+330
+00:28:09,850 --> 00:28:14,530
+go sorry handsome private party where
+
+331
+00:28:14,530 --> 00:28:17,620
+does it spin go no clue honestly so long
+
+332
+00:28:17,620 --> 00:28:18,760
+as it's away from those things
+
+333
+00:28:18,760 --> 00:28:26,470
+I don't care is that you I thought it
+
+334
+00:28:26,470 --> 00:28:29,250
+was you
+
+335
+00:28:33,470 --> 00:28:36,280
+I take it back and this wasn't such a
+
+336
+00:28:36,280 --> 00:28:36,860
+good idea
+
+337
+00:28:36,860 --> 00:28:42,590
+too late now just keep moving can you
+
+338
+00:28:42,590 --> 00:28:47,360
+see where we are not yet wait
+
+339
+00:28:47,360 --> 00:28:52,190
+oh great how did we even get this far we
+
+340
+00:28:52,190 --> 00:28:53,450
+must have been in the vents longer than
+
+341
+00:28:53,450 --> 00:28:57,110
+I thought can I help you
+
+342
+00:28:57,110 --> 00:28:59,690
+no thanks we just took a wrong turn
+
+343
+00:28:59,690 --> 00:29:02,800
+somewhere sir there's a security
+
+344
+00:29:02,800 --> 00:29:04,790
+situation throughout the sprawl is this
+
+345
+00:29:04,790 --> 00:29:06,860
+place secure do you have barricades a
+
+346
+00:29:06,860 --> 00:29:09,650
+situation is that why our engineer
+
+347
+00:29:09,650 --> 00:29:11,960
+hasn't arrived you're expecting an
+
+348
+00:29:11,960 --> 00:29:15,440
+engineer from the CPD no a private
+
+349
+00:29:15,440 --> 00:29:17,360
+contractor you should have been here
+
+350
+00:29:17,360 --> 00:29:18,460
+almost an hour ago
+
+351
+00:29:18,460 --> 00:29:21,040
+to check our security measures in fact
+
+352
+00:29:21,040 --> 00:29:22,850
+well then it's your lucky day because
+
+353
+00:29:22,850 --> 00:29:24,230
+you're probably going to need them lead
+
+354
+00:29:24,230 --> 00:29:26,990
+on Franco we really don't have to
+
+355
+00:29:26,990 --> 00:29:28,400
+there's still people that need our help
+
+356
+00:29:28,400 --> 00:29:30,750
+cinema
+
+357
+00:29:30,750 --> 00:29:33,920
+so what's the problem we ran a drill of
+
+358
+00:29:33,920 --> 00:29:35,730
+the security shields a couple of weeks
+
+359
+00:29:35,730 --> 00:29:39,510
+ago and several failed shields what's so
+
+360
+00:29:39,510 --> 00:29:41,030
+valuable you need to shut the place down
+
+361
+00:29:41,030 --> 00:29:44,150
+like that this isn't just a church
+
+362
+00:29:44,150 --> 00:29:48,090
+officer we're also a mausoleum entrusted
+
+363
+00:29:48,090 --> 00:29:49,470
+with the care of loved ones who await
+
+364
+00:29:49,470 --> 00:29:53,880
+the next life oh Jesus you've never seen
+
+365
+00:29:53,880 --> 00:29:56,300
+a Unitologist mausoleum before you
+
+366
+00:29:56,300 --> 00:29:59,780
+should it's something else go take a
+
+367
+00:29:59,780 --> 00:30:03,500
+look around while I do this please yes
+
+368
+00:30:03,500 --> 00:30:05,940
+many visitors find the crypt most
+
+369
+00:30:05,940 --> 00:30:11,340
+interesting you sure absolutely go on
+
+370
+00:30:11,340 --> 00:30:20,150
+this could take a while they see
+
+371
+00:30:20,150 --> 00:30:23,690
+connection approved
+
+372
+00:30:24,830 --> 00:30:37,270
+[Music]
+
+373
+00:30:42,190 --> 00:30:44,420
+[Music]
+
+374
+00:30:44,420 --> 00:30:48,300
+under subroutine compromised preparing
+
+375
+00:30:48,300 --> 00:30:51,050
+adjective 1
+
+376
+00:30:54,360 --> 00:31:02,720
+[Music]
+
+377
+00:31:04,290 --> 00:31:08,130
+transferring to 17
+
+378
+00:31:14,240 --> 00:31:17,500
+[Music]
+
+379
+00:31:21,820 --> 00:31:24,800
+[Music]
+
+380
+00:31:24,800 --> 00:31:28,940
+danger system compromised initiating
+
+381
+00:31:28,940 --> 00:31:43,460
+subroutines separation volunteer
+
+382
+00:31:43,460 --> 00:31:46,710
+[Music]
+
+383
+00:31:51,910 --> 00:31:55,920
+[Music]
+
+384
+00:31:55,920 --> 00:32:01,370
+subroutine quarantined transferring
+
+385
+00:32:01,370 --> 00:32:04,260
+controls TVs
+
+386
+00:32:06,750 --> 00:32:08,410
+there you go
+
+387
+00:32:08,410 --> 00:32:11,860
+all online and operational anything else
+
+388
+00:32:11,860 --> 00:32:14,140
+you need doing actually there is
+
+389
+00:32:14,140 --> 00:32:24,390
+something oh man this is just so wrong
+
+390
+00:32:25,100 --> 00:32:27,940
+screw this
+
+391
+00:32:32,970 --> 00:32:37,200
+hey pretty incredible huh that's one way
+
+392
+00:32:37,200 --> 00:32:39,030
+to describe it what's going on back
+
+393
+00:32:39,030 --> 00:32:43,130
+there some kind of funeral exactly yes
+
+394
+00:32:43,130 --> 00:32:45,510
+they've got kids with them you should
+
+395
+00:32:45,510 --> 00:32:46,650
+get those shields down while you still
+
+396
+00:32:46,650 --> 00:32:50,910
+can but wait till we're gone okay come
+
+397
+00:32:50,910 --> 00:32:53,730
+on let's go just a minute I want to run
+
+398
+00:32:53,730 --> 00:32:55,200
+a diagnostic on their terminals make
+
+399
+00:32:55,200 --> 00:32:57,090
+sure everything's okay why wouldn't it
+
+400
+00:32:57,090 --> 00:32:59,550
+be the shield's not working got me
+
+401
+00:32:59,550 --> 00:33:01,230
+thinking about the virus possibility I
+
+402
+00:33:01,230 --> 00:33:03,060
+mentioned I want to make sure they're
+
+403
+00:33:03,060 --> 00:33:07,730
+not infected all right just make it fast
+
+404
+00:33:12,500 --> 00:33:16,820
+hacking attempt detected
+
+405
+00:34:10,260 --> 00:34:12,340
+isolation procedure
+
+406
+00:34:12,340 --> 00:34:14,910
+trigger
+
+407
+00:34:41,480 --> 00:34:42,560
+you
+
+408
+00:34:42,560 --> 00:34:46,690
+[Music]
+
+409
+00:34:46,690 --> 00:34:49,790
+seems clean you're good to go
+
+410
+00:34:49,790 --> 00:34:52,600
+Thank You officer may the blessings of
+
+411
+00:34:52,600 --> 00:34:55,620
+the church light your path into eternity
+
+412
+00:34:55,620 --> 00:34:58,250
+will passed unless the church can
+
+413
+00:34:58,250 --> 00:34:59,630
+somehow salt the problems we have right
+
+414
+00:34:59,630 --> 00:35:00,080
+now
+
+415
+00:35:00,080 --> 00:35:03,050
+I doubt it can save our souls trapped
+
+416
+00:35:03,050 --> 00:35:04,640
+like a carnival in here
+
+417
+00:35:04,640 --> 00:35:07,520
+CPD coming through clear the way please
+
+418
+00:35:07,520 --> 00:35:10,030
+are you cops what the hell's going on
+
+419
+00:35:10,030 --> 00:35:12,830
+look we'll fix the lighting if we can
+
+420
+00:35:12,830 --> 00:35:14,900
+just get through to the power hub how
+
+421
+00:35:14,900 --> 00:35:16,520
+about talking about the lighting there's
+
+422
+00:35:16,520 --> 00:35:18,320
+people dying around here nobody knows
+
+423
+00:35:18,320 --> 00:35:21,290
+why hey calm down we're in the dark just
+
+424
+00:35:21,290 --> 00:35:23,060
+like you nobody's sure what's going on
+
+425
+00:35:23,060 --> 00:35:26,950
+okay now please let us through
+
+426
+00:35:27,010 --> 00:35:30,010
+[ __ ]
+
+427
+00:35:30,770 --> 00:35:33,180
+where's the power hub it's right over
+
+428
+00:35:33,180 --> 00:35:33,590
+here
+
+429
+00:35:33,590 --> 00:35:37,810
+come on get to work I'll cover you
+
+430
+00:35:41,250 --> 00:35:45,000
+error in system operation
+
+431
+00:35:45,000 --> 00:35:48,130
+[Music]
+
+432
+00:35:52,650 --> 00:35:55,730
+[Music]
+
+433
+00:36:03,040 --> 00:36:06,040
+lost
+
+434
+00:36:07,720 --> 00:36:10,780
+[Music]
+
+435
+00:36:40,180 --> 00:36:44,760
+basic radiation and high voltages
+
+436
+00:37:25,810 --> 00:37:28,920
+[Music]
+
+437
+00:37:29,170 --> 00:37:33,010
+energy instability
+
+438
+00:37:51,760 --> 00:37:56,350
+ensure prophecy is used
+
+439
+00:38:05,530 --> 00:38:09,370
+energy instability
+
+440
+00:38:16,030 --> 00:38:19,140
+[Music]
+
+441
+00:38:23,470 --> 00:38:27,300
+energy instability
+
+442
+00:38:38,660 --> 00:38:41,880
+[Music]
+
+443
+00:38:44,530 --> 00:38:47,580
+[Music]
+
+444
+00:39:11,160 --> 00:39:12,910
+about time
+
+445
+00:39:12,910 --> 00:39:16,990
+what's the situation they've gone for
+
+446
+00:39:16,990 --> 00:39:19,150
+now it's getting worse
+
+447
+00:39:19,150 --> 00:39:20,880
+we're just running around in circles
+
+448
+00:39:20,880 --> 00:39:25,930
+Weaver you there where are you I just
+
+449
+00:39:25,930 --> 00:39:27,610
+fixed the lighting in 45 but the
+
+450
+00:39:27,610 --> 00:39:31,060
+outbreaks reach to you already multiple
+
+451
+00:39:31,060 --> 00:39:32,920
+sectors in the area city of reported had
+
+452
+00:39:32,920 --> 00:39:39,420
+outbreaks so what now ourselves meantime
+
+453
+00:39:39,810 --> 00:39:42,460
+you know where we should go the sector
+
+454
+00:39:42,460 --> 00:39:45,640
+hospital are you injured no no it
+
+455
+00:39:45,640 --> 00:39:48,490
+look we're useless out here but people
+
+456
+00:39:48,490 --> 00:39:49,780
+are gonna go to the hospital for help
+
+457
+00:39:49,780 --> 00:39:51,760
+and if there's an evacuation it's one of
+
+458
+00:39:51,760 --> 00:39:53,590
+the first places they'll pick up yeah
+
+459
+00:39:53,590 --> 00:39:54,790
+you're right
+
+460
+00:39:54,790 --> 00:39:57,400
+screw Weaver let's take a tram to the
+
+461
+00:39:57,400 --> 00:40:02,740
+inner rim you know that's going to go
+
+462
+00:40:02,740 --> 00:40:04,570
+right through more of those things I'll
+
+463
+00:40:04,570 --> 00:40:06,370
+protect you I promise
+
+464
+00:40:06,370 --> 00:40:08,650
+what's the other option you cross the
+
+465
+00:40:08,650 --> 00:40:10,150
+rim and go through the inverted City
+
+466
+00:40:10,150 --> 00:40:12,130
+Weaver only said the reports were coming
+
+467
+00:40:12,130 --> 00:40:14,350
+in from the up right city so maybe it's
+
+468
+00:40:14,350 --> 00:40:16,000
+not as bad down there but it'll take
+
+469
+00:40:16,000 --> 00:40:18,520
+twice as long slow but alive sounds a
+
+470
+00:40:18,520 --> 00:40:21,900
+lot better than fast but dead
+
+471
+00:40:22,740 --> 00:40:29,120
+[Music]
+
+472
+00:40:29,120 --> 00:40:32,700
+all right then let's go for it no
+
+473
+00:40:32,700 --> 00:40:36,350
+looking back damn straight
+
+474
+00:40:38,930 --> 00:40:42,140
+let's just hope these things are working
+
+475
+00:40:42,140 --> 00:40:43,380
+CPD
+
+476
+00:40:43,380 --> 00:40:44,790
+we need to get across the rim what's the
+
+477
+00:40:44,790 --> 00:40:47,400
+fastest route the maintenance elevator
+
+478
+00:40:47,400 --> 00:40:49,890
+skips the tourist stops but you'll need
+
+479
+00:40:49,890 --> 00:40:54,740
+engineers clearance not a problem Thanks
+
+480
+00:40:56,720 --> 00:41:02,300
+all good yep inverted City here we come
+
+481
+00:41:03,080 --> 00:41:05,490
+you think folks on that side call us the
+
+482
+00:41:05,490 --> 00:41:08,460
+inverted City I mean we're in space down
+
+483
+00:41:08,460 --> 00:41:10,630
+is where your feet are right can't say
+
+484
+00:41:10,630 --> 00:41:11,910
+I've ever really thought about it and
+
+485
+00:41:11,910 --> 00:41:16,800
+maybe now isn't the best time either wow
+
+486
+00:41:16,800 --> 00:41:18,990
+I've only taken the public elevator
+
+487
+00:41:18,990 --> 00:41:19,520
+before
+
+488
+00:41:19,520 --> 00:41:22,500
+yeah I've been down this way before hell
+
+489
+00:41:22,500 --> 00:41:25,760
+of a change from topside huh
+
+490
+00:41:28,920 --> 00:41:32,220
+you hear that oh god don't tell me
+
+491
+00:41:32,220 --> 00:41:33,110
+they're in here too
+
+492
+00:41:33,110 --> 00:41:35,760
+no it's it sounds like someone's calling
+
+493
+00:41:35,760 --> 00:41:41,820
+us hey down here come on quick what the
+
+494
+00:41:41,820 --> 00:41:44,520
+hell what's going on where have you been
+
+495
+00:41:44,520 --> 00:41:47,640
+you're 15 minutes late I think you guys
+
+496
+00:41:47,640 --> 00:41:49,080
+have us confused with someone else
+
+497
+00:41:49,080 --> 00:41:51,450
+who are you waiting for us systems
+
+498
+00:41:51,450 --> 00:41:54,150
+engineer call this in a half hour ago
+
+499
+00:41:54,150 --> 00:41:56,250
+not me I was just passing through but
+
+500
+00:41:56,250 --> 00:41:58,050
+I'll take a look what's the problem
+
+501
+00:41:58,050 --> 00:41:59,820
+the graphs shutting down some idiot
+
+502
+00:41:59,820 --> 00:42:01,770
+overrode an array of fail-safes over on
+
+503
+00:42:01,770 --> 00:42:03,420
+the rock and the generators are going
+
+504
+00:42:03,420 --> 00:42:05,880
+into emergency hibernation wait
+
+505
+00:42:05,880 --> 00:42:09,180
+the gravity generators as in the actual
+
+506
+00:42:09,180 --> 00:42:11,070
+for real artificial [ __ ] gravity
+
+507
+00:42:11,070 --> 00:42:14,670
+generators yeah it's not good why isn't
+
+508
+00:42:14,670 --> 00:42:15,990
+there a whole team down here working on
+
+509
+00:42:15,990 --> 00:42:17,670
+this Hey you're looking at it there's
+
+510
+00:42:17,670 --> 00:42:19,080
+supposed to be another dozen guys here
+
+511
+00:42:19,080 --> 00:42:21,390
+but nobody else made it all right well
+
+512
+00:42:21,390 --> 00:42:22,890
+just calm down all right these
+
+513
+00:42:22,890 --> 00:42:23,580
+fail-safes
+
+514
+00:42:23,580 --> 00:42:24,870
+are they actually important to the
+
+515
+00:42:24,870 --> 00:42:26,640
+gravity can generate or operate without
+
+516
+00:42:26,640 --> 00:42:29,520
+them yeah sure but the system sees all
+
+517
+00:42:29,520 --> 00:42:31,230
+this other [ __ ] going red and thinks
+
+518
+00:42:31,230 --> 00:42:32,760
+we're shutting the sprawl down or
+
+519
+00:42:32,760 --> 00:42:33,150
+something
+
+520
+00:42:33,150 --> 00:42:35,310
+these artificial gravity and we might as
+
+521
+00:42:35,310 --> 00:42:36,180
+well shut it all down
+
+522
+00:42:36,180 --> 00:42:38,310
+can you imagine those creatures floating
+
+523
+00:42:38,310 --> 00:42:40,770
+around wherever they like I know but
+
+524
+00:42:40,770 --> 00:42:42,570
+don't panic all we actually need to do
+
+525
+00:42:42,570 --> 00:42:44,280
+is convince the graph system those fail
+
+526
+00:42:44,280 --> 00:42:46,530
+safes are back in place right I guess
+
+527
+00:42:46,530 --> 00:42:49,440
+you can do that I'll certainly do my
+
+528
+00:42:49,440 --> 00:43:00,720
+best data connection approved
+
+529
+00:43:00,720 --> 00:43:26,690
+[Music]
+
+530
+00:43:26,690 --> 00:43:29,520
+vandalism detected in ground control
+
+531
+00:43:29,520 --> 00:43:34,760
+grid CPG security has been notified
+
+532
+00:43:38,130 --> 00:43:45,010
+[Music]
+
+533
+00:43:45,010 --> 00:43:49,960
+new subroutine access granted
+
+534
+00:43:50,410 --> 00:44:02,740
+[Music]
+
+535
+00:44:06,390 --> 00:44:09,350
+new subroutine access granted
+
+536
+00:44:09,350 --> 00:44:21,740
+[Music]
+
+537
+00:44:21,740 --> 00:44:24,500
+transferring to 70
+
+538
+00:44:24,500 --> 00:44:39,880
+[Music]
+
+539
+00:44:44,810 --> 00:44:48,590
+[Music]
+
+540
+00:44:50,520 --> 00:44:55,720
+danger system compromised initiating 17
+
+541
+00:44:55,720 --> 00:44:58,500
+separation
+
+542
+00:44:58,500 --> 00:45:05,910
+[Music]
+
+543
+00:45:05,910 --> 00:45:10,630
+subroutine quarantined authorized
+
+544
+00:45:10,630 --> 00:45:13,720
+engineer access detective shutting down
+
+545
+00:45:13,720 --> 00:45:17,460
+faithful security response
+
+546
+00:45:18,090 --> 00:45:21,650
+there you go will it keep as long as
+
+547
+00:45:21,650 --> 00:45:23,850
+those fail-safes come back on soon yeah
+
+548
+00:45:23,850 --> 00:45:26,200
+we should be going got a lot of ground
+
+549
+00:45:26,200 --> 00:45:26,740
+to cover
+
+550
+00:45:26,740 --> 00:45:29,350
+thanks man is it really as crazy out
+
+551
+00:45:29,350 --> 00:45:33,330
+there as we've been hearing worse
+
+552
+00:45:33,550 --> 00:45:35,470
+flip chambers coming up check your
+
+553
+00:45:35,470 --> 00:45:36,820
+pockets and hold on to something
+
+554
+00:45:36,820 --> 00:45:42,310
+god I hate this part well you were
+
+555
+00:45:42,310 --> 00:45:43,720
+working back there did you see what
+
+556
+00:45:43,720 --> 00:45:45,310
+happened to the fail-safes was it that
+
+557
+00:45:45,310 --> 00:45:48,190
+virus you mentioned no it was deliberate
+
+558
+00:45:48,190 --> 00:45:50,200
+but done remotely from somewhere over on
+
+559
+00:45:50,200 --> 00:45:53,290
+the rock a miner that's insane
+
+560
+00:45:53,290 --> 00:45:55,780
+why would they do that more important
+
+561
+00:45:55,780 --> 00:45:57,850
+who could get away with it there's no
+
+562
+00:45:57,850 --> 00:45:58,860
+way you could pull that without
+
+563
+00:45:58,860 --> 00:46:00,310
+Authority or someone in authority
+
+564
+00:46:00,310 --> 00:46:01,480
+backing you up
+
+565
+00:46:01,480 --> 00:46:06,040
+it stinks all right where the hell is
+
+566
+00:46:06,040 --> 00:46:09,100
+everybody no idea let's just keep moving
+
+567
+00:46:09,100 --> 00:46:13,420
+okay I don't come down here much but
+
+568
+00:46:13,420 --> 00:46:16,860
+this isn't normal is it absolutely not
+
+569
+00:46:16,860 --> 00:46:19,300
+invert it's not as densely populated as
+
+570
+00:46:19,300 --> 00:46:22,480
+upright but this is crazy Weaver you
+
+571
+00:46:22,480 --> 00:46:25,820
+there [ __ ]
+
+572
+00:46:25,820 --> 00:46:31,070
+oh no inside that school CBD we're
+
+573
+00:46:31,070 --> 00:46:35,940
+coming in Christ look at this now we
+
+574
+00:46:35,940 --> 00:46:37,140
+know why they didn't get many outbreak
+
+575
+00:46:37,140 --> 00:46:38,780
+reports down here nobody left to call
+
+576
+00:46:38,780 --> 00:46:41,080
+them in
+
+577
+00:46:44,710 --> 00:46:47,240
+classrooms are empty well empty of
+
+578
+00:46:47,240 --> 00:46:52,450
+anything alive whoa hold on panic room
+
+579
+00:46:52,450 --> 00:46:58,210
+hey anybody in there this is a CPD hello
+
+580
+00:46:58,210 --> 00:47:01,580
+[ __ ] could have been tripped by mistake
+
+581
+00:47:01,580 --> 00:47:03,440
+we should leave it but what if there
+
+582
+00:47:03,440 --> 00:47:05,660
+really is someone in there then they're
+
+583
+00:47:05,660 --> 00:47:07,010
+a hell of a lot safer than they would be
+
+584
+00:47:07,010 --> 00:47:09,560
+out here and what if they need medical
+
+585
+00:47:09,560 --> 00:47:12,500
+attention what if it's just kids with no
+
+586
+00:47:12,500 --> 00:47:14,810
+adults we can't just leave them and if
+
+587
+00:47:14,810 --> 00:47:16,250
+it's empty we can just reseal it
+
+588
+00:47:16,250 --> 00:47:20,810
+afterwards right all right but I say
+
+589
+00:47:20,810 --> 00:47:23,470
+this is a bad idea
+
+590
+00:47:26,410 --> 00:47:28,180
+[Music]
+
+591
+00:47:28,180 --> 00:47:32,410
+link initiated
+
+592
+00:47:54,680 --> 00:47:59,870
+[Music]
+
+593
+00:48:28,290 --> 00:48:33,960
+alert unauthorized access in progress
+
+594
+00:49:56,770 --> 00:50:00,070
+detective in primary control group CPG
+
+595
+00:50:00,070 --> 00:50:02,640
+security
+
+596
+00:50:56,000 --> 00:50:59,390
+in control
+
+597
+00:51:41,570 --> 00:51:46,260
+[Music]
+
+598
+00:51:57,570 --> 00:52:00,840
+system shutdown
+
+599
+00:52:01,960 --> 00:52:06,380
+[Music]
+
+600
+00:52:48,890 --> 00:52:52,100
+[Music]
+
+601
+00:53:00,820 --> 00:53:02,670
+[Music]
+
+602
+00:53:02,670 --> 00:53:06,990
+hacking attempt detected
+
+603
+00:53:15,450 --> 00:53:18,580
+[Music]
+
+604
+00:53:24,830 --> 00:53:28,770
+[Music]
+
+605
+00:53:32,810 --> 00:53:35,810
+system
+
+606
+00:55:55,320 --> 00:55:58,320
+No
+
+607
+00:56:49,930 --> 00:56:54,020
+critical damage detective
+
+608
+00:57:18,590 --> 00:57:21,590
+60%
+
+609
+00:57:26,410 --> 00:57:32,260
+[Music]
+
+610
+00:57:32,260 --> 00:57:36,350
+hello anyone in there it's okay
+
+611
+00:57:36,350 --> 00:57:45,170
+the coast is clear I don't even want to
+
+612
+00:57:45,170 --> 00:57:49,360
+look oh god Franco it's
+
+613
+00:57:49,360 --> 00:57:55,060
+there were dozens of kids in here yeah
+
+614
+00:57:55,060 --> 00:57:57,330
+we were wearing the inverted city
+
+615
+00:57:57,330 --> 00:58:00,010
+receptions pretty bad how's it going
+
+616
+00:58:00,010 --> 00:58:02,350
+down there well we thought it would be
+
+617
+00:58:02,350 --> 00:58:05,650
+safer it's not if you were wondering
+
+618
+00:58:05,650 --> 00:58:09,690
+we just found a school full of corpses
+
+619
+00:58:15,180 --> 00:58:17,590
+Weaver these people didn't even know
+
+620
+00:58:17,590 --> 00:58:18,400
+what hit them
+
+621
+00:58:18,400 --> 00:58:26,050
+we've got to warn people not a late for
+
+622
+00:58:26,050 --> 00:58:40,200
+that Weaver detected tolerances exceeded
+
+623
+00:58:40,200 --> 00:58:44,220
+explosion risk level high
+
+624
+00:58:47,060 --> 00:58:50,110
+[Music]
+
+625
+00:58:50,780 --> 00:58:54,500
+power failing
+
+626
+00:58:54,840 --> 00:59:09,880
+[Music]
+
+627
+00:59:17,160 --> 00:59:21,880
+[Music]
+
+628
+00:59:21,880 --> 00:59:25,020
+power failing
+
+629
+00:59:28,690 --> 00:59:32,380
+[Music]
+
+630
+00:59:42,370 --> 00:59:47,990
+[Music]
+
+631
+00:59:53,610 --> 00:59:56,980
+energy instability different rivalry
+
+632
+00:59:56,980 --> 00:59:59,580
+hybrid
+
+633
+01:00:05,480 --> 01:00:11,130
+[Music]
+
+634
+01:00:11,130 --> 01:00:14,780
+and instability detect this is my
+
+635
+01:00:14,780 --> 01:00:17,290
+rebound
+
+636
+01:00:17,550 --> 01:00:22,070
+[Music]
+
+637
+01:00:28,830 --> 01:00:33,080
+it's abnormal panel operation detective
+
+638
+01:00:33,080 --> 01:00:36,280
+tolerances exceeded explosion risk level
+
+639
+01:00:36,280 --> 01:00:38,760
+hi
+
+640
+01:00:41,660 --> 01:00:45,560
+[Music]
+
+641
+01:00:52,420 --> 01:00:53,510
+[Music]
+
+642
+01:00:53,510 --> 01:00:57,080
+access detected shutting down faithful
+
+643
+01:00:57,080 --> 01:01:00,100
+security response
+
+644
+01:01:01,100 --> 01:01:03,730
+let's get out of here after all this I
+
+645
+01:01:03,730 --> 01:01:05,310
+just want to get off this rock as soon
+
+646
+01:01:05,310 --> 01:01:08,530
+as possible no argument here there's
+
+647
+01:01:08,530 --> 01:01:10,080
+probably a tram station nearby to serve
+
+648
+01:01:10,080 --> 01:01:11,840
+the school
+
+649
+01:01:11,840 --> 01:01:14,500
+there
+
+650
+01:01:17,530 --> 01:01:20,720
+[Music]
+
+651
+01:01:20,930 --> 01:01:23,990
+what was that nothing an appointment
+
+652
+01:01:23,990 --> 01:01:27,610
+reminder forget the tram they've been
+
+653
+01:01:27,610 --> 01:01:30,070
+nothing but trouble today what choice do
+
+654
+01:01:30,070 --> 01:01:31,840
+we have if we're trying to get to the
+
+655
+01:01:31,840 --> 01:01:33,260
+hospital as soon as possible
+
+656
+01:01:33,260 --> 01:01:36,230
+maintenance vents and the last time we
+
+657
+01:01:36,230 --> 01:01:37,970
+did that we got lost and ended up at the
+
+658
+01:01:37,970 --> 01:01:41,180
+church [ __ ] or maybe we don't have much
+
+659
+01:01:41,180 --> 01:01:59,180
+choice in a maintenance vent under
+
+660
+01:01:59,180 --> 01:02:02,110
+topside somewhere around sector 18 get
+
+661
+01:02:02,110 --> 01:02:07,550
+your ass up to 19 here damn thing we're
+
+662
+01:02:07,550 --> 01:02:09,470
+a little busy right now Weaver I don't
+
+663
+01:02:09,470 --> 01:02:13,280
+care if you're on fire get Oh did you
+
+664
+01:02:13,280 --> 01:02:16,810
+cut him off yeah [ __ ] alright stop
+
+665
+01:02:16,810 --> 01:02:19,460
+stop right there what's gotten into you
+
+666
+01:02:19,460 --> 01:02:21,230
+since we left that school you've been
+
+667
+01:02:21,230 --> 01:02:24,740
+acting real weird Sara don't no sulking
+
+668
+01:02:24,740 --> 01:02:27,380
+around disobeying orders and just what
+
+669
+01:02:27,380 --> 01:02:28,640
+are those messages you keep getting
+
+670
+01:02:28,640 --> 01:02:30,790
+don't lie to me Franco I've known you
+
+671
+01:02:30,790 --> 01:02:32,910
+too long
+
+672
+01:02:32,910 --> 01:02:36,360
+fine whatever well I'm going to go help
+
+673
+01:02:36,360 --> 01:02:40,160
+you can come or not just show me the way
+
+674
+01:02:40,160 --> 01:02:42,360
+okay okay you're right
+
+675
+01:02:42,360 --> 01:02:45,510
+let me check we can get there from the
+
+676
+01:02:45,510 --> 01:02:49,010
+next hatch then walk then let's do it
+
+677
+01:02:49,010 --> 01:02:58,740
+there's the hatch data connection
+
+678
+01:02:58,740 --> 01:03:01,610
+approved
+
+679
+01:03:09,470 --> 01:03:12,980
+[Music]
+
+680
+01:03:17,120 --> 01:03:27,050
+[Music]
+
+681
+01:03:27,440 --> 01:03:30,650
+vandalism country in flight control grid
+
+682
+01:03:30,650 --> 01:03:35,660
+CPG security has been notified
+
+683
+01:03:38,020 --> 01:03:53,570
+[Music]
+
+684
+01:03:55,790 --> 01:04:00,150
+[Music]
+
+685
+01:04:03,380 --> 01:04:03,650
+[Music]
+
+686
+01:04:03,650 --> 01:04:10,090
+[Applause]
+
+687
+01:04:24,360 --> 01:04:27,510
+[Music]
+
+688
+01:04:29,830 --> 01:04:32,880
+[Applause]
+
+689
+01:04:33,930 --> 01:04:35,750
+mr. integrity
+
+690
+01:04:35,750 --> 01:04:40,110
+[Applause]
+
+691
+01:04:40,330 --> 01:04:41,790
+[Music]
+
+692
+01:04:41,790 --> 01:04:49,690
+[Applause]
+
+693
+01:04:59,280 --> 01:05:02,910
+[Music]
+
+694
+01:05:02,910 --> 01:05:06,260
+[Applause]
+
+695
+01:05:22,880 --> 01:05:28,340
+[Applause]
+
+696
+01:05:34,040 --> 01:05:37,130
+[Music]
+
+697
+01:05:41,690 --> 01:05:45,530
+subroutine quarantined
+
+698
+01:05:48,680 --> 01:05:51,680
+Bronte
+
+699
+01:05:54,730 --> 01:05:56,800
+after you
+
+700
+01:05:56,800 --> 01:05:58,970
+all right now which way to the next turn
+
+701
+01:05:58,970 --> 01:06:02,370
+[Music]
+
+702
+01:06:02,370 --> 01:06:07,810
+Franco I'm so sorry Sara
+
+703
+01:06:07,810 --> 01:06:11,170
+but I can't waste any more time it's too
+
+704
+01:06:11,170 --> 01:06:13,650
+important
+
+705
+01:06:15,410 --> 01:06:18,530
+[Music]
+
+706
+01:06:19,960 --> 01:06:28,170
+maybe he'll understand in the next life
+
+707
+01:06:28,170 --> 01:06:37,320
+[Music]
+
+708
+01:06:53,000 --> 01:06:56,680
+there you are at last it feels like my
+
+709
+01:06:56,680 --> 01:06:58,080
+whole life has been leading here you
+
+710
+01:06:58,080 --> 01:07:01,860
+know the things I've had to sacrifice
+
+711
+01:07:01,860 --> 01:07:05,160
+people have had to leave behind all for
+
+712
+01:07:05,160 --> 01:07:07,950
+this moment so let's get you out of
+
+713
+01:07:07,950 --> 01:07:19,730
+there Stacy connection approved
+
+714
+01:07:20,150 --> 01:07:34,740
+[Music]
+
+715
+01:07:34,740 --> 01:07:53,420
+control routine danger system
+
+716
+01:07:53,420 --> 01:07:56,350
+compromised initiating subroutine
+
+717
+01:07:56,350 --> 01:07:59,170
+separation
+
+718
+01:08:04,460 --> 01:08:06,420
+[Music]
+
+719
+01:08:06,420 --> 01:08:10,230
+subroutine quarantined
+
+720
+01:08:25,750 --> 01:08:26,890
+[Music]
+
+721
+01:08:26,890 --> 01:08:28,390
+mr. Drake's
+
+722
+01:08:28,390 --> 01:08:31,270
+now approaching optical subsystems
+
+723
+01:08:31,270 --> 01:08:34,270
+initiating
+
+724
+01:08:44,930 --> 01:08:46,770
+[Music]
+
+725
+01:08:46,770 --> 01:08:50,940
+countermeasure initiated
+
+726
+01:08:56,420 --> 01:09:05,100
+[Music]
+
+727
+01:09:05,100 --> 01:09:08,250
+[Applause]
+
+728
+01:09:14,790 --> 01:09:16,480
+[Music]
+
+729
+01:09:16,480 --> 01:09:19,590
+tracking unauthorized system access
+
+730
+01:09:19,590 --> 01:09:21,540
+[Music]
+
+731
+01:09:21,540 --> 01:09:23,950
+granted
+
+732
+01:09:23,950 --> 01:09:30,630
+[Music]
+
+733
+01:09:30,850 --> 01:09:35,080
+link initiated
+
+734
+01:09:37,170 --> 01:09:56,530
+[Music]
+
+735
+01:10:00,910 --> 01:10:05,210
+threat level critical isolating control
+
+736
+01:10:05,210 --> 01:10:07,690
+system
+
+737
+01:11:16,850 --> 01:11:21,980
+potential improvements there
+
+738
+01:14:03,120 --> 01:14:06,120
+taeseop
+
+739
+01:14:11,590 --> 01:14:14,730
+[Music]
+
+740
+01:14:15,260 --> 01:14:18,960
+panel operation is offline please advise
+
+741
+01:14:18,960 --> 01:14:48,980
+station maintenance energy instability
+
+742
+01:14:48,980 --> 01:14:53,150
+detected in primary power grid
+
+743
+01:14:53,550 --> 01:14:56,600
+[Music]
+
+744
+01:15:02,680 --> 01:15:06,490
+energy instability
+
+745
+01:15:23,080 --> 01:15:33,060
+[Music]
+
+746
+01:15:37,240 --> 01:15:40,370
+[Music]
+
+747
+01:15:47,800 --> 01:15:50,950
+[Music]
+
+748
+01:15:54,150 --> 01:15:56,910
+damage directed
+
+749
+01:15:56,910 --> 01:16:02,930
+[Music]
+
+750
+01:16:05,950 --> 01:16:12,020
+[Music]
+
+751
+01:16:25,840 --> 01:16:29,970
+[Music]
+
+752
+01:16:30,540 --> 01:16:33,850
+the energy instability detected in
+
+753
+01:16:33,850 --> 01:16:36,960
+primary power grid
+
+754
+01:16:42,090 --> 01:16:50,220
+[Music]
+
+755
+01:16:57,440 --> 01:17:01,380
+Latian radiation high voltages ensure
+
+756
+01:17:01,380 --> 01:17:03,510
+proper safety gear is used with your
+
+757
+01:17:03,510 --> 01:17:06,980
+conforming panel maintenance
+
+758
+01:17:15,930 --> 01:17:19,210
+energy instability detected in fiery
+
+759
+01:17:19,210 --> 01:17:21,900
+Alfred
+
+760
+01:17:36,730 --> 01:17:40,570
+energy instability
+
+761
+01:17:41,480 --> 01:17:45,290
+[Music]
+
+762
+01:17:56,760 --> 01:18:01,620
+instability detected in primary
+
+763
+01:18:02,470 --> 01:18:12,460
+[Music]
+
+764
+01:18:12,460 --> 01:18:18,160
+it's locked out in three two one
+
+765
+01:18:23,100 --> 01:18:26,290
+[Music]
+
+766
+01:18:26,650 --> 01:19:01,580
+error in system operations instability
+
+767
+01:19:01,580 --> 01:19:05,220
+detected in primary power grid
+
+768
+01:19:05,220 --> 01:19:08,280
+[Music]
+
+769
+01:19:18,030 --> 01:19:20,370
+[Music]
+
+770
+01:19:20,370 --> 01:19:23,380
+please contact
+
+771
+01:19:23,380 --> 01:19:26,430
+[Music]
+
+772
+01:19:35,290 --> 01:19:44,430
+[Music]
+
+773
+01:19:49,500 --> 01:19:52,630
+[Music]
+
+774
+01:19:54,270 --> 01:19:57,430
+instability detected a primary power
+
+775
+01:19:57,430 --> 01:19:59,760
+grid
+
+776
+01:20:15,700 --> 01:20:18,810
+[Music]
+
+777
+01:20:19,770 --> 01:20:23,340
+I'm stable
+
+778
+01:20:24,590 --> 01:20:28,100
+[Music]
+
+779
+01:20:28,540 --> 01:20:33,070
+SATA connection approved
+
+780
+01:20:33,270 --> 01:20:43,560
+[Music]
+
+781
+01:20:50,140 --> 01:20:53,770
+[Music]
+
+782
+01:20:53,770 --> 01:20:58,610
+danger sister compromised initiating sub
+
+783
+01:20:58,610 --> 01:21:15,770
+routine operation 15 security
+
+784
+01:21:15,770 --> 01:21:17,840
+countermeasures to level 2
+
+785
+01:21:17,840 --> 01:21:20,910
+[Music]
+
+786
+01:21:22,970 --> 01:21:42,970
+[Music]
+
+787
+01:21:43,980 --> 01:21:48,030
+sub-routine quarantined
+
+788
+01:22:02,540 --> 01:22:05,270
+transferring to subroutine
+
+789
+01:22:05,270 --> 01:22:08,690
+[Music]
+
+790
+01:22:11,680 --> 01:22:29,410
+[Music]
+
+791
+01:22:32,550 --> 01:22:40,310
+[Music]
+
+792
+01:22:40,400 --> 01:22:43,400
+control
+
+793
+01:22:44,420 --> 01:22:47,470
+[Music]
+
+794
+01:23:10,560 --> 01:23:14,110
+unauthorized access of CPD systems is it
+
+795
+01:23:14,110 --> 01:23:16,360
+any wonder your location is being
+
+796
+01:23:16,360 --> 01:23:21,150
+addressed and station security elected
+
+797
+01:23:28,200 --> 01:23:32,040
+subroutine quarantined
+
+798
+01:23:32,420 --> 01:23:35,170
+granted
+
+799
+01:23:39,710 --> 01:23:43,710
+and that's it
+
+800
+01:23:59,040 --> 01:24:14,410
+[Music]

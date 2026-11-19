@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x36E58",
+  "secondary_entry": "0x36498",
+  "end": "0x37F44",
+  "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+  "code_sha256": "adc74f0477ca0bdd0b1199b8519b1fbb8853a1066ed982be37a9ae22dfd81566",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": [
+    "0x32E70"
+  ],
+  "interpreted_call_targets": [
+    "0x37DB0"
+  ],
+  "evidence": "Private full composition candidate after explicit interpreted-stub fix: native 0x33348, 0x36498 and 0x36E58; keep channel-bearing 0x37DB0 live with an explicit return boundary.",
+  "code_start": "0x33348"
+}

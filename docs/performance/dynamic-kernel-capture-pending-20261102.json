@@ -1,0 +1,81 @@
+{
+  "scope": "Actual native reference interpreter kernel entry and return captured during startup of an isolated second-win resume. This is input/output evidence, NOT a completed CPU oracle or an optimized native gameplay result.",
+  "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\dynamic-kernel-native-03",
+  "before": {
+    "phase": "entry",
+    "image": 2,
+    "entry": 222360,
+    "pc": 222360,
+    "r0": 226048,
+    "r1": 261184,
+    "status": 1,
+    "host_depth": 0,
+    "int_enable": 0,
+    "event_status": 0,
+    "event_mask": 0,
+    "srr0": 0,
+    "stop_code": 0,
+    "drain_ret_pc": 0,
+    "trampoline_pending": 0,
+    "ls_bytes": 262144,
+    "gpr_format": "host u128[128]",
+    "guest_state_modified": false
+  },
+  "after": {
+    "phase": "return",
+    "image": 2,
+    "entry": 222360,
+    "pc": 226048,
+    "r0": 226048,
+    "r1": 261184,
+    "status": 1,
+    "host_depth": 0,
+    "int_enable": 0,
+    "event_status": 0,
+    "event_mask": 0,
+    "srr0": 0,
+    "stop_code": 0,
+    "drain_ret_pc": 0,
+    "trampoline_pending": 1,
+    "ls_bytes": 262144,
+    "gpr_format": "host u128[128]",
+    "guest_state_modified": false
+  },
+  "files": {
+    ".json": {
+      "bytes": 292,
+      "sha256": "48c7f945de93931f4051c4b59a1918026553cb5d7595e4333946ca6938fe9764"
+    },
+    ".ls.bin": {
+      "bytes": 262144,
+      "sha256": "b5e91d63c0a6243238787d615ee25a274dc8d805199fd8db66db4626c8c5550f"
+    },
+    ".gpr.bin": {
+      "bytes": 2048,
+      "sha256": "4004bcdb79f095fe59197dc0647264ad9054fc1ab46adb7249d2f180fad90a83"
+    },
+    ".after.json": {
+      "bytes": 293,
+      "sha256": "31a7bf5ef5b6ee109644ccbe09b45feeacbd14a1ca8c04db7b7803bbea50bde3"
+    },
+    ".after.ls.bin": {
+      "bytes": 262144,
+      "sha256": "951a6a6faa5c1e6675da88566248d66d59c91d723242c9cdfd04f68d26ca6a21"
+    },
+    ".after.gpr.bin": {
+      "bytes": 2048,
+      "sha256": "e2c9b5c9f8a7995dde4a76bc1e168138fc2a809d840a61b7dee75916e6475409"
+    }
+  },
+  "code_unchanged_and_matches_manifest": true,
+  "compiled_mode_enabled": false,
+  "cpu_replay_executed": false,
+  "cpu_oracle_pending": true,
+  "next_command": "scripts/replay-dynamic-kernel.ps1 -Capture artifacts/dynamic-kernel-native-03 -Generated port/ds-ignition/build-release-probe/generated_dynamic_kernel -OutputDirectory artifacts/dynamic-kernel-native-oracle-01 -SpuVbmi",
+  "known_work_remaining": [
+    "Run both strict CPU reference and compiled comparisons; never skip DMA",
+    "Review the unlifted external callee 33348 and its bounded-return stub if compiled replay differs",
+    "Kernel mode acknowledgement can time out while the game is paused: queue mode, resume, then wait for the native acknowledgement",
+    "Do not enable compiled mode 2 until the oracle passes"
+  ]
+}

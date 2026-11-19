@@ -1,0 +1,30 @@
+{
+  "kind": "private SPURS context heap reuse candidate",
+  "date": "2026-11-08",
+  "executable": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-v26/DSIgnitionProbe.exe",
+  "executable_sha256": "fccace5de638bd7bbeeb4bde6f56cc083babdef6da54118560346a93a81a0187",
+  "pdb_sha256": "b9b9837b31dc6bc32ea0c34f429641936e9d22c5cd93d338bb134c8ed404b4a4",
+  "formal_v5_sha256": "3f4e9ac7679420568f357b4592fbe9b7c670a952f318049ebd736ef1edbf0153",
+  "formal_entry_untouched": true,
+  "build_flags": {
+    "PORT_SPURS_JOB_CONTEXT_REUSE": "ON",
+    "PORT_SPURS_JOB_DIRECT_STAGE": "ON",
+    "PORT_SPU_X86_FLOAT_RZ_FORCE": "ON"
+  },
+  "correctness": {
+    "job_stack_snapshot": "37 passed, 0 failed, including reentrant heap fallback",
+    "dynamic_kernel_oracle": "0 GPR/LS/control differences",
+    "gameplay_smoke": "hack_1_1.hack, 4 captures, normal exit",
+    "direct_stage_runtime_bits_smoke": "PASS with DSIGN_GEOMETRY_LEAF=180"
+  },
+  "assembly": {
+    "spu_run_spurs_job_stack_frame": "0x988",
+    "old_stack_frame": "0x423c8"
+  },
+  "performance": {
+    "ab": false,
+    "three_game_real_play": false,
+    "acceptance": false,
+    "next": "idle-machine v5/v16/v22/v24/v25/v26 real gameplay A/B with frame-gap and GPU/Present telemetry"
+  }
+}

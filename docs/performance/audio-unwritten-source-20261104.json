@@ -1,0 +1,326 @@
+{
+  "kind": "Unwritten PCM source diagnostic, not a fix",
+  "date": "2026-11-04",
+  "fixed": false,
+  "runs": [
+    {
+      "run": "source-marks",
+      "report": "artifacts\\so-audio-source-marks-20261104.json",
+      "analysis": "artifacts\\so-audio-source-marks-20261104-analysis.json",
+      "sha256": "e879fb5662f65e788f2d4fa05abc7bf8120f864b7ebcc0af7a92851e1bb5e777",
+      "marked_guest_audio_buffer": true,
+      "phases": [
+        {
+          "phase": "quiet30",
+          "exact_silence_percent": 0.0,
+          "longest_silence_ms": 0.0,
+          "interior_port0_empty_blocks": 0,
+          "interior_port0_empty_with_untouched_markers": 0
+        },
+        {
+          "phase": "dense1",
+          "exact_silence_percent": 51.205673758865245,
+          "longest_silence_ms": 42.666666666666664,
+          "interior_port0_empty_blocks": 2378,
+          "interior_port0_empty_with_untouched_markers": 2378
+        },
+        {
+          "phase": "dense2",
+          "exact_silence_percent": 48.16254416961131,
+          "longest_silence_ms": 42.666666666666664,
+          "interior_port0_empty_blocks": 2449,
+          "interior_port0_empty_with_untouched_markers": 2449
+        }
+      ],
+      "cpu_threads": []
+    },
+    {
+      "run": "producer-cpu",
+      "report": "artifacts\\so-audio-producer-cpu-20261104.json",
+      "analysis": "artifacts\\so-audio-producer-cpu-20261104-analysis.json",
+      "sha256": "cf5d8a6191b5ca952095ff72d8fcdcb828d239c42902e69154fa295971236e49",
+      "marked_guest_audio_buffer": true,
+      "phases": [
+        {
+          "phase": "quiet30",
+          "exact_silence_percent": 1.1235955056179776,
+          "longest_silence_ms": 42.666666666666664,
+          "interior_port0_empty_blocks": 0,
+          "interior_port0_empty_with_untouched_markers": 0
+        },
+        {
+          "phase": "dense1",
+          "exact_silence_percent": 66.4897381457891,
+          "longest_silence_ms": 48.0,
+          "interior_port0_empty_blocks": 2937,
+          "interior_port0_empty_with_untouched_markers": 2937
+        },
+        {
+          "phase": "dense2",
+          "exact_silence_percent": 62.94736842105263,
+          "longest_silence_ms": 48.0,
+          "interior_port0_empty_blocks": 2578,
+          "interior_port0_empty_with_untouched_markers": 2578
+        }
+      ],
+      "cpu_threads": [
+        {
+          "tid": 41236,
+          "name": "spu job",
+          "cpu_ms": 27046.875,
+          "average_cores": 0.8898443737675403
+        },
+        {
+          "tid": 29148,
+          "name": "spurs jc 0",
+          "cpu_ms": 6937.5,
+          "average_cores": 0.2282443107757296
+        },
+        {
+          "tid": 69564,
+          "name": "ppu main",
+          "cpu_ms": 3781.25,
+          "average_cores": 0.12440343064803279
+        },
+        {
+          "tid": 30996,
+          "name": "",
+          "cpu_ms": 3468.75,
+          "average_cores": 0.1141221553878648
+        },
+        {
+          "tid": 70976,
+          "name": "spu job",
+          "cpu_ms": 968.75,
+          "average_cores": 0.031871953306520796
+        },
+        {
+          "tid": 40008,
+          "name": "",
+          "cpu_ms": 781.25,
+          "average_cores": 0.025703188150419998
+        },
+        {
+          "tid": 70428,
+          "name": "",
+          "cpu_ms": 468.75,
+          "average_cores": 0.015421912890251998
+        },
+        {
+          "tid": 54212,
+          "name": "spurs kernel",
+          "cpu_ms": 203.125,
+          "average_cores": 0.006682828919109199
+        },
+        {
+          "tid": 68348,
+          "name": "audio mix",
+          "cpu_ms": 187.5,
+          "average_cores": 0.0061687651561007995
+        },
+        {
+          "tid": 42432,
+          "name": "ppu MultiStream PU Thread",
+          "cpu_ms": 187.5,
+          "average_cores": 0.0061687651561007995
+        },
+        {
+          "tid": 35504,
+          "name": "spu job",
+          "cpu_ms": 171.875,
+          "average_cores": 0.0056547013930924
+        },
+        {
+          "tid": 1520,
+          "name": "spu job",
+          "cpu_ms": 156.25,
+          "average_cores": 0.005140637630084
+        },
+        {
+          "tid": 70952,
+          "name": "spu job",
+          "cpu_ms": 156.25,
+          "average_cores": 0.005140637630084
+        },
+        {
+          "tid": 72272,
+          "name": "spu job",
+          "cpu_ms": 140.625,
+          "average_cores": 0.0046265738670756
+        },
+        {
+          "tid": 45040,
+          "name": "spurs kernel",
+          "cpu_ms": 125.0,
+          "average_cores": 0.0041125101040672
+        },
+        {
+          "tid": 38448,
+          "name": "spu job",
+          "cpu_ms": 125.0,
+          "average_cores": 0.0041125101040672
+        },
+        {
+          "tid": 71852,
+          "name": "spurs jc 1",
+          "cpu_ms": 109.375,
+          "average_cores": 0.0035984463410587996
+        },
+        {
+          "tid": 22880,
+          "name": "ppu voice thread",
+          "cpu_ms": 78.125,
+          "average_cores": 0.002570318815042
+        },
+        {
+          "tid": 40228,
+          "name": "ppu SSTJobQueue",
+          "cpu_ms": 46.875,
+          "average_cores": 0.0015421912890251999
+        },
+        {
+          "tid": 48032,
+          "name": "ppu Trophies",
+          "cpu_ms": 31.25,
+          "average_cores": 0.0010281275260168
+        },
+        {
+          "tid": 35588,
+          "name": "",
+          "cpu_ms": 31.25,
+          "average_cores": 0.0010281275260168
+        },
+        {
+          "tid": 45044,
+          "name": "",
+          "cpu_ms": 31.25,
+          "average_cores": 0.0010281275260168
+        },
+        {
+          "tid": 66784,
+          "name": "",
+          "cpu_ms": 31.25,
+          "average_cores": 0.0010281275260168
+        },
+        {
+          "tid": 71648,
+          "name": "",
+          "cpu_ms": 15.625,
+          "average_cores": 0.0005140637630084
+        },
+        {
+          "tid": 47444,
+          "name": "ppu iSAL0_OpenClose",
+          "cpu_ms": 15.625,
+          "average_cores": 0.0005140637630084
+        },
+        {
+          "tid": 44488,
+          "name": "D3D Background Thread 2",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 45128,
+          "name": "D3D Background Thread 0",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 40864,
+          "name": "spurs pm",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 70616,
+          "name": "",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 60364,
+          "name": "ppu ResourceManagerPS3_OpenThread",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 31264,
+          "name": "spurs pm",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 71144,
+          "name": "spurs pm",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 30796,
+          "name": "D3D Background Thread 1",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 71608,
+          "name": "D3D Background Thread 3",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 67788,
+          "name": "spurs pm",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 40492,
+          "name": "",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 66564,
+          "name": "ppu ResourceManagerPS3_OpenThread",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 69592,
+          "name": "",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 72532,
+          "name": "spurs pm",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 36956,
+          "name": "",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        },
+        {
+          "tid": 42972,
+          "name": "",
+          "cpu_ms": 0.0,
+          "average_cores": 0.0
+        }
+      ]
+    }
+  ],
+  "conclusions": [
+    "Observed empty consumed blocks retain all five negative-zero marks, consistent with the producer not writing those blocks before consumption.",
+    "No audio event queues are registered in this title; the original MultiStream PU thread polls the native read index (function 0x168358 / 0x17C850).",
+    "The named PPU audio thread is mostly waiting; image-2 interpreter hotspot LS0x36800 is a candidate for causal testing, not yet proven responsible for audio lateness."
+  ],
+  "limitations": [
+    "Marks change raw guest bytes in consumed audio blocks, although their numeric value remains zero. They are diagnostic-only and default off.",
+    "Snapshots of ordinary guest memory are non-atomic. Marker preservation is not an atomic completion handshake.",
+    "Producer-CPU run enables interpreter statistics and poll diagnostics, which perturb timing; do not use its silence rate as an uninstrumented performance result."
+  ]
+}

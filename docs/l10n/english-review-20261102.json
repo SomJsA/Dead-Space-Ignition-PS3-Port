@@ -1,0 +1,27 @@
+{
+  "workbook": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\outputs\\ignition-l10n-review-20261102\\Ignition_英文汉化校对表.xlsx",
+  "bytes": 370568,
+  "sha256": "a42a8be282ff12a6468eb03031eeb13f63e660a0874b4e9430a1b5c554d36747",
+  "native_english_text_records": 1903,
+  "machine_drafts": 1723,
+  "human_reference_rows_preserved": 708,
+  "main_rows_and_human_references_unchanged": true,
+  "native_text_roundtrip_verified": true,
+  "asset_review_roundtrip_verified": true,
+  "image_review_rows": 15,
+  "script_candidate_review_rows": 145,
+  "usrdir_files_hashed": 306,
+  "parseable_text_containers": 172,
+  "non_font_image_frames": 364,
+  "unique_crops_ocr": 338,
+  "asset_reviews_applied_to_game": false,
+  "all_visual_text_complete": false,
+  "remaining": [
+    "45 videos require baked-word audit",
+    "Worn/cropped background notes require transcription",
+    "Prove script candidate usage before resource rebuilding",
+    "Exercise all native dialogue and minigame font paths"
+  ],
+  "canonical_catalog": "artifacts/l10n-complete-text-ui-v2/verified-xlsx-import.json",
+  "asset_audit": "artifacts/l10n-asset-audit-03/review.json"
+}

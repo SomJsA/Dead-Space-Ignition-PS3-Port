@@ -1,0 +1,21 @@
+* text=auto eol=lf
+
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.zip binary
+*.pkg binary
+*.RAP binary
+*.ELF binary
+*.BIN binary
+*.vmdk binary
+*.vmem binary
+*.vmsn binary
+*.vmsd binary
+*.vmx binary
+*.vmxf binary
+*.nvram binary
+*.lib binary
+*.exe binary
+

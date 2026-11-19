@@ -1,0 +1,329 @@
+{
+  "state": "bounded_frozen_capture_overlap_estimate",
+  "cases": [
+    {
+      "case": "hc",
+      "packets": 8,
+      "raw_bytes": 109924,
+      "projected_shared_raw_bytes": 83492,
+      "projected_raw_reduction_percent": 24.0457043047924,
+      "overlap_source_bytes": 25984
+    },
+    {
+      "case": "tr",
+      "packets": 8,
+      "raw_bytes": 88808,
+      "projected_shared_raw_bytes": 65784,
+      "projected_raw_reduction_percent": 25.92559228898298,
+      "overlap_source_bytes": 22768
+    },
+    {
+      "case": "so",
+      "packets": 8,
+      "raw_bytes": 30952,
+      "projected_shared_raw_bytes": 16432,
+      "projected_raw_reduction_percent": 46.91134660118894,
+      "overlap_source_bytes": 14008
+    }
+  ],
+  "draws": [
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0001.json",
+      "references": 126,
+      "spans": 5,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 12936,
+      "projected_shared_raw_bytes": 9536,
+      "source_bytes": 12272,
+      "overlap_source_bytes": 3336
+    },
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0002.json",
+      "references": 256,
+      "spans": 5,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 10552,
+      "projected_shared_raw_bytes": 7944,
+      "source_bytes": 9368,
+      "overlap_source_bytes": 2544
+    },
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0003.json",
+      "references": 240,
+      "spans": 4,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 6496,
+      "projected_shared_raw_bytes": 5832,
+      "source_bytes": 5408,
+      "overlap_source_bytes": 632
+    },
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0004.json",
+      "references": 256,
+      "spans": 5,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 13984,
+      "projected_shared_raw_bytes": 10440,
+      "source_bytes": 12800,
+      "overlap_source_bytes": 3480
+    },
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0005.json",
+      "references": 256,
+      "spans": 5,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 37216,
+      "projected_shared_raw_bytes": 27336,
+      "source_bytes": 36032,
+      "overlap_source_bytes": 9816
+    },
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0006.json",
+      "references": 123,
+      "spans": 5,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 12220,
+      "projected_shared_raw_bytes": 9012,
+      "source_bytes": 11568,
+      "overlap_source_bytes": 3144
+    },
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0007.json",
+      "references": 256,
+      "spans": 5,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 10024,
+      "projected_shared_raw_bytes": 7560,
+      "source_bytes": 8840,
+      "overlap_source_bytes": 2400
+    },
+    {
+      "case": "hc",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0008.json",
+      "references": 240,
+      "spans": 4,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 6496,
+      "projected_shared_raw_bytes": 5832,
+      "source_bytes": 5408,
+      "overlap_source_bytes": 632
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0001.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 5900,
+      "projected_shared_raw_bytes": 4508,
+      "source_bytes": 4780,
+      "overlap_source_bytes": 1360
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0002.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 5900,
+      "projected_shared_raw_bytes": 4508,
+      "source_bytes": 4780,
+      "overlap_source_bytes": 1360
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0003.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 15364,
+      "projected_shared_raw_bytes": 11268,
+      "source_bytes": 14244,
+      "overlap_source_bytes": 4064
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0004.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 11108,
+      "projected_shared_raw_bytes": 8228,
+      "source_bytes": 9988,
+      "overlap_source_bytes": 2848
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0005.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 8308,
+      "projected_shared_raw_bytes": 6228,
+      "source_bytes": 7188,
+      "overlap_source_bytes": 2048
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0006.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 7804,
+      "projected_shared_raw_bytes": 5868,
+      "source_bytes": 6684,
+      "overlap_source_bytes": 1904
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0007.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 22924,
+      "projected_shared_raw_bytes": 16668,
+      "source_bytes": 21804,
+      "overlap_source_bytes": 6224
+    },
+    {
+      "case": "tr",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0008.json",
+      "references": 256,
+      "spans": 3,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 11500,
+      "projected_shared_raw_bytes": 8508,
+      "source_bytes": 10380,
+      "overlap_source_bytes": 2960
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0001.json",
+      "references": 120,
+      "spans": 4,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 2600,
+      "projected_shared_raw_bytes": 1552,
+      "source_bytes": 1992,
+      "overlap_source_bytes": 984
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0002.json",
+      "references": 120,
+      "spans": 4,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 2600,
+      "projected_shared_raw_bytes": 1552,
+      "source_bytes": 1992,
+      "overlap_source_bytes": 984
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0003.json",
+      "references": 120,
+      "spans": 4,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 2600,
+      "projected_shared_raw_bytes": 1552,
+      "source_bytes": 1992,
+      "overlap_source_bytes": 984
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0004.json",
+      "references": 120,
+      "spans": 4,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 2600,
+      "projected_shared_raw_bytes": 1552,
+      "source_bytes": 1992,
+      "overlap_source_bytes": 984
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0005.json",
+      "references": 120,
+      "spans": 4,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 2600,
+      "projected_shared_raw_bytes": 1552,
+      "source_bytes": 1992,
+      "overlap_source_bytes": 984
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0006.json",
+      "references": 120,
+      "spans": 4,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 2600,
+      "projected_shared_raw_bytes": 1552,
+      "source_bytes": 1992,
+      "overlap_source_bytes": 984
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0007.json",
+      "references": 120,
+      "spans": 4,
+      "aligned_overlap_groups": 2,
+      "raw_bytes": 2600,
+      "projected_shared_raw_bytes": 1552,
+      "source_bytes": 1992,
+      "overlap_source_bytes": 984
+    },
+    {
+      "case": "so",
+      "metadata": "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0008.json",
+      "references": 111,
+      "spans": 5,
+      "aligned_overlap_groups": 3,
+      "raw_bytes": 12752,
+      "projected_shared_raw_bytes": 5568,
+      "source_bytes": 12148,
+      "overlap_source_bytes": 7120
+    }
+  ],
+  "metadata_sha256": {
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0001.json": "9e8270d2b2ef62e99a69a72f8178fd101303519b7412fc80c52db6f2131d1e7e",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0002.json": "677ad765009fdf29377c3dfe0d8abe7ab807255bf88a4c141f613e0315856533",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0003.json": "7c471ea16c3a39e96e625b1b2b631ef934a3025a3d362fea503c658bf2145804",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0004.json": "d6100745476e23640d1d2755c8d557e9517b3159e219bd2f04f0ae25784c908e",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0005.json": "29f9bf8c9ce2c06d87bd6d74e4d9712596c49e18a3ae97534864149ac37c274c",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0006.json": "c6df01188c89740ffdf6ba5523d22e2a88fb372411b4bb5acaed462e6fcb2e1a",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0007.json": "cc2e3fe24fc91d4b6f5bd89314d0430c5dad9150211d8f2ce17f3b384620dcd2",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\hc-capture\\draw-0008.json": "d92b28553909be7be32f2d8fc144aeaf0ac30be2be33c6095e3ea0328a00b5b0",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0001.json": "f1a39ffdd414d2d28bc7561742bd2114b329849abaad7ff4410cda28387d2557",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0002.json": "c1195b4b399d04e39d7646e2317e1ebe185fd10c533b817b1240e88d53067a6f",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0003.json": "21193be141e24c0f7be20b0a68ba160e74af9ae66844a47a27d9d22afc2e279f",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0004.json": "ba91686bd6533ecbb166fc8bd06e4a19b10c253f27a37237f425c34b05f51134",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0005.json": "1cacf028a4a6293a1a5c51c633893af938d6b8c9d044f744372d7d7eaf4b1be5",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0006.json": "193d754e6479afe225e039498a805deb98428544223932ff702d27b0b3b790b5",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0007.json": "58f73c097e1f0b8e2bfdc8299875c6a45df69c0ca4455bc113669feff358c95f",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\tr-capture\\draw-0008.json": "6feda8fce3957630b76966733cee31f174322ab9a9da23c402bbc385a6d161b5",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0001.json": "667918508eda1d098a44ffa373e1170cb037c88772b5d19df82ad781e25c0818",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0002.json": "26e0ba58e743276ee981394888ac0136bd591ed31f285e9a3bfe5cc637cf90d2",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0003.json": "2810380f42bbb711885430f77e6d8102a940f6477a590b4046676097c11bdec0",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0004.json": "4c099ce9b18e0d90c579a1bd9b1a8c9a90c33d4da0631e1fbcbb67399ce50ce3",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0005.json": "1587289a372c54d124ea0a0d809da13527df8b2e418f26947e8165b2379e2cc1",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0006.json": "fc89c3dcf9fd20d4c3fc03935793918fea71b2b45d65a7182c137469abab3568",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0007.json": "59046d36068e949fb1fa065bee2ad6ddd69ba5933ed1c27a8ea1a12cd3d9aff4",
+    "artifacts\\performance-research\\real-draw-packet-capture-20261113-01\\so-capture\\draw-0008.json": "f1b500ab617166f98ad7f2ae02cd7065234b5df9f12c11943ba2eb3f91ef9fa1"
+  },
+  "implementation_complete": false,
+  "performance_validated": false,
+  "limitations": [
+    "Only previously captured 24 draws, not the later full HC fixed-layout session or an FPS result.",
+    "Merges require same location and source-offset modulo 4, with strict overlap; no disjoint gaps or cross-location alias assumptions.",
+    "Sharing changes raw layout and per-attribute padding contents; all padding must remain initialized/addressable and each group needs a 32-byte zero tail.",
+    "The current APIs still produce byte-identical legacy arenas. A future shared-layout API needs separate CPU/GPU correctness evidence."
+  ]
+}

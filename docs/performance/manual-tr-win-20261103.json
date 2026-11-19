@@ -1,0 +1,31 @@
+{
+  "date": "2026-11-03",
+  "kind": "User-reported Trace Route win and actual new native autosave",
+  "session_stamp": "20261103-201148-990",
+  "profile": "manual-win-20261103-201145",
+  "user_reported_win": true,
+  "scene_asset": "softwarehack/hack_1_4.hack",
+  "scene_source": "Native fs open log; no computer use or input injection",
+  "baseline_profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+  "verified_checkpoints": [
+    {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\manual-win-20261103-201145-autosave-20261103-201838-245407.zip",
+      "archive_sha256": "156c09a12283fc1c2bc6bed9fcf940d08ef5f8a8bde46a3ba00834fadab1c650",
+      "files": 4,
+      "profile_sha256": "f42680ac02b0ff26b6168fc154a1004001b606c1092ec2b526a9536962da0e27",
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    },
+    {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\manual-win-20261103-201145-user-tr-win-20261103-201858-658966.zip",
+      "archive_sha256": "4268a98d5eee03c56b13095f4a7c43051e6313d197d6b0f1dc84a1f2393e7829",
+      "files": 4,
+      "profile_sha256": "f42680ac02b0ff26b6168fc154a1004001b606c1092ec2b526a9536962da0e27",
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    }
+  ],
+  "live_matches_verified_checkpoint_at_check": true,
+  "game_left_running": true,
+  "next": "Prefer this new verified native progress for later-stage tests. Do not overwrite it with older benchmark saves or interrupt manual play."
+}

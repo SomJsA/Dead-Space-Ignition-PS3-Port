@@ -1,0 +1,22 @@
+{
+  "image": 202,
+  "entry": "0x8318",
+  "function": "spujob_21C3442AD039099A_56320_spu_func_00008318",
+  "source_sha256": "34fb31bf44351cec4a2a834b005090f21945431df2c2219a7e0a1a66d093cfbf",
+  "header_sha256": "93603d3dde16925c6802079eb67f8ce4f4ecb85088469dbd3ae6d32e3dba2c1b",
+  "function_sha256": "e2e71f55edf44e4d7de8220845a579cfc7cd8b563bcdadd0e6cf0bef16cb8510",
+  "used_registers": 78,
+  "written_registers": 78,
+  "local_type": "x86_vector",
+  "explicit_returns": 5,
+  "spu_returns": 1,
+  "capture_functions": [
+    {
+      "entry": "0x8770",
+      "function": "spujob_21C3442AD039099A_56320_spu_func_00008770",
+      "function_sha256": "cabf213c0b7dbd2f1e39912d9b267fc6e8fb59ad095a65807af4d15d3a52f805",
+      "cache_vector_registers": true
+    }
+  ],
+  "evidence": "Native playing-thread samples 101348 identified 8318/8770 as hot geometry functions. All 78 native SIMD locals passed five complete state cases on Windows and reduced the captured leaf replay from 0.185771397 to 0.147862097 seconds over 5000 calls; u128 locals were slower. Same-board native reference/local/reference means were 14.35/14.70/14.35 presents per second, so the whole-scene gain is only about 2.4%. Capture-only 8770 entry/return snapshots also replayed with zero differences in 128 GPR, full LS and nine control fields, with all external channels rejected. These experiments do not meet the 30 FPS goal."
+}

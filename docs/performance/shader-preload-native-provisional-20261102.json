@@ -1,0 +1,93 @@
+{
+  "kind": "Startup shader and PSO preload preview native evidence",
+  "executable_sha256": "d9c0221dcdcdd3785ba01b8c99bd9ed650ae93a588124b23b02d05041ae00045",
+  "frozen_build": "artifacts/shader-preload-v3-frozen-build-20261102.json",
+  "gameplay": [
+    {
+      "game": "tr",
+      "profile": "tr-stress-30-q-20261102",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-q-20261102-measurement-playing.json",
+      "report": "artifacts\\tr-stress-30-q-20261102-measurement\\report.json",
+      "report_sha256": "84d02e98391f06dc16ab96ac9a50e9fae2d7e973a9b3a4263ae02f8e53d90f32",
+      "fps_mean": 29.95,
+      "min_bucket": 28.0,
+      "gaps": [
+        {
+          "reader_elapsed": 14.663,
+          "gap_ms": 104.069,
+          "native_qpc_seconds": 286214.41167,
+          "native_elapsed": 14.582788800005801,
+          "pace_ms": 0.0,
+          "present_ms": 0.256,
+          "prior_fence_ms": 0.02,
+          "prior_title_ms": 0.0,
+          "tid": 63972,
+          "window_tid": 63972,
+          "speed": 1
+        }
+      ],
+      "preload": [
+        "[SHADER-PRELOAD] total=2114 completed=2114 shaders=200 psos=210 skipped=1704 cancelled=0 milliseconds=7029.795 objects=410"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=116 shader_miss=200 shader_compile=200 pso_hit=135 pso_miss=0 pso_retry=0 invalid=0 writes=200 shader_ram=116 pso_ram=135",
+      "profile_unchanged": null,
+      "outcome": "Native course interval measured; stress input and requested samplers completed"
+    },
+    {
+      "game": "so",
+      "profile": "so-stress-30-e-20261102",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-e-20261102-measurement-playing.json",
+      "report": "artifacts\\so-stress-30-e-20261102-measurement\\report.json",
+      "report_sha256": "42802e48ddc46f2475dad6d2eaa97c481d07c710ce98500b534d21d6d791806a",
+      "fps_mean": 30.0,
+      "min_bucket": 30.0,
+      "gaps": [],
+      "preload": [
+        "[SHADER-PRELOAD] total=2934 completed=2934 shaders=200 psos=210 skipped=2524 cancelled=0 milliseconds=2229.244 objects=410"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=208 shader_miss=0 shader_compile=0 pso_hit=71 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=64 pso_ram=71",
+      "profile_unchanged": null,
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window"
+    },
+    {
+      "game": "hc",
+      "profile": "hc-stress-30-d-20261102",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-d-20261102-measurement-playing.json",
+      "report": "artifacts\\hc-stress-30-d-20261102-measurement\\report.json",
+      "report_sha256": "72a67311542539f9fc708ab1b03f2b311f0fad96b8f13ca5e71d31318a4d5b39",
+      "fps_mean": 29.927999999999997,
+      "min_bucket": 28.0,
+      "gaps": [
+        {
+          "reader_elapsed": 19.486,
+          "gap_ms": 90.041,
+          "native_qpc_seconds": 286427.286204,
+          "native_elapsed": 19.276597700023558,
+          "pace_ms": 0.0,
+          "present_ms": 0.44,
+          "prior_fence_ms": 0.017,
+          "prior_title_ms": 0.0,
+          "tid": 65052,
+          "window_tid": 65052,
+          "speed": 1
+        }
+      ],
+      "preload": [
+        "[SHADER-PRELOAD] total=2934 completed=2934 shaders=200 psos=210 skipped=2524 cancelled=0 milliseconds=2450.184 objects=410"
+      ],
+      "cache_final": "[RSX-CACHE] shader_hit=237 shader_miss=0 shader_compile=0 pso_hit=108 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=93 pso_ram=108",
+      "profile_unchanged": null,
+      "outcome": "Planned native layout, running rotation and paused states verified around measured window"
+    }
+  ],
+  "shader_oracle": "artifacts/shader-preload-real-compiler-oracle-20261102.json",
+  "seed": "artifacts/shader-preload-current-seed-20261102/manifest.json",
+  "native_tests": "artifacts/shader-preload-native-tests-20261102-v8-driver.log",
+  "ui_font": "Swei Shear Sans CJK SC; private font loaded and actual GetTextFace verified; windowed progress with message pumping",
+  "limits": [
+    "Not a complete-game cache; 200 observed shader and210 pipeline recipes.",
+    "TR104.069ms and HC90.041ms gaps remain. Warmed guest-shader and guest-PSO paths had zero new creations, but other code paths and host effects remain to be traced.",
+    "Original174.526ms hitch root cause remains unresolved.",
+    "Foreground/manual visual acceptance pending; no Computer Use or inline images."
+  ]
+}

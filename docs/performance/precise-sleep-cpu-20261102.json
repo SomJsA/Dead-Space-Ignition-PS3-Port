@@ -1,0 +1,26 @@
+{
+  "scope": "CPU clock and actual Windows wait correctness, no native FPS claim.",
+  "feature": "Opt-in high-resolution per-fiber/thread waitable timers with FLS handle cleanup and original fallback. Guest time and minimum wait duration unchanged; short waits can oversleep more than the original busy loop.",
+  "windows": [
+    "Default and precise builds passed",
+    "Concurrent monotonic readers during 10000 speed changes",
+    "0/1/100/1000/10000/30000us waits at 1x/2x/4x meet minimum guest duration",
+    "In-flight rate changes observed, max individual host wait 10ms",
+    "32 exiting worker threads release their timer handles: 92 -> 92",
+    "512 x 100us standalone trial: original wall51.742ms CPU46.875ms, precise wall295.206ms CPU0ms (CPU quantized by Windows)"
+  ],
+  "gcc": [
+    "PASS deterministic clock continuity",
+    "PASS concurrent reads and in-flight scale changes",
+    "PASS actual timer syscall events: 5 at1x, 21 at4x, 20000us timestamps"
+  ],
+  "default_enabled": false,
+  "hashes": {
+    "tools/ps3recomp/runtime/platform/guest_clock.c": "160d8e97bb9f013a65d4d516c0f12bb68b4249efaffa3bca7a9351365cd30e41",
+    "tools/ps3recomp/runtime/platform/guest_clock.h": "03038db2f5991f11e6cc11547a68296dadc01d735a827e897a2c5c11868c53fc",
+    "tools/ps3recomp/runtime/platform/tests/test_guest_clock_windows.c": "94c44d81292413a0338e893df94134f2242529f1cfbf17498d463fbb9a8376ec",
+    "artifacts/guest-clock-windows-02/default-run.log": "fb6db08d26acf367f8aea258e23124ca1d117e00f62f53117cd2efbcbef7ecac",
+    "artifacts/guest-clock-windows-02/precise-run.log": "d5fcb7e181ef20cf5fec453d5a0448805df4d65f36a430b542732c37e3be5575",
+    "artifacts/guest-clock-gcc-20261102.log": "816c606958c19578f1efccaf69c8bd3983dd8da383582150aefdd98d2831c9a5"
+  }
+}

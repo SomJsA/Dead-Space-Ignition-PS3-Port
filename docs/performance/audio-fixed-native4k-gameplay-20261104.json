@@ -1,0 +1,144 @@
+{
+  "kind": "Native 4K guarded kernel candidate gameplay verification",
+  "date": "2026-11-04",
+  "executable_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c",
+  "spu_lookup_address_filter": 1,
+  "sdk_commit": "e9bac23",
+  "native_resolution": {
+    "base_width": 1280,
+    "base_height": 720,
+    "width": 3840,
+    "height": 2160,
+    "max_scale": 3,
+    "executable_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c",
+    "geometry_rasterization": true,
+    "screen_passes_scaled": true,
+    "luminance_and_scratch_preserved": true
+  },
+  "gameplay": [
+    {
+      "game": "tr",
+      "measurement": "artifacts\\tr-stress-60-af-20261104-measurement-playing.json",
+      "native_check_report": "artifacts/tr-stress-60-af-20261104-measurement/report.json",
+      "outcome": "Native course interval measured; stress input and requested samplers completed",
+      "mean": 53.7,
+      "median": 58.0,
+      "minimum_one_second": 33.0,
+      "max": 60.0,
+      "intervals_over_50ms": 0,
+      "native_frames": [
+        {
+          "phase": "begin",
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261104-223338-645\\frame_1001\\backbuffer.bmp",
+          "sha256": "c6ce6b8c4b847066002a0208e2c375a22f749abc0981b126f14548a3e72f2468",
+          "dimensions": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "phase": "end",
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261104-223338-645\\frame_1002\\backbuffer.bmp",
+          "sha256": "8caeb88157f4a1845027d74b9d9f71912caf767105130696ac39efd77026d20e",
+          "dimensions": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "scene_verified": true,
+      "window_roundtrip_test": false
+    },
+    {
+      "game": "hc",
+      "measurement": "artifacts\\hc-stress-60-af-20261104-measurement-playing.json",
+      "native_check_report": "artifacts/hc-stress-60-af-20261104-measurement/report.json",
+      "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "mean": 27.278,
+      "median": 27.0,
+      "minimum_one_second": 26.0,
+      "max": 28.0,
+      "intervals_over_50ms": 0,
+      "native_frames": [
+        {
+          "phase": "begin",
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261104-223510-593\\frame_1001\\backbuffer.bmp",
+          "sha256": "f5ff9cacb86c7283b4314e26b017c98bc569578f957c0c948dfeaa02149a5c7e",
+          "dimensions": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "phase": "end",
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261104-223510-593\\frame_1002\\backbuffer.bmp",
+          "sha256": "fccfb34eba58fdcf9be5d7a34f91cd4d7fe9dea0f4107ee77c677917af38487e",
+          "dimensions": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "scene_verified": true,
+      "window_roundtrip_test": false
+    },
+    {
+      "game": "so",
+      "measurement": "artifacts\\so-stress-60-af-20261104-measurement-playing.json",
+      "native_check_report": "artifacts/so-stress-60-af-20261104-measurement/report.json",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "mean": 59.9,
+      "median": 60.0,
+      "minimum_one_second": 59.0,
+      "max": 60.0,
+      "intervals_over_50ms": 0,
+      "native_frames": [
+        {
+          "phase": "begin",
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261104-223657-947\\frame_1001\\backbuffer.bmp",
+          "sha256": "0f1f8ace9e101e0c66d9b2a4ec765176e9b387ab48a55ce58f70c95771944e8d",
+          "dimensions": [
+            3840,
+            2160
+          ]
+        },
+        {
+          "phase": "end",
+          "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261104-223657-947\\frame_1002\\backbuffer.bmp",
+          "sha256": "f4f802a9443c1ea407004c85a8c612dfcd56510fade9e5159be8067dd0697704",
+          "dimensions": [
+            3840,
+            2160
+          ]
+        }
+      ],
+      "scene_verified": true,
+      "window_roundtrip_test": false
+    }
+  ],
+  "hardware": {
+    "cpu": "AMD Ryzen 9 9950X",
+    "gpu": "NVIDIA GeForce RTX 4090 D",
+    "driver": "32.0.16.1714"
+  },
+  "controls": {
+    "api_version": 1,
+    "keyboard_fixture": "artifacts/pad-keyboard-mouse-test-v2-20261104.exe",
+    "tested": [
+      "default keyboard mapping",
+      "custom mapping and invalid value",
+      "mouse delta clamp/release",
+      "focus loss release",
+      "no-host isolation",
+      "hidden borderless/windowed rectangle roundtrip"
+    ]
+  },
+  "limitations": [
+    "Hidden native present rates are not visible scanout or target low-end hardware results.",
+    "20-second intervals are not a stable 60 FPS claim.",
+    "Original bitmap/video assets retain their source resolution. Mouse mode is a relative virtual left stick, not absolute board pointing.",
+    "Reproduced source gaps are absent in enabled audio test windows; user listening and long foreground play acceptance remain pending."
+  ],
+  "dynamic_kernel_mode": 2,
+  "scene_review": "Six before/after native frames reviewed in audio-fixed-native4k-scenes-20261104.jpg: active race, laser rotation and native unit combat. Hidden present rates, not foreground FPS."
+}

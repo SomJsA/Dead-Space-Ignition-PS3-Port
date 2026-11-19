@@ -1,0 +1,343 @@
+{
+  "kind": "Original research session resolution audit",
+  "source_thread": "01a1caf7-4aa0-7421-915a-2fb847596d27",
+  "sessions": [
+    {
+      "session": "artifacts\\probe-session-20261112-045002-891.json",
+      "profile": "hc-stress-120-cab-20261112",
+      "executable_sha256": "1f7535ec50633c91bd02b832820bfcc355f00a7d1d77b51a7aae7e7b0bd04b8f",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-045002-891.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-045152-659.json",
+      "profile": "hc-stress-120-cba-20261112",
+      "executable_sha256": "1f7535ec50633c91bd02b832820bfcc355f00a7d1d77b51a7aae7e7b0bd04b8f",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-045152-659.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-045714-474.json",
+      "profile": "hc-stress-120-lsa-20261112",
+      "executable_sha256": "1f7535ec50633c91bd02b832820bfcc355f00a7d1d77b51a7aae7e7b0bd04b8f",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-045714-474.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-050006-772.json",
+      "profile": "hc-stress-120-lsb-20261112",
+      "executable_sha256": "1f7535ec50633c91bd02b832820bfcc355f00a7d1d77b51a7aae7e7b0bd04b8f",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-050006-772.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-050537-862.json",
+      "profile": "hc-stress-120-lse-20261112",
+      "executable_sha256": "1f7535ec50633c91bd02b832820bfcc355f00a7d1d77b51a7aae7e7b0bd04b8f",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-050537-862.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-052228-089.json",
+      "profile": "hc-stress-120-lrk-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-052228-089.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-052418-268.json",
+      "profile": "hc-stress-120-lrl-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-052418-268.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-052938-243.json",
+      "profile": "hc-stress-120-lrn-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-052938-243.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-053128-390.json",
+      "profile": "hc-stress-120-lro-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-053128-390.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-053317-676.json",
+      "profile": "hc-stress-120-lrp-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-053317-676.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-053507-602.json",
+      "profile": "hc-stress-120-lrq-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-053507-602.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-053715-331.json",
+      "profile": "hc-stress-120-hsf-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-053715-331.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-054022-995.json",
+      "profile": "hc-stress-120-lrs-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-054022-995.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-054551-735.json",
+      "profile": "hc-stress-120-lrv-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-054551-735.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-054959-061.json",
+      "profile": "hc-stress-120-lrw-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-054959-061.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-055531-993.json",
+      "profile": "hc-stress-120-lrz-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-055531-993.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-055917-517.json",
+      "profile": "hc-stress-120-lqa-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-055917-517.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-060449-105.json",
+      "profile": "hc-stress-120-lqd-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-060449-105.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-061946-169.json",
+      "profile": "hc-stress-120-lqi-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-061946-169.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-151849-132.json",
+      "profile": "hc-stress-120-lqn-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-151849-132.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-161040-974.json",
+      "profile": "hc-stress-120-lra-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-161040-974.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-161621-561.json",
+      "profile": "hc-stress-120-lrd-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-161621-561.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-162507-791.json",
+      "profile": "hc-stress-120-lta-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-162507-791.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-163045-386.json",
+      "profile": "hc-stress-120-ltd-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-163045-386.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-163322-695.json",
+      "profile": "hc-stress-120-lte-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-163322-695.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-163902-644.json",
+      "profile": "hc-stress-120-lth-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-163902-644.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-164447-308.json",
+      "profile": "hc-stress-120-lti-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-164447-308.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    },
+    {
+      "session": "artifacts\\probe-session-20261112-165041-817.json",
+      "profile": "hc-stress-120-ltl-20261112",
+      "executable_sha256": "37e5813424ec6c347266c2a99c9c2648a2a1aa3111a1b7ccd1d9ec64cefe9591",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261112-165041-817.stderr.log",
+      "native_resolution": {
+        "width": 1280,
+        "height": 720,
+        "scale": 1,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 window=1280x720 mode=windowed geometry_rasterization=1"
+      }
+    }
+  ],
+  "limitation": "Audits only the two named EXE identities; no inference about other research binaries."
+}

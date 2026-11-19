@@ -1,0 +1,66 @@
+{
+  "scope": "CPU-only real SPURS job staging. Both WSL and Windows execute actual guest il r42,123 and snapshot real job state. Not a native performance result.",
+  "default_enabled": false,
+  "reference_implementation": "Original zeroed heap LS followed by context copy",
+  "experimental_implementation": "Stage into the zeroed context-local LS directly; retain outbound mailbox and full LS snapshot; no external IO omitted",
+  "windows_report": {
+    "concurrent_reads": 192000,
+    "combinations": [
+      {
+        "cache": 0,
+        "direct_stage": 0,
+        "hashes": {
+          ".before.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".after.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".before.regs": "fb01b301b9ce94087dbb665aae4d7a77e6746fd6a000a9f272f0857890e9416d",
+          ".after.regs": "f53d268972b3fa66e37700b0544a7a29067a5b5136049ff2ab04606b8a2c8ccc"
+        }
+      },
+      {
+        "cache": 1,
+        "direct_stage": 0,
+        "hashes": {
+          ".before.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".after.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".before.regs": "fb01b301b9ce94087dbb665aae4d7a77e6746fd6a000a9f272f0857890e9416d",
+          ".after.regs": "f53d268972b3fa66e37700b0544a7a29067a5b5136049ff2ab04606b8a2c8ccc"
+        }
+      },
+      {
+        "cache": 0,
+        "direct_stage": 1,
+        "hashes": {
+          ".before.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".after.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".before.regs": "fb01b301b9ce94087dbb665aae4d7a77e6746fd6a000a9f272f0857890e9416d",
+          ".after.regs": "f53d268972b3fa66e37700b0544a7a29067a5b5136049ff2ab04606b8a2c8ccc"
+        }
+      },
+      {
+        "cache": 1,
+        "direct_stage": 1,
+        "hashes": {
+          ".before.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".after.ls": "63d27e1d86595257892841aaa34a114ed3e93cdc78dd61c4ff7b12f8f1240e97",
+          ".before.regs": "fb01b301b9ce94087dbb665aae4d7a77e6746fd6a000a9f272f0857890e9416d",
+          ".after.regs": "f53d268972b3fa66e37700b0544a7a29067a5b5136049ff2ab04606b8a2c8ccc"
+        }
+      }
+    ],
+    "full_job_state_equal": true,
+    "live_gates_and_trigger": true
+  },
+  "log_hashes": {
+    "artifacts/spurs-job-env-test-02.log": "77092a9bf1c5cf45021b73c8f22d7181e49d91eb64f3745df75bdbc1be600a6f",
+    "artifacts/spurs-job-direct-stage-test-01.log": "834fdb989693845a3d94a668770fa9702f2493e750e04b5edbc8ec6301b164df",
+    "artifacts/spurs-job-direct-stage-windows-01/report.json": "e4038bc325c1a87710239a0b17ff4995d1466b0bf1331592a747e050fdd154ce"
+  },
+  "posix_staging_checks_per_mode": 24,
+  "posix_staging_modes": [
+    "original",
+    "env-cache",
+    "env-cache-and-direct"
+  ],
+  "gate_matrix": "env-cache 0/1 x direct-stage 0/1",
+  "guest_memory_and_registers_equal": true
+}

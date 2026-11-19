@@ -1,0 +1,29 @@
+{
+  "kind": "optimized-native-play-test",
+  "executable": "DSIgnitionPlay.exe",
+  "executable_sha256": "7b267857bf9dfd253f35ac962a50d98bc4abb3104b2aa2510c480febf990f8ae",
+  "pdb_sha256": "25c128e748e7062e94c21055b15125c693127bc9c6c898c5e8973fc151fa183b",
+  "build_options": {
+    "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+    "PORT_DYNAMIC_KERNEL": "True",
+    "PORT_GEOMETRY_LEAF_REGS": "True",
+    "PORT_OPTIMIZE_GUEST": "True",
+    "PORT_PROFILE_RUNTIME": "True",
+    "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+    "PORT_SPURS_JOB_ENV_CACHE": "True",
+    "PORT_SPU_AVX2": "True",
+    "PORT_SPU_AVX512_RZ": "True",
+    "PORT_SPU_RUNTIME_SIMD": "False",
+    "PORT_SPU_VBMI": "True",
+    "PORT_SPU_VBMI_RUNTIME": "True",
+    "PORT_SPU_WIDE_REPAIR": "True"
+  },
+  "geometry_mode": 54,
+  "mask_inputs": 0,
+  "dynamic_kernel": 0,
+  "max_fps": 30,
+  "logic_speed": 1,
+  "hdd0": "artifacts/l10n-hdd0-full-mt-ui-v5",
+  "native_scene_review_pending": true,
+  "scope": "Experimental optimized Chinese native build; preserve 1x logic and cap30. New scenes still require final manual review."
+}

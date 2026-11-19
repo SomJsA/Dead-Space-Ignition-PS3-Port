@@ -1,0 +1,33 @@
+{
+  "scope": "Independent video machine-translation preview prepared but not foreground launched. Exact packaged EXE bytes exercised through the project Probe alias with an isolated original-movie substitution fixture. Not a normal new win or foreground full-play acceptance.",
+  "release": "artifacts/optimized-play-release-video-preview-20261102",
+  "executable_sha256": "99290a08dde46bf90fbe9c457af263060cbca7c4c967ca2393a50fbcdd7c4833",
+  "pdb_sha256": "ee5a5695bef3257f950f2f82c13f1e7c8ff06f400afb40ffba9603ca5f3d6778",
+  "cue_binary_sha256": "d71b18c34e7fcd6659e6d33437ef96d4e0a9cdcd9988c544f3492689491e252c",
+  "cue_count": 10,
+  "timing_approved": false,
+  "profile": "optimized-video-preview",
+  "source_profile": "optimized-play",
+  "profile_sha256": {
+    "optimized-play": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+    "optimized-video-preview": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0"
+  },
+  "native_profiles_checksum_valid": true,
+  "native_resource_hashes_verified": 37,
+  "logic_speed": 1,
+  "max_fps": 30,
+  "exact_payload_native_case": {
+    "evidence": "artifacts/video-preview-exact-payload-cue-20261102/report.json",
+    "cue_id": "VIDEO:ade3d50f4d1deb7b:id-message",
+    "source_frame": 938,
+    "opaque_glyph_pixels": 4793,
+    "max_native_glyph_rgb_difference": 0,
+    "own_probe_stopped": true
+  },
+  "preflight": "artifacts/video-preview-dual-preflight-20261102.json",
+  "rejection_tests": "artifacts/video-preview-rejection-tests-20261102.json",
+  "old_V2_executable_sha256": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+  "workbook_sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+  "user_foreground_acceptance_pending": true,
+  "HC_transient_stall_investigation_pending": true
+}

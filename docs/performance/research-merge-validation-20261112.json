@@ -1,0 +1,161 @@
+{
+  "kind": "Selective research integration validation; not release acceptance",
+  "source_thread": "01a1caf7-4aa0-7421-915a-2fb847596d27",
+  "manifest": "artifacts\\merged-performance-avx2-20261112\\manifest.json",
+  "executable_sha256": "e4bf623556276c2be3f16296965d3e221f548c8c74dce76ca0c1628fb84f315f",
+  "cpu_audit": {
+    "decoded_instructions": 13382232,
+    "avx512_candidates": 0
+  },
+  "correctness": {
+    "vertex_normal_and_nofreq": true,
+    "vertex_components_per_run": 24576000,
+    "workload_cache": true,
+    "spurs_full_state_combinations": 4,
+    "spurs_concurrent_reads": 192000
+  },
+  "entry_checks": {
+    "prepare_only_ps7": true,
+    "powershell5_to_7_bootstrap": true,
+    "snapshot_off_rejected": true,
+    "identity_mismatch_rejected": true
+  },
+  "preserved_files": [
+    {
+      "path": "launcher/release.json",
+      "sha256": "2de8fb43d910fb8d0782f9734853b52c01ea1656d9302b4377413c61f0ee5b94"
+    },
+    {
+      "path": "artifacts/optimized-play-release-audio-fixed-4k-v2-20261104/DSIgnitionPlay.exe",
+      "sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c"
+    },
+    {
+      "path": "artifacts/optimized-play-release-perf4k-o3-geometry-v5-20261105/DSIgnitionPlay.exe",
+      "sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80"
+    },
+    {
+      "path": "gamedata/dev_hdd0/home/00000001/savedata/NPUB30269-SAVEDATA/PROFILE.DAT",
+      "sha256": "3f0f301818c76f28b630040978b52c22d0fad0f78e8456ac14b6d5e83c4815cf"
+    }
+  ],
+  "preserved_files_unchanged": true,
+  "host_gate": {
+    "passed": false,
+    "max_average_percent": 20.0,
+    "max_range_percent": 15.0,
+    "max_stddev_percent": 3.0
+  },
+  "host_busy_summary": {
+    "average_percent": 57.517561336383935,
+    "minimum_percent": 55.31691985332634,
+    "maximum_percent": 60.66350710900474,
+    "range_percent": 5.346587255678401,
+    "stddev_percent": 1.4142135623730951
+  },
+  "four_k_smoke": [
+    {
+      "profile": "hc-stress-120-mgh-20261112",
+      "measurement_file": "artifacts\\hc-stress-120-mgh-20261112-measurement-playing.json",
+      "regression_report": "artifacts\\hc-stress-120-mgh-20261112-measurement\\report.json",
+      "native_resolution": {
+        "width": 3840,
+        "height": 2160,
+        "scale": 3,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 window=3840x2160 mode=windowed geometry_rasterization=1"
+      },
+      "executable_sha256": "e4bf623556276c2be3f16296965d3e221f548c8c74dce76ca0c1628fb84f315f",
+      "observed_gameplay_asset": "hack_1_5.crack",
+      "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "private_profile_hash_unchanged": true,
+      "foreground_verified": false,
+      "measurement": {
+        "game": null,
+        "seconds": 10,
+        "max_fps": 120,
+        "speed_1x": true,
+        "samples": 424,
+        "effective_duration_seconds": 10.180559999999993,
+        "mean_effective_fps": 41.64800364616488,
+        "p99_ms": 33.864889999999995,
+        "p999_ms": 34.748162,
+        "maximum_ms": 34.793,
+        "worst_one_second_presents": 40,
+        "intervals_at_or_above_two_refreshes": 416,
+        "missing_present_equivalents": 798
+      },
+      "120hz_level": "fail"
+    },
+    {
+      "profile": "tr-stress-120-mgi-20261112",
+      "measurement_file": "artifacts\\tr-stress-120-mgi-20261112-measurement-playing.json",
+      "regression_report": "artifacts\\tr-stress-120-mgi-20261112-measurement\\report.json",
+      "native_resolution": {
+        "width": 3840,
+        "height": 2160,
+        "scale": 3,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 window=3840x2160 mode=windowed geometry_rasterization=1"
+      },
+      "executable_sha256": "e4bf623556276c2be3f16296965d3e221f548c8c74dce76ca0c1628fb84f315f",
+      "observed_gameplay_asset": "hack_1_4.hack",
+      "outcome": "Native course interval measured; stress input and requested samplers completed",
+      "private_profile_hash_unchanged": null,
+      "foreground_verified": false,
+      "measurement": {
+        "game": null,
+        "seconds": 10,
+        "max_fps": 120,
+        "speed_1x": true,
+        "samples": 610,
+        "effective_duration_seconds": 10.167230000000007,
+        "mean_effective_fps": 59.996675594040816,
+        "p99_ms": 21.317529999999998,
+        "p999_ms": 23.065852999999983,
+        "maximum_ms": 23.36,
+        "worst_one_second_presents": 60,
+        "intervals_at_or_above_two_refreshes": 294,
+        "missing_present_equivalents": 611
+      },
+      "120hz_level": "fail"
+    },
+    {
+      "profile": "so-stress-120-mgf-20261112",
+      "measurement_file": "artifacts\\so-stress-120-mgf-20261112-measurement-playing.json",
+      "regression_report": "artifacts\\so-stress-120-mgf-20261112-measurement\\report.json",
+      "native_resolution": {
+        "width": 3840,
+        "height": 2160,
+        "scale": 3,
+        "log_line": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 window=3840x2160 mode=windowed geometry_rasterization=1"
+      },
+      "executable_sha256": "e4bf623556276c2be3f16296965d3e221f548c8c74dce76ca0c1628fb84f315f",
+      "observed_gameplay_asset": "hack_1_2.tur",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "private_profile_hash_unchanged": true,
+      "foreground_verified": false,
+      "measurement": {
+        "game": null,
+        "seconds": 10,
+        "max_fps": 120,
+        "speed_1x": true,
+        "samples": 610,
+        "effective_duration_seconds": 10.168081000000008,
+        "mean_effective_fps": 59.991654275767424,
+        "p99_ms": 21.209789999999995,
+        "p999_ms": 22.829974999999955,
+        "maximum_ms": 23.576,
+        "worst_one_second_presents": 60,
+        "intervals_at_or_above_two_refreshes": 280,
+        "missing_present_equivalents": 611
+      },
+      "120hz_level": "fail"
+    }
+  ],
+  "performance_comparison_accepted": false,
+  "limitations": [
+    "Host idle gate failed; no speedup claim or full release promotion.",
+    "Three 10-second hidden gameplay smoke windows are not foreground, audio or full-flow acceptance.",
+    "Earlier 51.78 FPS research data used 1280x720; see the resolution audit.",
+    "TR native report does not record private-profile before/after hashes; original player save identity was verified separately."
+  ],
+  "research_resolution_audit": "docs/performance/research-resolution-audit-20261112.json"
+}

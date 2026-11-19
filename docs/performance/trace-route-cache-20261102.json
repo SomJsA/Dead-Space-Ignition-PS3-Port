@@ -1,0 +1,83 @@
+{
+  "scope": "Trace Route asset entered on fresh isolated profile; hidden cap30, 1x. No further images loaded into this chat because cumulative image budget exceeded. Final frames retained; scene visual review still pending.",
+  "session": {
+    "kind": "hidden-native-probe",
+    "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+    "executable_sha256": "d3d382728c6c6f5a63bce4dc678250391e70a46b0b6bca42cbfd1f3b1b0b95e1",
+    "pdb_sha256": "d37886d9b71894729324e98665126fb9b8eb5b2f5052924363bef8a8cfaf163b",
+    "build_options": {
+      "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+      "PORT_DYNAMIC_KERNEL": "True",
+      "PORT_GEOMETRY_LEAF_REGS": "True",
+      "PORT_OPTIMIZE_GUEST": "True",
+      "PORT_PROFILE_RUNTIME": "True",
+      "PORT_SPU_AVX2": "True",
+      "PORT_SPU_AVX512_RZ": "True",
+      "PORT_SPU_RUNTIME_SIMD": "False",
+      "PORT_SPU_VBMI": "True",
+      "PORT_SPU_VBMI_RUNTIME": "True"
+    },
+    "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+    "flags": {
+      "D3D12_MASK_INPUTS": "0",
+      "DSIGN_GEOMETRY_EXTRA": "0",
+      "DSIGN_GEOMETRY_LEAF": "6",
+      "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-tr-cache-20261102.txt",
+      "DSIGN_GEOMETRY_CAPTURE": null,
+      "DSIGN_GEOMETRY_CAPTURE_PC": null,
+      "DSIGN_DYNAMIC_KERNEL": "0",
+      "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-tr-cache-20261102.txt",
+      "SPU_INTERP_DECODE_CACHE": "0",
+      "SPU_INTERP_STATS": null,
+      "SPU_INTERP_STATS_IMAGE": null,
+      "SPU_INTERP_CAPTURE": null,
+      "SPU_INTERP_CAPTURE_IMAGE": null,
+      "SPU_INTERP_CAPTURE_OWNER": null,
+      "SPU_INTERP_CAPTURE_PCMIN": null,
+      "PS3_SAMPLE": null,
+      "PS3_SAMPLE_MAIN": null,
+      "PS3_SAMPLE_DRAIN": null
+    },
+    "launcher": 99424,
+    "pid": 34448,
+    "stamp": "20261102-074211-352",
+    "profile": "tr-caller-cache-20261102",
+    "stage": "Gameplay",
+    "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-074211-352.stdout.log",
+    "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-074211-352.stderr.log",
+    "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-074211-352.txt",
+    "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-074211-352",
+    "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-074211-352.trigger",
+    "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-074211-352.txt",
+    "max_fps": 30,
+    "input": "internal PAD_FILE only",
+    "visible": false,
+    "performance_proof": false,
+    "elapsed_seconds": 47.06
+  },
+  "scene_verified": false,
+  "count": 20,
+  "median": 29.0,
+  "min": 15.0,
+  "max": 30.0,
+  "frames": {
+    "begin": {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-caller-cache-playing-20261102-begin.jpg",
+      "bytes": 181552,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-074211-352\\frame_1001\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false,
+      "sha256": "35f9029bf61a8af96b602537bf65d965373208d157e8b594cf119f451cba6755"
+    },
+    "end": {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-caller-cache-playing-20261102-end.jpg",
+      "bytes": 244048,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-074211-352\\frame_1002\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false,
+      "sha256": "6c4c1af353bdc92273ff6484c0740557fee31746d96ad9437c4c4165a0683b0c"
+    }
+  }
+}

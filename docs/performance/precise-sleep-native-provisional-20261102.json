@@ -1,0 +1,783 @@
+{
+  "scope": "Hidden 1x cap30 native comparison. Other host CPU load was present; not a quiet/foreground benchmark. New final frames saved and compared numerically, no new manual review.",
+  "decision": "Main-thread busy wait CPU reduced substantially; no clear FPS gain. Keep optional while checking other minigames and input/timing.",
+  "default_enabled": false,
+  "benchmark": {
+    "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+    "scene_verified": false,
+    "feature": "Geometry",
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+      "executable_sha256": "197f8554de180980f83154b09f8aea8efbedbcdbe8a0aa3e8cea32265c181288",
+      "pdb_sha256": "20afb6cba5cfbf92a200d24b4cf93ddcadd78f405838bdca08981fdf051ca8bc",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PRECISE_GUEST_SLEEP": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_RSX_VERTEX_SIMD": "True",
+        "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+        "PORT_SPURS_JOB_ENV_CACHE": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "True",
+        "PORT_SPU_WIDE_REPAIR": "True",
+        "PORT_SPU_WORKLOAD_COMPARE_CACHE": "True"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "D3D12_MASK_INPUTS_CONTROL": null,
+        "D3D12_VERTEX_SIMD": "0",
+        "D3D12_VERTEX_SIMD_CONTROL": null,
+        "D3D12_FP_ENV_CACHE": "1",
+        "D3D12_FP_ENV_CACHE_CONTROL": null,
+        "D3D12_PACE_STATS": "1",
+        "DSIGN_GEOMETRY_EXTRA": null,
+        "DSIGN_GEOMETRY_LEAF": "54",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-precise-sleep-20261102.txt",
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+        "SPU_INTERP_DECODE_CACHE": null,
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_IMAGE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null
+      },
+      "launcher": 90856,
+      "pid": 97188,
+      "stamp": "20261102-093135-732",
+      "profile": "hc-precise-sleep-ab-20261102",
+      "stage": "Gameplay",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-093135-732.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-093135-732.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-093135-732.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-093135-732",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-093135-732.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-093135-732.txt",
+      "max_fps": 30,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "boot_speed": 4,
+      "speed_reset_to_one": true,
+      "elapsed_seconds": 35.56
+    },
+    "enabled_mode": 182,
+    "reference_mode": 54,
+    "windows": [
+      {
+        "mode": 54,
+        "measurement": "artifacts/hc-precise-sleep-ab-20261102-reference-a.json",
+        "count": 20,
+        "mean": 19.685,
+        "median": 20.0,
+        "min": 14.0,
+        "max": 23.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-sleep-ab-20261102-reference-a-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-sleep-ab-20261102-reference-a-end.jpg"
+      },
+      {
+        "mode": 182,
+        "measurement": "artifacts/hc-precise-sleep-ab-20261102-enabled.json",
+        "count": 20,
+        "mean": 20.195,
+        "median": 21.0,
+        "min": 15.76,
+        "max": 24.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-sleep-ab-20261102-enabled-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-sleep-ab-20261102-enabled-end.jpg"
+      },
+      {
+        "mode": 54,
+        "measurement": "artifacts/hc-precise-sleep-ab-20261102-reference-b.json",
+        "count": 20,
+        "mean": 20.3005,
+        "median": 21.0,
+        "min": 14.0,
+        "max": 24.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-sleep-ab-20261102-reference-b-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-precise-sleep-ab-20261102-reference-b-end.jpg"
+      }
+    ],
+    "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+  },
+  "relative_percent": 1.0116167110577612,
+  "cpu": [
+    {
+      "mode": 54,
+      "total_average_cores": 3.5719,
+      "top_threads": [
+        {
+          "tid": 86528,
+          "cpu_ms": 19156.25,
+          "average_cores": 0.9479
+        },
+        {
+          "tid": 79984,
+          "cpu_ms": 18515.625,
+          "average_cores": 0.9162
+        },
+        {
+          "tid": 103876,
+          "cpu_ms": 17140.625,
+          "average_cores": 0.8482
+        },
+        {
+          "tid": 85036,
+          "cpu_ms": 13593.75,
+          "average_cores": 0.6726
+        }
+      ],
+      "pacing_samples": [
+        {
+          "elapsed": 0.705,
+          "frames": 19,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.652
+        },
+        {
+          "elapsed": 1.791,
+          "frames": 23,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.715
+        },
+        {
+          "elapsed": 2.641,
+          "frames": 20,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.191
+        },
+        {
+          "elapsed": 3.692,
+          "frames": 23,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.096
+        },
+        {
+          "elapsed": 4.746,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.272
+        },
+        {
+          "elapsed": 5.838,
+          "frames": 18,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.578
+        },
+        {
+          "elapsed": 6.701,
+          "frames": 14,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.967
+        },
+        {
+          "elapsed": 7.776,
+          "frames": 19,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.674
+        },
+        {
+          "elapsed": 8.838,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.543
+        },
+        {
+          "elapsed": 9.861,
+          "frames": 21,
+          "waited": 1,
+          "requested_ms": 3.193,
+          "actual_ms": 3.516,
+          "max_overshoot_ms": 0.323,
+          "present_ms": 8.175
+        },
+        {
+          "elapsed": 10.721,
+          "frames": 20,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.028
+        },
+        {
+          "elapsed": 11.801,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.668
+        },
+        {
+          "elapsed": 12.871,
+          "frames": 20,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.643
+        },
+        {
+          "elapsed": 13.724,
+          "frames": 19,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.614
+        },
+        {
+          "elapsed": 14.819,
+          "frames": 16,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.785
+        },
+        {
+          "elapsed": 15.699,
+          "frames": 15,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 5.967
+        },
+        {
+          "elapsed": 16.787,
+          "frames": 19,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.405
+        },
+        {
+          "elapsed": 17.862,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.774
+        },
+        {
+          "elapsed": 18.705,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.846
+        },
+        {
+          "elapsed": 19.786,
+          "frames": 21,
+          "waited": 1,
+          "requested_ms": 4.56,
+          "actual_ms": 4.562,
+          "max_overshoot_ms": 0.002,
+          "present_ms": 7.835
+        }
+      ]
+    },
+    {
+      "mode": 182,
+      "total_average_cores": 2.762399999999999,
+      "top_threads": [
+        {
+          "tid": 79984,
+          "cpu_ms": 18750.0,
+          "average_cores": 0.9322
+        },
+        {
+          "tid": 103876,
+          "cpu_ms": 16703.125,
+          "average_cores": 0.8304
+        },
+        {
+          "tid": 85036,
+          "cpu_ms": 13515.625,
+          "average_cores": 0.6719
+        },
+        {
+          "tid": 86528,
+          "cpu_ms": 4328.125,
+          "average_cores": 0.2152
+        }
+      ],
+      "pacing_samples": [
+        {
+          "elapsed": 0.878,
+          "frames": 20,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.748
+        },
+        {
+          "elapsed": 1.738,
+          "frames": 16,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.385
+        },
+        {
+          "elapsed": 2.902,
+          "frames": 18,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.795
+        },
+        {
+          "elapsed": 3.755,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.815
+        },
+        {
+          "elapsed": 4.845,
+          "frames": 18,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.216
+        },
+        {
+          "elapsed": 5.915,
+          "frames": 24,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.197
+        },
+        {
+          "elapsed": 6.985,
+          "frames": 23,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.297
+        },
+        {
+          "elapsed": 7.853,
+          "frames": 23,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.645
+        },
+        {
+          "elapsed": 8.94,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.259
+        },
+        {
+          "elapsed": 10.024,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.783
+        },
+        {
+          "elapsed": 10.901,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.418
+        },
+        {
+          "elapsed": 11.96,
+          "frames": 20,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.162
+        },
+        {
+          "elapsed": 13.034,
+          "frames": 16,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 5.945
+        },
+        {
+          "elapsed": 13.886,
+          "frames": 16,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.436
+        },
+        {
+          "elapsed": 14.959,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.535
+        },
+        {
+          "elapsed": 16.028,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.952
+        },
+        {
+          "elapsed": 16.885,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.201
+        },
+        {
+          "elapsed": 17.958,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.675
+        },
+        {
+          "elapsed": 19.026,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.191
+        },
+        {
+          "elapsed": 19.9,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.441
+        }
+      ]
+    },
+    {
+      "mode": 54,
+      "total_average_cores": 3.6713,
+      "top_threads": [
+        {
+          "tid": 86528,
+          "cpu_ms": 19171.875,
+          "average_cores": 0.9542
+        },
+        {
+          "tid": 79984,
+          "cpu_ms": 19015.625,
+          "average_cores": 0.9464
+        },
+        {
+          "tid": 103876,
+          "cpu_ms": 17531.25,
+          "average_cores": 0.8725
+        },
+        {
+          "tid": 85036,
+          "cpu_ms": 14171.875,
+          "average_cores": 0.7053
+        }
+      ],
+      "pacing_samples": [
+        {
+          "elapsed": 0.231,
+          "frames": 16,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.401
+        },
+        {
+          "elapsed": 1.304,
+          "frames": 14,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 5.332
+        },
+        {
+          "elapsed": 2.383,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 9.46
+        },
+        {
+          "elapsed": 3.237,
+          "frames": 14,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.331
+        },
+        {
+          "elapsed": 4.316,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.963
+        },
+        {
+          "elapsed": 5.402,
+          "frames": 23,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.12
+        },
+        {
+          "elapsed": 6.243,
+          "frames": 17,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.433
+        },
+        {
+          "elapsed": 7.318,
+          "frames": 16,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 5.475
+        },
+        {
+          "elapsed": 8.397,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.648
+        },
+        {
+          "elapsed": 9.256,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.807
+        },
+        {
+          "elapsed": 10.316,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.232
+        },
+        {
+          "elapsed": 11.379,
+          "frames": 23,
+          "waited": 1,
+          "requested_ms": 3.393,
+          "actual_ms": 3.394,
+          "max_overshoot_ms": 0.001,
+          "present_ms": 6.868
+        },
+        {
+          "elapsed": 12.215,
+          "frames": 23,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.592
+        },
+        {
+          "elapsed": 13.289,
+          "frames": 21,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.235
+        },
+        {
+          "elapsed": 14.354,
+          "frames": 23,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.234
+        },
+        {
+          "elapsed": 15.417,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 6.672
+        },
+        {
+          "elapsed": 16.479,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.721
+        },
+        {
+          "elapsed": 17.326,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 7.288
+        },
+        {
+          "elapsed": 18.386,
+          "frames": 22,
+          "waited": 0,
+          "requested_ms": 0.0,
+          "actual_ms": 0.0,
+          "max_overshoot_ms": 0.0,
+          "present_ms": 8.48
+        },
+        {
+          "elapsed": 19.446,
+          "frames": 24,
+          "waited": 2,
+          "requested_ms": 4.363,
+          "actual_ms": 4.365,
+          "max_overshoot_ms": 0.001,
+          "present_ms": 7.313
+        }
+      ]
+    }
+  ],
+  "reference_frame": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-caller-cache-ab-02-20261102-reference-b-end.jpg",
+  "frame_checks": [
+    {
+      "mode": 54,
+      "phase": "begin",
+      "sha256": "a6cec6fe38dfa6d60a166832679c00675e4904815f5a8775ae372ba2a94aece4",
+      "mean_pixel_difference_vs_previously_verified_board": 3.0261494502314816
+    },
+    {
+      "mode": 54,
+      "phase": "end",
+      "sha256": "e4ed8b81a3c8097018e1969d7ca4fc803989decf047dc0a7781193de5f7265ac",
+      "mean_pixel_difference_vs_previously_verified_board": 2.8078157552083334
+    },
+    {
+      "mode": 182,
+      "phase": "begin",
+      "sha256": "503fb9f9cd77e0b1b3f7ef4724520008c40623fb2c93d2091a82018c95df4224",
+      "mean_pixel_difference_vs_previously_verified_board": 2.9541026475694445
+    },
+    {
+      "mode": 182,
+      "phase": "end",
+      "sha256": "c269b8fd5291ba1a522fd96c9c73988e2c1e2d706d9e8a8ad796c17fe6c1e7d4",
+      "mean_pixel_difference_vs_previously_verified_board": 2.216029369212963
+    },
+    {
+      "mode": 54,
+      "phase": "begin",
+      "sha256": "2077e203505aef9e0cdc2ecbba665eafbdfaa8bb178bdae3b02d38b429d52561",
+      "mean_pixel_difference_vs_previously_verified_board": 2.555826099537037
+    },
+    {
+      "mode": 54,
+      "phase": "end",
+      "sha256": "cdc52532df912e5535bf879f3cdecb838f92ae39919540d16f95103cca0f0680",
+      "mean_pixel_difference_vs_previously_verified_board": 2.469300491898148
+    }
+  ]
+}

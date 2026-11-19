@@ -1,0 +1,529 @@
+{
+  "kind": "Native 3840x2160 gameplay performance verification with geometry supplementary entries and runtime O3",
+  "date": "2026-11-05",
+  "scope": "Three selected playable minigames at native 4K internal geometry/screen-pass rendering, 1x guest clock, cap60, hidden native presents. Cutscenes and tutorial videos excluded.",
+  "source_root_commit": "03472e7c28e78bd406f3e363f1eadc3bc5b442d8",
+  "source_sdk_commit": "e9bac2369bb5669327b8f647970e356b713ee4ef",
+  "executable": "port/ds-ignition/build-release-perf-rz-o3-standard-20261105/DSIgnitionProbe.exe",
+  "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+  "pdb_sha256": "674ec60f3844de5758deada5d8318f3b61bb275a81113cf1fc725161b8f984e7",
+  "build_options": {
+    "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+    "PORT_DYNAMIC_KERNEL": "True",
+    "PORT_DYNAMIC_KERNEL_HOOK": "True",
+    "PORT_DYNAMIC_KERNEL_MANIFEST": "C:/Users/somjs/Documents/ChatGPT/HLEIG/port/ds-ignition/dynamic-kernel-expanded.json",
+    "PORT_DYNAMIC_KERNEL_SNAPSHOT": "C:/Users/somjs/Documents/ChatGPT/HLEIG/port/ds-ignition/../../artifacts/edge-inflate-interpreted.ls.bin",
+    "PORT_ENABLE_SPU": "ON",
+    "PORT_EXECUTABLE_NAME": "DSIgnitionProbe",
+    "PORT_GEOMETRY_EXTRA_ENTRIES": "ON",
+    "PORT_GEOMETRY_LEAF_REGS": "True",
+    "PORT_OPTIMIZE_GUEST": "True",
+    "PORT_PERF_LTO": "OFF",
+    "PORT_PERF_O3": "True",
+    "PORT_PRECISE_GUEST_SLEEP": "True",
+    "PORT_PROFILE_RUNTIME": "True",
+    "PORT_RSX_VERTEX_SIMD": "OFF",
+    "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+    "PORT_SPURS_JOB_ENV_CACHE": "True",
+    "PORT_SPU_AVX2": "True",
+    "PORT_SPU_AVX512_RZ": "OFF",
+    "PORT_SPU_INPUTS": "",
+    "PORT_SPU_RUNTIME_SIMD": "True",
+    "PORT_SPU_VBMI": "OFF",
+    "PORT_SPU_VBMI_RUNTIME": "OFF",
+    "PORT_SPU_WIDE_REPAIR": "OFF",
+    "PORT_SPU_WORKLOAD_COMPARE_CACHE": "OFF",
+    "PORT_SPU_X86_FLOAT_RZ": "True",
+    "PS3RECOMP_SPU_INTERP_ADDRESS_INLINE": "OFF"
+  },
+  "runtime_flags": {
+    "D3D12_IGNITION_SCALE": 3,
+    "SPU_FLOAT_RZ": 1,
+    "SPU_MFC_LOOKUP_CACHE": 1,
+    "DSIGN_DYNAMIC_KERNEL": 2,
+    "DSIGN_GEOMETRY_EXTRA": 1,
+    "SPU_INTERP_DECODE_CACHE": 1,
+    "SPU_LOOKUP_ADDRESS_FILTER": 1,
+    "SPU_INTERP_ADDRESS_INLINE": 0,
+    "D3D12_FP_ENV_CACHE": 1,
+    "D3D12_VERTEX_SIMD": 0
+  },
+  "native_rendering": {
+    "width": 3840,
+    "height": 2160,
+    "base_width": 1280,
+    "base_height": 720,
+    "scale": 3,
+    "geometry_rasterization": true,
+    "screen_passes_scaled": true,
+    "ui_resolution_independent": true
+  },
+  "hardware": {
+    "cpu": "AMD Ryzen 9 9950X 16-Core Processor",
+    "gpu": "NVIDIA GeForce RTX 4090 D"
+  },
+  "optimization": {
+    "runtime_o3": true,
+    "lto": false,
+    "combined_image2_kernel": false,
+    "standard_expanded_audio_kernel": true,
+    "geometry_supplementary_entries": [
+      "0xBC0C",
+      "0xBC44",
+      "0xD1CC",
+      "0xFE8C",
+      "0xFEB4",
+      "0xFF00",
+      "0xFF14",
+      "0xFF2C"
+    ],
+    "geometry_entry_manifest": "port/ds-ignition/geometry-extra-entries.json",
+    "geometry_entry_manifest_sha256": "d49eff65c0889f7300410215a229586ab3b51e2dcde811e190787b8dc6b2ae73",
+    "measured_interpreted_image_202_steps_removed": true
+  },
+  "gameplay": [
+    {
+      "game": "hc",
+      "name": "Hardware Crack",
+      "native_asset": "hack_1_5.crack",
+      "original_release_v2_mean_fps": 27.278,
+      "prior_candidate_075f_mean_fps": 36.032,
+      "candidate_mean_fps": 41.663,
+      "change_vs_v2_percent": 52.73480460444313,
+      "change_vs_prior_candidate_percent": 15.627775310834814,
+      "worst_one_second_bucket": 38.39,
+      "total_frame_gaps_over_50ms": 0,
+      "trials": [
+        {
+          "profile": "hc-stress-60-gu-20261105",
+          "stamp": "20261105-144639-412",
+          "report": "artifacts/hc-stress-60-gu-20261105-measurement/report.json",
+          "report_sha256": "5b14dc67d0852bd14e6ff6d4b3af66fe892c481f4509e725a26cb82b3cff6380",
+          "measurement": "artifacts/hc-stress-60-gu-20261105-measurement-playing.json",
+          "measurement_sha256": "34c9b7a82854a811cd7f4afa2343162eaad6a98702ed2cc9397aec69e2340c8c",
+          "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+          "scene_verified": true,
+          "seconds": 20,
+          "mean_fps": 40.9885,
+          "median_one_second": 41.0,
+          "minimum_one_second": 38.39,
+          "maximum_one_second": 43.0,
+          "frame_gaps_over_50ms": 0,
+          "frame_gaps": [],
+          "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "native_frames": [
+            {
+              "phase": "begin",
+              "path": "artifacts/probe-capture-20261105-144639-412/frame_1001/backbuffer.bmp",
+              "sha256": "51124699539a22d32bc31b36aba0c74ff1fd3f6475749384b8044aa3b68d7587",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "phase": "end",
+              "path": "artifacts/probe-capture-20261105-144639-412/frame_1002/backbuffer.bmp",
+              "sha256": "ac9b4e4dda48ecc34dc8faab90c9275d0389ca501be18c388453c2591cab514a",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "begin_preview": "artifacts/hc-stress-60-gu-20261105-measurement-playing-begin.jpg",
+          "end_preview": "artifacts/hc-stress-60-gu-20261105-measurement-playing-end.jpg",
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "float_rz_mode": "1",
+          "mfc_lookup_cache": "1",
+          "render_scale": "3",
+          "dynamic_kernel_mode": "2",
+          "geometry_extra": "1"
+        },
+        {
+          "profile": "hc-stress-60-gv-20261105",
+          "stamp": "20261105-144842-480",
+          "report": "artifacts/hc-stress-60-gv-20261105-measurement/report.json",
+          "report_sha256": "6c9159ff1d4de5eda5db930264156034f0e2213005a7114da4744fee2bd13f84",
+          "measurement": "artifacts/hc-stress-60-gv-20261105-measurement-playing.json",
+          "measurement_sha256": "a1a0b321e74864e69db813456e58fa9ca6a0b596b2d77684573818f9d67d1395",
+          "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+          "scene_verified": true,
+          "seconds": 20,
+          "mean_fps": 42.3375,
+          "median_one_second": 42.34,
+          "minimum_one_second": 39.37,
+          "maximum_one_second": 45.0,
+          "frame_gaps_over_50ms": 0,
+          "frame_gaps": [],
+          "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "native_frames": [
+            {
+              "phase": "begin",
+              "path": "artifacts/probe-capture-20261105-144842-480/frame_1001/backbuffer.bmp",
+              "sha256": "befd36a4241e2afa473ae52fbce4ebc5c63d2ba5e2f7e55fb5f64391e57e3788",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "phase": "end",
+              "path": "artifacts/probe-capture-20261105-144842-480/frame_1002/backbuffer.bmp",
+              "sha256": "f02e740e2c64baae1a3da1da8ce951e2030193e1e75447fb563c4d5cb2fb6c2e",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "begin_preview": "artifacts/hc-stress-60-gv-20261105-measurement-playing-begin.jpg",
+          "end_preview": "artifacts/hc-stress-60-gv-20261105-measurement-playing-end.jpg",
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "float_rz_mode": "1",
+          "mfc_lookup_cache": "1",
+          "render_scale": "3",
+          "dynamic_kernel_mode": "2",
+          "geometry_extra": "1"
+        }
+      ]
+    },
+    {
+      "game": "tr",
+      "name": "Trace Route",
+      "native_asset": "hack_1_4.hack",
+      "original_release_v2_mean_fps": 53.7,
+      "prior_candidate_075f_mean_fps": 58.4,
+      "candidate_mean_fps": 58.675,
+      "change_vs_v2_percent": 9.264432029795145,
+      "change_vs_prior_candidate_percent": 0.4708904109588907,
+      "worst_one_second_bucket": 40.0,
+      "total_frame_gaps_over_50ms": 1,
+      "trials": [
+        {
+          "profile": "tr-stress-60-gv-20261105",
+          "stamp": "20261105-145036-280",
+          "report": "artifacts/tr-stress-60-gv-20261105-measurement/report.json",
+          "report_sha256": "0590357227220e2386bf9e59e8ce5561987d1aef7c3add186149b154b307501e",
+          "measurement": "artifacts/tr-stress-60-gv-20261105-measurement-playing.json",
+          "measurement_sha256": "c93745735a12d09006cd2f0ad55755b04dd889c792ebf3bd47776fda7882c2cf",
+          "outcome": "Native course interval measured; stress input and requested samplers completed",
+          "scene_verified": true,
+          "seconds": 20,
+          "mean_fps": 58.3,
+          "median_one_second": 60.0,
+          "minimum_one_second": 40.0,
+          "maximum_one_second": 60.0,
+          "frame_gaps_over_50ms": 1,
+          "frame_gaps": [
+            {
+              "reader_elapsed": 8.974,
+              "gap_ms": 50.29,
+              "native_qpc_seconds": 91661.101187,
+              "native_elapsed": 8.799461799993878,
+              "pace_ms": 0.0,
+              "present_ms": 0.352,
+              "prior_fence_ms": 0.018,
+              "prior_title_ms": 0.099,
+              "tid": 63548,
+              "window_tid": 63548,
+              "speed": 1,
+              "sync_ms": 1.794,
+              "signal_ms": 0.043,
+              "event_ms": 0.006,
+              "wait_ms": 1.742,
+              "batch": 12644.0,
+              "gpu_valid": 1.0,
+              "gpu_batch": 12643.0,
+              "gpu_ms": 1.335296,
+              "gpu_pending": 3.0
+            }
+          ],
+          "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "native_frames": [
+            {
+              "phase": "begin",
+              "path": "artifacts/probe-capture-20261105-145036-280/frame_1001/backbuffer.bmp",
+              "sha256": "368f11ccdccf23844acded9183fe074f440aa9e56892ba869ee1a8f9d7585f56",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "phase": "end",
+              "path": "artifacts/probe-capture-20261105-145036-280/frame_1002/backbuffer.bmp",
+              "sha256": "b64ab7d2c74dcb240f49e73d27b45f8c1c23cd2594bd48a0011e091ae79ccaa9",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "begin_preview": "artifacts/tr-stress-60-gv-20261105-measurement-playing-begin.jpg",
+          "end_preview": "artifacts/tr-stress-60-gv-20261105-measurement-playing-end.jpg",
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "float_rz_mode": "1",
+          "mfc_lookup_cache": "1",
+          "render_scale": "3",
+          "dynamic_kernel_mode": "2",
+          "geometry_extra": "1"
+        },
+        {
+          "profile": "tr-stress-60-gw-20261105",
+          "stamp": "20261105-145346-115",
+          "report": "artifacts/tr-stress-60-gw-20261105-measurement/report.json",
+          "report_sha256": "49fdd01c12893d5c805ecaafbd675349c47c031dcc07d3c204ff22c1b1075134",
+          "measurement": "artifacts/tr-stress-60-gw-20261105-measurement-playing.json",
+          "measurement_sha256": "d9da2c0618ee3de6337b6eb30ec84a9971c68482db18258b557797da3a7520b1",
+          "outcome": "Native course interval measured; stress input and requested samplers completed",
+          "scene_verified": true,
+          "seconds": 20,
+          "mean_fps": 59.05,
+          "median_one_second": 60.0,
+          "minimum_one_second": 47.0,
+          "maximum_one_second": 61.0,
+          "frame_gaps_over_50ms": 0,
+          "frame_gaps": [],
+          "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "native_frames": [
+            {
+              "phase": "begin",
+              "path": "artifacts/probe-capture-20261105-145346-115/frame_1001/backbuffer.bmp",
+              "sha256": "3d516433133ef8209dc7cfa076a82a630dbda8e4ff19f4102002c8db7e30c8eb",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "phase": "end",
+              "path": "artifacts/probe-capture-20261105-145346-115/frame_1002/backbuffer.bmp",
+              "sha256": "e3ea707444e22a0dbef86246ad1e2b6d7ff72a6ef46303e8acc68ba3d57209f2",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "begin_preview": "artifacts/tr-stress-60-gw-20261105-measurement-playing-begin.jpg",
+          "end_preview": "artifacts/tr-stress-60-gw-20261105-measurement-playing-end.jpg",
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "float_rz_mode": "1",
+          "mfc_lookup_cache": "1",
+          "render_scale": "3",
+          "dynamic_kernel_mode": "2",
+          "geometry_extra": "1"
+        }
+      ]
+    },
+    {
+      "game": "so",
+      "name": "System Override",
+      "native_asset": "hack_1_2.tur",
+      "original_release_v2_mean_fps": 59.9,
+      "prior_candidate_075f_mean_fps": 59.929,
+      "candidate_mean_fps": 59.85,
+      "change_vs_v2_percent": -0.08347245409014992,
+      "change_vs_prior_candidate_percent": -0.13182265681056515,
+      "worst_one_second_bucket": 57.0,
+      "total_frame_gaps_over_50ms": 0,
+      "trials": [
+        {
+          "profile": "so-stress-60-gv-20261105",
+          "stamp": "20261105-145204-828",
+          "report": "artifacts/so-stress-60-gv-20261105-measurement/report.json",
+          "report_sha256": "ac25016192901cb944201b14eb58386d9c9ef6e96417e7ff48435bfdb0319254",
+          "measurement": "artifacts/so-stress-60-gv-20261105-measurement-playing.json",
+          "measurement_sha256": "4660fa8890441aa2708682c4a1e450484cf6c8405fcef247f105991a128b2f0f",
+          "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+          "scene_verified": true,
+          "seconds": 20,
+          "mean_fps": 59.85,
+          "median_one_second": 60.0,
+          "minimum_one_second": 57.0,
+          "maximum_one_second": 60.0,
+          "frame_gaps_over_50ms": 0,
+          "frame_gaps": [],
+          "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "native_frames": [
+            {
+              "phase": "begin",
+              "path": "artifacts/probe-capture-20261105-145204-828/frame_1001/backbuffer.bmp",
+              "sha256": "7f577e3231768c3d2162c2a0246ffd762d8828b83de0a2145f32d0e4df591b9d",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "phase": "end",
+              "path": "artifacts/probe-capture-20261105-145204-828/frame_1002/backbuffer.bmp",
+              "sha256": "c83aa82c319812d81f6afae2492d6e439c6edd1f6bcd9ea1ed4036747c5c17aa",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "begin_preview": "artifacts/so-stress-60-gv-20261105-measurement-playing-begin.jpg",
+          "end_preview": "artifacts/so-stress-60-gv-20261105-measurement-playing-end.jpg",
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "float_rz_mode": "1",
+          "mfc_lookup_cache": "1",
+          "render_scale": "3",
+          "dynamic_kernel_mode": "2",
+          "geometry_extra": "1"
+        },
+        {
+          "profile": "so-stress-60-gw-20261105",
+          "stamp": "20261105-145515-895",
+          "report": "artifacts/so-stress-60-gw-20261105-measurement/report.json",
+          "report_sha256": "9c403a7442def17f1b59389b5860795d8497bd166daeeb3d12e1c1e3f31af862",
+          "measurement": "artifacts/so-stress-60-gw-20261105-measurement-playing.json",
+          "measurement_sha256": "7fb4234ce79a34401bd295fe22f6e11a7f4de9cf2a8c199f81ae39b4d2bb8507",
+          "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+          "scene_verified": true,
+          "seconds": 20,
+          "mean_fps": 59.85,
+          "median_one_second": 60.0,
+          "minimum_one_second": 58.0,
+          "maximum_one_second": 60.0,
+          "frame_gaps_over_50ms": 0,
+          "frame_gaps": [],
+          "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "native_frames": [
+            {
+              "phase": "begin",
+              "path": "artifacts/probe-capture-20261105-145515-895/frame_1001/backbuffer.bmp",
+              "sha256": "20f16e752a13b06ec899d0db1a3f6a3e84646c0dc42741e5cd53c75b86c4ab0e",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            },
+            {
+              "phase": "end",
+              "path": "artifacts/probe-capture-20261105-145515-895/frame_1002/backbuffer.bmp",
+              "sha256": "77e16506e13ae1d9c50bfe1e2571ae9b265f3eeff85a8056fffbf6e348eb6a2b",
+              "bytes": 24883254,
+              "width": 3840,
+              "height": 2160
+            }
+          ],
+          "begin_preview": "artifacts/so-stress-60-gw-20261105-measurement-playing-begin.jpg",
+          "end_preview": "artifacts/so-stress-60-gw-20261105-measurement-playing-end.jpg",
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "float_rz_mode": "1",
+          "mfc_lookup_cache": "1",
+          "render_scale": "3",
+          "dynamic_kernel_mode": "2",
+          "geometry_extra": "1"
+        }
+      ]
+    }
+  ],
+  "frozen_build": {
+    "path": "artifacts/perf-o3-geometry-frozen-build-20261105.json",
+    "sha256": "c101d2c6e9f256621b38a940605df90a5eb13770ed0a1b0089cf5b7e413a8dde"
+  },
+  "linked_isa": {
+    "path": "artifacts/perf-o3-geometry-linked-isa-20261105.json",
+    "sha256": "c1369bff6409a342bbd89bece100437b42fd0fa5a747d94f654a7a73e2f92914",
+    "decoded_instructions": 13361021,
+    "avx512_candidate_count": 0
+  },
+  "cohort": {
+    "path": "artifacts/perf-o3-geometry-4k-cohort-20261105.json",
+    "sha256": "1f719ab26f30165b9c3a598211c1643232884a88e427d994a9d7e66b77839bad",
+    "kind": "AVX2-only code-path compatibility and native scene test; not target-PC performance",
+    "trials": 6
+  },
+  "visual_review": {
+    "montage": "artifacts/4k-performance-o3-geometry-montage-20261105.jpg",
+    "sha256": "80356d4949addfacc6aad38b40a62967daea8ee957ecf73841a697e1331bd4c6",
+    "bytes": 294766,
+    "description": "Six begin/end gameplay previews reviewed: Hardware Crack laser-board progression, Trace Route course advancement, System Override live unit combat. No cutscene frames used."
+  },
+  "aggregate": {
+    "hardware_crack_mean_fps": 41.663,
+    "trace_route_mean_fps": 58.675,
+    "system_override_mean_fps": 59.85,
+    "all_games_above_30fps": true,
+    "stable_60_not_claimed": true
+  },
+  "rejected_experiments": [
+    {
+      "feature": "Runtime LTO",
+      "reason": "HC regressed to 35.487 FPS with three >50ms gaps"
+    },
+    {
+      "feature": "Prepared vertex plan",
+      "reason": "HC regressed to 36.973 FPS with one long gap"
+    },
+    {
+      "feature": "Combined image-2 caller kernel 33348..37F44",
+      "reason": "Removed interpreted image-2 work but did not outperform the smaller O3+geometry-entry candidate"
+    },
+    {
+      "feature": "D3D12_MASK_INPUTS=1",
+      "reason": "Correct visible output and masks reduced to 0001/000D/010D classes, but HC fell to 37.45 FPS; with vertex plan it was 37.8 FPS, below the 41.663 FPS candidate."
+    },
+    {
+      "feature": "Exact workload comparison cache",
+      "reason": "HC measured 39.561 FPS with one >50ms interval, below the 41.663 FPS candidate; default remains off."
+    }
+  ],
+  "limitations": [
+    "Hidden native presents are not visible scanout or low-end-hardware results.",
+    "Twenty-second selected gameplay windows are not whole-campaign stability proof.",
+    "Hardware Crack remains below 60 FPS at native 4K.",
+    "One Trace Route trial contains one >50ms interval; all other five trials contain none.",
+    "Geometry supplementary entries remain an explicit performance-preview runtime mode.",
+    "Audio acceptance remains out of scope for this performance batch."
+  ],
+  "controls": {
+    "api_version": 1,
+    "keyboard_fixture": "artifacts/pad-keyboard-mouse-test-v2-20261104.exe",
+    "tested": [
+      "default keyboard mapping",
+      "custom mapping and invalid value",
+      "mouse delta clamp/release",
+      "focus loss release",
+      "no-host isolation",
+      "hidden borderless/windowed rectangle roundtrip"
+    ]
+  },
+  "native_resolution": {
+    "width": 3840,
+    "height": 2160,
+    "base_width": 1280,
+    "base_height": 720,
+    "geometry_rasterization": true,
+    "screen_passes_scaled": true,
+    "ui_resolution_independent": true,
+    "max_scale": 3,
+    "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80"
+  },
+  "performance_preview_release": {
+    "release": "optimized-play-release-perf4k-o3-geometry-v5-20261105",
+    "entry": "Play-Ignition-4K-Performance-Preview.cmd",
+    "entry_sha256": "c9206ffc20bedb5fc6218f600da32ee0dfaa5419a68fbd337d78a88958fef4c6",
+    "manifest": "artifacts/optimized-play-release-perf4k-o3-geometry-v5-20261105/manifest.json",
+    "manifest_sha256": "f5c784ae9061efd388d985303e1219c5a44272c91846efecb51893c1137150d6",
+    "executable": "artifacts/optimized-play-release-perf4k-o3-geometry-v5-20261105/DSIgnitionPlay.exe",
+    "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+    "render_scale": 3,
+    "max_fps": 60,
+    "window_mode": "windowed",
+    "input_mode": "keyboard",
+    "logic_speed": 1,
+    "profile": "optimized-perf4k-preview",
+    "runtime_o3": true,
+    "geometry_extra": 1,
+    "lto": false,
+    "combined_image2_kernel": false,
+    "native_resources_verified": 37,
+    "shader_seed_objects": 730,
+    "prepare_only_verified": true,
+    "audio_revalidated": false,
+    "formal_launcher_unchanged": true
+  },
+  "kernel_replay": {
+    "path": "artifacts/perf-o3-standard-kernel-replay-20261105/report.json",
+    "sha256": "83988c40b1d7d51464cde9719daa41efa833b4ef1a40016b8cdb68a2be14095e",
+    "capture": "artifacts/dynamic-kernel-inline-native-01",
+    "reference_differences": 0,
+    "compiled_differences": 0,
+    "scope": "Real native audio entry/return; full 256KB LS, 128 GPR, control fields and trampoline state."
+  }
+}

@@ -1,0 +1,867 @@
+{
+  "date": "2026-11-03",
+  "kind": "Isolated first System Override ordinary controls observations",
+  "scope": "Original hack_1_2.tur, 1x gameplay, cap30, hidden window, original user checkpoint restored into a fresh private profile each trial. No player-window input or guest writes. No new visible game launched.",
+  "original_elf_sha256": "9b912b568c105e18b51b22199d4e37a61e9859ef7f903e47fee4c28082c4c140",
+  "paused_unit_method": "Native world clock and category counts checked before/after non-atomic reads while paused. Sample up to eight entries per category 3 through 7; require original world owner and plausible vtable/position. These are samples, not all units.",
+  "trials": [
+    {
+      "profile": "so-controls-a-20261103",
+      "evidence": "artifacts/so-controls-a-20261103/report.json",
+      "sha256": "b5f1c71732b6d0afadbfc8b6967cc7e76ae428e09c224fa90d5fa1caedb8d715",
+      "executable_sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+      "session_stamp": "20261103-083717-248",
+      "outcome": "All requested ordinary PAD controls observed; no button semantics or win inferred automatically",
+      "action_count": 6,
+      "memory_reads": 40,
+      "profile_unchanged": true,
+      "actions": [
+        {
+          "mask": "0x4000",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.966652,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mask": "0x2000",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.966652,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            1,
+            0,
+            0,
+            -1,
+            0
+          ]
+        },
+        {
+          "mask": "0x0800",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.999985,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            -3,
+            0
+          ]
+        },
+        {
+          "mask": "0x1000",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.999985,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            1,
+            0
+          ]
+        },
+        {
+          "mask": "0x8000",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.999985,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        },
+        {
+          "mask": "0x0400",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.966651,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ]
+        }
+      ]
+    },
+    {
+      "profile": "so-controls-b-20261103",
+      "evidence": "artifacts/so-controls-b-20261103/report.json",
+      "sha256": "067acb9abf8a5db6c3b5b6117eb9de0b8f83c51ad20af282ece275d9e548eb81",
+      "executable_sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+      "session_stamp": "20261103-084542-248",
+      "outcome": "All requested ordinary PAD controls observed; no button semantics or win inferred automatically",
+      "action_count": 8,
+      "memory_reads": 163,
+      "profile_unchanged": true,
+      "actions": [
+        {
+          "mask": "0x0800",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.583324,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "observed_after_units": [
+            {
+              "category": 3,
+              "address": "0x15F97640",
+              "vtable": "0x002739C0",
+              "position": [
+                11.484276,
+                7.210007
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 3,
+              "address": "0x15F97520",
+              "vtable": "0x002739C0",
+              "position": [
+                10.300779,
+                7.948768
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 3,
+              "address": "0x15F97400",
+              "vtable": "0x002739C0",
+              "position": [
+                10.17884,
+                8.701294
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B680",
+              "vtable": "0x00273AC0",
+              "position": [
+                11.484276,
+                7.210007
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B500",
+              "vtable": "0x00273AC0",
+              "position": [
+                9.237604,
+                9.5
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B600",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.17884,
+                8.701294
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B780",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.300779,
+                7.948768
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B700",
+              "vtable": "0x00273AC0",
+              "position": [
+                8.371579,
+                8.0
+              ],
+              "dead_raw": 0
+            }
+          ],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x0400",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.616657,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "observed_after_units": [
+            {
+              "category": 3,
+              "address": "0x15F97640",
+              "vtable": "0x002739C0",
+              "position": [
+                10.406667,
+                7.8424926
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 3,
+              "address": "0x15F97520",
+              "vtable": "0x002739C0",
+              "position": [
+                10.148426,
+                8.665109
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B680",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.406667,
+                7.8424926
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B480",
+              "vtable": "0x00273AC0",
+              "position": [
+                8.371579,
+                8.0
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B580",
+              "vtable": "0x00273AC0",
+              "position": [
+                9.237604,
+                9.5
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B780",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.148426,
+                8.665109
+              ],
+              "dead_raw": 0
+            }
+          ],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x0200",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.583324,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed_after_units": [
+            {
+              "category": 3,
+              "address": "0x15F97640",
+              "vtable": "0x002739C0",
+              "position": [
+                10.114342,
+                8.594572
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B680",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.114342,
+                8.594572
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B500",
+              "vtable": "0x00273AC0",
+              "position": [
+                8.371579,
+                8.0
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B700",
+              "vtable": "0x00273AC0",
+              "position": [
+                9.237604,
+                9.5
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B780",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.250227,
+                8.784985
+              ],
+              "dead_raw": 0
+            }
+          ],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x0100",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.549992,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            -3,
+            0
+          ],
+          "observed_after_units": [
+            {
+              "category": 6,
+              "address": "0x1100B680",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.262125,
+                8.798933
+              ],
+              "dead_raw": 0
+            }
+          ],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x0010",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.583324,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -1,
+            0
+          ],
+          "observed_after_units": [],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x0020",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.583324,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed_after_units": [],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x0040",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.599991,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed_after_units": [],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x0080",
+          "positive_report_quota": 4,
+          "driver_hold_milliseconds": 120,
+          "native_clock_delta": 0.616658,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed_after_units": [],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        }
+      ],
+      "initial_paired_pause_verified": true
+    },
+    {
+      "profile": "so-controls-c-20261103",
+      "evidence": "artifacts/so-controls-c-20261103/report.json",
+      "sha256": "bb4b616308c6de0a0ee40f81981b6b1039b92a331e4b28c2c9e958241b09af89",
+      "executable_sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+      "session_stamp": "20261103-084921-193",
+      "outcome": "Probe has not admitted its internal PAD report",
+      "action_count": 0,
+      "memory_reads": 49,
+      "profile_unchanged": true,
+      "actions": [],
+      "initial_paired_pause_verified": true,
+      "classification": "Input-driver admission deadline exceeded while the remaining 600-report quota prevented the queued release being accepted. Rendering continued at 30 presents/s; this is not evidence of a game hang.",
+      "continued_display_evidence": {
+        "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261103-084921-193.stderr.log",
+        "sha256": "2957f3170af0f8e3b8dd558d81dabc5cc1b0bf95be86e8f0d645d484908cb069"
+      }
+    },
+    {
+      "profile": "so-controls-d-20261103",
+      "evidence": "artifacts/so-controls-d-20261103/report.json",
+      "sha256": "e2adae12ebfcdb33e54e584426cf74a807cd0ce41d026eb0b55b5005191460c6",
+      "executable_sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+      "session_stamp": "20261103-085123-997",
+      "outcome": "All requested ordinary PAD controls observed; no button semantics or win inferred automatically",
+      "action_count": 4,
+      "memory_reads": 91,
+      "profile_unchanged": true,
+      "actions": [
+        {
+          "mask": "0x4000",
+          "positive_report_quota": 60,
+          "driver_hold_milliseconds": 1800,
+          "native_clock_delta": 2.383297,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -2,
+            0,
+            0,
+            -4,
+            0
+          ],
+          "observed_after_units": [
+            {
+              "category": 3,
+              "address": "0x15E5A8E0",
+              "vtable": "0x002739C0",
+              "position": [
+                11.554752,
+                7.1052194
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B680",
+              "vtable": "0x00273AC0",
+              "position": [
+                10.274022,
+                8.812881
+              ],
+              "dead_raw": 0
+            },
+            {
+              "category": 6,
+              "address": "0x1100B600",
+              "vtable": "0x00273AC0",
+              "position": [
+                11.554752,
+                7.1052194
+              ],
+              "dead_raw": 0
+            }
+          ],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x2000",
+          "positive_report_quota": 60,
+          "driver_hold_milliseconds": 1800,
+          "native_clock_delta": 2.349964,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            -2,
+            0
+          ],
+          "observed_after_units": [
+            {
+              "category": 3,
+              "address": "0x15F972E0",
+              "vtable": "0x00273A00",
+              "position": [
+                11.45158,
+                6.7795024
+              ],
+              "dead_raw": 0
+            }
+          ],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x8000",
+          "positive_report_quota": 60,
+          "driver_hold_milliseconds": 1800,
+          "native_clock_delta": 2.383297,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            -1,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed_after_units": [],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        },
+        {
+          "mask": "0x1000",
+          "positive_report_quota": 60,
+          "driver_hold_milliseconds": 1800,
+          "native_clock_delta": 2.449963,
+          "net_category_delta": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "observed_after_units": [],
+          "root4dc_before_raw": 0,
+          "root4dc_after_raw": 0
+        }
+      ],
+      "initial_paired_pause_verified": true
+    },
+    {
+      "profile": "so-controls-f-20261103",
+      "evidence": "artifacts/so-controls-f-20261103/report.json",
+      "sha256": "14640b74e72ff19fdf39c13f87883c8a7ece1aef639e058d71d3e7ab0498e763",
+      "executable_sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+      "outcome": "All requested ordinary PAD controls observed; no button semantics or win inferred automatically",
+      "action_count": 8,
+      "initial_paired_pause_verified": true,
+      "profile_unchanged": true,
+      "axes": [
+        [
+          0,
+          128,
+          128,
+          128
+        ],
+        [
+          255,
+          128,
+          128,
+          128
+        ],
+        [
+          128,
+          0,
+          128,
+          128
+        ],
+        [
+          128,
+          255,
+          128,
+          128
+        ],
+        [
+          128,
+          128,
+          0,
+          128
+        ],
+        [
+          128,
+          128,
+          255,
+          128
+        ],
+        [
+          128,
+          128,
+          128,
+          0
+        ],
+        [
+          128,
+          128,
+          128,
+          255
+        ]
+      ],
+      "selected_raw4dc": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    },
+    {
+      "profile": "so-controls-g-20261103",
+      "evidence": "artifacts/so-controls-g-20261103/report.json",
+      "sha256": "c495bc0d9ccc3c404e34b9fe31690860f330333285208e348daabaf59e06f50c",
+      "executable_sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+      "outcome": "All requested ordinary PAD controls observed; no button semantics or win inferred automatically",
+      "action_count": 2,
+      "initial_paired_pause_verified": true,
+      "profile_unchanged": true,
+      "axes": [
+        [
+          128,
+          128,
+          128,
+          128
+        ],
+        [
+          128,
+          128,
+          128,
+          128
+        ]
+      ],
+      "selected_raw4dc": [
+        [
+          0,
+          0
+        ],
+        [
+          0,
+          0
+        ]
+      ]
+    }
+  ],
+  "findings": [
+    "Paired 60-report Cross and Circle observations retained category-3 units with distinct original vtables 0x2739C0 and 0x273A00. The game continued advancing between paused snapshots.",
+    "Square/Triangle produced no sampled new units in the selected first-level interval; that does not establish their behavior on other levels.",
+    "Eight short R1/L1/R2/L2/directional-button trials did not change the raw root+4DC value. This alone does not identify the entry selector or prove those controls are ineffective.",
+    "All four source PROFILE.DAT members stayed byte-identical. No autonomous victory or save advancement is claimed.",
+    "The observed native world+80 time limit is 240.0, dimensions at +8/+C are raw 20/39. Do not rely on a guessed 80-second first-level limit."
+  ],
+  "limits": [
+    "Each observation freezes a particular sample; raw scalar field interpretations and translated unit names need independent confirmation.",
+    "Report quotas count positive guest controller packets. Driver hold time is not a guarantee of the physical duration of an input; the next command cannot be admitted until the prior quota drains.",
+    "Control and memory-read trials are not FPS acceptance tests. They must not replace the V5 release or establish foreground stability."
+  ],
+  "next": "Entry selection is not established by raw root+4DC or the stick sweep. Continue using native class/control evidence before another autoplay strategy. The 232 simultaneous Cross+Circle trial did not advance the original save.",
+  "autoplay_trial": {
+    "evidence": "artifacts/so-controls-e-20261103-report.json",
+    "sha256": "3b2b228c9d8e8ca23d26b61f4dc3a80a0b8f8cae8720b400e678a24ba8bcd969",
+    "strategy": "PairedButtons",
+    "inputs": 232,
+    "elapsed_seconds": 121.334,
+    "native_win_observed": false,
+    "native_save_count": 0,
+    "outcome": "Input trial reached deadline; no native win verified",
+    "profile_before_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+    "profile_after_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec"
+  },
+  "static_entities": {
+    "evidence": "artifacts/so-controls-g-20261103-static/report.json",
+    "sha256": "cc1bb43f106663817acf1ce51c27da95cecbb8b37bccaf0d65875a7a3399eb45",
+    "count": 28,
+    "categories_0_1_2_counts": [
+      1,
+      2,
+      25
+    ],
+    "prefix_bytes": 32,
+    "common_prefix_only": true,
+    "vtable_and_position_samples": [
+      {
+        "category": 0,
+        "vtable": "0x00273790",
+        "position_raw_float": [
+          9.237604,
+          3.5
+        ]
+      },
+      {
+        "category": 1,
+        "vtable": "0x00273760",
+        "position_raw_float": [
+          9.237604,
+          15.5
+        ]
+      },
+      {
+        "category": 1,
+        "vtable": "0x00273760",
+        "position_raw_float": [
+          9.237604,
+          4.5
+        ]
+      }
+    ],
+    "limitation": "Earlier f-trial raw 0xC0 windows can include adjacent heap allocations. Only the common prefix is used; do not interpret +40/+66/+67/+A8/+B0 as static entity fields or health."
+  },
+  "source_sha256": {
+    "scripts/probe-system-override-controls.ps1": "06f8897d1b06481c98d054d43542cc4f7f5dd452829a83c3a493a7dd3d6ce6ca",
+    "scripts/inspect-probe-system-override.ps1": "ad71fbce272529c62d342651d65f2c1ec1b3518cbd372b20e45483cf489e0410",
+    "scripts/fixtures/so-controls-cohort-20261103.ps1": "d2f510dabd2796cd9576cdc7051d473c54b1ecdd465a599a960d3955f81ff89a",
+    "scripts/play-probe-system-override.ps1": "da5fab9aa320b793ffbdd4facdc147246da15ee46ac1a792f745ca759eb6b2b6"
+  },
+  "protected_checks": [
+    {
+      "archive": "chinese-subtitles-on-first-win-user-20261101-204508-335599.zip",
+      "profile_member_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "checksum_ok": true
+    },
+    {
+      "archive": "first-win-verified-second-win-user-20261101-230924-299893.zip",
+      "profile_member_sha256": "763d85e79f03f88b657bf0317cd9ea9cc04ec7ee700a9a895f67cdbff23fc7f3",
+      "checksum_ok": true
+    },
+    {
+      "archive": "first-win-verified-third-win-user-20261101-231547-022993.zip",
+      "profile_member_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "checksum_ok": true
+    },
+    {
+      "archive": "hc-fourth-replay-20261102-autosave-20261102-145302-037854.zip",
+      "profile_member_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "checksum_ok": true
+    },
+    {
+      "file": "outputs\\ignition-l10n-movies-20261102\\Ignition_英文汉化校对表.xlsx",
+      "sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+      "bytes": 375873
+    },
+    {
+      "file": "artifacts\\optimized-play-release-shader-preview-v5-20261103\\DSIgnitionPlay.exe",
+      "sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c"
+    }
+  ]
+}

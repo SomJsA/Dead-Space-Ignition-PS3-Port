@@ -1,0 +1,537 @@
+{
+  "kind": "three minigames actual gameplay stress FPS, provisional hidden native measurements",
+  "date": "2026-11-02",
+  "runs": [
+    {
+      "case": "TraceRoute",
+      "cap": 30,
+      "profile": "tr-stress-30-a-20261102",
+      "measurement": {
+        "path": "artifacts/tr-stress-30-a-20261102-measurement-playing.json",
+        "bytes": 14748,
+        "sha256": "196a1e618a973d9ca6d11deced5dacf7a2968cf47a70a25b3af942719ffdd1be"
+      },
+      "native_verification": {
+        "path": "artifacts/tr-stress-30-a-20261102-measurement/report.json",
+        "bytes": 20659,
+        "sha256": "8a522d58935f63e953bc4801784ec8aba9333978608618bc9081d9293bfa2145"
+      },
+      "controller": {
+        "path": "artifacts/tr-stress-30-a-20261102-measurement-stress-input.json",
+        "bytes": 7761,
+        "sha256": "d66726f5464b5bd89af65e89ded837a31dae31b7e41f4faea5717bfc3d77019d"
+      },
+      "controller_ready": {
+        "path": "artifacts/tr-stress-30-a-20261102-measurement-stress-input.ready.json",
+        "bytes": 155,
+        "sha256": "dbb6342a9bbedcc050e8277aa4573c1abc5e2b941de3ddfe6cb127d48594567b"
+      },
+      "fps_bucket_arithmetic_mean": 29.278,
+      "fps_lowest_bucket": 17.0,
+      "fps_highest_bucket": 30.0,
+      "buckets": 20,
+      "cpu_window_seconds": 20.0426995,
+      "process_cpu_average_cores": 1.8394,
+      "measurement_start_after_controller_ready_seconds": 0.8005403,
+      "control_seconds": 24,
+      "control_elapsed_seconds": 24.3522808,
+      "input_count_including_control_tail": 54,
+      "native_backbuffer_dimensions": [
+        1280,
+        720
+      ],
+      "native_backbuffer_begin": {
+        "path": "artifacts/tr-stress-30-a-20261102-measurement-playing-begin.jpg",
+        "bytes": 193427,
+        "sha256": "6a627279d2f58c3dcc6b1c6bfcc3147fa7afbea645605a2a96520c655f3bf738"
+      },
+      "native_backbuffer_end": {
+        "path": "artifacts/tr-stress-30-a-20261102-measurement-playing-end.jpg",
+        "bytes": 229928,
+        "sha256": "c6df463f39f1e747bf729ba94f311b4eb872f59db42c0231bbcb76e6c13b33d3"
+      },
+      "profile_sha256_after": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "course_before_after": [
+        162.89484,
+        298.8361
+      ],
+      "boost_firewall_stock_before_after": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "steering_input_counts": {
+        "0": 27,
+        "255": 27
+      },
+      "max_pso_miss_per_report": 1,
+      "lowest_bucket_log_context": [
+        "[GPUWAIT] 0.01s (3% of batch interval), 20 fence waits",
+        "[PERF] 60.09 batches/s | tex 0.00s (1%, 25560 calls) | vtx 0.01s (3%, 302k verts) | render_frame 0.02s (6%) | sync 0.00s record 0.00s | prepass 0.01s (4%) [srv 0.01s 3% | pso 0.00s 1% 10108 calls 0 MISS 2423KB hashed] | outside recording 0.31s (94%)",
+        "[GPUWAIT] 0.01s (3% of batch interval), 20 fence waits",
+        "[spu_workload] WAIT_SIGNAL#36500 enter task=0 taskset=0x125DA000 ran=0ms",
+        "[DISPLAY] 17.00 presents/s | 35.00 batches/s | speed=1x",
+        "[PACE] 17 frames 16 waited | requested 380.601ms actual 385.876ms max_overshoot 0.579ms | Present 5.653ms",
+        "[PERF] 27.10 batches/s | tex 0.00s (0%, 24325 calls) | vtx 0.01s (2%, 272k verts) | render_frame 0.02s (3%) | sync 0.00s record 0.00s | prepass 0.01s (2%) [srv 0.01s 2% | pso 0.00s 0% 9634 calls 0 MISS 2337KB hashed] | outside recording 0.72s (97%)",
+        "[GPUWAIT] 0.01s (1% of batch interval), 20 fence waits",
+        "[PERF] 59.80 batches/s | tex 0.00s (1%, 27780 calls) | vtx 0.01s (4%, 302k verts) | render_frame 0.02s (6%) | sync 0.00s record 0.00s | prepass 0.02s (5%) [srv 0.01s 4% | pso 0.00s 1% 11020 calls 0 MISS 2678KB hashed] | outside recording 0.31s (94%)"
+      ]
+    },
+    {
+      "case": "TraceRoute",
+      "cap": 60,
+      "profile": "tr-stress-60-a-20261102",
+      "measurement": {
+        "path": "artifacts/tr-stress-60-a-20261102-measurement-playing.json",
+        "bytes": 14753,
+        "sha256": "dc7c0c0fb551e580ef2a539ca4c13f4648d60543f5e6a5fc3daffdfecb9b06c3"
+      },
+      "native_verification": {
+        "path": "artifacts/tr-stress-60-a-20261102-measurement/report.json",
+        "bytes": 23132,
+        "sha256": "2846d8d89d85b6cec7641dd4431b6cce0bba94098d9b5f680ba16079e8ee3735"
+      },
+      "controller": {
+        "path": "artifacts/tr-stress-60-a-20261102-measurement-stress-input.json",
+        "bytes": 9854,
+        "sha256": "cabc954077aed7026802d15f714c2412a71ec9968d8c853c24c2a33aaebaedd2"
+      },
+      "controller_ready": {
+        "path": "artifacts/tr-stress-60-a-20261102-measurement-stress-input.ready.json",
+        "bytes": 155,
+        "sha256": "6e0d78aec712e58dd6078d27f208c3501303a857ef0d5c101c6e6cb387d53854"
+      },
+      "fps_bucket_arithmetic_mean": 53.311,
+      "fps_lowest_bucket": 21.0,
+      "fps_highest_bucket": 60.0,
+      "buckets": 20,
+      "cpu_window_seconds": 20.2114032,
+      "process_cpu_average_cores": 2.5898,
+      "measurement_start_after_controller_ready_seconds": 0.9632069,
+      "control_seconds": 24,
+      "control_elapsed_seconds": 24.0173159,
+      "input_count_including_control_tail": 73,
+      "native_backbuffer_dimensions": [
+        1280,
+        720
+      ],
+      "native_backbuffer_begin": {
+        "path": "artifacts/tr-stress-60-a-20261102-measurement-playing-begin.jpg",
+        "bytes": 184287,
+        "sha256": "ef9b462e8e8270413039d0a99d36fd53ab28017a9e93ad14d37cd1df5e821c21"
+      },
+      "native_backbuffer_end": {
+        "path": "artifacts/tr-stress-60-a-20261102-measurement-playing-end.jpg",
+        "bytes": 224216,
+        "sha256": "bca4afeacf46493a0a8c358b0b9c3d3001df1d73c60960f5aaaf1a88c6061998"
+      },
+      "profile_sha256_after": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "course_before_after": [
+        166.58362,
+        294.95386
+      ],
+      "boost_firewall_stock_before_after": [
+        [
+          2,
+          2
+        ],
+        [
+          0,
+          0
+        ]
+      ],
+      "steering_input_counts": {
+        "0": 37,
+        "255": 36
+      },
+      "max_pso_miss_per_report": 1,
+      "lowest_bucket_log_context": [
+        "[PERF] 99.02 batches/s | tex 0.00s (1%, 26137 calls) | vtx 0.01s (3%, 138k verts) | render_frame 0.02s (10%) | sync 0.00s record 0.00s | prepass 0.01s (7%) [srv 0.01s 6% | pso 0.00s 1% 10414 calls 0 MISS 3000KB hashed] | outside recording 0.18s (90%)",
+        "[GPUWAIT] 0.01s (4% of batch interval), 20 fence waits",
+        "[PERF] 67.99 batches/s | tex 0.00s (1%, 33403 calls) | vtx 0.01s (2%, 149k verts) | render_frame 0.03s (9%) | sync 0.00s record 0.00s | prepass 0.02s (6%) [srv 0.01s 5% | pso 0.00s 1% 13308 calls 0 MISS 3716KB hashed] | outside recording 0.27s (91%)",
+        "[GPUWAIT] 0.01s (3% of batch interval), 20 fence waits",
+        "[DISPLAY] 21.00 presents/s | 93.00 batches/s | speed=1x",
+        "[PACE] 21 frames 0 waited | requested 0.000ms actual 0.000ms max_overshoot 0.000ms | Present 5.284ms",
+        "[PERF] 156.89 batches/s | tex 0.00s (2%, 31626 calls) | vtx 0.01s (6%, 161k verts) | render_frame 0.02s (19%) | sync 0.00s record 0.00s | prepass 0.02s (13%) [srv 0.01s 11% | pso 0.00s 2% 12572 calls 0 MISS 3403KB hashed] | outside recording 0.10s (81%)",
+        "[GPUWAIT] 0.01s (9% of batch interval), 20 fence waits",
+        "[spu_workload] WAIT_SIGNAL#61500 enter task=0 taskset=0x00529C00 ran=16ms"
+      ]
+    },
+    {
+      "case": "SystemOverride",
+      "cap": 30,
+      "profile": "so-stress-30-a-20261102",
+      "measurement": {
+        "path": "artifacts/so-stress-30-a-20261102-measurement-playing.json",
+        "bytes": 14736,
+        "sha256": "a21e552e8ed0a2009a5c9ab3307d52ab1174edc1bfe6ad5c4e7082deeca5280c"
+      },
+      "native_verification": {
+        "path": "artifacts/so-stress-30-a-20261102-measurement/report.json",
+        "bytes": 32511,
+        "sha256": "4dc8f63fa542cc0006ca21f256ebb55cc0cd6fc4535188ca575f4a384bb19005"
+      },
+      "controller": {
+        "path": "artifacts/so-stress-30-a-20261102-measurement-stress-input.json",
+        "bytes": 18093,
+        "sha256": "c5a12cb18eb26015cb3b94eff65877afde4e3f4177b739c4a9a5529acff66f74"
+      },
+      "controller_ready": {
+        "path": "artifacts/so-stress-30-a-20261102-measurement-stress-input.ready.json",
+        "bytes": 159,
+        "sha256": "9703eca04c145b6263553f9f4688ff86b64c2b7c50dca2370fdc4dea50102006"
+      },
+      "fps_bucket_arithmetic_mean": 29.8765,
+      "fps_lowest_bucket": 29.0,
+      "fps_highest_bucket": 30.0,
+      "buckets": 20,
+      "cpu_window_seconds": 20.0108239,
+      "process_cpu_average_cores": 1.5242,
+      "measurement_start_after_controller_ready_seconds": 0.9839362,
+      "control_seconds": 24,
+      "control_elapsed_seconds": 24.144445,
+      "input_count_including_control_tail": 107,
+      "native_backbuffer_dimensions": [
+        1280,
+        720
+      ],
+      "native_backbuffer_begin": {
+        "path": "artifacts/so-stress-30-a-20261102-measurement-playing-begin.jpg",
+        "bytes": 217059,
+        "sha256": "397ccec542d84f97cab5a61231c5a09146414169c36e8e3df17791e2e1060139"
+      },
+      "native_backbuffer_end": {
+        "path": "artifacts/so-stress-30-a-20261102-measurement-playing-end.jpg",
+        "bytes": 219965,
+        "sha256": "66dbb191fd7ac41adb769eebd5448bb63b04dc0d60b77927b9334a76ac1081da"
+      },
+      "profile_sha256_after": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "native_count_samples": 19,
+      "peak_total_native_units": 58,
+      "peak_native_slot3_units": 17,
+      "per_category_peaks_not_simultaneous": [
+        1,
+        2,
+        25,
+        17,
+        0,
+        0,
+        18,
+        0
+      ],
+      "native_counts_before_after": [
+        [
+          1,
+          2,
+          25,
+          4,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          1,
+          2,
+          18,
+          6,
+          0,
+          0,
+          6,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "SystemOverride",
+      "cap": 60,
+      "profile": "so-stress-60-a-20261102",
+      "measurement": {
+        "path": "artifacts/so-stress-60-a-20261102-measurement-playing.json",
+        "bytes": 14771,
+        "sha256": "70f61e15479d2ef55d6cc7d495419b5761eede39fb96dae62fe0609da869a705"
+      },
+      "native_verification": {
+        "path": "artifacts/so-stress-60-a-20261102-measurement/report.json",
+        "bytes": 33645,
+        "sha256": "7f9802a06f4a53f26e8508311799777ad3d50611fdb07a6c2650d4ad17ddf982"
+      },
+      "controller": {
+        "path": "artifacts/so-stress-60-a-20261102-measurement-stress-input.json",
+        "bytes": 19130,
+        "sha256": "6bdfc179e6af87f5e92e49c549ad806350868a80162f7f9d88e6209f569a7f7e"
+      },
+      "controller_ready": {
+        "path": "artifacts/so-stress-60-a-20261102-measurement-stress-input.ready.json",
+        "bytes": 159,
+        "sha256": "ac4a21030392436d12accdd8ef6f88775d6dfae2c561632a8582e8ef101d7230"
+      },
+      "fps_bucket_arithmetic_mean": 59.55,
+      "fps_lowest_bucket": 58.0,
+      "fps_highest_bucket": 61.0,
+      "buckets": 20,
+      "cpu_window_seconds": 20.1465196,
+      "process_cpu_average_cores": 2.1176,
+      "measurement_start_after_controller_ready_seconds": 0.9896557,
+      "control_seconds": 24,
+      "control_elapsed_seconds": 24.1615302,
+      "input_count_including_control_tail": 116,
+      "native_backbuffer_dimensions": [
+        1280,
+        720
+      ],
+      "native_backbuffer_begin": {
+        "path": "artifacts/so-stress-60-a-20261102-measurement-playing-begin.jpg",
+        "bytes": 217302,
+        "sha256": "5242edab988ea9770a45a98132c217bb37c0f5c982fbbd9238cfbbc50eff2a53"
+      },
+      "native_backbuffer_end": {
+        "path": "artifacts/so-stress-60-a-20261102-measurement-playing-end.jpg",
+        "bytes": 221800,
+        "sha256": "31481ae5deedea5dd76165b6d986f3a952f45890386724e69260b2790a0a3331"
+      },
+      "profile_sha256_after": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "native_count_samples": 19,
+      "peak_total_native_units": 58,
+      "peak_native_slot3_units": 17,
+      "per_category_peaks_not_simultaneous": [
+        1,
+        2,
+        25,
+        17,
+        0,
+        0,
+        19,
+        0
+      ],
+      "native_counts_before_after": [
+        [
+          1,
+          2,
+          25,
+          5,
+          0,
+          0,
+          7,
+          0
+        ],
+        [
+          1,
+          2,
+          20,
+          2,
+          0,
+          0,
+          3,
+          0
+        ]
+      ]
+    },
+    {
+      "case": "HardwareCrack",
+      "cap": 30,
+      "profile": "hc-stress-30-a-20261102",
+      "measurement": {
+        "path": "artifacts/hc-stress-30-a-20261102-measurement-playing.json",
+        "bytes": 14743,
+        "sha256": "3cd2c4afe610a9bfa5ec9e1d556b2538585176e7fdca779f2167d758c908da98"
+      },
+      "native_verification": {
+        "path": "artifacts/hc-stress-30-a-20261102-measurement/report.json",
+        "bytes": 39232,
+        "sha256": "a54b34cb27d369356838791eaed3f82d288c2e333527f6c4db12d1b34f2d7004"
+      },
+      "controller": {
+        "path": "artifacts/hc-stress-30-a-20261102-measurement-stress-input.json",
+        "bytes": 15142,
+        "sha256": "ed15fa4b81f3abada1e8f578cf08f6a2136a0eb52de25a0ce8ebd2ee70de61a2"
+      },
+      "controller_ready": {
+        "path": "artifacts/hc-stress-30-a-20261102-measurement-stress-input.ready.json",
+        "bytes": 158,
+        "sha256": "7925880411b6bda1a9fa35e2c8b01f720490d18b8f205d528105205e508e16d7"
+      },
+      "fps_bucket_arithmetic_mean": 29.8755,
+      "fps_lowest_bucket": 29.0,
+      "fps_highest_bucket": 30.51,
+      "buckets": 20,
+      "cpu_window_seconds": 20.0858895,
+      "process_cpu_average_cores": 2.5735,
+      "measurement_start_after_controller_ready_seconds": 0.9662742,
+      "control_seconds": 24,
+      "control_elapsed_seconds": 24.8273004,
+      "input_count_including_control_tail": 54,
+      "native_backbuffer_dimensions": [
+        1280,
+        720
+      ],
+      "native_backbuffer_begin": {
+        "path": "artifacts/hc-stress-30-a-20261102-measurement-playing-begin.jpg",
+        "bytes": 160260,
+        "sha256": "a938b07496c470c4734861a19d9588303e857f844de079b353b54c351403bee7"
+      },
+      "native_backbuffer_end": {
+        "path": "artifacts/hc-stress-30-a-20261102-measurement-playing-end.jpg",
+        "bytes": 160070,
+        "sha256": "cc9c39166af20b4875e5668d687a7813dfaa434d0770e659af54289c26b1a0d8"
+      },
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "native_angle_samples": 57,
+      "native_angle_range_degrees": [
+        37.927123853769444,
+        135.0000003416227
+      ],
+      "native_angle_changes_over_5_degrees": 54,
+      "mirror_initial_final_degrees": [
+        135.0000003416227,
+        134.99842803615138
+      ],
+      "four_auto_reflectors_pause_and_motion_verified": true
+    },
+    {
+      "case": "HardwareCrack",
+      "cap": 60,
+      "profile": "hc-stress-60-b-20261102",
+      "measurement": {
+        "path": "artifacts/hc-stress-60-b-20261102-measurement-playing.json",
+        "bytes": 14578,
+        "sha256": "1ae4190723c8f106258f21a4759ea0c122a6c9e11032097ad1f78b0724a3e221"
+      },
+      "native_verification": {
+        "path": "artifacts/hc-stress-60-b-20261102-measurement/report.json",
+        "bytes": 39707,
+        "sha256": "2c3ce8648fa9609481ebcbded96d4c7210dbebc0c0c32a829e4ec12ccf3d552c"
+      },
+      "controller": {
+        "path": "artifacts/hc-stress-60-b-20261102-measurement-stress-input.json",
+        "bytes": 15567,
+        "sha256": "d9d90137433c0f6e94aba6d346cdda5a09c02f8766ffc3366395cb4ebf1514a1"
+      },
+      "controller_ready": {
+        "path": "artifacts/hc-stress-60-b-20261102-measurement-stress-input.ready.json",
+        "bytes": 159,
+        "sha256": "6862dcb3f05368e313e397af5d6b650f64a25c27eaf3bde0359033076581d42d"
+      },
+      "fps_bucket_arithmetic_mean": 37.361,
+      "fps_lowest_bucket": 33.0,
+      "fps_highest_bucket": 40.0,
+      "buckets": 20,
+      "cpu_window_seconds": 20.2069191,
+      "process_cpu_average_cores": 2.9428,
+      "measurement_start_after_controller_ready_seconds": 0.9047306,
+      "control_seconds": 24,
+      "control_elapsed_seconds": 26.4519169,
+      "input_count_including_control_tail": 56,
+      "native_backbuffer_dimensions": [
+        1280,
+        720
+      ],
+      "native_backbuffer_begin": {
+        "path": "artifacts/hc-stress-60-b-20261102-measurement-playing-begin.jpg",
+        "bytes": 159631,
+        "sha256": "9dc638ad9b128985ffc4e6a755fc265a89b2398895a48f3d64e908daa40bf898"
+      },
+      "native_backbuffer_end": {
+        "path": "artifacts/hc-stress-60-b-20261102-measurement-playing-end.jpg",
+        "bytes": 160042,
+        "sha256": "5ba11f6be3779d5ccff1824bd37b428c11aad90458fc70244582192e79813e6c"
+      },
+      "profile_sha256_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "native_angle_samples": 59,
+      "native_angle_range_degrees": [
+        37.990354555118074,
+        135.0000003416227
+      ],
+      "native_angle_changes_over_5_degrees": 56,
+      "mirror_initial_final_degrees": [
+        135.0000003416227,
+        134.9980642148921
+      ],
+      "four_auto_reflectors_pause_and_motion_verified": true
+    }
+  ],
+  "settings": {
+    "resolution": [
+      1280,
+      720
+    ],
+    "logic_speed": 1,
+    "max_fps_cases": [
+      30,
+      60
+    ],
+    "geometry_mode": 180,
+    "fp_env_cache": 1,
+    "interpreter_decode_cache": 1,
+    "vsync": 0,
+    "overlay": false,
+    "input": "internal PAD_FILE only",
+    "hidden": true,
+    "thread_context_sampling": false
+  },
+  "reproduction_fixture": {
+    "path": "scripts/fixtures/gameplay-stress-cohort-20261102.ps1",
+    "bytes": 4565,
+    "sha256": "753e6a6f49475fc52ff5a30d6a100dbef2663611285007c0445b3f77aa51ede1",
+    "git_revision": "ad648aa"
+  },
+  "neutral_SO_cap60_clock_check": {
+    "evidence": {
+      "path": "artifacts/so-decode1-cap60b-20261102-measurement/report.json",
+      "bytes": 12485,
+      "sha256": "b39af4cd830a073242fb76625476064210c2e3978ddb1c975e5b9f0fd624cdf8"
+    },
+    "native_clock_delta": 23.516308,
+    "host_clock_delta_bounds": [
+      23.2866332,
+      23.7548116
+    ],
+    "native_to_host_rate_bounds": [
+      0.9899597772436132,
+      1.009862945752072
+    ],
+    "scope": "Only this SO interval; not an original-console target or complete 60FPS gameplay/timing acceptance for all minigames."
+  },
+  "original_reference_video": {
+    "source": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\Dead Space_ Ignition Full Walkthrough - No Commentary (All Cutscenes)_DASH-1920x1080-58GB-(1080p).mkv",
+    "codec": "h264",
+    "size": [
+      1920,
+      1080
+    ],
+    "r_frame_rate": "30000/1001",
+    "avg_frame_rate": "30000/1001",
+    "method": "ffprobe stream metadata",
+    "conclusion": "The recording is29.97FPS. Original-console stable rate and target remain unestablished; recording metadata does not establish either."
+  },
+  "rejected_stress_pilot": {
+    "evidence": {
+      "path": "artifacts/hc-stress-60-a-20261102-measurement/report.json",
+      "bytes": 16805,
+      "sha256": "8d8dc2494828b9f02a56856d4b9445c7e59f8b59ae26cf549613642085d7130c"
+    },
+    "reason": "Post-window input cleanup toggled before native angle interpolation settled. Added700ms settle before restoration decisions. Full replay hc-stress-60-b passed layout/pause checks; failed pilot not included in summary FPS."
+  },
+  "conclusions": [
+    "Trace Route has actual short drops under aggressive steering/items: lowest buckets17 at cap30,21 at cap60. Both keep native phase0 and consume stocks2,2 to0,0; no claim that the old sporadic hitch is fixed.",
+    "System Override maintains near60 in this mass-spawn window, with native slot3 peak17 and total-unit peak58; counters include other native categories and must not all be called spawned attackers.",
+    "Hardware Crack manual reflector rotation maintains near30 at cap30 but only37.361 mean with a60cap in the verified repeat; further performance work is required."
+  ],
+  "limitations": [
+    "FPS means are arithmetic means of native DISPLAY rate buckets, not per-frame timings or1%lows. The lowest bucket is not a minimum instantaneous frame rate.",
+    "Each measurement is about20seconds inside about24seconds of input pressure; listed input counts include the controller tail/restoration after the measured interval.",
+    "Separate native restores have different live simulation/decoration timing; these are gameplay stress observations, not deterministic GPU microbenchmarks.",
+    "Hidden Probe diagnostics with decode-cache1 are an experimental configuration; neither foreground full-play visual acceptance nor all-route long-play/60FPS timing acceptance is complete.",
+    "Production optimized launchers still use1x/cap30 and were not changed or launched; protected user profiles, localization workbook and original native saves were not overwritten."
+  ],
+  "production_defaults_changed": false,
+  "original_hardware_target_confirmed": false,
+  "computer_use": false,
+  "new_inline_images": 0,
+  "guest_memory_writes": false
+}

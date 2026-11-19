@@ -1,0 +1,102 @@
+{
+  "scope": "Hidden same-process 1x cap30, Normal -> BelowNormal -> Normal, system under unrelated CPU load. Not a general priority recommendation.",
+  "decision": "Normal priority did not improve these windows. Keep BelowNormal for hidden Probe and preserve normal user-play launcher defaults.",
+  "windows": [
+    {
+      "priority": "Normal",
+      "measurement": "artifacts/hc-priority-ab-0-20261102.json",
+      "pid": 58740,
+      "utc": "2026-11-02T01:25:30.4553234Z",
+      "mean": 21.218000000000004,
+      "median": 21.0,
+      "minimum": 20.0,
+      "maximum": 22.0,
+      "top_threads": [
+        {
+          "tid": 79840,
+          "cpu_ms": 19312.5,
+          "average_cores": 0.9644
+        },
+        {
+          "tid": 70036,
+          "cpu_ms": 19046.875,
+          "average_cores": 0.9511
+        },
+        {
+          "tid": 43768,
+          "cpu_ms": 17609.375,
+          "average_cores": 0.8793
+        },
+        {
+          "tid": 63008,
+          "cpu_ms": 13781.25,
+          "average_cores": 0.6882
+        }
+      ]
+    },
+    {
+      "priority": "BelowNormal",
+      "measurement": "artifacts/hc-priority-ab-1-20261102.json",
+      "pid": 58740,
+      "utc": "2026-11-02T01:25:54.7125283Z",
+      "mean": 22.9285,
+      "median": 23.0,
+      "minimum": 22.0,
+      "maximum": 25.0,
+      "top_threads": [
+        {
+          "tid": 70036,
+          "cpu_ms": 19281.25,
+          "average_cores": 0.9597
+        },
+        {
+          "tid": 79840,
+          "cpu_ms": 19265.625,
+          "average_cores": 0.959
+        },
+        {
+          "tid": 43768,
+          "cpu_ms": 17328.125,
+          "average_cores": 0.8625
+        },
+        {
+          "tid": 63008,
+          "cpu_ms": 13828.125,
+          "average_cores": 0.6883
+        }
+      ]
+    },
+    {
+      "priority": "Normal",
+      "measurement": "artifacts/hc-priority-ab-2-20261102.json",
+      "pid": 58740,
+      "utc": "2026-11-02T01:26:18.8979814Z",
+      "mean": 21.366999999999997,
+      "median": 21.0,
+      "minimum": 20.0,
+      "maximum": 23.0,
+      "top_threads": [
+        {
+          "tid": 79840,
+          "cpu_ms": 19187.5,
+          "average_cores": 0.9541
+        },
+        {
+          "tid": 70036,
+          "cpu_ms": 19109.375,
+          "average_cores": 0.9502
+        },
+        {
+          "tid": 43768,
+          "cpu_ms": 17109.375,
+          "average_cores": 0.8508
+        },
+        {
+          "tid": 63008,
+          "cpu_ms": 13312.5,
+          "average_cores": 0.662
+        }
+      ]
+    }
+  ]
+}

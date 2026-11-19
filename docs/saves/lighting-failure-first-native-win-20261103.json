@@ -1,0 +1,67 @@
+{
+  "date": "2026-11-03",
+  "scope": "Autonomous original-game Hardware Crack victory on Lighting Failure branch, selected first puzzle only",
+  "level": "hack_2a_1.crack",
+  "native_win_verified": true,
+  "next_native_movie": "comic2a_2.bik",
+  "original_elf_sha256": "9b912b568c105e18b51b22199d4e37a61e9859ef7f903e47fee4c28082c4c140",
+  "executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+  "profile": "hc-lighting-autoplay-f-20261103",
+  "session": "20261103-214510-574",
+  "logic_speed": 1,
+  "max_fps": 30,
+  "hidden": true,
+  "computer_use": false,
+  "guest_memory_writes": false,
+  "native_victory_patch": false,
+  "verified_checkpoints": [
+    {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\hc-lighting-autoplay-f-20261103-autosave-20261103-214705-820348.zip",
+      "archive_sha256": "daca32c847b415f0141151a7cbdaf91b113a0e1b0619b3e733026f698af82d6f",
+      "profile_sha256": "e2ea112e545d8c97bd62f84560606278bf75f4d1676a0b73fb2730e0f831c708",
+      "files": 4,
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    },
+    {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\hc-lighting-autoplay-f-20261103-lighting-d-native-progression-20261103-214704-340315.zip",
+      "archive_sha256": "9600c9424ebf0deea7e8753b7ab035a8e635a90b91a36c2ea1c69c9e1b185eb7",
+      "profile_sha256": "e2ea112e545d8c97bd62f84560606278bf75f4d1676a0b73fb2730e0f831c708",
+      "files": 4,
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    },
+    {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\hc-lighting-autoplay-f-20261103-lighting-first-win-verified-20261103-214819-011280.zip",
+      "archive_sha256": "8f8f69f919faec219ff7c61e89621e3271a36116bcc9310f48f66644b00d4a72",
+      "profile_sha256": "e2ea112e545d8c97bd62f84560606278bf75f4d1676a0b73fb2730e0f831c708",
+      "files": 4,
+      "double_checksum_ok": true,
+      "subtitles_on": true
+    }
+  ],
+  "plan": "scripts/fixtures/hc-hack-2a-1-reflector-plan.json",
+  "native_actions": {
+    "pieces": 11,
+    "projectors": 3,
+    "last_mixer": [
+      6,
+      5
+    ]
+  },
+  "evidence": {
+    "scripts/fixtures/hc-hack-2a-1-reflector-plan.json": "bc81f13e0a08b0b0e4f19d8a9c6fa719baf43a55b61bc2556270ef83e95b989f",
+    "artifacts/hc-lighting-f-layout-native-20261103/report.json": "8562b2dbe0ad55e0ce6909307b3a4cb5899902ee5c42a0ca30a055aea5312bb2",
+    "artifacts/hc-lighting-f-owned-report-20261103.json": "32ad393a22e0be8b68f679b690d0d16a84c71a0bf6d2d6d2c9083ab0060806e1",
+    "artifacts/hc-lighting-f-red-rays-20261103/report.json": "3f6cd214f4c5e41428c27afd25d9de20c2ae1411f07606f585320a93d6502ed1",
+    "artifacts/lighting-first-win-checkpoints-verified-20261103.json": "8298e462597826148ba5ef8eacc57b7d964151731dd6dea0bd6a52521ffdbabb"
+  },
+  "performance_claim": false,
+  "whole_story_or_all_routes_complete": false,
+  "all_owned_processes_joined": true,
+  "notes": [
+    "Original native ray points guided the corrected row1 entry. Earlier unsuccessful candidates and timer resets are preserved separately.",
+    "The AVX512 V5 frozen binary was used. This does not validate or promote the experimental AVX2 float candidate.",
+    "User Hostage branch progress is separate and preserved; hack_2b_2.crack remains delegated and pending."
+  ]
+}

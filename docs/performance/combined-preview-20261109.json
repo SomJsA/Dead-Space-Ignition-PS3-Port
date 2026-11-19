@@ -1,0 +1,37 @@
+{
+  "kind": "private combined native 4K performance preview",
+  "date": "2026-11-09",
+  "executable": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-quiet-preview/DSIgnitionProbe.exe",
+  "executable_sha256": "8ba3c19f48989f07aa53efc879a7b68dd48dee6e13f50ec7ee181d98c0679cbd",
+  "pdb_sha256": "c0095fa205e3831dbdf3a089b2d1c9dfa2283761b496a54dd22b8aa58a1b1df5",
+  "source_build": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-v27",
+  "formal_v5_sha256": "3f4e9ac7679420568f357b4592fbe9b7c670a952f318049ebd736ef1edbf0153",
+  "formal_entry_untouched": true,
+  "context_reuse": "disabled after v26 real HC regression",
+  "settings": {
+    "scale": 3,
+    "cap_fps": 60,
+    "speed": "1x",
+    "spu_float_rz": 1,
+    "spu_mfc_lookup_cache": 1,
+    "spu_dispatch_negative_cache": 1,
+    "dsign_geometry_extra": 1,
+    "dsign_geometry_leaf": 180
+  },
+  "correctness": {
+    "nid_cache": "0 failures",
+    "spu_taskset_wake": "11 passed, 0 failed",
+    "spurs_signalled_atomic": "2 passed, 0 failed",
+    "external_ls": "1 passed, 0 failed",
+    "external_lifted_task": "5 passed, 0 failed",
+    "dynamic_kernel_oracle": "0 GPR/LS/control differences"
+  },
+  "performance": {
+    "summary": "artifacts/stable-ab-summary-20261109.json",
+    "hardware_crack": {"candidate_fps": [43.7, 45.0], "candidate_long_frames_50ms": [0, 0]},
+    "trace_route": {"candidate_fps": [59.75, 59.6], "candidate_long_frames_50ms": [0, 0]},
+    "system_override": {"candidate_fps": [60.0, 60.0], "candidate_long_frames_50ms": [0, 0]},
+    "acceptance": false
+  },
+  "rollback_backup": "artifacts/combined-preview-context-reuse-regression-20261109"
+}

@@ -1,0 +1,435 @@
+{
+  "scope": "Hidden native 1x cap60 diagnostic, no foreground or new manual-frame validation. Not a recommended gameplay cap.",
+  "measurement": {
+    "kind": "bounded hidden native presents; not visible FPS proof",
+    "scene_verified": false,
+    "verification": "Inspect both native final frames before accepting gameplay rates",
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+      "executable_sha256": "0627d7039513176f184b0dda9e96eb74feea0d03d267875ba278d79033607a37",
+      "pdb_sha256": "71614fcf7ceb3e848a196a7343256bd628aabe8baa29b7af8fe6713c59f8c2c6",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_RSX_VERTEX_SIMD": "True",
+        "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+        "PORT_SPURS_JOB_ENV_CACHE": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "True",
+        "PORT_SPU_WIDE_REPAIR": "True"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "D3D12_MASK_INPUTS_CONTROL": null,
+        "D3D12_VERTEX_SIMD": "0",
+        "D3D12_VERTEX_SIMD_CONTROL": null,
+        "D3D12_FP_ENV_CACHE": "1",
+        "D3D12_FP_ENV_CACHE_CONTROL": null,
+        "DSIGN_GEOMETRY_EXTRA": null,
+        "DSIGN_GEOMETRY_LEAF": "54",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": null,
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+        "SPU_INTERP_DECODE_CACHE": null,
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_IMAGE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null
+      },
+      "launcher": 65528,
+      "pid": 32912,
+      "stamp": "20261102-091433-154",
+      "profile": "hc-cap60-diagnosis-20261102",
+      "stage": "Gameplay",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-091433-154.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-091433-154.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-091433-154.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-091433-154",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-091433-154.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-091433-154.txt",
+      "max_fps": 60,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "boot_speed": 4,
+      "speed_reset_to_one": true,
+      "elapsed_seconds": 31.99
+    },
+    "seconds": 20,
+    "begin": {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-cap60-diagnosis-20261102-begin.jpg",
+      "bytes": 151978,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-091433-154\\frame_1001\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false
+    },
+    "end": {
+      "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-cap60-diagnosis-20261102-end.jpg",
+      "bytes": 151856,
+      "source": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-091433-154\\frame_1002\\backbuffer.bmp",
+      "kind": "native-final-backbuffer",
+      "visible": false,
+      "performance_proof": false
+    },
+    "samples": [
+      {
+        "elapsed": 1.113,
+        "presents": 24.61,
+        "batches": 111.22,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 2.176,
+        "presents": 29.0,
+        "batches": 106.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 3.023,
+        "presents": 27.56,
+        "batches": 136.81,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 4.089,
+        "presents": 29.0,
+        "batches": 124.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 5.157,
+        "presents": 28.0,
+        "batches": 137.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 6.017,
+        "presents": 28.0,
+        "batches": 118.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 7.103,
+        "presents": 28.0,
+        "batches": 118.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 8.186,
+        "presents": 28.0,
+        "batches": 128.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 9.041,
+        "presents": 29.0,
+        "batches": 116.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 10.118,
+        "presents": 28.0,
+        "batches": 120.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 11.008,
+        "presents": 27.59,
+        "batches": 123.15,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 12.081,
+        "presents": 28.0,
+        "batches": 124.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 13.132,
+        "presents": 26.0,
+        "batches": 120.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 13.992,
+        "presents": 27.0,
+        "batches": 134.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 15.073,
+        "presents": 28.54,
+        "batches": 126.97,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 16.138,
+        "presents": 29.0,
+        "batches": 121.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 17.201,
+        "presents": 28.0,
+        "batches": 146.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 18.043,
+        "presents": 26.0,
+        "batches": 119.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 19.103,
+        "presents": 27.0,
+        "batches": 149.0,
+        "speed": 1.0
+      },
+      {
+        "elapsed": 20.18,
+        "presents": 27.0,
+        "batches": 124.0,
+        "speed": 1.0
+      }
+    ],
+    "cpu_window_seconds": 20.179922,
+    "cpu_threads": [
+      {
+        "tid": 75240,
+        "cpu_ms": 19625.0,
+        "average_cores": 0.9725
+      },
+      {
+        "tid": 62988,
+        "cpu_ms": 19531.25,
+        "average_cores": 0.9679
+      },
+      {
+        "tid": 61776,
+        "cpu_ms": 17890.625,
+        "average_cores": 0.8866
+      },
+      {
+        "tid": 75352,
+        "cpu_ms": 13312.5,
+        "average_cores": 0.6597
+      },
+      {
+        "tid": 51964,
+        "cpu_ms": 1953.125,
+        "average_cores": 0.0968
+      },
+      {
+        "tid": 50780,
+        "cpu_ms": 875.0,
+        "average_cores": 0.0434
+      },
+      {
+        "tid": 45668,
+        "cpu_ms": 328.125,
+        "average_cores": 0.0163
+      },
+      {
+        "tid": 83148,
+        "cpu_ms": 312.5,
+        "average_cores": 0.0155
+      },
+      {
+        "tid": 66476,
+        "cpu_ms": 140.625,
+        "average_cores": 0.007
+      },
+      {
+        "tid": 18548,
+        "cpu_ms": 109.375,
+        "average_cores": 0.0054
+      },
+      {
+        "tid": 86280,
+        "cpu_ms": 109.375,
+        "average_cores": 0.0054
+      },
+      {
+        "tid": 74636,
+        "cpu_ms": 109.375,
+        "average_cores": 0.0054
+      },
+      {
+        "tid": 64060,
+        "cpu_ms": 109.375,
+        "average_cores": 0.0054
+      },
+      {
+        "tid": 85032,
+        "cpu_ms": 93.75,
+        "average_cores": 0.0046
+      },
+      {
+        "tid": 77372,
+        "cpu_ms": 93.75,
+        "average_cores": 0.0046
+      },
+      {
+        "tid": 93468,
+        "cpu_ms": 31.25,
+        "average_cores": 0.0015
+      },
+      {
+        "tid": 74316,
+        "cpu_ms": 31.25,
+        "average_cores": 0.0015
+      },
+      {
+        "tid": 15064,
+        "cpu_ms": 15.625,
+        "average_cores": 0.0008
+      },
+      {
+        "tid": 34000,
+        "cpu_ms": 15.625,
+        "average_cores": 0.0008
+      },
+      {
+        "tid": 18020,
+        "cpu_ms": 15.625,
+        "average_cores": 0.0008
+      },
+      {
+        "tid": 71012,
+        "cpu_ms": 15.625,
+        "average_cores": 0.0008
+      },
+      {
+        "tid": 92240,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 99872,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 37112,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 45084,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 45596,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 58144,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 37248,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 103620,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 101736,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 49360,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 94668,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 2688,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 50856,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 63604,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 72428,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 96640,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 48228,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 10952,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      },
+      {
+        "tid": 9668,
+        "cpu_ms": 0.0,
+        "average_cores": 0.0
+      }
+    ],
+    "count": 20,
+    "median": 28.0,
+    "min": 24.61,
+    "max": 29.0,
+    "paused_after": true
+  },
+  "mean": 27.665,
+  "frame_checks": [
+    {
+      "phase": "begin",
+      "sha256": "318533b67ef1e63b9a93d09c479aca981a383119cd6ee9e80620754f545d8306",
+      "mean_pixel_difference_vs_verified_board": 2.6150752314814816
+    },
+    {
+      "phase": "end",
+      "sha256": "9eaddd6ffb5c756280751ff3a38d9332768d64c9f211049515ec6573e104775e",
+      "mean_pixel_difference_vs_verified_board": 3.0511552372685187
+    }
+  ],
+  "inference": "Raising the display cap alone did not produce more than 29 presents/s in this window; cap30 waiting is unlikely to be the primary remaining limiter."
+}

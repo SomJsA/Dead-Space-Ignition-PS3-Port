@@ -1,0 +1,47 @@
+{
+  "kind": "isolated image-2 0x33348 plus 0x36498 native SPU candidate",
+  "date": "2026-11-08",
+  "status": "oracle passed; strong SPU diagnostic improvement; formal FPS pending",
+  "formal_entry_changed": false,
+  "manifest": {
+    "file": "port/ds-ignition/dynamic-kernel-image2-33348-36498.json",
+    "image": 2,
+    "entry": "0x36498",
+    "secondary_entry": "0x33348",
+    "code_start": "0x33348",
+    "code_end": "0x36E58",
+    "code_sha256": "aac0ceddc002da02c0126985cb0d4a0cd77209848c9ad6b491974677f265247a",
+    "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+    "external_interpreter_targets": ["0x37DB0"]
+  },
+  "candidate": {
+    "executable": "port/ds-ignition/build-spu-image2-33348-36498-20261108/DSIgnitionProbe.exe",
+    "sha256": "cc186616699cc675ca16f3b3c5ffce460a887d567b16af158d3f33e8ede6fe58",
+    "pdb_sha256": "a317e932638e5d6c8148cb5f6237584aae7b775da81842334105138f9aa5c09d",
+    "precise_guest_sleep": true
+  },
+  "oracle": {
+    "capture": "artifacts/image2-36498-oracle-20261108",
+    "replay_report": "artifacts/image2-33348-36498-replay-20261108/report.json",
+    "entry_pc": "0x36498",
+    "return_pc": "0x37300",
+    "reference": {"register_byte_differences": 0, "local_store_byte_differences": 0, "control_field_differences": 0},
+    "compiled": {"register_byte_differences": 0, "local_store_byte_differences": 0, "control_field_differences": 0},
+    "external_channels_allowed": false
+  },
+  "gameplay_diagnostic": {
+    "scene": "softwarehack/hack_1_1.hack",
+    "log": "artifacts/probe-20261107-222214-886.stderr.log",
+    "dynamic_kernel_verified": true,
+    "dynamic_kernel_return": "0x37300",
+    "interpreter_steps_per_second_windows": ["0.5M", "0.7M", "0.3M", "0.1M", "0.5M", "0.7M"],
+    "previous_combined_candidate_range": "about 4M-12M",
+    "hot_page_0x36800_after_candidate": "absent from top interpreter pages",
+    "formal_fps_proof": false
+  },
+  "next": [
+    "keep this as the SPU-cost candidate and run later same-state real-play tests for all three minigames",
+    "record long frames, 1% lows, frame-time distribution and GPU/Present time",
+    "do not switch the formal entry or audio state before those gates pass"
+  ]
+}

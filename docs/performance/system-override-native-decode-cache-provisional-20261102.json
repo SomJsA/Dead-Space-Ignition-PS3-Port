@@ -1,0 +1,340 @@
+{
+  "kind": "provisional native System Override decode-cache off/on/off CPU comparison",
+  "date": "2026-11-02",
+  "original_elf_sha256": "9b912b568c105e18b51b22199d4e37a61e9859ef7f903e47fee4c28082c4c140",
+  "probe_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+  "pdb_sha256": "ca652922ddbb3a1d1c892d95d9d268bc0e385b113eec5077d28a2a565eef8aaa",
+  "level": "hack_1_2.tur",
+  "level_sha256": "ac46353442458e6cfb3093cc787aee6db2436d7b6349952c4252144b5cef86f3",
+  "original_user_checkpoint_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+  "fixed_settings": {
+    "geometry_mode": 180,
+    "fp_env_cache": 1,
+    "vsync": 0,
+    "logic_speed": 1,
+    "max_fps": 30,
+    "overlay": false,
+    "hidden": true
+  },
+  "input_protocol": "StageGameplay Boot4 reset to1; wait4; Cross4reports550ms release; four further Cross4reports550ms release; native paired-pause/clock gate; 20second measurement; pause; own process stop.",
+  "reproduction_fixture": {
+    "path": "scripts/fixtures/so-decode-cache-cohort-20261102.ps1",
+    "bytes": 2629,
+    "sha256": "d2f4c6328fd8ebbbcdff2ccfbde052cd9555870a7c947920a70c951939443168",
+    "git_revision": "ad648aa"
+  },
+  "runs": [
+    {
+      "measurement": {
+        "path": "artifacts/so-decode0-b-20261102-measurement-playing.json",
+        "bytes": 14731,
+        "sha256": "2dfa573a28ac72896f4f2618c7e76d56d3e7db9354e4b910167f807ab4dcc4ed"
+      },
+      "native_verification": {
+        "path": "artifacts/so-decode0-b-20261102-measurement/report.json",
+        "bytes": 10117,
+        "sha256": "7b350bcdfdfa44432437ef0f744f7144424308f5d84fe223ea1053d0931ae62f"
+      },
+      "cache": 0,
+      "profile": "so-decode0-b-20261102",
+      "pid": 44972,
+      "display_buckets": 20,
+      "display_rate_arithmetic_mean": 30.0,
+      "display_rate_min": 30.0,
+      "display_rate_max": 30.0,
+      "cpu_window_seconds": 20.2158757,
+      "process_cpu_average_cores": 1.2481,
+      "top_thread_average_cores": 0.7574,
+      "clock_values": {
+        "paused_a": 6.033357,
+        "paused_b": 6.033357,
+        "playing_a": 7.3667083,
+        "playing_b": 9.100033,
+        "paused_after_a": 31.749687,
+        "paused_after_b": 31.749687
+      },
+      "unit_category_counts_before": [
+        1,
+        2,
+        25,
+        5,
+        0,
+        0,
+        7,
+        0
+      ],
+      "unit_category_counts_after": [
+        1,
+        2,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "profile_after_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "backbuffer_begin": {
+        "path": "artifacts/so-decode0-b-20261102-measurement-playing-begin.jpg",
+        "bytes": 218745,
+        "sha256": "db309e0c3c2832e75c38c0a6f40752a590229fff8873b31cb51a5b92babfb065"
+      },
+      "backbuffer_end": {
+        "path": "artifacts/so-decode0-b-20261102-measurement-playing-end.jpg",
+        "bytes": 217653,
+        "sha256": "2f95f66bbbb9d72b69165ea853ec1860158a7f5829aeb751bc3e1e53c49495e0"
+      }
+    },
+    {
+      "measurement": {
+        "path": "artifacts/so-decode1-a-20261102-measurement-playing.json",
+        "bytes": 14728,
+        "sha256": "b45708f57827b98cd52787d2028645720113f10392e14b348004c3560110e089"
+      },
+      "native_verification": {
+        "path": "artifacts/so-decode1-a-20261102-measurement/report.json",
+        "bytes": 10118,
+        "sha256": "ba443a1f10f22cb4f27e8dc9e84e15058d2714da7198caf4909a41008ec33037"
+      },
+      "cache": 1,
+      "profile": "so-decode1-a-20261102",
+      "pid": 89792,
+      "display_buckets": 20,
+      "display_rate_arithmetic_mean": 30.0,
+      "display_rate_min": 30.0,
+      "display_rate_max": 30.0,
+      "cpu_window_seconds": 20.1116033,
+      "process_cpu_average_cores": 1.0824,
+      "top_thread_average_cores": 0.6075,
+      "clock_values": {
+        "paused_a": 6.1500254,
+        "paused_b": 6.1500254,
+        "playing_a": 7.6167116,
+        "playing_b": 9.48336,
+        "paused_after_a": 32.033016,
+        "paused_after_b": 32.033016
+      },
+      "unit_category_counts_before": [
+        1,
+        2,
+        25,
+        4,
+        0,
+        0,
+        7,
+        0
+      ],
+      "unit_category_counts_after": [
+        1,
+        2,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "profile_after_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "backbuffer_begin": {
+        "path": "artifacts/so-decode1-a-20261102-measurement-playing-begin.jpg",
+        "bytes": 218198,
+        "sha256": "4f5611f5902e385f97a84ab6152b63b8737947c3084caeaefa93253f3a9e0a7f"
+      },
+      "backbuffer_end": {
+        "path": "artifacts/so-decode1-a-20261102-measurement-playing-end.jpg",
+        "bytes": 217855,
+        "sha256": "561c23c1c946c7bb6a3952cbdc6492674c1ebca55c5a76c7471583ef09e955e1"
+      }
+    },
+    {
+      "measurement": {
+        "path": "artifacts/so-decode0-c-20261102-measurement-playing.json",
+        "bytes": 15051,
+        "sha256": "b67c214c8e82f315391b2be9a7c9c304954816156a96a57c9cdfe95a980efb66"
+      },
+      "native_verification": {
+        "path": "artifacts/so-decode0-c-20261102-measurement/report.json",
+        "bytes": 10116,
+        "sha256": "cc23212e1f32cdf138d9ec59e920c8ed5b62464d9cf5b1194443018048926b23"
+      },
+      "cache": 0,
+      "profile": "so-decode0-c-20261102",
+      "pid": 72084,
+      "display_buckets": 21,
+      "display_rate_arithmetic_mean": 30.0,
+      "display_rate_min": 30.0,
+      "display_rate_max": 30.0,
+      "cpu_window_seconds": 20.1292539,
+      "process_cpu_average_cores": 1.2182,
+      "top_thread_average_cores": 0.7312,
+      "clock_values": {
+        "paused_a": 6.033357,
+        "paused_b": 6.033357,
+        "playing_a": 7.533377,
+        "playing_b": 9.333363,
+        "paused_after_a": 31.883018,
+        "paused_after_b": 31.883018
+      },
+      "unit_category_counts_before": [
+        1,
+        2,
+        25,
+        4,
+        0,
+        0,
+        7,
+        0
+      ],
+      "unit_category_counts_after": [
+        1,
+        2,
+        25,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "profile_before_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "profile_after_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "backbuffer_begin": {
+        "path": "artifacts/so-decode0-c-20261102-measurement-playing-begin.jpg",
+        "bytes": 217487,
+        "sha256": "16ac93b1e00c99207ee0b65e024a74d1bae128732a72166bb21d691e6c8ff8fc"
+      },
+      "backbuffer_end": {
+        "path": "artifacts/so-decode0-c-20261102-measurement-playing-end.jpg",
+        "bytes": 218084,
+        "sha256": "eabae579ebd0e76e715cd46cd28456d50f715b662d07681f61842c5eadfcb5f8"
+      }
+    }
+  ],
+  "provisional_cpu_reduction_vs_mean_off_percent": 12.224790171511977,
+  "off_repeat_cpu_decrease_percent": 2.3956413748898355,
+  "native_semantics": {
+    "manager_chain": "global2c8700+4 -> state-manager(vtable271848)+8 -> GameManager(vtable271e68)+3b0 -> SO(vtable2725d8)",
+    "world": "root+474; world+128 must point to root+3ec",
+    "active_phase": "root+478=6, world+130=1; original91178 calls e5f8c; e61bc dispatches state1 to e66fc",
+    "clock": "world+124 f32 incremented by simulation delta at e66fc/e6710, capped to world+80 on timeout, state becomes3; empirically frozen during pause",
+    "unit_lists": "8 category pointers world+158..174, counts+178..194; e61d8/e62a4 traverses categories1..7",
+    "cross_unit": "slot3 receives units after Cross; observed vtable2739c0, owner+40=world, x/y f32+10/+14, native updateeff80; translated unit name not inferred from slot"
+  },
+  "early_motion_proof": {
+    "evidence": [
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/world.bin",
+        "bytes": 4096,
+        "sha256": "449bd85034cfd4c608cd4cba78943df7fca6d2fcd401c94a899234bb0404ba99"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/world-paused-b.bin",
+        "bytes": 4096,
+        "sha256": "449bd85034cfd4c608cd4cba78943df7fca6d2fcd401c94a899234bb0404ba99"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/world-running-a.bin",
+        "bytes": 4096,
+        "sha256": "076d33a93d29a23fdd956fab2ef64eb4cdef9ebd9e373116c8a0ce0b0d91098c"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/world-running-b.bin",
+        "bytes": 4096,
+        "sha256": "0e2cc51ccc051f1774d72ac503ad1103c2b5b753ca718fd6c42fa23aafd5d8c9"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/world-paused-after-a.bin",
+        "bytes": 4096,
+        "sha256": "e67e6b3c40413bd650c43a2233987a22606b3e093ab07ba6a214bb1aaaf317b2"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/world-paused-after-b.bin",
+        "bytes": 4096,
+        "sha256": "e67e6b3c40413bd650c43a2233987a22606b3e093ab07ba6a214bb1aaaf317b2"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/unit-paused-b.bin",
+        "bytes": 128,
+        "sha256": "6712beb93ca561b100eaa3d1afa4cf02acd2e752d91cee217394cd016cbeab23"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/unit-running-a.bin",
+        "bytes": 128,
+        "sha256": "a6561bdf5d88ba037ebba74a2d1e19e18f51e5327cfd23c5d308ace4bd545577"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/unit-running-b.bin",
+        "bytes": 128,
+        "sha256": "f5e2a1ea874701e503277606b7884fd031c38e61a18be38eafc429cabba3ac77"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/unit-paused-after-a.bin",
+        "bytes": 128,
+        "sha256": "b5d6519efa6418644166c997670dbfa84b651e3598772453aac8e72d0b592820"
+      },
+      {
+        "path": "artifacts/so-decode0-native-a-paused-20261102/unit-paused-after-b.bin",
+        "bytes": 128,
+        "sha256": "b5d6519efa6418644166c997670dbfa84b651e3598772453aac8e72d0b592820"
+      }
+    ],
+    "unit_positions": [
+      [
+        10.221089,
+        5.921607
+      ],
+      [
+        11.267169,
+        7.328871
+      ],
+      [
+        10.1238,
+        8.440059
+      ],
+      [
+        10.111704,
+        8.58295
+      ],
+      [
+        10.111704,
+        8.58295
+      ]
+    ],
+    "clock_sequence": [
+      5.866688,
+      5.866688,
+      6.933369,
+      8.100048,
+      8.516708,
+      8.516708
+    ]
+  },
+  "rejected_pilots": [
+    {
+      "report": {
+        "path": "artifacts/so-native-observer-pilot-measurement-20261102/report.json",
+        "bytes": 5708,
+        "sha256": "033834e6a43b7c40cfeee198f8e877550262fcb03862dd0aa2bcb1aed79b7291"
+      },
+      "reason": "PowerShell alias Compare resolved to Compare-Object; fixed helper name to Compare-SOStates; no performance result accepted."
+    },
+    {
+      "report": {
+        "path": "artifacts/so-decode0-a-20261102-measurement/report.json",
+        "bytes": 7345,
+        "sha256": "805bacd6d425075f8aa0402618ff3910fc8dc3902be8db2f493fb53174f37931"
+      },
+      "reason": "A combat unit was removed/reused between separate running pointer and object reads (273700/owner0), correctly rejected. Default observer now reads owner-checked clock/counts; optional UnitSamples remains fail-closed and non-atomic."
+    }
+  ],
+  "limitations": [
+    "Native attacks/defenses evolve; first paused slot3 counts were 5,4,4, not an identical saved mid-frame. CPU reduction is provisional, not a perfectly deterministic whole-game speedup.",
+    "All measured display buckets were30 at the experiment cap; this does not establish the original PS3/Xbox360 target or stable frame rate.",
+    "Native final-backbuffer files remain on disk, without new inline images or foreground/manual visual acceptance.",
+    "No automatic SO win or new native checkpoint was produced; the original user progress was not overwritten."
+  ],
+  "production_defaults_changed": false,
+  "guest_memory_writes": false,
+  "new_native_win_claimed": false
+}

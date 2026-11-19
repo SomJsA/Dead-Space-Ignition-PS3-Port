@@ -1,0 +1,98 @@
+{
+  "date": "2026-11-03",
+  "kind": "RPCS3 format reference applied to original game shader extraction; offline native compile validation",
+  "root_before": "e0126ae",
+  "sdk": "7b5636a",
+  "sources": [
+    {
+      "file": "shader_vs_49.rtsc",
+      "bytes": 74096,
+      "sha256": "d7707e40c72c04d542d69168217750a518ed11a54c9431218e759926be5efad7",
+      "records": 137,
+      "exact_reconstruction": true
+    },
+    {
+      "file": "shader_ps_86.rtsc",
+      "bytes": 1015152,
+      "sha256": "cbe13a5947d93c5a2f3fd9f4ce0c0b0c79e17ff21e8c880d32d093a67ee03ccf",
+      "records": 798,
+      "exact_reconstruction": true
+    },
+    {
+      "file": "shader_ps_87.rtsc",
+      "bytes": 426576,
+      "sha256": "d1b54d2183d47f04afa1a71ec7416f4605c0ffcaaa036fa02fe7592f1396ebbd",
+      "records": 446,
+      "exact_reconstruction": true
+    }
+  ],
+  "extraction": {
+    "records": 1381,
+    "vertex_records": 137,
+    "fragment_records": 1244,
+    "unique_vertex_programs": 84,
+    "unique_fragment_programs": 470,
+    "unique_cg_programs": 558
+  },
+  "native_compile": {
+    "variants": 554,
+    "vertex_variants": 84,
+    "fragment_variants": 470,
+    "compiled": 554,
+    "decode_failures": 0,
+    "instruction_count_mismatches": 0,
+    "variants_with_todo": 0
+  },
+  "unique_hlsl": 475,
+  "compiler": "C:\\WINDOWS\\SYSTEM32\\d3dcompiler_47.dll",
+  "compiler_signature": "5ab47c8c7044dd010000000000404700",
+  "oracle_build": {
+    "compiler": "C:/Users/somjs/AppData/Local/Programs/LLVM/bin/clang-cl.exe",
+    "dll": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\rtsc-shader-oracle-20261103\\rtsc-shader-oracle.dll",
+    "sha256": "f76023932e100464af6c5bbbe720667cfc78d5102f884752b07a43efe045ae92",
+    "sources": [
+      {
+        "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\scripts\\fixtures\\rtsc-shader-oracle.c",
+        "sha256": "7904bd548a31099225c61a4aec2a9b98d6d28d1ef540c67953143ffedbfbf840"
+      },
+      {
+        "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_fp_decompiler.c",
+        "sha256": "8cfb9a6d3c9af6153c55f40216e91d355f82df8e30ab65194299527e8b045658"
+      },
+      {
+        "path": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vp_decompiler.c",
+        "sha256": "4165bd02ca58983af1f3515658ef3d83317aeec97ca1e0bf8c12b41b098a27be"
+      }
+    ]
+  },
+  "evidence": {
+    "artifacts\\rtsc-extracted-20261103\\manifest.json": "2ad3e8129f31a4a7670181953161eb2a9641b4fdb16f433e97cf7f44ea9a4b5f",
+    "artifacts\\rtsc-native-compile-20261103\\report.json": "5bcb525ffc4be7f3634486e035401b80a53ca3e6a612bf6ddb4c1d5946017c53",
+    "artifacts\\rtsc-extraction-negative-validation-20261103.json": "96f1fd8cdaab5106f7a79b17f29c12d26d8aed5b108620243eff46eb1f78bf00"
+  },
+  "corruption_cases_passed": 9,
+  "official_references": [
+    "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/RSX/rsx_cache.h",
+    "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/RSX/Program/CgBinaryProgram.h",
+    "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/RSX/Program/CgBinaryProgram.cpp",
+    "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/RSX/VK/VKGSRender.cpp"
+  ],
+  "implemented": [
+    "Strict title-specific extraction of all three libraries; full byte-for-byte reconstruction including opaque outer headers.",
+    "VP BE-to-LE conversion; FP original guest byte order; retain Cg domain metadata including FP output/depth and VP instruction slot.",
+    "Actual existing decompilers plus system D3DCompile; emitted HLSL/DXBC kept in isolated artifacts. No code copied from RPCS3."
+  ],
+  "limitations": [
+    "Outer 80/96/112-byte headers are preserved opaque; texture, alpha, blend, depth, MRT, vertex format and other complete draw states are not reconstructed.",
+    "Offline checks assume 2D textures, no vertex textures, branch bits zero; no GPU render equivalence claim.",
+    "No raw RTSC record installed as production PSO/preload recipe. The 554 raw programs are not directly comparable to 200 observed HLSL variants.",
+    "RPCS3 async+interpreter fallback is a reference design only; not implemented in this D3D12 backend.",
+    "Prior Present/GPU synchronization stalls remain unresolved; no FPS improvement claimed from extraction."
+  ],
+  "protected": "Original game libraries, Play entry points, user saves, 37 Chinese resources and XLSX unchanged; no game window launched.",
+  "next": [
+    "Capture exact raw program and complete live state when a native draw compiles, match bytes against this corpus.",
+    "Generate exact backend-compatible HLSL keys and D3D12 PSO variants only from verified state; expand startup seed after comparison.",
+    "Continue GPU sync/Present instrumentation independently of shader preload."
+  ]
+}

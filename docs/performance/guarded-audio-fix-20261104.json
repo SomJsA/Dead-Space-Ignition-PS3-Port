@@ -1,0 +1,51 @@
+{
+  "kind": "guarded-expanded-kernel-audio-fix-v1",
+  "executable_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c",
+  "runtime_mode": 2,
+  "module": {
+    "path": "port/ds-ignition/dynamic-kernel-expanded.json",
+    "sha256": "0c8d99ab27f29b2613d98fc860bc3be0e6aaa19c59ab4c6bd3f1fc65296f50fc"
+  },
+  "oracles": [
+    {
+      "path": "artifacts/audio-kernel-expanded-avx2-replay-20261104/report.json",
+      "sha256": "38ae0096ecbb9d29fcd70102ac4b1fde99008489a8cd8a2b99ccdc13a5a7e968",
+      "capture": "artifacts/dynamic-kernel-inline-native-01"
+    },
+    {
+      "path": "artifacts/audio-kernel-expanded-dense-avx2-replay-20261104/report.json",
+      "sha256": "f4c96bb789c664b067cfa2359c0dd38652c886394e4396d4fba7db422d855d56",
+      "capture": "artifacts/so-audio-expanded-dense-oracle-v2-20261104-dense-kernel",
+      "capture_report": {
+        "path": "artifacts/so-audio-expanded-dense-oracle-v2-20261104.json",
+        "sha256": "dc100a50540cd601dcee3b876744d05c203896066e5717c3cf4d09cd9a7df481"
+      }
+    }
+  ],
+  "audio": {
+    "off_marked": {
+      "path": "artifacts/so-audio-expanded-off-20261104-analysis.json",
+      "sha256": "c7956daa4b98b5009ada0dfa6fc429a960888d29de1b6d7cf5158b1ade117c21"
+    },
+    "on_marked": {
+      "path": "artifacts/so-audio-expanded-on-20261104-analysis.json",
+      "sha256": "9d5b02574b332e9da7580d8a0ed42551032f444318da5374f1b8bd626e804bac"
+    },
+    "on_normal_4k": {
+      "path": "artifacts/so-audio-expanded-normal-20261104-analysis.json",
+      "sha256": "eb5de26364dd8df48266d6fa7b4a41247c5c39cef5995c3603ecf78793c13b61"
+    },
+    "on_lean_4k": {
+      "path": "artifacts/so-audio-expanded-lean-20261104-analysis.json",
+      "sha256": "f8398b2a06d3278b87d726ff121846f3e3d5298be80bb51c5ac31ea8ad2f5a92"
+    }
+  },
+  "gameplay": {
+    "path": "docs/performance/audio-fixed-native4k-gameplay-20261104.json",
+    "sha256": "7ea4752c1f37a6ee3a7f1416afc196b4cc016a2d8fedc8f1e4ed33277627402a"
+  },
+  "limitations": [
+    "User listening acceptance and long foreground play pending.",
+    "Bound audio recordings contain only the game PCM, not microphone or desktop audio."
+  ]
+}

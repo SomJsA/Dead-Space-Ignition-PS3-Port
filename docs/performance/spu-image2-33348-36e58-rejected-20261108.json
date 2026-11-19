@@ -1,0 +1,16 @@
+{
+  "kind": "rejected-spu-candidate",
+  "date": "2026-11-08",
+  "candidate": "image2-33348-36e58-without-explicit-interpreted-stubs",
+  "executable": "port/ds-ignition/build-spu-image2-33348-36e58-20261108/DSIgnitionProbe.exe",
+  "executable_sha256": "49d6969ea54758e97ed11a6ba770d6179b7bb56c294fe2c9d909f95501898565",
+  "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261108-001955-987.stderr.log",
+  "reason": "native outer 0x36E58 reached unregistered 0x36498 and 0x37DB0 stubs; no dynamic kernel returned line",
+  "observed": [
+    "unlifted 0x36498 lr=0x37300",
+    "unlifted 0x37DB0 lr=0x33768",
+    "interpreter hot page 0x36800"
+  ],
+  "status": "rejected",
+  "do_not_promote": true
+}

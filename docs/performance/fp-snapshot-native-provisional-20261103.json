@@ -1,0 +1,527 @@
+{
+  "date": "2026-11-03",
+  "kind": "Complete native FP snapshot repair and original-library baseline startup preload; provisional hidden-gameplay proof",
+  "sdk_commit": "d6950e0",
+  "root_before": "b44e973",
+  "executable_sha256": "2d435da7f13f6fe8c33c116c736eec7f65ce8018f74821ffb42fd255f769863f",
+  "frozen_build": {
+    "kind": "Frozen complete FP snapshot build",
+    "sdk_commit": "d6950e0a57074f949b3ac9a0b890c0aea2e7b19f",
+    "root_before": "b44e973765c5ad04043623acc378c26bf6949275",
+    "files": [
+      {
+        "sha256": "260900475307791905bfcffd73d39fc002fe94389b0cb6d60f736181c4709ca4",
+        "bytes": 21885,
+        "file": "CMakeCache.txt"
+      },
+      {
+        "sha256": "2d435da7f13f6fe8c33c116c736eec7f65ce8018f74821ffb42fd255f769863f",
+        "bytes": 55983616,
+        "file": "DSIgnitionProbe.exe"
+      },
+      {
+        "sha256": "2417e1cf72d480361d03ab4bfa00d6d4e5bab4271c53e9d0c01ab57b48014aab",
+        "bytes": 162668544,
+        "file": "DSIgnitionProbe.pdb"
+      }
+    ],
+    "sources": [
+      {
+        "sha256": "b7d94345faec0986ca2a154d810f84beb28e985ac0ecea3c58a177e46950cda4",
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_backend.c"
+      },
+      {
+        "sha256": "1db95765c86ee1a480b8d5e85fca5d41424337131d76a5520abf7b554c9db135",
+        "file": "tools/ps3recomp/libs/video/rsx_fp_snapshot.h"
+      },
+      {
+        "sha256": "3cc095514ed745bd4593508e23fece09588385f6c1660764d899c3ba8aa200de",
+        "file": "tools/ps3recomp/libs/video/rsx_fp_decompiler.c"
+      },
+      {
+        "sha256": "c8a8dca346938c66e9ce6b3bfb711cd231d02724f203b068fd91a73f9ed86d7f",
+        "file": "port/ds-ignition/main.cpp"
+      }
+    ]
+  },
+  "fix": [
+    "8KiB per-draw capacity, copying only complete actual program length. Saved byte length feeds hash, constants, decompilation and diagnostics.",
+    "No-END or missing terminal constant rejected; branch controls no longer mistaken for inline constant operands in program-size scan.",
+    "Explicit rejected snapshot prevents fallback to later live guest code. Scan limit clipped to 32-bit guest address space.",
+    "Opt-in selected-draw capture can write exact raw FP bytes; this file output has not yet been exercised with a matching live FP filter."
+  ],
+  "verification": {
+    "original_fp_programs": 470,
+    "previously_over_4096": 13,
+    "maximum_original_fp_bytes": 4544,
+    "byte_and_hash_and_constant_matches": 470,
+    "truncated_original_inputs_rejected": 470,
+    "guard_page_test": true,
+    "existing_fp_decompiler_regressions_passed": 87,
+    "full_cg_translations": 554,
+    "old_full_input_hlsl_or_dxbc_differences": 0,
+    "maximum_corpus_hlsl_bytes": 20069
+  },
+  "expanded_seed": {
+    "shaders": 509,
+    "psos": 221,
+    "baseline_candidates": 475,
+    "exact_observed_recipe_and_dxbc_matches": 167,
+    "added_baseline_shaders": 308,
+    "native_recompile_bytecode_differences": 0,
+    "native_startup_objects": 730,
+    "seed_manifest": "artifacts/rtsc-expanded-seed-20261103/manifest.json",
+    "baseline_assumptions": "2D textures, no vertex texture, branch bits zero; exact runtime keys prevent different states being substituted. No invented PSOs."
+  },
+  "gameplay": [
+    {
+      "game": "hc",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-d-20261103-measurement-playing.json",
+      "native_state_report": "artifacts\\hc-stress-30-d-20261103-measurement\\report.json"
+    },
+    {
+      "game": "so",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-d-20261103-measurement-playing.json",
+      "native_state_report": "artifacts\\so-stress-30-d-20261103-measurement\\report.json"
+    },
+    {
+      "game": "tr",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-d-20261103-measurement-playing.json",
+      "native_state_report": "artifacts\\tr-stress-30-d-20261103-measurement\\report.json"
+    }
+  ],
+  "runs": [
+    {
+      "profile": "hc-stress-30-b-20261103",
+      "game": "hc",
+      "samplers": 4,
+      "cache_phase": "observed seed then discovered recipes",
+      "seconds": 30,
+      "mean_presents": 29.917666666666666,
+      "min_presents": 28.0,
+      "median_presents": 30.0,
+      "gap_count": 1,
+      "gaps": [
+        {
+          "reader_elapsed": 29.355,
+          "gap_ms": 100.263,
+          "native_qpc_seconds": 297682.120632,
+          "native_elapsed": 29.323212199960835,
+          "pace_ms": 0.0,
+          "present_ms": 0.275,
+          "prior_fence_ms": 0.03,
+          "prior_title_ms": 0.0,
+          "tid": 103048,
+          "window_tid": 103048,
+          "speed": 1,
+          "sync_ms": 2.536,
+          "signal_ms": 0.05,
+          "event_ms": 0.007,
+          "wait_ms": 2.476,
+          "batch": 10468.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 10467.0,
+          "gpu_ms": 1.509376,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.019456,
+          "long_sync_calls": []
+        }
+      ],
+      "gpu_cumulative": {
+        "collected": 11431,
+        "mean_ms": 0.411367,
+        "max_ms": 3.106816,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=820 completed=820 shaders=200 psos=210 skipped=410 cancelled=0 milliseconds=2846.247 objects=410"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=90 shader_miss=0 shader_compile=0 pso_hit=105 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=90 pso_ram=105"
+      ],
+      "evidence": {
+        "artifacts\\hc-stress-30-b-20261103-measurement\\report.json": "4cefa66beec4c93f20206653d46423b9a58facc8367ae5efc94bf294d4b53df3",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-b-20261103-measurement-playing.json": "1fdcc617b4e6e134f5c9c7e7bd4f0a59a91e80624a39903a541c81164ce8f41b",
+        "artifacts\\hc-stress-30-b-20261103-gpu-analysis.json": "468a89b67fe6c15f2852f432d45f2857b09e0a68a2fb4ff4fa07fb831b6635f2"
+      }
+    },
+    {
+      "profile": "so-stress-30-b-20261103",
+      "game": "so",
+      "samplers": 4,
+      "cache_phase": "observed seed then discovered recipes",
+      "seconds": 30,
+      "mean_presents": 30.0,
+      "min_presents": 30.0,
+      "median_presents": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 11038,
+        "mean_ms": 0.088709,
+        "max_ms": 1.31072,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=820 completed=820 shaders=200 psos=210 skipped=410 cancelled=0 milliseconds=806.221 objects=410"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=64 shader_miss=0 shader_compile=0 pso_hit=71 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=64 pso_ram=71"
+      ],
+      "evidence": {
+        "artifacts\\so-stress-30-b-20261103-measurement\\report.json": "3dfd9097f275bedb43e3cbc67fe1681bf7b4da1742024e4f70b5d0c7dd145a32",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-b-20261103-measurement-playing.json": "68fd3a14dd76c2fe50ce5ab83818b480882717fc8dfcd6a638a4fd4462209975",
+        "artifacts\\so-stress-30-b-20261103-gpu-analysis.json": "a31fb63ff8f4c0d58d16caafee5e0631e9d59ed9acf46de9615fafdf3d050ff5"
+      }
+    },
+    {
+      "profile": "tr-stress-30-b-20261103",
+      "game": "tr",
+      "samplers": 3,
+      "cache_phase": "observed seed then discovered recipes",
+      "seconds": 30,
+      "mean_presents": 28.96448275862069,
+      "min_presents": 3.97,
+      "median_presents": 30.0,
+      "gap_count": 3,
+      "gaps": [
+        {
+          "reader_elapsed": 4.73,
+          "gap_ms": 1761.829,
+          "native_qpc_seconds": 297877.797964,
+          "native_elapsed": 4.563635000027716,
+          "pace_ms": 0.001,
+          "present_ms": 1.308,
+          "prior_fence_ms": 0.112,
+          "prior_title_ms": 0.383,
+          "tid": 105424,
+          "window_tid": 105424,
+          "speed": 1,
+          "sync_ms": 4.706,
+          "signal_ms": 0.205,
+          "event_ms": 0.053,
+          "wait_ms": 4.432,
+          "batch": 7723.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 7722.0,
+          "gpu_ms": 0.064512,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.016384,
+          "long_sync_calls": []
+        },
+        {
+          "reader_elapsed": 4.938,
+          "gap_ms": 168.274,
+          "native_qpc_seconds": 297877.966239,
+          "native_elapsed": 4.731909999973141,
+          "pace_ms": 0.0,
+          "present_ms": 0.449,
+          "prior_fence_ms": 0.125,
+          "prior_title_ms": 0.0,
+          "tid": 105424,
+          "window_tid": 105424,
+          "speed": 1,
+          "sync_ms": 3.418,
+          "signal_ms": 0.184,
+          "event_ms": 0.028,
+          "wait_ms": 3.195,
+          "batch": 7728.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 7727.0,
+          "gpu_ms": 0.118784,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.01536,
+          "long_sync_calls": []
+        },
+        {
+          "reader_elapsed": 24.459,
+          "gap_ms": 52.586,
+          "native_qpc_seconds": 297897.685945,
+          "native_elapsed": 24.45161599997664,
+          "pace_ms": 18.59,
+          "present_ms": 19.628,
+          "prior_fence_ms": 0.06,
+          "prior_title_ms": 0.0,
+          "tid": 105424,
+          "window_tid": 105424,
+          "speed": 1,
+          "sync_ms": 1.031,
+          "signal_ms": 0.106,
+          "event_ms": 0.02,
+          "wait_ms": 0.902,
+          "batch": 8920.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 8919.0,
+          "gpu_ms": 0.52736,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.023552,
+          "long_sync_calls": []
+        }
+      ],
+      "gpu_cumulative": {
+        "collected": 9834,
+        "mean_ms": 0.164599,
+        "max_ms": 1.353728,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Native course interval measured; stress input and requested samplers completed",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=820 completed=820 shaders=200 psos=210 skipped=410 cancelled=0 milliseconds=937.662 objects=410"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=116 shader_miss=1 shader_compile=1 pso_hit=130 pso_miss=4 pso_retry=0 invalid=0 writes=5 shader_ram=116 pso_ram=130"
+      ],
+      "evidence": {
+        "artifacts\\tr-stress-30-b-20261103-measurement\\report.json": "1a28951c3cf123d33c7df927aa75ffcd5974e21f9d921bc7938501ed2e1ff632",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-b-20261103-measurement-playing.json": "c9b591eb7f98b5cd54775190dd4ead39ea7aefe6e03d76c7eff56280a1a6db80",
+        "artifacts\\tr-stress-30-b-20261103-gpu-analysis.json": "c6c1ab6577dd18eb8654f910cff8ffeb6483da1f9c93901dab0ffb65fc92faf2"
+      }
+    },
+    {
+      "profile": "hc-stress-30-c-20261103",
+      "game": "hc",
+      "samplers": 0,
+      "cache_phase": "warmed observed recipes",
+      "seconds": 30,
+      "mean_presents": 30.0,
+      "min_presents": 29.0,
+      "median_presents": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 11145,
+        "mean_ms": 0.431241,
+        "max_ms": 3.09248,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=844 completed=844 shaders=201 psos=221 skipped=422 cancelled=0 milliseconds=583.885 objects=422"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=93 shader_miss=0 shader_compile=0 pso_hit=106 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=93 pso_ram=106"
+      ],
+      "evidence": {
+        "artifacts\\hc-stress-30-c-20261103-measurement\\report.json": "bca48f390113f2fb41a53e3a8b43ada981e67ea611f561945790c3d3b6afdc3e",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-c-20261103-measurement-playing.json": "967e5c5ebd315855dfce8efe37c4cf071ac9c8fae00f7d5a4ee88392e2986044",
+        "artifacts\\hc-stress-30-c-20261103-gpu-analysis.json": "4d892c16a6ba6ca0ccc3949e5bd2438139e427cd0a0e8f9727a646c76a68ee39"
+      }
+    },
+    {
+      "profile": "so-stress-30-c-20261103",
+      "game": "so",
+      "samplers": 0,
+      "cache_phase": "warmed observed recipes",
+      "seconds": 30,
+      "mean_presents": 30.0,
+      "min_presents": 30.0,
+      "median_presents": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 10876,
+        "mean_ms": 0.088382,
+        "max_ms": 1.34656,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=844 completed=844 shaders=201 psos=221 skipped=422 cancelled=0 milliseconds=604.911 objects=422"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=72 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=72"
+      ],
+      "evidence": {
+        "artifacts\\so-stress-30-c-20261103-measurement\\report.json": "77a0a3637ea065ec78828ca507a2357f8e19a43865b6baed2fa13b66b658e668",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-c-20261103-measurement-playing.json": "171003629d3e29a3d56e45b79670ff34e61ac7dd5b37dd962f792f3e399268ff",
+        "artifacts\\so-stress-30-c-20261103-gpu-analysis.json": "f9904de773802be8d3664c10ea410c3c167e1bdd2383907e6d41010b11dc9c8f"
+      }
+    },
+    {
+      "profile": "tr-stress-30-c-20261103",
+      "game": "tr",
+      "samplers": 0,
+      "cache_phase": "warmed observed recipes",
+      "seconds": 30,
+      "mean_presents": 30.0,
+      "min_presents": 30.0,
+      "median_presents": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 9698,
+        "mean_ms": 0.16916,
+        "max_ms": 1.29024,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Native course interval measured; stress input and requested samplers completed",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=830 completed=830 shaders=201 psos=214 skipped=415 cancelled=0 milliseconds=879.308 objects=415"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=116 shader_miss=0 shader_compile=0 pso_hit=123 pso_miss=7 pso_retry=0 invalid=0 writes=7 shader_ram=116 pso_ram=123"
+      ],
+      "evidence": {
+        "artifacts\\tr-stress-30-c-20261103-measurement\\report.json": "05843ce4d4cc24efdd56fdc94cd01aa469759706e7bafd224bdfee0180b3f16c",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-c-20261103-measurement-playing.json": "92e72b0170f70102f162f946555c6eeb019df1ada9d643cc94e39e96944f4eef",
+        "artifacts\\tr-stress-30-c-20261103-gpu-analysis.json": "428497fa41fea5c94fc6b5f5078a9ee9bd491f94d50fc6a137ba20762c35fcbc"
+      }
+    },
+    {
+      "profile": "hc-stress-30-d-20261103",
+      "game": "hc",
+      "samplers": 0,
+      "cache_phase": "expanded original-library seed",
+      "seconds": 30,
+      "mean_presents": 30.0,
+      "min_presents": 30.0,
+      "median_presents": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 11227,
+        "mean_ms": 0.435747,
+        "max_ms": 2.658304,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=1460 completed=1460 shaders=509 psos=221 skipped=730 cancelled=0 milliseconds=4451.532 objects=730"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=93 shader_miss=0 shader_compile=0 pso_hit=109 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=93 pso_ram=109"
+      ],
+      "evidence": {
+        "artifacts\\hc-stress-30-d-20261103-measurement\\report.json": "7bf7554c8287388aeefba1f21280df2278430d4f106d65b6833e81d5addbb86d",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-d-20261103-measurement-playing.json": "5e768ed38bd3c1900c831d5c75a58884ce6f0456c43c915ae091d8c156ac4fb5",
+        "artifacts\\hc-stress-30-d-20261103-gpu-analysis.json": "3bef9670e849fe68a65c9f075cef9296c38fc6c0e0ae691913928bc434a1dc31"
+      }
+    },
+    {
+      "profile": "so-stress-30-d-20261103",
+      "game": "so",
+      "samplers": 0,
+      "cache_phase": "expanded original-library seed",
+      "seconds": 30,
+      "mean_presents": 30.0,
+      "min_presents": 30.0,
+      "median_presents": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 10998,
+        "mean_ms": 0.088663,
+        "max_ms": 1.35168,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=1460 completed=1460 shaders=509 psos=221 skipped=730 cancelled=0 milliseconds=834.615 objects=730"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=65 shader_miss=0 shader_compile=0 pso_hit=72 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=65 pso_ram=72"
+      ],
+      "evidence": {
+        "artifacts\\so-stress-30-d-20261103-measurement\\report.json": "2c3ec3eca46674d2b9822890cee8730f2ba710d88cc04a2852d0c91227b3f82f",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-d-20261103-measurement-playing.json": "499bb76fd361235207f8044a69163f1751fa64150315bde0a216985239e59c98",
+        "artifacts\\so-stress-30-d-20261103-gpu-analysis.json": "c2b934c6b3e64acda32c09587be65c37c6e4b59f910e46c58dfca8ff63e7fbf4"
+      }
+    },
+    {
+      "profile": "tr-stress-30-d-20261103",
+      "game": "tr",
+      "samplers": 0,
+      "cache_phase": "expanded original-library seed",
+      "seconds": 30,
+      "mean_presents": 30.0,
+      "min_presents": 29.0,
+      "median_presents": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 9253,
+        "mean_ms": 0.173479,
+        "max_ms": 1.796096,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "native_state_outcome": "Native course interval measured; stress input and requested samplers completed",
+      "rejected_snapshots": 0,
+      "preload_log": [
+        "[SHADER-PRELOAD] total=1460 completed=1460 shaders=509 psos=221 skipped=730 cancelled=0 milliseconds=950.581 objects=730"
+      ],
+      "final_cache_log": [
+        "[RSX-CACHE] shader_hit=116 shader_miss=0 shader_compile=0 pso_hit=132 pso_miss=0 pso_retry=0 invalid=0 writes=0 shader_ram=116 pso_ram=132"
+      ],
+      "evidence": {
+        "artifacts\\tr-stress-30-d-20261103-measurement\\report.json": "d0e0c81885e3c8b2aabb9a3d29a2e01b72a0eecd787f21c62c39a064b0d04ab2",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-d-20261103-measurement-playing.json": "f0d1e9c7fc22bc1e9c9d216dcc845113d70b05858b7411b99cbd4705b8b7cb6d",
+        "artifacts\\tr-stress-30-d-20261103-gpu-analysis.json": "a04bc8b04cfa44d94ed7c78fcfb668fc749d861624fa452752c896dbec72d1cb"
+      }
+    }
+  ],
+  "evidence_sha256": {
+    "artifacts\\fp-snapshot-corpus-20261103.json": "ad0feab2a514b22e267e2b8fa61984c77a529f378b5ef8dba47aa0e74730014c",
+    "artifacts\\fp-snapshot-full-source-comparison-20261103.json": "ad4f2c7a0c1322be1da573d588e50983a5492c437f5c3073b0f5dd3028762cdd",
+    "artifacts\\fp-snapshot-guard-20261103\\guard.log": "a3cd34be8ccb16fab6d6f33da32d3d71ba78de29e4fb0d2d474aa7c583133691",
+    "artifacts\\fp-snapshot-guard-20261103\\regression.log": "3ad022db6c2491ed0d706f09d73c549df727490cebafb22b623faeff8ec4f826",
+    "artifacts\\rtsc-expanded-native-cache-oracle-20261103.json": "370bd791e71b25d0be8f0de450f09f91c3585a8b66ce68dbf9d88305297f14c3",
+    "artifacts\\rtsc-expanded-seed-20261103\\manifest.json": "82d33f4de96bd233f914995e8ff1bb0b41b8bb6d394236da01c302c2d4293499"
+  },
+  "intrusive_trace_note": "TR b had1761.829ms gap.17 render snapshots were NtDelayExecution+0x14 (SleepEx+0x91, frame_clock after Sleep). This is not evidence of one continuous Sleep or a lock wait. Sampler reported a340.1733ms pause plus114.433/102.232ms pauses in that interval. Separate168.274ms interval had D3DCompile and cache write. c/d used no suspending sampler AND fuller/warmed caches, so these changes do not isolate one cause.",
+  "limits": [
+    "Trusts resolved guest shader addresses; the address-space limit is not a per-page commitment validator. Guard test covers explicit readable spans.",
+    "Raw library completeness and byte-exact transfer do not prove all draw-state variants or whole-campaign visual equivalence.",
+    "730 startup objects include509 shaders and221 observed PSOs; unknown texture/branch/alpha/blend/MRT pipeline variants can still miss.",
+    "All nine game windows were hidden and windowed. Foreground player acceptance, late branches and image/video localization remain incomplete.",
+    "No normal-entry FPS gain or complete stability claim. Earlier long Present/GPU API stalls are still unresolved."
+  ],
+  "protected": "Original game resources, original saves, existing formal EXEs/profiles and translation XLSX preserved. No visible window or inline image.",
+  "headroom_comparison": {
+    "runs": [
+      {
+        "profile": "hc-stress-60-b-20261103",
+        "configuration": "old 4096 fixed copy",
+        "mean": 35.88966666666667,
+        "min": 34.45,
+        "gap_count": 0,
+        "executable_sha256": "8771c238dbc431bbed966bc297a21d6930e3112346b66ed5cfb00e6a8a2dd2ea",
+        "analysis": "artifacts\\hc-stress-60-b-20261103-gpu-analysis.json",
+        "analysis_sha256": "9232f3e1855aea5aab3e8e82d39dbe97b6560c1c3ad62005a4d6c696d0411341"
+      },
+      {
+        "profile": "hc-stress-60-c-20261103",
+        "configuration": "new complete-length snapshot",
+        "mean": 37.11833333333333,
+        "min": 35.0,
+        "gap_count": 0,
+        "executable_sha256": "2d435da7f13f6fe8c33c116c736eec7f65ce8018f74821ffb42fd255f769863f",
+        "analysis": "artifacts\\hc-stress-60-c-20261103-gpu-analysis.json",
+        "analysis_sha256": "989584db7c6bc0d77a9810ef91e8cc8c16d385a85874600fa62ddad75b07f63f"
+      }
+    ],
+    "interpretation": "One ordered old/new pair, same expanded cache and no suspending sampler:35.8897 versus37.1183fps, no>50ms gaps. Insufficient repetitions to attribute a reliable speed gain; no CPU SPU/vertex optimization applied."
+  }
+}

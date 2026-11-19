@@ -1,0 +1,302 @@
+{
+  "date": "2026-11-03",
+  "kind": "Present HRESULT and DXGI presentation observations: implementation/native verification complete; earlier stalls not reproduced",
+  "sdk_commits": [
+    "c25349b",
+    "2f1df86"
+  ],
+  "frozen_build": {
+    "kind": "Frozen post-Present return/status/statistics diagnostic probe v2; SDK default off",
+    "sdk_commit": "2f1df86e5ef3a8495b4455608615925668b91a41",
+    "root_before": "a68948feb7c694710a00b8189a1110ca4c2f10a4",
+    "files": [
+      {
+        "file": "DSIgnitionProbe.exe",
+        "sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+        "bytes": 55991808
+      },
+      {
+        "file": "DSIgnitionProbe.pdb",
+        "sha256": "8979d506c96a3f46aa87fe2bb8fb53a1881b7a650fc74975121ce9a66f7abf11",
+        "bytes": 162676736
+      },
+      {
+        "file": "CMakeCache.txt",
+        "sha256": "260900475307791905bfcffd73d39fc002fe94389b0cb6d60f736181c4709ca4",
+        "bytes": 21885
+      }
+    ],
+    "sources": [
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_present_diagnostics.h",
+        "sha256": "7f4b70ca3c8b721fc687cfae986bcc5cb47898c15a06d9bc16d4746439bb5730"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_backend.c",
+        "sha256": "0b32314fcc4b3631c913af5905f3d5223a4d5e84e36170f57bf7175eaf496abf"
+      },
+      {
+        "file": "tools/ps3recomp/runtime/spu/spu_channels.c",
+        "sha256": "676cd01ec228c54dbd2e85a5bbab97aee25c917f7e5baaa2393da67627e1ec16"
+      },
+      {
+        "file": "port/ds-ignition/main.cpp",
+        "sha256": "c8a8dca346938c66e9ce6b3bfb711cd231d02724f203b068fd91a73f9ed86d7f"
+      }
+    ]
+  },
+  "implementation": [
+    "Default-off D3D12_PRESENT_STATS=1 records the result and exact before/after QPC around the original Present call. DISPLAY continues to count only S_OK as before.",
+    "Classify all calls as S_OK, OCCLUDED, other success, or failed; summaries are cumulative. Sample detailed getters once per second, on status changes, >=10ms Present calls or >=50ms attempt gaps.",
+    "Only after Present: GetLastPresentCount/GetFrameStatistics and own-window visibility/iconic state. Query duration includes these getter calls. Failed outputs marked invalid and zeroed in logs.",
+    "No DwmFlush, new GPU work, fence, wait, Present retry, frame skip, fullscreen/queue/vsync/tearing option change. Existing playable release EXEs are not replaced."
+  ],
+  "oracle": {
+    "native_checks_passed": 74,
+    "log": {
+      "path": "artifacts\\present-diagnostics-emitted-oracle-20261103\\test.log",
+      "bytes": 117,
+      "sha256": "ac7ec8e2fb6a89ae31d447e00337a34e6d1855ba3c0f74f4e988aa02bc8676ea"
+    },
+    "actual_emitted_log": {
+      "path": "artifacts\\present-diagnostics-emitted-oracle-20261103\\emitted-records.log",
+      "bytes": 3161,
+      "sha256": "b55ae4dfcc0bfc791f6e3d83c7c958d5f52aa81e95fc035755b7fa942f1d7d49"
+    },
+    "parser_checks": {
+      "actual_native_fixture_observations": 7,
+      "actual_native_fixture_summaries": 2,
+      "checks_passed": 5,
+      "failed_output_garbage_ignored": true
+    }
+  },
+  "disabled_native": {
+    "kind": "Frozen native Present diagnostics default-off check",
+    "profile": "hc-stress-30-m-20261103",
+    "executable_sha256": "2aba41d10643ccb79a4407fe576795711fa3ed64252f0477388706eea0e06aba",
+    "stderr_sha256": "20809f89ed14d009692ea4cdd7aa6762c83fc2e0e39ab3e3911d83962031e976",
+    "diagnostic_records": 0
+  },
+  "enabled_native_trials": [
+    {
+      "analysis": {
+        "path": "artifacts\\hc-stress-60-p-20261103-present-analysis.json",
+        "bytes": 22454,
+        "sha256": "0cdd810708613812d64f0a00e759e1472c6f3248f1137b5f368d4a5112e843ef"
+      },
+      "profile": "hc-stress-60-p-20261103",
+      "fps": 39.12466666666666,
+      "min_bucket_fps": 37.0,
+      "gaps_over_50ms": 0,
+      "inner_summary_segment": {
+        "qpc_begin": 6341.730541,
+        "qpc_end": 6370.168877,
+        "seconds": 28.438336000000163,
+        "counts": {
+          "calls": 1113,
+          "ok": 1113,
+          "occluded": 0,
+          "other_success": 0,
+          "failed": 0,
+          "queries": 28
+        }
+      },
+      "sampled_stats_results": {
+        "00000000": 29
+      },
+      "statistics_with_positive_sync_clock": 29,
+      "max_sampled_present_ms": 0.582,
+      "max_sampled_query_ms": 0.006,
+      "cumulative_max_present_ms": 1.971
+    },
+    {
+      "analysis": {
+        "path": "artifacts\\hc-stress-30-n-20261103-present-analysis.json",
+        "bytes": 23112,
+        "sha256": "d079d7b7fd3050f67ff8d7dbd4f18ff7f7d408eb1247c11f51f3694d062c81a3"
+      },
+      "profile": "hc-stress-30-n-20261103",
+      "fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "gaps_over_50ms": 0,
+      "inner_summary_segment": {
+        "qpc_begin": 6457.507054,
+        "qpc_end": 6487.107227,
+        "seconds": 29.600173000000723,
+        "counts": {
+          "calls": 888,
+          "ok": 888,
+          "occluded": 0,
+          "other_success": 0,
+          "failed": 0,
+          "queries": 29
+        }
+      },
+      "sampled_stats_results": {
+        "00000000": 30
+      },
+      "statistics_with_positive_sync_clock": 30,
+      "max_sampled_present_ms": 0.533,
+      "max_sampled_query_ms": 0.007,
+      "cumulative_max_present_ms": 2.964
+    },
+    {
+      "analysis": {
+        "path": "artifacts\\so-stress-30-m-20261103-present-analysis.json",
+        "bytes": 23104,
+        "sha256": "862add6ef601a5047eeb3be21e324ca60fa6d71c2e03c4fdc9a982902295a87b"
+      },
+      "profile": "so-stress-30-m-20261103",
+      "fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "gaps_over_50ms": 0,
+      "inner_summary_segment": {
+        "qpc_begin": 6557.963281,
+        "qpc_end": 6587.696944,
+        "seconds": 29.73366299999998,
+        "counts": {
+          "calls": 892,
+          "ok": 892,
+          "occluded": 0,
+          "other_success": 0,
+          "failed": 0,
+          "queries": 29
+        }
+      },
+      "sampled_stats_results": {
+        "00000000": 30
+      },
+      "statistics_with_positive_sync_clock": 30,
+      "max_sampled_present_ms": 0.572,
+      "max_sampled_query_ms": 0.014,
+      "cumulative_max_present_ms": 8.01
+    },
+    {
+      "analysis": {
+        "path": "artifacts\\tr-stress-30-m-20261103-present-analysis.json",
+        "bytes": 22422,
+        "sha256": "6554f4fa7230216afb7ecbc2738da5d6bd2baf3e1064eec64dcacc188c14d143"
+      },
+      "profile": "tr-stress-30-m-20261103",
+      "fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "gaps_over_50ms": 0,
+      "inner_summary_segment": {
+        "qpc_begin": 6658.465628,
+        "qpc_end": 6687.132396,
+        "seconds": 28.666768000000047,
+        "counts": {
+          "calls": 860,
+          "ok": 860,
+          "occluded": 0,
+          "other_success": 0,
+          "failed": 0,
+          "queries": 28
+        }
+      },
+      "sampled_stats_results": {
+        "00000000": 29
+      },
+      "statistics_with_positive_sync_clock": 29,
+      "max_sampled_present_ms": 0.482,
+      "max_sampled_query_ms": 0.006,
+      "cumulative_max_present_ms": 8.119
+    }
+  ],
+  "interpretation": [
+    "All four inner measurement segments had only S_OK. No occlusion/error explanation was observed in these specific windows.",
+    "Three cap30 stress scenes again report mean30/min30 and no >50ms record; HC cap60 mean39.1247/min37, no >50ms record. This is not proof of whole-game stable frame pacing.",
+    "GetFrameStatistics initially returned FRAME_STATISTICS_DISJOINT then valid counters/positive sync clocks. The four measurement windows had only successful sampled statistics.",
+    "Maximum sampled getter duration was0.014ms, too small to explain a 50ms hitch in these windows. Diagnostic logging overhead is not separately measured.",
+    "Earlier 157-190ms Present calls/256ms frames are still unresolved because those stalls were not reproduced by the new diagnostic run. No queue/presentation behavior is changed or promoted."
+  ],
+  "play_env_checks": [
+    {
+      "release": "optimized-play-release-v2-20261102",
+      "diagnostics_removed_for_child": true,
+      "caller_value_restored": true,
+      "native_files": 37
+    },
+    {
+      "release": "optimized-play-release-video-preview-20261102",
+      "diagnostics_removed_for_child": true,
+      "caller_value_restored": true,
+      "native_files": 37
+    },
+    {
+      "release": "optimized-play-release-shader-preview-v4-20261103",
+      "diagnostics_removed_for_child": true,
+      "caller_value_restored": true,
+      "native_files": 37
+    },
+    {
+      "release": "optimized-play-release-shader-preview-v5-20261103",
+      "diagnostics_removed_for_child": true,
+      "caller_value_restored": true,
+      "native_files": 37
+    }
+  ],
+  "research": [
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/dxgi/nf-dxgi-idxgiswapchain-present",
+      "use": "Present can return occlusion and device errors; success is not a unique displayed-frame count."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/dxgi/nf-dxgi-idxgiswapchain-getframestatistics",
+      "use": "Flip statistics can be unavailable/unreliable in some display configurations and may lag on hardware flip queues. No forced flush is introduced."
+    },
+    {
+      "url": "https://learn.microsoft.com/en-us/windows/win32/api/dxgi/ns-dxgi-dxgi_frame_statistics",
+      "use": "Presentation and API call counts differ; raw counters/validity retained without inventing a queue depth."
+    }
+  ],
+  "sources": [
+    {
+      "path": "tools\\ps3recomp\\libs\\video\\rsx_d3d12_present_diagnostics.h",
+      "bytes": 5053,
+      "sha256": "7f4b70ca3c8b721fc687cfae986bcc5cb47898c15a06d9bc16d4746439bb5730"
+    },
+    {
+      "path": "tools\\ps3recomp\\libs\\video\\rsx_d3d12_backend.c",
+      "bytes": 502112,
+      "sha256": "0b32314fcc4b3631c913af5905f3d5223a4d5e84e36170f57bf7175eaf496abf"
+    },
+    {
+      "path": "scripts\\analyze-probe-present.py",
+      "bytes": 8859,
+      "sha256": "17625181662756ce4afdb7723480165f0370063f149fbdc377e112956fa785ce"
+    },
+    {
+      "path": "scripts\\test-d3d12-present-diagnostics.ps1",
+      "bytes": 1498,
+      "sha256": "5c0d28602f29d42b3bcd56fa1bc5bdfda60e634513e8d27e18b7d581eaa77e17"
+    },
+    {
+      "path": "scripts\\fixtures\\test-d3d12-present-diagnostics.c",
+      "bytes": 5126,
+      "sha256": "cad05ee3476ed5549cf9f2d77b97a28e9df060b235070122bf6863901d1ce4a4"
+    },
+    {
+      "path": "scripts\\play-optimized.ps1",
+      "bytes": 12565,
+      "sha256": "ce54ef4784238262760b6fd08f7a954e8e77348d44104bbfc32c0e521a1c06d3"
+    },
+    {
+      "path": "scripts\\start-local-probe.ps1",
+      "bytes": 13730,
+      "sha256": "bedc73ec6b05fec42e2cd7840c20927156cc8d324631e1a785dea3ca8b9fab56"
+    },
+    {
+      "path": "scripts\\fixtures\\gameplay-stress-cohort-20261102.ps1",
+      "bytes": 7844,
+      "sha256": "3a116b705cd1caa8d5899141e1d692c84639ca098c024c037d9dbd4bfd1aa0ab"
+    }
+  ],
+  "promoted_to_play": false,
+  "limitations": [
+    "All native trials use private hidden/windowed probes, internal PAD input and1x gameplay; not foreground visual/controller acceptance.",
+    "No suspended-thread sampler ran; CPU timeline queries and diagnostics can still perturb the process.",
+    "Counts are process cumulative or exact inner summary subsets as labeled; detailed records are sampled and do not describe every API call.",
+    "Current V5 remains the tested50696164 executable with diagnostics disabled; original saves,37 Chinese resources and workbook remain protected."
+  ]
+}

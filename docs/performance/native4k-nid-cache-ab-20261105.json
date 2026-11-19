@@ -1,0 +1,3504 @@
+{
+  "kind": "Provisional native 4K, 1x, cap60 real gameplay A/B",
+  "games": {
+    "HardwareCrack": {
+      "rounds": [
+        {
+          "cpu_before_percent": 11,
+          "cpu_after_percent": 4,
+          "label": "reference",
+          "min_display_fps": 36.0,
+          "wrapper": "artifacts/hc-stress-60-qa-20261105-measurement/report.json",
+          "profile": "hc-stress-60-qa-20261105",
+          "frame_records": 753,
+          "index": 0,
+          "measurement": "artifacts/hc-stress-60-qa-20261105-measurement-playing.json",
+          "mean_display_fps": 37.635789473684206,
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.0036603,
+          "interval_coverage_seconds": 19.990359999999985,
+          "mean_fps": 37.65,
+          "present_count_in_window": 753,
+          "complete_interval_mean_fps": 37.61813193959489,
+          "one_percent_low_fps": 27.75850104094379,
+          "p99_equivalent_fps": 28.982096599646532,
+          "worst_rolling_one_second_fps": 36,
+          "frame_ms": {
+            "count": 752,
+            "mean": 26.582925531914892,
+            "p50": 26.383499999999998,
+            "p90": 30.6933,
+            "p95": 31.97985,
+            "p99": 34.50406,
+            "p999": 38.15128100000014,
+            "maximum": 42.634
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 6.2861999904271215,
+          "window_tail_without_completed_present_ms": 3.3578000002307817,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 0,
+            "16.67_to_20ms": 4,
+            "20_to_25ms": 222,
+            "25_to_33.33ms": 507,
+            "33.33_to_50ms": 19,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 752,
+            "mean": 0.22115558510638297,
+            "p50": 0.2025,
+            "p90": 0.289,
+            "p95": 0.33889999999999987,
+            "p99": 0.43247,
+            "p999": 0.6449330000000074,
+            "maximum": 0.883
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.2187,
+            "p50": 0.211,
+            "p90": 0.2672,
+            "p95": 0.27220000000000005,
+            "p99": 0.32083999999999996,
+            "p999": 0.33178400000000013,
+            "maximum": 0.333
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.0032,
+            "p50": 0.003,
+            "p90": 0.004,
+            "p95": 0.004,
+            "p99": 0.004,
+            "p999": 0.004,
+            "maximum": 0.004
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 752,
+            "mean": 0.028666223404255318,
+            "p50": 0.027,
+            "p90": 0.045,
+            "p95": 0.05,
+            "p99": 0.06349,
+            "p999": 0.0892370000000003,
+            "maximum": 0.099
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 752,
+            "mean": 3.1873922872340423,
+            "p50": 3.109,
+            "p90": 4.235,
+            "p95": 4.64145,
+            "p99": 5.568940000000004,
+            "p999": 6.619255000000012,
+            "maximum": 6.991
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 752,
+            "mean": 3.112460106382979,
+            "p50": 3.035,
+            "p90": 4.1339,
+            "p95": 4.526849999999999,
+            "p99": 5.449490000000003,
+            "p999": 6.544769000000011,
+            "maximum": 6.906
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 752,
+            "mean": 0.055424202127659576,
+            "p50": 0.0515,
+            "p90": 0.082,
+            "p95": 0.09744999999999994,
+            "p99": 0.165,
+            "p999": 0.2084620000000009,
+            "maximum": 0.237
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 752,
+            "mean": 0.01602127659574468,
+            "p50": 0.015,
+            "p90": 0.026,
+            "p95": 0.03144999999999993,
+            "p99": 0.06149000000000001,
+            "p999": 0.14599200000000018,
+            "maximum": 0.152
+          },
+          "gpu_batch_ms": {
+            "count": 692,
+            "mean": 0.12130848554913296,
+            "p50": 0.115712,
+            "p90": 0.137216,
+            "p95": 0.13824,
+            "p99": 0.14038016000000003,
+            "p999": 0.14296883199999993,
+            "maximum": 0.144384
+          },
+          "gpu_final_cumulative": {
+            "collected": 19250.0,
+            "mean_ms": 0.478176,
+            "max_ms": 7.345152,
+            "last_batch": 19249.0,
+            "last_ms": 1.188864,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 752,
+            "mean": 1.0742386382978724,
+            "p50": 0.8371200000000001,
+            "p90": 2.071552,
+            "p95": 2.089984,
+            "p99": 2.11096576,
+            "p999": 2.1918535680000004,
+            "maximum": 2.205696
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 201,
+            "mean": 2.103025990049751,
+            "p50": 2.185216,
+            "p90": 2.228224,
+            "p95": 2.2374400000000003,
+            "p99": 2.290688,
+            "p999": 2.3386112000000003,
+            "maximum": 2.342912
+          },
+          "presents_without_complete_gpu_batch_coverage": 550,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Planned native layout, running rotation and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qa-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qa-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 2.253399999999999,
+          "top_cpu_threads": [
+            {
+              "tid": 77556,
+              "cpu_ms": 18796.875,
+              "average_cores": 0.9397
+            },
+            {
+              "tid": 77480,
+              "cpu_ms": 11703.125,
+              "average_cores": 0.585
+            },
+            {
+              "tid": 77568,
+              "cpu_ms": 6484.375,
+              "average_cores": 0.3242
+            },
+            {
+              "tid": 48280,
+              "cpu_ms": 4703.125,
+              "average_cores": 0.2351
+            }
+          ]
+        },
+        {
+          "cpu_before_percent": 20,
+          "cpu_after_percent": 23,
+          "label": "candidate",
+          "min_display_fps": 38.0,
+          "wrapper": "artifacts/hc-stress-60-qb-20261105-measurement/report.json",
+          "profile": "hc-stress-60-qb-20261105",
+          "frame_records": 786,
+          "index": 1,
+          "measurement": "artifacts/hc-stress-60-qb-20261105-measurement-playing.json",
+          "mean_display_fps": 38.9805,
+          "executable_sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.1812334,
+          "interval_coverage_seconds": 19.96809299999999,
+          "mean_fps": 38.95,
+          "present_count_in_window": 779,
+          "complete_interval_mean_fps": 38.96215827921074,
+          "one_percent_low_fps": 28.33081897314947,
+          "p99_equivalent_fps": 29.66603754889704,
+          "worst_rolling_one_second_fps": 37,
+          "frame_ms": {
+            "count": 778,
+            "mean": 25.665929305912595,
+            "p50": 25.384999999999998,
+            "p90": 30.07940000000001,
+            "p95": 31.418950000000002,
+            "p99": 33.708580000000005,
+            "p999": 36.29536999999986,
+            "maximum": 38.774
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 14.541599986841902,
+          "window_tail_without_completed_present_ms": 17.36440000240691,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 0,
+            "16.67_to_20ms": 14,
+            "20_to_25ms": 326,
+            "25_to_33.33ms": 427,
+            "33.33_to_50ms": 11,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 778,
+            "mean": 0.22324550128534704,
+            "p50": 0.204,
+            "p90": 0.2888000000000004,
+            "p95": 0.333,
+            "p99": 0.45623,
+            "p999": 0.7384149999999954,
+            "maximum": 0.82
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.2141,
+            "p50": 0.1915,
+            "p90": 0.24080000000000004,
+            "p95": 0.27590000000000015,
+            "p99": 0.42637999999999976,
+            "p999": 0.46023800000000037,
+            "maximum": 0.464
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.0034000000000000002,
+            "p50": 0.003,
+            "p90": 0.004,
+            "p95": 0.004,
+            "p99": 0.004,
+            "p999": 0.004,
+            "maximum": 0.004
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 778,
+            "mean": 0.025933161953727506,
+            "p50": 0.024,
+            "p90": 0.039,
+            "p95": 0.047,
+            "p99": 0.06,
+            "p999": 0.12879099999999927,
+            "maximum": 0.142
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 778,
+            "mean": 2.969849614395887,
+            "p50": 2.9145,
+            "p90": 3.7666,
+            "p95": 4.07575,
+            "p99": 4.78092,
+            "p999": 5.502175999999977,
+            "maximum": 5.9
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 778,
+            "mean": 2.9015398457583546,
+            "p50": 2.8545,
+            "p90": 3.6669,
+            "p95": 3.965,
+            "p99": 4.65446,
+            "p999": 5.380429999999982,
+            "maximum": 5.699
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 778,
+            "mean": 0.05178149100257069,
+            "p50": 0.047,
+            "p90": 0.075,
+            "p95": 0.09314999999999998,
+            "p99": 0.16084000000000015,
+            "p999": 0.22148099999999796,
+            "maximum": 0.258
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 778,
+            "mean": 0.013298200514138818,
+            "p50": 0.011,
+            "p90": 0.022,
+            "p95": 0.025,
+            "p99": 0.04015000000000009,
+            "p999": 0.12222299999999996,
+            "maximum": 0.123
+          },
+          "gpu_batch_ms": {
+            "count": 739,
+            "mean": 0.11959322327469553,
+            "p50": 0.114688,
+            "p90": 0.135168,
+            "p95": 0.137216,
+            "p99": 0.140288,
+            "p999": 0.14238515199999977,
+            "maximum": 0.145408
+          },
+          "gpu_final_cumulative": {
+            "collected": 18388.0,
+            "mean_ms": 0.515788,
+            "max_ms": 5.466112,
+            "last_batch": 18387.0,
+            "last_ms": 0.710656,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 778,
+            "mean": 1.229031650385604,
+            "p50": 0.963584,
+            "p90": 2.14528,
+            "p95": 2.16064,
+            "p99": 2.18812416,
+            "p999": 2.7385579519999976,
+            "maximum": 2.779136
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 274,
+            "mean": 2.151644496350365,
+            "p50": 2.059264,
+            "p90": 2.2944768,
+            "p95": 2.306816,
+            "p99": 2.5515417599999988,
+            "p999": 2.8984637439999985,
+            "maximum": 2.91328
+          },
+          "presents_without_complete_gpu_batch_coverage": 503,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Planned native layout, running rotation and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qb-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qb-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 2.2942,
+          "top_cpu_threads": [
+            {
+              "tid": 41452,
+              "cpu_ms": 19234.375,
+              "average_cores": 0.9531
+            },
+            {
+              "tid": 72928,
+              "cpu_ms": 13031.25,
+              "average_cores": 0.6457
+            },
+            {
+              "tid": 81368,
+              "cpu_ms": 6328.125,
+              "average_cores": 0.3136
+            },
+            {
+              "tid": 54900,
+              "cpu_ms": 4625.0,
+              "average_cores": 0.2292
+            }
+          ]
+        },
+        {
+          "cpu_before_percent": 16,
+          "cpu_after_percent": 14,
+          "label": "reference",
+          "min_display_fps": 34.0,
+          "wrapper": "artifacts/hc-stress-60-qc-20261105-measurement/report.json",
+          "profile": "hc-stress-60-qc-20261105",
+          "frame_records": 733,
+          "index": 2,
+          "measurement": "artifacts/hc-stress-60-qc-20261105-measurement-playing.json",
+          "mean_display_fps": 36.6225,
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.0174435,
+          "interval_coverage_seconds": 19.978510999999997,
+          "mean_fps": 36.65,
+          "present_count_in_window": 733,
+          "complete_interval_mean_fps": 36.63936716805372,
+          "one_percent_low_fps": 27.889529573359923,
+          "p99_equivalent_fps": 28.990767600150054,
+          "worst_rolling_one_second_fps": 34,
+          "frame_ms": {
+            "count": 732,
+            "mean": 27.29304781420765,
+            "p50": 27.1625,
+            "p90": 31.1464,
+            "p95": 32.17135,
+            "p99": 34.49374,
+            "p999": 37.956067000000026,
+            "maximum": 41.277
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 0.3063000040128827,
+          "window_tail_without_completed_present_ms": 21.181699994485825,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 0,
+            "16.67_to_20ms": 2,
+            "20_to_25ms": 157,
+            "25_to_33.33ms": 550,
+            "33.33_to_50ms": 23,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 732,
+            "mean": 0.2292636612021858,
+            "p50": 0.207,
+            "p90": 0.282,
+            "p95": 0.349,
+            "p99": 0.5161499999999979,
+            "p999": 1.4314750000000096,
+            "maximum": 2.729
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.22685,
+            "p50": 0.2195,
+            "p90": 0.269,
+            "p95": 0.27060000000000006,
+            "p99": 0.29491999999999996,
+            "p999": 0.30039200000000005,
+            "maximum": 0.301
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.0036,
+            "p50": 0.004,
+            "p90": 0.004,
+            "p95": 0.004,
+            "p99": 0.004,
+            "p999": 0.004,
+            "maximum": 0.004
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 732,
+            "mean": 0.03208060109289618,
+            "p50": 0.031,
+            "p90": 0.049,
+            "p95": 0.055,
+            "p99": 0.06875999999999977,
+            "p999": 0.12330400000000008,
+            "maximum": 0.135
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 732,
+            "mean": 3.288132513661202,
+            "p50": 3.2155,
+            "p90": 4.3197,
+            "p95": 4.653,
+            "p99": 5.351329999999991,
+            "p999": 6.144707,
+            "maximum": 6.22
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 732,
+            "mean": 3.2031079234972677,
+            "p50": 3.1334999999999997,
+            "p90": 4.1983999999999995,
+            "p95": 4.532699999999999,
+            "p99": 5.195589999999994,
+            "p999": 6.066555000000001,
+            "maximum": 6.136
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 732,
+            "mean": 0.06278142076502732,
+            "p50": 0.059,
+            "p90": 0.093,
+            "p95": 0.11744999999999993,
+            "p99": 0.16206999999999983,
+            "p999": 0.21103500000000008,
+            "maximum": 0.222
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 732,
+            "mean": 0.017959016393442623,
+            "p50": 0.017,
+            "p90": 0.029,
+            "p95": 0.03444999999999993,
+            "p99": 0.063,
+            "p999": 0.13583600000000023,
+            "maximum": 0.168
+          },
+          "gpu_batch_ms": {
+            "count": 690,
+            "mean": 0.11966256231884058,
+            "p50": 0.114688,
+            "p90": 0.135168,
+            "p95": 0.13675519999999997,
+            "p99": 0.140288,
+            "p999": 0.1474314240000006,
+            "maximum": 0.15872
+          },
+          "gpu_final_cumulative": {
+            "collected": 19487.0,
+            "mean_ms": 0.462997,
+            "max_ms": 5.732352,
+            "last_batch": 19486.0,
+            "last_ms": 2.102272,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 732,
+            "mean": 0.9992379453551913,
+            "p50": 0.754176,
+            "p90": 2.064384,
+            "p95": 2.07872,
+            "p99": 2.1275238399999994,
+            "p999": 2.276858880000002,
+            "maximum": 2.542592
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 157,
+            "mean": 2.1002631337579616,
+            "p50": 2.1831679999999998,
+            "p90": 2.2204416000000005,
+            "p95": 2.248704,
+            "p99": 2.31317504,
+            "p999": 2.6190970879999975,
+            "maximum": 2.6746879999999997
+          },
+          "presents_without_complete_gpu_batch_coverage": 574,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Planned native layout, running rotation and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qc-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qc-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 2.2599999999999993,
+          "top_cpu_threads": [
+            {
+              "tid": 75480,
+              "cpu_ms": 19359.375,
+              "average_cores": 0.9671
+            },
+            {
+              "tid": 74936,
+              "cpu_ms": 11906.25,
+              "average_cores": 0.5948
+            },
+            {
+              "tid": 73616,
+              "cpu_ms": 6281.25,
+              "average_cores": 0.3138
+            },
+            {
+              "tid": 75192,
+              "cpu_ms": 4531.25,
+              "average_cores": 0.2264
+            }
+          ]
+        },
+        {
+          "cpu_before_percent": 7,
+          "cpu_after_percent": 8,
+          "label": "candidate",
+          "min_display_fps": 37.0,
+          "wrapper": "artifacts/hc-stress-60-qd-20261105-measurement/report.json",
+          "profile": "hc-stress-60-qd-20261105",
+          "frame_records": 797,
+          "index": 3,
+          "measurement": "artifacts/hc-stress-60-qd-20261105-measurement-playing.json",
+          "mean_display_fps": 39.538,
+          "executable_sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.2070474,
+          "interval_coverage_seconds": 19.973454999999984,
+          "mean_fps": 39.45,
+          "present_count_in_window": 789,
+          "complete_interval_mean_fps": 39.4523631489895,
+          "one_percent_low_fps": 28.729853190450196,
+          "p99_equivalent_fps": 29.876225784198645,
+          "worst_rolling_one_second_fps": 37,
+          "frame_ms": {
+            "count": 788,
+            "mean": 25.347024111675125,
+            "p50": 24.950499999999998,
+            "p90": 29.946000000000005,
+            "p95": 31.492,
+            "p99": 33.47143,
+            "p999": 35.693314999999956,
+            "maximum": 36.681
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 18.884700009948574,
+          "window_tail_without_completed_present_ms": 7.658299989998341,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 0,
+            "16.67_to_20ms": 19,
+            "20_to_25ms": 384,
+            "25_to_33.33ms": 375,
+            "33.33_to_50ms": 10,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 788,
+            "mean": 0.22076649746192895,
+            "p50": 0.203,
+            "p90": 0.278,
+            "p95": 0.328,
+            "p99": 0.44439,
+            "p999": 0.5746029999999989,
+            "maximum": 0.599
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.2191,
+            "p50": 0.20350000000000001,
+            "p90": 0.26370000000000005,
+            "p95": 0.27070000000000005,
+            "p99": 0.28134,
+            "p999": 0.283734,
+            "maximum": 0.284
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.0036,
+            "p50": 0.0035,
+            "p90": 0.004100000000000001,
+            "p95": 0.005,
+            "p99": 0.005,
+            "p999": 0.005,
+            "maximum": 0.005
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 788,
+            "mean": 0.0254505076142132,
+            "p50": 0.023,
+            "p90": 0.039,
+            "p95": 0.044,
+            "p99": 0.058129999999999994,
+            "p999": 0.08027099999999769,
+            "maximum": 0.133
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 788,
+            "mean": 2.9535291878172587,
+            "p50": 2.8805,
+            "p90": 3.8043,
+            "p95": 4.093349999999999,
+            "p99": 4.731949999999999,
+            "p999": 5.716852,
+            "maximum": 5.72
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 788,
+            "mean": 2.8860672588832488,
+            "p50": 2.8125,
+            "p90": 3.6935000000000007,
+            "p95": 3.9891999999999994,
+            "p99": 4.6310199999999995,
+            "p999": 5.628982,
+            "maximum": 5.64
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 788,
+            "mean": 0.05062817258883249,
+            "p50": 0.045,
+            "p90": 0.07330000000000006,
+            "p95": 0.09229999999999995,
+            "p99": 0.164,
+            "p999": 0.20863899999999988,
+            "maximum": 0.211
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 788,
+            "mean": 0.013597715736040608,
+            "p50": 0.012,
+            "p90": 0.023,
+            "p95": 0.026,
+            "p99": 0.049,
+            "p999": 0.12998199999999951,
+            "maximum": 0.141
+          },
+          "gpu_batch_ms": {
+            "count": 742,
+            "mean": 0.12075471698113208,
+            "p50": 0.115712,
+            "p90": 0.136192,
+            "p95": 0.13824,
+            "p99": 0.142336,
+            "p999": 0.14593843200000003,
+            "maximum": 0.147456
+          },
+          "gpu_final_cumulative": {
+            "collected": 18144.0,
+            "mean_ms": 0.512332,
+            "max_ms": 5.72928,
+            "last_batch": 18143.0,
+            "last_ms": 1.434624,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 788,
+            "mean": 1.2176555532994924,
+            "p50": 0.988672,
+            "p90": 2.070528,
+            "p95": 2.084864,
+            "p99": 2.47329792,
+            "p999": 2.6465484799999985,
+            "maximum": 2.678784
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 282,
+            "mean": 2.1209073475177305,
+            "p50": 2.1806080000000003,
+            "p90": 2.2208512,
+            "p95": 2.3048704,
+            "p99": 2.67004928,
+            "p999": 2.7881656319999997,
+            "maximum": 2.7944959999999996
+          },
+          "presents_without_complete_gpu_batch_coverage": 505,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Planned native layout, running rotation and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qd-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-qd-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 2.3446,
+          "top_cpu_threads": [
+            {
+              "tid": 76196,
+              "cpu_ms": 19328.125,
+              "average_cores": 0.9565
+            },
+            {
+              "tid": 76268,
+              "cpu_ms": 12781.25,
+              "average_cores": 0.6325
+            },
+            {
+              "tid": 76648,
+              "cpu_ms": 6750.0,
+              "average_cores": 0.334
+            },
+            {
+              "tid": 8780,
+              "cpu_ms": 4578.125,
+              "average_cores": 0.2266
+            }
+          ]
+        }
+      ],
+      "adjacent_pairs": [
+        {
+          "reference": "hc-stress-60-qa-20261105",
+          "candidate": "hc-stress-60-qb-20261105",
+          "order": [
+            "reference",
+            "candidate"
+          ],
+          "mean_fps_change_percent": 3.45285524568395,
+          "one_percent_low_change_percent": 2.0617753507709446,
+          "long_frame_change": 0,
+          "host_load_check": {
+            "status": "not-recorded-or-incomplete"
+          }
+        },
+        {
+          "reference": "hc-stress-60-qc-20261105",
+          "candidate": "hc-stress-60-qd-20261105",
+          "order": [
+            "reference",
+            "candidate"
+          ],
+          "mean_fps_change_percent": 7.639836289222379,
+          "one_percent_low_change_percent": 3.0130433533484657,
+          "long_frame_change": 0,
+          "host_load_check": {
+            "status": "not-recorded-or-incomplete"
+          }
+        }
+      ],
+      "cohorts": [
+        "artifacts\\native4k-nid-ab-HardwareCrack-q-20261105.json"
+      ]
+    },
+    "TraceRoute": {
+      "rounds": [
+        {
+          "label": "reference",
+          "mean_display_fps": 59.45,
+          "index": 0,
+          "measurement": "artifacts/tr-stress-60-ra-20261105-measurement-playing.json",
+          "frame_records": 1184,
+          "profile": "tr-stress-60-ra-20261105",
+          "min_display_fps": 50.0,
+          "wrapper": "artifacts/tr-stress-60-ra-20261105-measurement/report.json",
+          "cpu_before_percent": 6,
+          "cpu_after_percent": 2,
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.1972795,
+          "interval_coverage_seconds": 19.98551300000003,
+          "mean_fps": 58.85,
+          "present_count_in_window": 1177,
+          "complete_interval_mean_fps": 58.84262265371922,
+          "one_percent_low_fps": 26.154959416221306,
+          "p99_equivalent_fps": 37.80932756110933,
+          "worst_rolling_one_second_fps": 41,
+          "frame_ms": {
+            "count": 1176,
+            "mean": 16.994483843537417,
+            "p50": 16.6715,
+            "p90": 17.096,
+            "p95": 17.31525,
+            "p99": 26.4485,
+            "p999": 31.012750000000086,
+            "maximum": 144.599
+          },
+          "long_frames_50ms": 1,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 8.1895000039367,
+          "window_tail_without_completed_present_ms": 6.314500002190471,
+          "long_frame_details": [
+            {
+              "gap_ms": 144.599,
+              "qpc_seconds": 109457.873726,
+              "pace_ms": 0.0,
+              "present_ms": 0.21,
+              "prior_fence_ms": 0.057,
+              "prior_title_ms": 0.0,
+              "tid": 73856.0,
+              "window_tid": 73856.0,
+              "speed": 1.0,
+              "sync_ms": 3.456,
+              "signal_ms": 0.1,
+              "event_ms": 0.027,
+              "wait_ms": 3.32,
+              "batch": 14143.0,
+              "gpu_valid": 1.0,
+              "gpu_batch": 14142.0,
+              "gpu_ms": 0.398336,
+              "gpu_pending": 3.0
+            }
+          ],
+          "frame_distribution_counts": {
+            "under_16.67ms": 584,
+            "16.67_to_20ms": 566,
+            "20_to_25ms": 13,
+            "25_to_33.33ms": 12,
+            "33.33_to_50ms": 0,
+            "50_to_100ms": 0,
+            "100ms_plus": 1
+          },
+          "per_frame_present_api_ms": {
+            "count": 1176,
+            "mean": 0.3042448979591837,
+            "p50": 0.273,
+            "p90": 0.4335,
+            "p95": 0.47124999999999995,
+            "p99": 0.5905,
+            "p999": 0.6896250000000012,
+            "maximum": 1.062
+          },
+          "sampled_present_api_ms": {
+            "count": 21,
+            "mean": 0.34523809523809523,
+            "p50": 0.322,
+            "p90": 0.598,
+            "p95": 0.666,
+            "p99": 0.666,
+            "p999": 0.666,
+            "maximum": 0.666
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 21,
+            "mean": 0.0036666666666666666,
+            "p50": 0.004,
+            "p90": 0.005,
+            "p95": 0.005,
+            "p99": 0.005,
+            "p999": 0.005,
+            "maximum": 0.005
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 21
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1176,
+            "mean": 0.017092687074829933,
+            "p50": 0.015,
+            "p90": 0.022,
+            "p95": 0.026,
+            "p99": 0.03725,
+            "p999": 0.10890000000000236,
+            "maximum": 0.137
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1176,
+            "mean": 1.9609430272108843,
+            "p50": 1.897,
+            "p90": 2.3855,
+            "p95": 2.5092499999999998,
+            "p99": 2.9029999999999996,
+            "p999": 4.360075000000012,
+            "maximum": 6.703
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1176,
+            "mean": 1.919061224489796,
+            "p50": 1.857,
+            "p90": 2.339,
+            "p95": 2.45825,
+            "p99": 2.85875,
+            "p999": 4.2383500000000085,
+            "maximum": 6.666
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1176,
+            "mean": 0.03338860544217687,
+            "p50": 0.03,
+            "p90": 0.042,
+            "p95": 0.054,
+            "p99": 0.09625,
+            "p999": 0.1802250000000015,
+            "maximum": 0.229
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1176,
+            "mean": 0.006612244897959184,
+            "p50": 0.006,
+            "p90": 0.008,
+            "p95": 0.012,
+            "p99": 0.024,
+            "p999": 0.05425000000000046,
+            "maximum": 0.197
+          },
+          "gpu_batch_ms": {
+            "count": 1175,
+            "mean": 0.12169216,
+            "p50": 0.124928,
+            "p90": 0.131072,
+            "p95": 0.132096,
+            "p99": 0.134144,
+            "p999": 0.1395752960000001,
+            "maximum": 0.146432
+          },
+          "gpu_final_cumulative": {
+            "collected": 14942.0,
+            "mean_ms": 0.484727,
+            "max_ms": 5.677056,
+            "last_batch": 14941.0,
+            "last_ms": 1.161216,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1176,
+            "mean": 1.3157921088435374,
+            "p50": 1.330176,
+            "p90": 1.593344,
+            "p95": 1.780736,
+            "p99": 1.892608,
+            "p999": 1.9361536000000004,
+            "maximum": 1.946624
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1125,
+            "mean": 1.4785276586666667,
+            "p50": 1.458176,
+            "p90": 1.729536,
+            "p95": 1.905664,
+            "p99": 2.0129792,
+            "p999": 2.060034048,
+            "maximum": 2.062336
+          },
+          "presents_without_complete_gpu_batch_coverage": 50,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native course interval measured; stress input and requested samplers completed",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-ra-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-ra-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.9179000000000002,
+          "top_cpu_threads": [
+            {
+              "tid": 81116,
+              "cpu_ms": 10687.5,
+              "average_cores": 0.5292
+            },
+            {
+              "tid": 73856,
+              "cpu_ms": 10156.25,
+              "average_cores": 0.5029
+            },
+            {
+              "tid": 40476,
+              "cpu_ms": 9437.5,
+              "average_cores": 0.4673
+            },
+            {
+              "tid": 81208,
+              "cpu_ms": 3656.25,
+              "average_cores": 0.181
+            }
+          ]
+        },
+        {
+          "label": "candidate",
+          "mean_display_fps": 59.4,
+          "index": 1,
+          "measurement": "artifacts/tr-stress-60-rb-20261105-measurement-playing.json",
+          "frame_records": 1188,
+          "profile": "tr-stress-60-rb-20261105",
+          "min_display_fps": 51.0,
+          "wrapper": "artifacts/tr-stress-60-rb-20261105-measurement/report.json",
+          "cpu_before_percent": 8,
+          "cpu_after_percent": 12,
+          "executable_sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.0551872,
+          "interval_coverage_seconds": 19.997102999999978,
+          "mean_fps": 59.3,
+          "present_count_in_window": 1186,
+          "complete_interval_mean_fps": 59.258583605835305,
+          "one_percent_low_fps": 36.741067328005876,
+          "p99_equivalent_fps": 40.273278357623475,
+          "worst_rolling_one_second_fps": 48,
+          "frame_ms": {
+            "count": 1185,
+            "mean": 16.87519240506329,
+            "p50": 16.672,
+            "p90": 17.081799999999998,
+            "p95": 17.2852,
+            "p99": 24.83036000000001,
+            "p999": 28.91008800000001,
+            "maximum": 30.852
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 0.008000002708286047,
+          "window_tail_without_completed_present_ms": 2.8829999937443063,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 588,
+            "16.67_to_20ms": 571,
+            "20_to_25ms": 15,
+            "25_to_33.33ms": 11,
+            "33.33_to_50ms": 0,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 1185,
+            "mean": 0.2944683544303798,
+            "p50": 0.267,
+            "p90": 0.411,
+            "p95": 0.4608,
+            "p99": 0.5583200000000003,
+            "p999": 0.6587920000000004,
+            "maximum": 0.675
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.3277,
+            "p50": 0.3075,
+            "p90": 0.45150000000000007,
+            "p95": 0.48445,
+            "p99": 0.50649,
+            "p999": 0.511449,
+            "maximum": 0.512
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.004,
+            "p50": 0.004,
+            "p90": 0.005,
+            "p95": 0.005050000000000001,
+            "p99": 0.005809999999999999,
+            "p999": 0.005981000000000002,
+            "maximum": 0.006
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1185,
+            "mean": 0.017135864978902952,
+            "p50": 0.015,
+            "p90": 0.022,
+            "p95": 0.026,
+            "p99": 0.037,
+            "p999": 0.1408960000000002,
+            "maximum": 0.156
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1185,
+            "mean": 1.90131223628692,
+            "p50": 1.848,
+            "p90": 2.2982000000000005,
+            "p95": 2.4374,
+            "p99": 2.7792000000000012,
+            "p999": 3.617928000000009,
+            "maximum": 3.778
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1185,
+            "mean": 1.8586556962025316,
+            "p50": 1.806,
+            "p90": 2.2602,
+            "p95": 2.3888,
+            "p99": 2.6916800000000043,
+            "p999": 3.5384800000000087,
+            "maximum": 3.681
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1185,
+            "mean": 0.033962025316455695,
+            "p50": 0.03,
+            "p90": 0.042,
+            "p95": 0.052,
+            "p99": 0.13204000000000155,
+            "p999": 0.17726400000000012,
+            "maximum": 0.205
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1185,
+            "mean": 0.006622784810126583,
+            "p50": 0.006,
+            "p90": 0.007,
+            "p95": 0.011,
+            "p99": 0.023160000000000083,
+            "p999": 0.10142400000000043,
+            "maximum": 0.117
+          },
+          "gpu_batch_ms": {
+            "count": 1184,
+            "mean": 0.12208172972972973,
+            "p50": 0.124928,
+            "p90": 0.134144,
+            "p95": 0.135168,
+            "p99": 0.13824,
+            "p999": 0.141312,
+            "maximum": 0.147456
+          },
+          "gpu_final_cumulative": {
+            "collected": 14775.0,
+            "mean_ms": 0.489947,
+            "max_ms": 6.688768,
+            "last_batch": 14774.0,
+            "last_ms": 1.381376,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 3.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1185,
+            "mean": 1.3062074869198312,
+            "p50": 1.332224,
+            "p90": 1.552179200000001,
+            "p95": 1.7598464,
+            "p99": 1.8307072000000004,
+            "p999": 1.9639828480000008,
+            "maximum": 2.147328
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1130,
+            "mean": 1.474942414159292,
+            "p50": 1.460736,
+            "p90": 1.6917503999999999,
+            "p95": 1.881088,
+            "p99": 1.96096,
+            "p999": 2.0860866560000013,
+            "maximum": 2.260992
+          },
+          "presents_without_complete_gpu_batch_coverage": 54,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native course interval measured; stress input and requested samplers completed",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-rb-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-rb-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.9164999999999999,
+          "top_cpu_threads": [
+            {
+              "tid": 78060,
+              "cpu_ms": 11140.625,
+              "average_cores": 0.5555
+            },
+            {
+              "tid": 54412,
+              "cpu_ms": 10078.125,
+              "average_cores": 0.5025
+            },
+            {
+              "tid": 28740,
+              "cpu_ms": 9125.0,
+              "average_cores": 0.455
+            },
+            {
+              "tid": 80708,
+              "cpu_ms": 3640.625,
+              "average_cores": 0.1815
+            }
+          ]
+        },
+        {
+          "label": "reference",
+          "mean_display_fps": 57.7,
+          "index": 2,
+          "measurement": "artifacts/tr-stress-60-rc-20261105-measurement-playing.json",
+          "frame_records": 1144,
+          "profile": "tr-stress-60-rc-20261105",
+          "min_display_fps": 40.0,
+          "wrapper": "artifacts/tr-stress-60-rc-20261105-measurement/report.json",
+          "cpu_before_percent": 20,
+          "cpu_after_percent": 12,
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.0267466,
+          "interval_coverage_seconds": 19.983563000000014,
+          "mean_fps": 57.15,
+          "present_count_in_window": 1143,
+          "complete_interval_mean_fps": 57.14696623419958,
+          "one_percent_low_fps": 33.61871890268502,
+          "p99_equivalent_fps": 34.72471806133289,
+          "worst_rolling_one_second_fps": 39,
+          "frame_ms": {
+            "count": 1142,
+            "mean": 17.498741681260945,
+            "p50": 16.7,
+            "p90": 18.85100000000001,
+            "p95": 24.924050000000005,
+            "p99": 28.797929999999997,
+            "p999": 31.350945999999933,
+            "maximum": 32.306
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 3.3220000041183084,
+          "window_tail_without_completed_present_ms": 13.121999989380129,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 511,
+            "16.67_to_20ms": 525,
+            "20_to_25ms": 51,
+            "25_to_33.33ms": 55,
+            "33.33_to_50ms": 0,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 1142,
+            "mean": 0.2726488616462347,
+            "p50": 0.246,
+            "p90": 0.3849000000000001,
+            "p95": 0.441,
+            "p99": 0.5351799999999999,
+            "p999": 0.6919629999999957,
+            "maximum": 0.717
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.27275,
+            "p50": 0.248,
+            "p90": 0.3593,
+            "p95": 0.36275,
+            "p99": 0.37415,
+            "p999": 0.376715,
+            "maximum": 0.377
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.0033,
+            "p50": 0.003,
+            "p90": 0.004,
+            "p95": 0.004050000000000001,
+            "p99": 0.004809999999999999,
+            "p999": 0.004981000000000002,
+            "maximum": 0.005
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1142,
+            "mean": 0.01817950963222417,
+            "p50": 0.014,
+            "p90": 0.026,
+            "p95": 0.036,
+            "p99": 0.05217999999999984,
+            "p999": 0.16611699999999519,
+            "maximum": 0.187
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1142,
+            "mean": 1.8178905429071803,
+            "p50": 1.781,
+            "p90": 2.4078,
+            "p95": 2.6625000000000014,
+            "p99": 3.613649999999997,
+            "p999": 4.295170999999987,
+            "maximum": 4.464
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1142,
+            "mean": 1.7746584938704029,
+            "p50": 1.7445,
+            "p90": 2.3679,
+            "p95": 2.543800000000001,
+            "p99": 3.5168999999999992,
+            "p999": 4.182619999999987,
+            "maximum": 4.362
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1142,
+            "mean": 0.0341891418563923,
+            "p50": 0.029,
+            "p90": 0.049,
+            "p95": 0.068,
+            "p99": 0.1175399999999995,
+            "p999": 0.18885899999999992,
+            "maximum": 0.201
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1142,
+            "mean": 0.007087565674255692,
+            "p50": 0.005,
+            "p90": 0.01,
+            "p95": 0.02,
+            "p99": 0.03158999999999992,
+            "p999": 0.10416699999999901,
+            "maximum": 0.133
+          },
+          "gpu_batch_ms": {
+            "count": 1130,
+            "mean": 0.12146996106194691,
+            "p50": 0.116736,
+            "p90": 0.135168,
+            "p95": 0.13777919999999996,
+            "p99": 0.140288,
+            "p999": 0.142336,
+            "maximum": 0.14336
+          },
+          "gpu_final_cumulative": {
+            "collected": 15218.0,
+            "mean_ms": 0.4664,
+            "max_ms": 5.405696,
+            "last_batch": 15217.0,
+            "last_ms": 1.197056,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 3.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1142,
+            "mean": 1.206729302977233,
+            "p50": 1.330176,
+            "p90": 1.380352,
+            "p95": 1.444864,
+            "p99": 1.95644416,
+            "p999": 2.0222689279999995,
+            "maximum": 2.048
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1041,
+            "mean": 1.4055241037463977,
+            "p50": 1.463296,
+            "p90": 1.5104,
+            "p95": 1.5831039999999998,
+            "p99": 2.0785152,
+            "p999": 2.137088,
+            "maximum": 2.183168
+          },
+          "presents_without_complete_gpu_batch_coverage": 100,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native course interval measured; stress input and requested samplers completed",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-rc-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-rc-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.8490999999999993,
+          "top_cpu_threads": [
+            {
+              "tid": 78296,
+              "cpu_ms": 10984.375,
+              "average_cores": 0.5485
+            },
+            {
+              "tid": 76668,
+              "cpu_ms": 9375.0,
+              "average_cores": 0.4681
+            },
+            {
+              "tid": 78588,
+              "cpu_ms": 9078.125,
+              "average_cores": 0.4533
+            },
+            {
+              "tid": 73180,
+              "cpu_ms": 3609.375,
+              "average_cores": 0.1802
+            }
+          ]
+        },
+        {
+          "label": "candidate",
+          "mean_display_fps": 57.95,
+          "index": 3,
+          "measurement": "artifacts/tr-stress-60-rd-20261105-measurement-playing.json",
+          "frame_records": 1165,
+          "profile": "tr-stress-60-rd-20261105",
+          "min_display_fps": 44.0,
+          "wrapper": "artifacts/tr-stress-60-rd-20261105-measurement/report.json",
+          "cpu_before_percent": 10,
+          "cpu_after_percent": 7,
+          "executable_sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.1992063,
+          "interval_coverage_seconds": 19.989279,
+          "mean_fps": 57.75,
+          "present_count_in_window": 1155,
+          "complete_interval_mean_fps": 57.73094667396458,
+          "one_percent_low_fps": 33.59415461709663,
+          "p99_equivalent_fps": 34.89925109697071,
+          "worst_rolling_one_second_fps": 41,
+          "frame_ms": {
+            "count": 1154,
+            "mean": 17.321732235701905,
+            "p50": 16.712,
+            "p90": 18.1464,
+            "p95": 21.994499999999988,
+            "p99": 28.65391,
+            "p999": 30.775902999999996,
+            "maximum": 30.909
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 5.13009999122005,
+          "window_tail_without_completed_present_ms": 5.592900008196011,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 505,
+            "16.67_to_20ms": 564,
+            "20_to_25ms": 47,
+            "25_to_33.33ms": 38,
+            "33.33_to_50ms": 0,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 1154,
+            "mean": 0.28807625649913343,
+            "p50": 0.252,
+            "p90": 0.4237,
+            "p95": 0.46434999999999993,
+            "p99": 0.5516900000000007,
+            "p999": 0.7171479999999983,
+            "maximum": 0.872
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.2944,
+            "p50": 0.23149999999999998,
+            "p90": 0.46590000000000004,
+            "p95": 0.484,
+            "p99": 0.4992,
+            "p999": 0.5026200000000001,
+            "maximum": 0.503
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.0036,
+            "p50": 0.003,
+            "p90": 0.005,
+            "p95": 0.005050000000000001,
+            "p99": 0.005809999999999999,
+            "p999": 0.005981000000000002,
+            "maximum": 0.006
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1154,
+            "mean": 0.017954939341421144,
+            "p50": 0.015,
+            "p90": 0.024,
+            "p95": 0.031,
+            "p99": 0.046470000000000025,
+            "p999": 0.12963399999999956,
+            "maximum": 0.445
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1154,
+            "mean": 1.8290077989601385,
+            "p50": 1.79,
+            "p90": 2.393,
+            "p95": 2.4714,
+            "p99": 3.072270000000001,
+            "p999": 3.3819019999999984,
+            "maximum": 8.641
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1154,
+            "mean": 1.7852642980935876,
+            "p50": 1.7534999999999998,
+            "p90": 2.3517,
+            "p95": 2.4220999999999995,
+            "p99": 2.9728800000000004,
+            "p999": 3.239317,
+            "maximum": 8.575
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1154,
+            "mean": 0.03488301559792028,
+            "p50": 0.029,
+            "p90": 0.048,
+            "p95": 0.065,
+            "p99": 0.123,
+            "p999": 0.1724099999999994,
+            "maximum": 0.457
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1154,
+            "mean": 0.006983535528596188,
+            "p50": 0.005,
+            "p90": 0.01,
+            "p95": 0.016,
+            "p99": 0.02441000000000008,
+            "p999": 0.1227049999999997,
+            "maximum": 0.138
+          },
+          "gpu_batch_ms": {
+            "count": 1146,
+            "mean": 0.12211959511343805,
+            "p50": 0.116736,
+            "p90": 0.136192,
+            "p95": 0.13824,
+            "p99": 0.140288,
+            "p999": 0.14423552000000003,
+            "maximum": 0.145408
+          },
+          "gpu_final_cumulative": {
+            "collected": 15251.0,
+            "mean_ms": 0.476411,
+            "max_ms": 5.474304,
+            "last_batch": 15250.0,
+            "last_ms": 1.184768,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1154,
+            "mean": 1.198657663778163,
+            "p50": 1.339392,
+            "p90": 1.384448,
+            "p95": 1.451008,
+            "p99": 1.98173696,
+            "p999": 2.020195328,
+            "maximum": 2.03264
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1027,
+            "mean": 1.4184055150925023,
+            "p50": 1.473536,
+            "p90": 1.5169536,
+            "p95": 1.590272,
+            "p99": 2.1163008,
+            "p999": 2.143019007999999,
+            "maximum": 2.1463039999999998
+          },
+          "presents_without_complete_gpu_batch_coverage": 126,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native course interval measured; stress input and requested samplers completed",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-rd-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-60-rd-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.8803999999999998,
+          "top_cpu_threads": [
+            {
+              "tid": 74004,
+              "cpu_ms": 11078.125,
+              "average_cores": 0.5484
+            },
+            {
+              "tid": 3880,
+              "cpu_ms": 9937.5,
+              "average_cores": 0.492
+            },
+            {
+              "tid": 76056,
+              "cpu_ms": 8906.25,
+              "average_cores": 0.4409
+            },
+            {
+              "tid": 76596,
+              "cpu_ms": 3796.875,
+              "average_cores": 0.188
+            }
+          ]
+        }
+      ],
+      "adjacent_pairs": [
+        {
+          "reference": "tr-stress-60-ra-20261105",
+          "candidate": "tr-stress-60-rb-20261105",
+          "order": [
+            "reference",
+            "candidate"
+          ],
+          "mean_fps_change_percent": 0.7646559048428037,
+          "one_percent_low_change_percent": 40.474572119653395,
+          "long_frame_change": -1,
+          "host_load_check": {
+            "status": "not-recorded-or-incomplete"
+          }
+        },
+        {
+          "reference": "tr-stress-60-rc-20261105",
+          "candidate": "tr-stress-60-rd-20261105",
+          "order": [
+            "reference",
+            "candidate"
+          ],
+          "mean_fps_change_percent": 1.049868766404205,
+          "one_percent_low_change_percent": -0.07306728629218329,
+          "long_frame_change": 0,
+          "host_load_check": {
+            "status": "not-recorded-or-incomplete"
+          }
+        }
+      ],
+      "cohorts": [
+        "artifacts\\native4k-nid-ab-TraceRoute-r-20261105.json"
+      ]
+    },
+    "SystemOverride": {
+      "rounds": [
+        {
+          "cpu_before_percent": 7,
+          "frame_records": 1165,
+          "profile": "so-stress-60-sa-20261105",
+          "mean_display_fps": 58.510000000000005,
+          "measurement": "artifacts/so-stress-60-sa-20261105-measurement-playing.json",
+          "min_display_fps": 31.2,
+          "index": 0,
+          "wrapper": "artifacts/so-stress-60-sa-20261105-measurement/report.json",
+          "label": "reference",
+          "cpu_after_percent": 23,
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.0237914,
+          "interval_coverage_seconds": 19.985706000000015,
+          "mean_fps": 58.2,
+          "present_count_in_window": 1164,
+          "complete_interval_mean_fps": 58.1915895290364,
+          "one_percent_low_fps": 14.2016204048882,
+          "p99_equivalent_fps": 55.09902948569477,
+          "worst_rolling_one_second_fps": 23,
+          "frame_ms": {
+            "count": 1163,
+            "mean": 17.18461392949269,
+            "p50": 16.662,
+            "p90": 17.049,
+            "p95": 17.163700000000002,
+            "p99": 18.149139999999957,
+            "p999": 234.48006599999414,
+            "maximum": 272.181
+          },
+          "long_frames_50ms": 3,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 6.0898999945493415,
+          "window_tail_without_completed_present_ms": 8.222100004786626,
+          "long_frame_details": [
+            {
+              "gap_ms": 261.924,
+              "qpc_seconds": 109829.201608,
+              "pace_ms": 8.861,
+              "present_ms": 245.655,
+              "prior_fence_ms": 0.021,
+              "prior_title_ms": 0.0,
+              "tid": 60232.0,
+              "window_tid": 60232.0,
+              "speed": 1.0,
+              "sync_ms": 1.421,
+              "signal_ms": 0.115,
+              "event_ms": 0.009,
+              "wait_ms": 1.295,
+              "batch": 13379.0,
+              "gpu_valid": 1.0,
+              "gpu_batch": 13378.0,
+              "gpu_ms": 0.897024,
+              "gpu_pending": 3.0
+            },
+            {
+              "gap_ms": 92.517,
+              "qpc_seconds": 109829.37625,
+              "pace_ms": 4.09,
+              "present_ms": 76.232,
+              "prior_fence_ms": 0.021,
+              "prior_title_ms": 0.0,
+              "tid": 60232.0,
+              "window_tid": 60232.0,
+              "speed": 1.0,
+              "sync_ms": 1.124,
+              "signal_ms": 0.034,
+              "event_ms": 0.005,
+              "wait_ms": 1.083,
+              "batch": 13389.0,
+              "gpu_valid": 1.0,
+              "gpu_batch": 13388.0,
+              "gpu_ms": 0.909312,
+              "gpu_pending": 3.0
+            },
+            {
+              "gap_ms": 272.181,
+              "qpc_seconds": 109829.843122,
+              "pace_ms": 7.341,
+              "present_ms": 256.068,
+              "prior_fence_ms": 0.017,
+              "prior_title_ms": 0.0,
+              "tid": 60232.0,
+              "window_tid": 60232.0,
+              "speed": 1.0,
+              "sync_ms": 1.702,
+              "signal_ms": 0.031,
+              "event_ms": 0.005,
+              "wait_ms": 1.663,
+              "batch": 13414.0,
+              "gpu_valid": 1.0,
+              "gpu_batch": 13413.0,
+              "gpu_ms": 0.909312,
+              "gpu_pending": 3.0
+            }
+          ],
+          "frame_distribution_counts": {
+            "under_16.67ms": 592,
+            "16.67_to_20ms": 564,
+            "20_to_25ms": 2,
+            "25_to_33.33ms": 0,
+            "33.33_to_50ms": 2,
+            "50_to_100ms": 1,
+            "100ms_plus": 2
+          },
+          "per_frame_present_api_ms": {
+            "count": 1163,
+            "mean": 0.9036061908856405,
+            "p50": 0.307,
+            "p90": 0.469,
+            "p95": 0.5477999999999997,
+            "p99": 1.6461399999999287,
+            "p999": 218.20847399999414,
+            "maximum": 256.068
+          },
+          "sampled_present_api_ms": {
+            "count": 25,
+            "mean": 25.82816,
+            "p50": 0.38,
+            "p90": 58.67000000000006,
+            "p95": 211.7703999999995,
+            "p99": 253.56887999999998,
+            "p999": 255.818088,
+            "maximum": 256.068
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 25,
+            "mean": 0.00388,
+            "p50": 0.004,
+            "p90": 0.005,
+            "p95": 0.005799999999999997,
+            "p99": 0.006,
+            "p999": 0.006,
+            "maximum": 0.006
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 25
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1163,
+            "mean": 0.01866208082545142,
+            "p50": 0.016,
+            "p90": 0.023,
+            "p95": 0.027,
+            "p99": 0.05227999999999929,
+            "p999": 0.1557319999999995,
+            "maximum": 0.172
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1163,
+            "mean": 1.377243336199484,
+            "p50": 1.333,
+            "p90": 1.6745999999999999,
+            "p95": 1.8047999999999997,
+            "p99": 2.5617999999999985,
+            "p999": 3.5861479999999912,
+            "maximum": 6.746
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1163,
+            "mean": 1.3314858125537403,
+            "p50": 1.289,
+            "p90": 1.63,
+            "p95": 1.7625999999999993,
+            "p99": 2.5062199999999977,
+            "p999": 3.540415999999992,
+            "maximum": 6.707
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1163,
+            "mean": 0.03707394668959587,
+            "p50": 0.032,
+            "p90": 0.048,
+            "p95": 0.06469999999999959,
+            "p99": 0.14541999999999894,
+            "p999": 0.18318999999999983,
+            "maximum": 0.2
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1163,
+            "mean": 0.006802235597592433,
+            "p50": 0.006,
+            "p90": 0.008,
+            "p95": 0.01,
+            "p99": 0.026,
+            "p999": 0.08121799999999962,
+            "maximum": 0.123
+          },
+          "gpu_batch_ms": {
+            "count": 1162,
+            "mean": 0.12093951118760757,
+            "p50": 0.121856,
+            "p90": 0.132096,
+            "p95": 0.134144,
+            "p99": 0.13824,
+            "p999": 0.1599436799999997,
+            "maximum": 0.334848
+          },
+          "gpu_final_cumulative": {
+            "collected": 16419.0,
+            "mean_ms": 0.341382,
+            "max_ms": 5.622784,
+            "last_batch": 16418.0,
+            "last_ms": 0.923648,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1163,
+            "mean": 0.8394378675838349,
+            "p50": 0.88064,
+            "p90": 0.90624,
+            "p95": 0.913408,
+            "p99": 0.925696,
+            "p999": 1.0541608959999953,
+            "maximum": 1.201152
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1148,
+            "mean": 0.9621541463414635,
+            "p50": 1.001472,
+            "p90": 1.0304512,
+            "p95": 1.038336,
+            "p99": 1.051648,
+            "p999": 1.1895951360000094,
+            "maximum": 1.327104
+          },
+          "presents_without_complete_gpu_batch_coverage": 14,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native clock, active phase, unit counts and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sa-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sa-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.3404999999999996,
+          "top_cpu_threads": [
+            {
+              "tid": 696,
+              "cpu_ms": 7640.625,
+              "average_cores": 0.3816
+            },
+            {
+              "tid": 8796,
+              "cpu_ms": 6046.875,
+              "average_cores": 0.302
+            },
+            {
+              "tid": 59316,
+              "cpu_ms": 4968.75,
+              "average_cores": 0.2481
+            },
+            {
+              "tid": 60232,
+              "cpu_ms": 4500.0,
+              "average_cores": 0.2247
+            }
+          ]
+        },
+        {
+          "cpu_before_percent": 23,
+          "frame_records": 1210,
+          "profile": "so-stress-60-sb-20261105",
+          "mean_display_fps": 60.0,
+          "measurement": "artifacts/so-stress-60-sb-20261105-measurement-playing.json",
+          "min_display_fps": 60.0,
+          "index": 1,
+          "wrapper": "artifacts/so-stress-60-sb-20261105-measurement/report.json",
+          "label": "candidate",
+          "cpu_after_percent": 28,
+          "executable_sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.175948,
+          "interval_coverage_seconds": 19.983505999999995,
+          "mean_fps": 60.0,
+          "present_count_in_window": 1200,
+          "complete_interval_mean_fps": 59.999481572452794,
+          "one_percent_low_fps": 57.56417205931028,
+          "p99_equivalent_fps": 57.93655483752851,
+          "worst_rolling_one_second_fps": 59,
+          "frame_ms": {
+            "count": 1199,
+            "mean": 16.66681067556297,
+            "p50": 16.661,
+            "p90": 16.98,
+            "p95": 17.0674,
+            "p99": 17.260260000000002,
+            "p999": 17.48256599999999,
+            "maximum": 17.666
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 6.066899994038977,
+          "window_tail_without_completed_present_ms": 10.43710000521969,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 618,
+            "16.67_to_20ms": 581,
+            "20_to_25ms": 0,
+            "25_to_33.33ms": 0,
+            "33.33_to_50ms": 0,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 1199,
+            "mean": 0.3052001668056714,
+            "p50": 0.285,
+            "p90": 0.39520000000000005,
+            "p95": 0.445,
+            "p99": 0.54906,
+            "p999": 0.7725859999999913,
+            "maximum": 0.798
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.32675,
+            "p50": 0.301,
+            "p90": 0.4626,
+            "p95": 0.468,
+            "p99": 0.468,
+            "p999": 0.468,
+            "maximum": 0.468
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.00385,
+            "p50": 0.004,
+            "p90": 0.004100000000000001,
+            "p95": 0.005050000000000001,
+            "p99": 0.005809999999999999,
+            "p999": 0.005981000000000002,
+            "maximum": 0.006
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1199,
+            "mean": 0.017613844870725606,
+            "p50": 0.016,
+            "p90": 0.022,
+            "p95": 0.025,
+            "p99": 0.049039999999999966,
+            "p999": 0.13640599999999972,
+            "maximum": 0.139
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1199,
+            "mean": 1.4539924937447872,
+            "p50": 1.392,
+            "p90": 1.8724000000000003,
+            "p95": 2.0072,
+            "p99": 2.3026799999999996,
+            "p999": 3.414239999999989,
+            "maximum": 3.573
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1199,
+            "mean": 1.4116213511259383,
+            "p50": 1.35,
+            "p90": 1.8314000000000001,
+            "p95": 1.9661,
+            "p99": 2.2415999999999996,
+            "p999": 3.3614979999999863,
+            "maximum": 3.513
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1199,
+            "mean": 0.03368390325271059,
+            "p50": 0.03,
+            "p90": 0.04,
+            "p95": 0.052,
+            "p99": 0.117,
+            "p999": 0.16521799999999917,
+            "maximum": 0.18
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1199,
+            "mean": 0.006887406171809842,
+            "p50": 0.006,
+            "p90": 0.007,
+            "p95": 0.01,
+            "p99": 0.023079999999999927,
+            "p999": 0.13880199999999993,
+            "maximum": 0.142
+          },
+          "gpu_batch_ms": {
+            "count": 1200,
+            "mean": 0.12519850666666668,
+            "p50": 0.126976,
+            "p90": 0.135168,
+            "p95": 0.137216,
+            "p99": 0.141312,
+            "p999": 0.14418022399999994,
+            "maximum": 0.147456
+          },
+          "gpu_final_cumulative": {
+            "collected": 15985.0,
+            "mean_ms": 0.348945,
+            "max_ms": 5.168128,
+            "last_batch": 15984.0,
+            "last_ms": 0.985088,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1199,
+            "mean": 0.8943935412844036,
+            "p50": 0.929792,
+            "p90": 0.950272,
+            "p95": 0.956416,
+            "p99": 0.966656,
+            "p999": 0.9773117439999998,
+            "maximum": 1.081344
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1187,
+            "mean": 1.020607946082561,
+            "p50": 1.0547199999999999,
+            "p90": 1.079296,
+            "p95": 1.087488,
+            "p99": 1.098752,
+            "p999": 1.1132313600000008,
+            "maximum": 1.19808
+          },
+          "presents_without_complete_gpu_batch_coverage": 11,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native clock, active phase, unit counts and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sb-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sb-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.3272999999999993,
+          "top_cpu_threads": [
+            {
+              "tid": 71400,
+              "cpu_ms": 7484.375,
+              "average_cores": 0.371
+            },
+            {
+              "tid": 43384,
+              "cpu_ms": 5937.5,
+              "average_cores": 0.2943
+            },
+            {
+              "tid": 75452,
+              "cpu_ms": 4875.0,
+              "average_cores": 0.2416
+            },
+            {
+              "tid": 79000,
+              "cpu_ms": 4328.125,
+              "average_cores": 0.2145
+            }
+          ]
+        },
+        {
+          "cpu_before_percent": 13,
+          "frame_records": 1204,
+          "profile": "so-stress-60-sc-20261105",
+          "mean_display_fps": 60.0,
+          "measurement": "artifacts/so-stress-60-sc-20261105-measurement-playing.json",
+          "min_display_fps": 60.0,
+          "index": 2,
+          "wrapper": "artifacts/so-stress-60-sc-20261105-measurement/report.json",
+          "label": "reference",
+          "cpu_after_percent": 14,
+          "executable_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.0576863,
+          "interval_coverage_seconds": 19.98301799999999,
+          "mean_fps": 60.0,
+          "present_count_in_window": 1200,
+          "complete_interval_mean_fps": 60.000946803931214,
+          "one_percent_low_fps": 57.77090945854215,
+          "p99_equivalent_fps": 58.084692127897846,
+          "worst_rolling_one_second_fps": 59,
+          "frame_ms": {
+            "count": 1199,
+            "mean": 16.666403669724772,
+            "p50": 16.675,
+            "p90": 16.9746,
+            "p95": 17.0642,
+            "p99": 17.21624,
+            "p999": 17.381693999999996,
+            "maximum": 17.401
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 14.656599989393726,
+          "window_tail_without_completed_present_ms": 2.3364000080619007,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 593,
+            "16.67_to_20ms": 606,
+            "20_to_25ms": 0,
+            "25_to_33.33ms": 0,
+            "33.33_to_50ms": 0,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 1199,
+            "mean": 0.3048056713928274,
+            "p50": 0.282,
+            "p90": 0.398,
+            "p95": 0.44939999999999963,
+            "p99": 0.5720999999999998,
+            "p999": 0.7554359999999983,
+            "maximum": 0.769
+          },
+          "sampled_present_api_ms": {
+            "count": 20,
+            "mean": 0.3292,
+            "p50": 0.308,
+            "p90": 0.4667,
+            "p95": 0.47404999999999997,
+            "p99": 0.49000999999999995,
+            "p999": 0.493601,
+            "maximum": 0.494
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 20,
+            "mean": 0.00355,
+            "p50": 0.003,
+            "p90": 0.005,
+            "p95": 0.005,
+            "p99": 0.005,
+            "p999": 0.005,
+            "maximum": 0.005
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 20
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1199,
+            "mean": 0.016839866555462886,
+            "p50": 0.015,
+            "p90": 0.021,
+            "p95": 0.023,
+            "p99": 0.04907999999999993,
+            "p999": 0.10960399999999981,
+            "maximum": 0.118
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1199,
+            "mean": 1.3497064220183486,
+            "p50": 1.365,
+            "p90": 1.5452,
+            "p95": 1.6852999999999998,
+            "p99": 2.00214,
+            "p999": 2.592831999999952,
+            "maximum": 2.758
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1199,
+            "mean": 1.3085754795663052,
+            "p50": 1.326,
+            "p90": 1.5062,
+            "p95": 1.6492999999999998,
+            "p99": 1.9622199999999999,
+            "p999": 2.53027799999995,
+            "maximum": 2.698
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1199,
+            "mean": 0.032982485404503756,
+            "p50": 0.029,
+            "p90": 0.038,
+            "p95": 0.054099999999999905,
+            "p99": 0.117,
+            "p999": 0.13980199999999993,
+            "maximum": 0.14
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1199,
+            "mean": 0.006428690575479567,
+            "p50": 0.006,
+            "p90": 0.006,
+            "p95": 0.007,
+            "p99": 0.02601999999999998,
+            "p999": 0.11541599999999927,
+            "maximum": 0.148
+          },
+          "gpu_batch_ms": {
+            "count": 1200,
+            "mean": 0.12301909333333333,
+            "p50": 0.121856,
+            "p90": 0.136192,
+            "p95": 0.139264,
+            "p99": 0.141312,
+            "p999": 0.14520422399999994,
+            "maximum": 0.145408
+          },
+          "gpu_final_cumulative": {
+            "collected": 16311.0,
+            "mean_ms": 0.349943,
+            "max_ms": 5.246976,
+            "last_batch": 16310.0,
+            "last_ms": 0.975872,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 3.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1199,
+            "mean": 0.8947684670558799,
+            "p50": 0.927744,
+            "p90": 0.9545728,
+            "p95": 0.961536,
+            "p99": 0.969728,
+            "p999": 0.97792,
+            "maximum": 0.985088
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1194,
+            "mean": 1.017976067001675,
+            "p50": 1.0495999999999999,
+            "p90": 1.0800128,
+            "p95": 1.087488,
+            "p99": 1.099776,
+            "p999": 1.113914368,
+            "maximum": 1.114112
+          },
+          "presents_without_complete_gpu_batch_coverage": 4,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native clock, active phase, unit counts and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sc-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sc-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.3034999999999992,
+          "top_cpu_threads": [
+            {
+              "tid": 61484,
+              "cpu_ms": 7015.625,
+              "average_cores": 0.3498
+            },
+            {
+              "tid": 71976,
+              "cpu_ms": 5703.125,
+              "average_cores": 0.2843
+            },
+            {
+              "tid": 30884,
+              "cpu_ms": 5031.25,
+              "average_cores": 0.2508
+            },
+            {
+              "tid": 65908,
+              "cpu_ms": 4703.125,
+              "average_cores": 0.2345
+            }
+          ]
+        },
+        {
+          "cpu_before_percent": 11,
+          "frame_records": 1210,
+          "profile": "so-stress-60-sd-20261105",
+          "mean_display_fps": 59.95,
+          "measurement": "artifacts/so-stress-60-sd-20261105-measurement-playing.json",
+          "min_display_fps": 59.0,
+          "index": 3,
+          "wrapper": "artifacts/so-stress-60-sd-20261105-measurement/report.json",
+          "label": "candidate",
+          "cpu_after_percent": 17,
+          "executable_sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+          "resolution": "[NATIVE-RES] guest=1280x720 output=3840x2160 scale=3 geometry_rasterization=1",
+          "actual_window_seconds": 20.0,
+          "collected_window_seconds": 20.1819238,
+          "interval_coverage_seconds": 19.97306099999999,
+          "mean_fps": 59.95,
+          "present_count_in_window": 1199,
+          "complete_interval_mean_fps": 59.98079112660799,
+          "one_percent_low_fps": 54.536282534301044,
+          "p99_equivalent_fps": 57.33267744750333,
+          "worst_rolling_one_second_fps": 59,
+          "frame_ms": {
+            "count": 1198,
+            "mean": 16.672004173622703,
+            "p50": 16.664,
+            "p90": 17.0213,
+            "p95": 17.1223,
+            "p99": 17.44206,
+            "p999": 19.526088000000012,
+            "maximum": 19.819
+          },
+          "long_frames_50ms": 0,
+          "boundary_crossing_long_frames_50ms": 0,
+          "boundary_crossing_long_frame_details": [],
+          "window_head_without_completed_present_ms": 11.50170000619255,
+          "window_tail_without_completed_present_ms": 15.433299995493144,
+          "long_frame_details": [],
+          "frame_distribution_counts": {
+            "under_16.67ms": 612,
+            "16.67_to_20ms": 586,
+            "20_to_25ms": 0,
+            "25_to_33.33ms": 0,
+            "33.33_to_50ms": 0,
+            "50_to_100ms": 0,
+            "100ms_plus": 0
+          },
+          "per_frame_present_api_ms": {
+            "count": 1198,
+            "mean": 0.38286060100166946,
+            "p50": 0.352,
+            "p90": 0.49229999999999996,
+            "p95": 0.5553499999999988,
+            "p99": 0.9721099999999989,
+            "p999": 2.934345000000013,
+            "maximum": 3.312
+          },
+          "sampled_present_api_ms": {
+            "count": 19,
+            "mean": 0.39621052631578946,
+            "p50": 0.383,
+            "p90": 0.49839999999999995,
+            "p95": 0.5344999999999998,
+            "p99": 0.6101000000000001,
+            "p999": 0.62711,
+            "maximum": 0.629
+          },
+          "sampled_dxgi_statistics_query_ms": {
+            "count": 19,
+            "mean": 0.004105263157894737,
+            "p50": 0.004,
+            "p90": 0.005,
+            "p95": 0.005099999999999998,
+            "p99": 0.0058200000000000005,
+            "p999": 0.0059819999999999995,
+            "maximum": 0.006
+          },
+          "sampled_present_hresult_counts": {
+            "00000000": 19
+          },
+          "per_frame_prior_fence_ms": {
+            "count": 1198,
+            "mean": 0.02121535893155259,
+            "p50": 0.019,
+            "p90": 0.027,
+            "p95": 0.033,
+            "p99": 0.07602999999999997,
+            "p999": 0.12663600000000133,
+            "maximum": 0.15
+          },
+          "per_frame_gpu_sync_wall_ms": {
+            "count": 1198,
+            "mean": 1.449035058430718,
+            "p50": 1.379,
+            "p90": 1.8126,
+            "p95": 1.9114499999999996,
+            "p99": 2.356079999999999,
+            "p999": 3.7083350000000492,
+            "maximum": 3.987
+          },
+          "per_frame_gpu_wait_wall_ms": {
+            "count": 1198,
+            "mean": 1.4000267111853089,
+            "p50": 1.3275000000000001,
+            "p90": 1.7586,
+            "p95": 1.8611499999999999,
+            "p99": 2.2925599999999986,
+            "p999": 3.6611680000000506,
+            "maximum": 3.916
+          },
+          "per_frame_gpu_signal_wall_ms": {
+            "count": 1198,
+            "mean": 0.03990651085141903,
+            "p50": 0.035,
+            "p90": 0.051,
+            "p95": 0.068,
+            "p99": 0.13502999999999998,
+            "p999": 0.22049900000000366,
+            "maximum": 0.28
+          },
+          "per_frame_gpu_event_wall_ms": {
+            "count": 1198,
+            "mean": 0.006998330550918197,
+            "p50": 0.006,
+            "p90": 0.008,
+            "p95": 0.012,
+            "p99": 0.023,
+            "p999": 0.04560600000000022,
+            "maximum": 0.15
+          },
+          "gpu_batch_ms": {
+            "count": 1200,
+            "mean": 0.12325888,
+            "p50": 0.123904,
+            "p90": 0.134144,
+            "p95": 0.136192,
+            "p99": 0.140288,
+            "p999": 0.15442022399999994,
+            "maximum": 0.155648
+          },
+          "gpu_final_cumulative": {
+            "collected": 16377.0,
+            "mean_ms": 0.342984,
+            "max_ms": 5.666816,
+            "last_batch": 16376.0,
+            "last_ms": 0.937984,
+            "invalid": 0.0,
+            "skipped": 0.0,
+            "pending": 0.0
+          },
+          "observed_preceding_gpu_batch_ms": {
+            "count": 1198,
+            "mean": 0.8467360267111853,
+            "p50": 0.887808,
+            "p90": 0.9216,
+            "p95": 0.9319935999999999,
+            "p99": 0.9482547199999999,
+            "p999": 0.9623582720000001,
+            "maximum": 1.069056
+          },
+          "complete_observed_gpu_sum_per_present_ms": {
+            "count": 1176,
+            "mean": 0.9744901224489796,
+            "p50": 1.010688,
+            "p90": 1.04704,
+            "p95": 1.057792,
+            "p99": 1.08032,
+            "p999": 1.0962944000000003,
+            "maximum": 1.180672
+          },
+          "presents_without_complete_gpu_batch_coverage": 21,
+          "cpu_sync_calls_at_least_10ms": [],
+          "gameplay_verification": "Native clock, active phase, unit counts and paused states verified around measured window",
+          "captures": [
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sd-20261105-measurement-playing-begin.jpg",
+            "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-60-sd-20261105-measurement-playing-end.jpg"
+          ],
+          "host_load": {
+            "status": "not-recorded",
+            "limitations": "Before/after system CPU snapshots cannot establish comparable in-window background load."
+          },
+          "game_process_average_cpu_cores": 1.4158999999999997,
+          "top_cpu_threads": [
+            {
+              "tid": 21828,
+              "cpu_ms": 8031.25,
+              "average_cores": 0.3979
+            },
+            {
+              "tid": 64220,
+              "cpu_ms": 6265.625,
+              "average_cores": 0.3105
+            },
+            {
+              "tid": 75960,
+              "cpu_ms": 5312.5,
+              "average_cores": 0.2632
+            },
+            {
+              "tid": 75924,
+              "cpu_ms": 4984.375,
+              "average_cores": 0.247
+            }
+          ]
+        }
+      ],
+      "adjacent_pairs": [
+        {
+          "reference": "so-stress-60-sa-20261105",
+          "candidate": "so-stress-60-sb-20261105",
+          "order": [
+            "reference",
+            "candidate"
+          ],
+          "mean_fps_change_percent": 3.092783505154628,
+          "one_percent_low_change_percent": 305.33523934703027,
+          "long_frame_change": -3,
+          "host_load_check": {
+            "status": "not-recorded-or-incomplete"
+          }
+        },
+        {
+          "reference": "so-stress-60-sc-20261105",
+          "candidate": "so-stress-60-sd-20261105",
+          "order": [
+            "reference",
+            "candidate"
+          ],
+          "mean_fps_change_percent": -0.08333333333332416,
+          "one_percent_low_change_percent": -5.599058340188245,
+          "long_frame_change": 0,
+          "host_load_check": {
+            "status": "not-recorded-or-incomplete"
+          }
+        }
+      ],
+      "cohorts": [
+        "artifacts\\native4k-nid-ab-SystemOverride-s-20261105.json"
+      ]
+    }
+  },
+  "mean_fps_definition": "Completed Present timestamps inside exactly 20.000 QPC seconds divided by 20; reader polling overshoot excluded",
+  "one_percent_low_definition": "1000 / arithmetic mean of slowest ceil(N*0.01) complete Present intervals in ms",
+  "long_frame_definition": "Present interval >=50ms, fully inside the measured window",
+  "limitations": [
+    "Hidden native gameplay and successful Present intervals do not establish visible scan-out performance or final acceptance.",
+    "Identical 1ms frame-gap, GPU timestamps and Present diagnostics run on both binaries; telemetry overhead is included.",
+    "GPU batches describe command execution intervals, including preemption; Present API and fence time are separate.",
+    "Short GPU batches do not exclude queue contention or driver/wakeup waits; cumulative per-frame synchronization wall time is reported separately.",
+    "GPU_BATCH logs cover only individually reported submissions. Distinct preceding batches observed in FRAME_GAP are summarized separately and can include otherwise unlogged timing outliers.",
+    "Per-Present GPU sums use every batch ID since the previous Present and require a timestamp for each. Missing coverage is explicit; sums of GPU execution durations exclude queue idle/wakeup and are not a CPU/GPU wall-time decomposition.",
+    "Two adjacent pairs per game are provisional under the current machine load. No cross-game mean is reported."
+  ],
+  "build_identity": {
+    "builds": {
+      "reference": {
+        "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-ab-reference-frozen-20261105\\DSIgnitionProbe.exe",
+        "sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+        "pdb_sha256": "674ec60f3844de5758deada5d8318f3b61bb275a81113cf1fc725161b8f984e7",
+        "text_sha256": "d04501069b9ddf2c980582c74feae26361db98052cced77195ac067e2a201d09"
+      },
+      "candidate": {
+        "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-ab-candidate-frozen-20261105\\DSIgnitionProbe.exe",
+        "sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+        "pdb_sha256": "367b5c1878fd4ecfc19bec7e566c41db022507ac3a2440bed98a62f4cad929ff",
+        "text_sha256": "8b0de881d8f6a2add493bc2b8f55ecb3c48d80c1d822237488a95d98057fe4ae"
+      }
+    },
+    "original_candidate_sha256": "7b5bd940fb3cbb1230f6403dc0d7ddf9258ebe66e2b1a4b73336a3046920b3f9",
+    "original_candidate_text_sha256": "8b0de881d8f6a2add493bc2b8f55ecb3c48d80c1d822237488a95d98057fe4ae",
+    "rebuilt_text_matches_original": true,
+    "root_commit": "8c56dad846cfeebb1e665abc2c12520289e6798c",
+    "sdk_commit": "e9bac2369bb5669327b8f647970e356b713ee4ef",
+    "sdk_diff_sha256": "0d9ab60f7f1615cccf866c0ce27033774bd08da8c2a2bc001ab52c13d138f29b",
+    "vp_backend_matches_sdk_head": true
+  },
+  "historical_resolution_correction": [
+    {
+      "profile": "hc-stress-60-iq-20261105",
+      "flags_scale": null,
+      "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 geometry_rasterization=1",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261105-190028-568.stderr.log"
+    },
+    {
+      "profile": "tr-stress-60-jd-20261105",
+      "flags_scale": null,
+      "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 geometry_rasterization=1",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261105-190414-936.stderr.log"
+    },
+    {
+      "profile": "so-stress-60-ja-20261105",
+      "flags_scale": null,
+      "native_resolution_log": "[NATIVE-RES] guest=1280x720 output=1280x720 scale=1 geometry_rasterization=1",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261105-185121-652.stderr.log"
+    }
+  ],
+  "verification": {
+    "standalone_nid_debug": "PASS",
+    "standalone_nid_optimized": "PASS",
+    "nid_c11": "PASS",
+    "real_ppu_hle_late_registration": "PASS",
+    "metrics_hand_calculated_tests": "PASS: 3 tests",
+    "visual_review": "artifacts/nid-only-source-audit-20261105/visual-review.md",
+    "all_24_endpoints_gameplay": true,
+    "all_24_original_backbuffers": [
+      3840,
+      2160
+    ],
+    "native_pacing_logs_all_cap60": true,
+    "all_windows_exact_qpc_seconds": 20
+  },
+  "decision": {
+    "candidate": "NID-only, provisional",
+    "new_preview_packaged": false,
+    "formal_entry_changed": false,
+    "audio_work_resumed": false,
+    "reason": "SO pair 2 is cap-bound and its observed 1% low is lower. Causation is not established. HC remains below 60; no all-game improvement claim."
+  },
+  "hotspots": {
+    "kind": "Diagnostic native 4K gameplay snapshots; excluded from A/B",
+    "executable_sha256": "becbebbd4753ca37b4d275279b57fa99223f7afaa764dbc6a8e04c78ee16aded",
+    "report": "artifacts\\hc-stress-60-ta-20261105-measurement\\report.json",
+    "cpu_window_seconds": 20,
+    "collected_window_seconds": 20.180743,
+    "threads": [
+      {
+        "tid": 43716,
+        "snapshots": 1306,
+        "cpu_seconds": 19.1875,
+        "max_suspend_ms": 0.4349,
+        "leaf": [
+          {
+            "function": "external:VCRUNTIME140.dll:spu_run_spurs_job",
+            "snapshots": 177
+          },
+          {
+            "function": "spu_workload_content_hash",
+            "snapshots": 93
+          },
+          {
+            "function": "spu_shufb",
+            "snapshots": 87
+          },
+          {
+            "function": "dsign_geometry_leaf_reference",
+            "snapshots": 86
+          },
+          {
+            "function": "spu_ls_read128",
+            "snapshots": 65
+          },
+          {
+            "function": "spu_x86_float_rz_active",
+            "snapshots": 48
+          },
+          {
+            "function": "external:VCRUNTIME140.dll:spu_context_init",
+            "snapshots": 48
+          },
+          {
+            "function": "external:ntdll.dll:jc_execute",
+            "snapshots": 35
+          },
+          {
+            "function": "dsign_geometry_capture_00008770_cached",
+            "snapshots": 34
+          },
+          {
+            "function": "spu_ls_write128",
+            "snapshots": 34
+          },
+          {
+            "function": "spujob_21C3442AD039099A_56320_spu_func_00009560",
+            "snapshots": 32
+          },
+          {
+            "function": "spu__x8_fma_fix",
+            "snapshots": 32
+          },
+          {
+            "function": "spu__x8_rz_fma",
+            "snapshots": 27
+          },
+          {
+            "function": "spu_rothmi",
+            "snapshots": 22
+          },
+          {
+            "function": "spu__x8_rz_inputs",
+            "snapshots": 19
+          },
+          {
+            "function": "spu__x8_rz_fa",
+            "snapshots": 18
+          },
+          {
+            "function": "spu__xl",
+            "snapshots": 14
+          },
+          {
+            "function": "spu__x8_rz_fm",
+            "snapshots": 14
+          }
+        ],
+        "requested_inclusive": {
+          "rsx_fetch_attrib": 0,
+          "vp_record_cb": 0,
+          "upload_tris_vp_ix": 0,
+          "cellGcmResolveIO": 0
+        },
+        "source_lines": [
+          {
+            "function": "spu_x86_float_rz_active",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_x86_float_mode.h",
+            "line": 42,
+            "snapshots": 48
+          },
+          {
+            "function": "spu_workload_content_hash",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_workload.c",
+            "line": 267,
+            "snapshots": 46
+          },
+          {
+            "function": "spu_workload_content_hash",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_workload.c",
+            "line": 266,
+            "snapshots": 45
+          },
+          {
+            "function": "spu_shufb",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 481,
+            "snapshots": 25
+          },
+          {
+            "function": "spu_rothmi",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 2007,
+            "snapshots": 22
+          },
+          {
+            "function": "spu_ls_read128",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_context.h",
+            "line": 627,
+            "snapshots": 21
+          },
+          {
+            "function": "spu_ls_read128",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_context.h",
+            "line": 635,
+            "snapshots": 21
+          },
+          {
+            "function": "spu__x8_rz_inputs",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 1219,
+            "snapshots": 19
+          },
+          {
+            "function": "spu_shufb",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 478,
+            "snapshots": 18
+          },
+          {
+            "function": "spu__x8_rz_fa",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 1238,
+            "snapshots": 18
+          },
+          {
+            "function": "spu_shufb",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 487,
+            "snapshots": 18
+          },
+          {
+            "function": "spu_ls_read128",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_context.h",
+            "line": 625,
+            "snapshots": 17
+          },
+          {
+            "function": "spu__xl",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 87,
+            "snapshots": 14
+          },
+          {
+            "function": "spu__x8_fma_fix",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 1211,
+            "snapshots": 14
+          },
+          {
+            "function": "spu__x8_rz_fma",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\spu\\spu_helpers.h",
+            "line": 1258,
+            "snapshots": 14
+          }
+        ]
+      },
+      {
+        "tid": 69876,
+        "snapshots": 1160,
+        "cpu_seconds": 6.46875,
+        "max_suspend_ms": 0.1913,
+        "leaf": [
+          {
+            "function": "external:ntdll.dll:precise_host_wait",
+            "snapshots": 719
+          },
+          {
+            "function": "vmx_vmaddfp",
+            "snapshots": 28
+          },
+          {
+            "function": "vmx_w",
+            "snapshots": 26
+          },
+          {
+            "function": "vm_read32_mm",
+            "snapshots": 22
+          },
+          {
+            "function": "vmx_flush",
+            "snapshots": 21
+          },
+          {
+            "function": "external:ucrtbase.dll:vmx_vmaddfp",
+            "snapshots": 18
+          },
+          {
+            "function": "vmx_isnan",
+            "snapshots": 18
+          },
+          {
+            "function": "external:ntdll.dll:spu_taskset_wake_written",
+            "snapshots": 15
+          },
+          {
+            "function": "ps3_hle_call",
+            "snapshots": 15
+          },
+          {
+            "function": "vm_mm_st_ok",
+            "snapshots": 14
+          },
+          {
+            "function": "vm_write32_mm",
+            "snapshots": 13
+          },
+          {
+            "function": "vm_mm_in",
+            "snapshots": 13
+          },
+          {
+            "function": "vm_raw_ld16",
+            "snapshots": 9
+          },
+          {
+            "function": "vm_write64_mm",
+            "snapshots": 8
+          },
+          {
+            "function": "ppu_prof_resolve_host",
+            "snapshots": 8
+          },
+          {
+            "function": "ppu_gcm_pump",
+            "snapshots": 7
+          },
+          {
+            "function": "func_001131E4(struct ppu_context *)",
+            "snapshots": 6
+          },
+          {
+            "function": "external:KERNELBASE.dll:precise_host_wait",
+            "snapshots": 6
+          }
+        ],
+        "requested_inclusive": {
+          "rsx_fetch_attrib": 0,
+          "vp_record_cb": 0,
+          "upload_tris_vp_ix": 0,
+          "cellGcmResolveIO": 0
+        },
+        "source_lines": [
+          {
+            "function": "vmx_w",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_vmx.h",
+            "line": 33,
+            "snapshots": 26
+          },
+          {
+            "function": "vmx_vmaddfp",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_vmx.h",
+            "line": 282,
+            "snapshots": 22
+          },
+          {
+            "function": "vmx_flush",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_vmx.h",
+            "line": 64,
+            "snapshots": 21
+          },
+          {
+            "function": "vmx_isnan",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_vmx.h",
+            "line": 66,
+            "snapshots": 18
+          },
+          {
+            "function": "vm_read32_mm",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 198,
+            "snapshots": 17
+          },
+          {
+            "function": "vm_mm_in",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 160,
+            "snapshots": 13
+          },
+          {
+            "function": "vm_write32_mm",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 231,
+            "snapshots": 12
+          },
+          {
+            "function": "vm_mm_st_ok",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 168,
+            "snapshots": 8
+          },
+          {
+            "function": "vm_write64_mm",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 241,
+            "snapshots": 8
+          },
+          {
+            "function": "vm_raw_ld16",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 107,
+            "snapshots": 8
+          },
+          {
+            "function": "vm_mm_st_ok",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 172,
+            "snapshots": 6
+          },
+          {
+            "function": "vmx_vmaddfp",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_vmx.h",
+            "line": 279,
+            "snapshots": 6
+          },
+          {
+            "function": "ppu_prof_resolve_host",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_loader.cpp",
+            "line": 2206,
+            "snapshots": 4
+          },
+          {
+            "function": "func_00013F60(struct ppu_context *)",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp_000.cpp",
+            "line": 5030,
+            "snapshots": 4
+          },
+          {
+            "function": "vmx_sw",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_vmx.h",
+            "line": 37,
+            "snapshots": 4
+          }
+        ]
+      },
+      {
+        "tid": 3248,
+        "snapshots": 1298,
+        "cpu_seconds": 13.046875,
+        "max_suspend_ms": 0.2186,
+        "leaf": [
+          {
+            "function": "rsx_fetch_attrib",
+            "snapshots": 348
+          },
+          {
+            "function": "external:ntdll.dll:frame_clock",
+            "snapshots": 260
+          },
+          {
+            "function": "external:ntdll.dll:wait_for_gpu_impl",
+            "snapshots": 179
+          },
+          {
+            "function": "upload_tris_vp_ix",
+            "snapshots": 50
+          },
+          {
+            "function": "read_vp_vertex",
+            "snapshots": 32
+          },
+          {
+            "function": "external:nvwgf2umx.dll:render_frame",
+            "snapshots": 30
+          },
+          {
+            "function": "rsx_rd_bef",
+            "snapshots": 29
+          },
+          {
+            "function": "rsx_process_method",
+            "snapshots": 27
+          },
+          {
+            "function": "rsx_rd_half_be",
+            "snapshots": 26
+          },
+          {
+            "function": "rsx_vtx_pos_dbg",
+            "snapshots": 22
+          },
+          {
+            "function": "external:nvwgf2umx.dll:srv_write_ex",
+            "snapshots": 21
+          },
+          {
+            "function": "external:ucrtbase.dll:d3d12_draw_arrays",
+            "snapshots": 20
+          },
+          {
+            "function": "external:D3D12Core.dll:srv_write_ex",
+            "snapshots": 19
+          },
+          {
+            "function": "rsx_fp_code_hash",
+            "snapshots": 18
+          },
+          {
+            "function": "cellGcmResolveIO",
+            "snapshots": 17
+          },
+          {
+            "function": "cellGcmResolveLocated",
+            "snapshots": 15
+          },
+          {
+            "function": "vp_record_cb",
+            "snapshots": 15
+          },
+          {
+            "function": "render_frame",
+            "snapshots": 12
+          }
+        ],
+        "requested_inclusive": {
+          "rsx_fetch_attrib": 440,
+          "vp_record_cb": 28,
+          "upload_tris_vp_ix": 540,
+          "cellGcmResolveIO": 17
+        },
+        "source_lines": [
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 47,
+            "snapshots": 51
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 156,
+            "snapshots": 50
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 53,
+            "snapshots": 48
+          },
+          {
+            "function": "read_vp_vertex",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_d3d12_backend.c",
+            "line": 7605,
+            "snapshots": 25
+          },
+          {
+            "function": "rsx_rd_bef",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 26,
+            "snapshots": 20
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 117,
+            "snapshots": 19
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 138,
+            "snapshots": 18
+          },
+          {
+            "function": "upload_tris_vp_ix",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_d3d12_backend.c",
+            "line": 8076,
+            "snapshots": 18
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 59,
+            "snapshots": 18
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 58,
+            "snapshots": 17
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 108,
+            "snapshots": 17
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 102,
+            "snapshots": 17
+          },
+          {
+            "function": "rsx_fetch_attrib",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_vertex_fetch.c",
+            "line": 54,
+            "snapshots": 15
+          },
+          {
+            "function": "rsx_fp_code_hash",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_fp_decompiler.c",
+            "line": 1645,
+            "snapshots": 15
+          },
+          {
+            "function": "upload_tris_vp_ix",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\rsx_d3d12_backend.c",
+            "line": 8069,
+            "snapshots": 15
+          }
+        ]
+      },
+      {
+        "tid": 42396,
+        "snapshots": 1306,
+        "cpu_seconds": 0.28125,
+        "max_suspend_ms": 0.1675,
+        "leaf": [
+          {
+            "function": "external:ntdll.dll:precise_host_wait",
+            "snapshots": 992
+          },
+          {
+            "function": "external:ntdll.dll:ef_wait_timed",
+            "snapshots": 221
+          },
+          {
+            "function": "external:ntdll.dll:spu_taskset_wake_written",
+            "snapshots": 11
+          },
+          {
+            "function": "vm_read32_mm",
+            "snapshots": 11
+          },
+          {
+            "function": "vm_read64_mm",
+            "snapshots": 7
+          },
+          {
+            "function": "ppu_prof_resolve_host",
+            "snapshots": 5
+          },
+          {
+            "function": "vm_mm_in",
+            "snapshots": 4
+          },
+          {
+            "function": "vm_mm_st_ok",
+            "snapshots": 4
+          },
+          {
+            "function": "sc_trace",
+            "snapshots": 3
+          },
+          {
+            "function": "external:KERNELBASE.dll:precise_host_wait",
+            "snapshots": 3
+          },
+          {
+            "function": "clock_host_ns",
+            "snapshots": 3
+          },
+          {
+            "function": "lv2_syscall",
+            "snapshots": 3
+          },
+          {
+            "function": "ppu_gcm_pump",
+            "snapshots": 3
+          },
+          {
+            "function": "sys_timer_usleep",
+            "snapshots": 3
+          },
+          {
+            "function": "func_00179FEC(struct ppu_context *)",
+            "snapshots": 3
+          },
+          {
+            "function": "external:ntdll.dll:gcm_user_queue_take",
+            "snapshots": 3
+          },
+          {
+            "function": "guest_clock_now_ns",
+            "snapshots": 2
+          },
+          {
+            "function": "external:ntdll.dll:clock_host_ns",
+            "snapshots": 2
+          }
+        ],
+        "requested_inclusive": {
+          "rsx_fetch_attrib": 0,
+          "vp_record_cb": 0,
+          "upload_tris_vp_ix": 0,
+          "cellGcmResolveIO": 0
+        },
+        "source_lines": [
+          {
+            "function": "vm_read32_mm",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 198,
+            "snapshots": 11
+          },
+          {
+            "function": "vm_mm_in",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 160,
+            "snapshots": 4
+          },
+          {
+            "function": "vm_read64_mm",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 208,
+            "snapshots": 4
+          },
+          {
+            "function": "vm_read64_mm",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 206,
+            "snapshots": 3
+          },
+          {
+            "function": "vm_mm_st_ok",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\recompiled\\ppu_recomp.h",
+            "line": 172,
+            "snapshots": 3
+          },
+          {
+            "function": "clock_host_ns",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\platform\\guest_clock.c",
+            "line": 65,
+            "snapshots": 3
+          },
+          {
+            "function": "ppu_prof_resolve_host",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_loader.cpp",
+            "line": 2221,
+            "snapshots": 3
+          },
+          {
+            "function": "guest_clock_now_ns",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\platform\\guest_clock.c",
+            "line": 88,
+            "snapshots": 2
+          },
+          {
+            "function": "ppu_prof_resolve_host",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_loader.cpp",
+            "line": 2206,
+            "snapshots": 2
+          },
+          {
+            "function": "lv2_syscall",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_loader.cpp",
+            "line": 3518,
+            "snapshots": 2
+          },
+          {
+            "function": "sys_timer_usleep",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\syscalls\\sys_timer.c",
+            "line": 238,
+            "snapshots": 2
+          },
+          {
+            "function": "sc_trace",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\ppu\\ppu_loader.cpp",
+            "line": 346,
+            "snapshots": 1
+          },
+          {
+            "function": "lv2_try_syscall",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\runtime\\syscalls\\lv2_register.c",
+            "line": 2673,
+            "snapshots": 1
+          },
+          {
+            "function": "_alloca_probe",
+            "file": "D:\\a\\_work\\1\\s\\src\\vctools\\crt\\vcstartup\\src\\misc\\amd64\\chkstk.asm",
+            "line": 113,
+            "snapshots": 1
+          },
+          {
+            "function": "ppu_gcm_pump",
+            "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\tools\\ps3recomp\\libs\\video\\cellGcmSys.c",
+            "line": 952,
+            "snapshots": 1
+          }
+        ]
+      }
+    ],
+    "limitations": [
+      "Snapshots include waiting and do not represent CPU-time percentages.",
+      "CPU counters are separate from stack counts. Brief thread suspensions perturb diagnostics.",
+      "Inlining and incomplete unwind can hide a requested function; zero is not proof of no cost."
+    ]
+  },
+  "independent_present_crosschecks": {
+    "HardwareCrack": "artifacts/native4k-nid-hc-present-crosscheck-20261105.json",
+    "TraceRoute": "artifacts/native4k-nid-tr-present-crosscheck-20261105.json",
+    "SystemOverride": "artifacts/native4k-nid-so-present-crosscheck-20261105.json"
+  },
+  "source_files_sha256": {
+    "tools/ps3recomp/include/ps3emu/nid.h": "9e77b275dfec61b68ab04e1f751f5ab553f69cfd80b258f0c1de4e56db257d6a",
+    "tools/ps3recomp/libs/video/rsx_d3d12_backend.c": "310b7a494076024128a23cb8f223c6f8b5821a163d1c8a3354f59618755c89de",
+    "tools/ps3recomp/runtime/ppu/tests/test_nid_cache.cpp": "df082f9a8738982e3a4ae3980b75bde89910bbe55093b9470ca1887ddc5137cb",
+    "tools/ps3recomp/runtime/ppu/tests/test_hle.cpp": "90ad4b5a819a5027e452cff44c9a9f410ae47b0bf65957a7e7b3cf16cf4aab66",
+    "scripts/test-nid-cache.ps1": "7b3f2216ad5e88cd8fb5c227ebe6c8ad4c134065dd505e62bb5d67c6d513afae",
+    "scripts/fixtures/nid-hle-test-host.cpp": "c7bf782dc3834b0946907841fd6a8a62fc0e8a548f9857e202bb16af2be67a8f",
+    "scripts/measure-native4k-nid-ab.ps1": "422c406888a5b82cde7ff8bec41248e39ff6d7b81f0d067aec3375ccfcfb674f",
+    "scripts/analyze-native4k-ab.py": "11fc00898f42c676127016edf6bd2337834173e7acf34f372a65203544cdc5d5",
+    "scripts/test-analyze-native4k-ab.py": "8e5c990208945803d3164cfb183ad24d00c4b66b5fa95c0d8b0f18e80f3f6f54",
+    "scripts/analyze-probe-hotspots.py": "d1a493f3e20f33ca6ae4b59040cacdc377be0256a614efd3634662807a5316d1"
+  },
+  "runtime_conditions": {
+    "render_resolution": [
+      3840,
+      2160
+    ],
+    "D3D12_IGNITION_SCALE": 3,
+    "D3D12_MAX_FPS": 60,
+    "guest_speed": 1,
+    "SPU_FLOAT_RZ": 1,
+    "SPU_MFC_LOOKUP_CACHE": 1,
+    "DSIGN_GEOMETRY_EXTRA": 1,
+    "DSIGN_GEOMETRY_LEAF": 180,
+    "DSIGN_DYNAMIC_KERNEL": 2,
+    "D3D12_MASK_INPUTS": 0,
+    "D3D12_VERTEX_PLAN": 0,
+    "D3D12_VERTEX_SIMD": 0,
+    "D3D12_FRAME_GAP_MS": 1,
+    "D3D12_GPU_TIMESTAMPS": 1,
+    "D3D12_PRESENT_STATS": 1
+  },
+  "comparability_correction": {
+    "reason": "User confirms many concurrent projects; background load and scheduling uncontrolled",
+    "in_window_host_load": "Not recorded in these historical windows; before/after aggregate CPU snapshots are insufficient",
+    "interpretation": "All FPS and tail deltas remain observations; causal attribution and precise optimization gain are unproven",
+    "gpu_correction": "Individually logged GPU_BATCH samples omit some main render batches. Distinct preceding samples and complete covered batch sums are separate fields; coverage gaps explicit."
+  }
+}

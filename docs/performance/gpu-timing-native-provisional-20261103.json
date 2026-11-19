@@ -1,0 +1,430 @@
+{
+  "date": "2026-11-03",
+  "kind": "GPU/CPU synchronization diagnostics and four native pressure windows; incomplete gameplay acceptance",
+  "sdk_commit": "0616c7a",
+  "root_before": "6a7ccb8",
+  "frozen_build": {
+    "kind": "Frozen GPU timing diagnostic build",
+    "sdk_commit": "0616c7ae2a1d2ddf404d9123ad72b0f083766889",
+    "root_before": "6a7ccb80c5feca34a96c55261765dda480e74b34",
+    "files": [
+      {
+        "file": "CMakeCache.txt",
+        "bytes": 21885,
+        "sha256": "260900475307791905bfcffd73d39fc002fe94389b0cb6d60f736181c4709ca4"
+      },
+      {
+        "file": "DSIgnitionProbe.exe",
+        "bytes": 55983104,
+        "sha256": "8771c238dbc431bbed966bc297a21d6930e3112346b66ed5cfb00e6a8a2dd2ea"
+      },
+      {
+        "file": "DSIgnitionProbe.pdb",
+        "bytes": 162664448,
+        "sha256": "4d3dce6e54ed7c69f93035095c06231647dac9add910c98313d0eab4d06eeba2"
+      }
+    ],
+    "sources": [
+      {
+        "sha256": "1e7244eb2719aa1ecb9aca59b8df241c3bcb60ff5214fef8431ed0bd9605e111",
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_backend.c"
+      },
+      {
+        "sha256": "9656ff556c19013d4ef9326a13d0d420d9f8b60ace6f58f8faddbc3b01dc431b",
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_gpu_timing.h"
+      },
+      {
+        "sha256": "c8a8dca346938c66e9ce6b3bfb711cd231d02724f203b068fd91a73f9ed86d7f",
+        "file": "port/ds-ignition/main.cpp"
+      }
+    ]
+  },
+  "native_gpu_oracle": {
+    "log": "artifacts/gpu-timing-oracle-20261103-v2/test.log",
+    "sha256": "7e0f67776aa7d577bf38d53163af37e15c46f460fc3806e9d503327b89ea089b",
+    "copied_and_validated_bytes": 524288,
+    "default_off": true,
+    "no_collect_before_completed_fence": true,
+    "debug_layer_available": true,
+    "info_queue_available": true,
+    "debug_errors": 0
+  },
+  "implementation": [
+    "D3D12_GPU_TIMESTAMPS=1 adds two DIRECT-queue timestamp queries around each primary render list. Default off; no extra signals, submissions or waits.",
+    "Read back only after existing wait_for_gpu succeeds. Never reuse pending query storage. Keep result batch identity explicit.",
+    "Frame-gap diagnostics now include all internal drain and frame-advance synchronization totals with Signal, event-arm and CPU-wait breakdown.",
+    "Sparse GPU batch logs on long frame association or >=10ms; sparse CPU sync logs >=10ms. Frozen identity/QPC-based analyzer handles legacy missing fields as unknown."
+  ],
+  "runs": [
+    {
+      "profile": "hc-stress-30-a-20261103",
+      "case": "native HC fixed-layout paired pause and motion measurement",
+      "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "native_pid": 67832,
+      "stamp": "20261103-004509-691",
+      "max_fps": 30,
+      "seconds": 30,
+      "presents_mean": 29.985333333333333,
+      "presents_min": 29.0,
+      "presents_median": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 11358,
+        "mean_ms": 0.409216,
+        "max_ms": 2.233344,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "long_sync_calls": [
+        {
+          "kind": "drain",
+          "context_batch": 9935,
+          "qpc_seconds": 295419.094445,
+          "duration_ms": 11.851,
+          "signal_ms": 0.006,
+          "event_ms": 0.005,
+          "wait_ms": 11.84,
+          "complete": 1
+        }
+      ],
+      "cpu_top_threads": [
+        {
+          "tid": 80388,
+          "cpu_ms": 25921.875,
+          "average_cores": 0.8615
+        },
+        {
+          "tid": 83724,
+          "cpu_ms": 24484.375,
+          "average_cores": 0.8138
+        },
+        {
+          "tid": 73920,
+          "cpu_ms": 17984.375,
+          "average_cores": 0.5977
+        },
+        {
+          "tid": 27752,
+          "cpu_ms": 8812.5,
+          "average_cores": 0.2929
+        },
+        {
+          "tid": 55476,
+          "cpu_ms": 1531.25,
+          "average_cores": 0.0509
+        }
+      ],
+      "samplers": 4,
+      "profile_unchanged": true,
+      "final_cache_stats": null,
+      "evidence": {
+        "artifacts\\hc-stress-30-a-20261103-measurement\\report.json": "3f25baaf57a2db797bcba883f1e1fd91314e5f64d1db8f3108e03569f3b9866c",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-a-20261103-measurement-playing.json": "a570c951beabf7311f09bbe48a802d02ed300a8a3db160c6049017c578fdbe98",
+        "artifacts\\hc-stress-30-a-20261103-gpu-analysis.json": "79bd54642b785dd5d638068578be14910cfa8943cdcbf5293184b7de2102b5ee"
+      }
+    },
+    {
+      "profile": "so-stress-30-a-20261103",
+      "case": "native System Override paired pause and clock measurement",
+      "outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "native_pid": 53136,
+      "stamp": "20261103-004812-187",
+      "max_fps": 30,
+      "seconds": 30,
+      "presents_mean": 30.0,
+      "presents_min": 30.0,
+      "presents_median": 30.0,
+      "gap_count": 0,
+      "gaps": [],
+      "gpu_cumulative": {
+        "collected": 10943,
+        "mean_ms": 0.093482,
+        "max_ms": 1.120256,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "long_sync_calls": [],
+      "cpu_top_threads": [
+        {
+          "tid": 63632,
+          "cpu_ms": 26937.5,
+          "average_cores": 0.894
+        },
+        {
+          "tid": 91584,
+          "cpu_ms": 8187.5,
+          "average_cores": 0.2717
+        },
+        {
+          "tid": 76684,
+          "cpu_ms": 5359.375,
+          "average_cores": 0.1779
+        },
+        {
+          "tid": 44920,
+          "cpu_ms": 4734.375,
+          "average_cores": 0.1571
+        },
+        {
+          "tid": 44328,
+          "cpu_ms": 1515.625,
+          "average_cores": 0.0503
+        }
+      ],
+      "samplers": 4,
+      "profile_unchanged": true,
+      "final_cache_stats": null,
+      "evidence": {
+        "artifacts\\so-stress-30-a-20261103-measurement\\report.json": "f6beb7af40ce689beac5f23f77292f1deb0b59bd6b12b6dedd6ab328d1945e42",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-a-20261103-measurement-playing.json": "bf0480521402bd11af3e851830bd452bc4cfc1101757980ac4c6ddbd68156845",
+        "artifacts\\so-stress-30-a-20261103-gpu-analysis.json": "d3ca372e16509ff6b5041fc2bc8b6e88e6271344745f06ee5b2b7f713bec259c"
+      }
+    },
+    {
+      "profile": "tr-stress-30-a-20261103",
+      "case": "native TR course-bounded timed profiling",
+      "outcome": "Native course interval measured; stress input and requested samplers completed",
+      "native_pid": 36044,
+      "stamp": "20261103-005012-295",
+      "max_fps": 30,
+      "seconds": 30,
+      "presents_mean": 29.968,
+      "presents_min": 29.0,
+      "presents_median": 30.0,
+      "gap_count": 1,
+      "gaps": [
+        {
+          "reader_elapsed": 25.724,
+          "gap_ms": 54.964,
+          "native_qpc_seconds": 295715.206698,
+          "native_elapsed": 25.631858900014777,
+          "pace_ms": 0.0,
+          "present_ms": 0.432,
+          "prior_fence_ms": 0.18,
+          "prior_title_ms": 0.0,
+          "tid": 45452,
+          "window_tid": 45452,
+          "speed": 1,
+          "sync_ms": 6.299,
+          "signal_ms": 0.395,
+          "event_ms": 0.15,
+          "wait_ms": 5.495,
+          "batch": 9347.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 9346.0,
+          "gpu_ms": 0.059392,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.017408,
+          "long_sync_calls": []
+        }
+      ],
+      "gpu_cumulative": {
+        "collected": 10206,
+        "mean_ms": 0.167008,
+        "max_ms": 1.371136,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "long_sync_calls": [],
+      "cpu_top_threads": [
+        {
+          "tid": 103608,
+          "cpu_ms": 24281.25,
+          "average_cores": 0.8093
+        },
+        {
+          "tid": 42880,
+          "cpu_ms": 13453.125,
+          "average_cores": 0.4484
+        },
+        {
+          "tid": 45452,
+          "cpu_ms": 10187.5,
+          "average_cores": 0.3396
+        },
+        {
+          "tid": 51240,
+          "cpu_ms": 9234.375,
+          "average_cores": 0.3078
+        },
+        {
+          "tid": 39484,
+          "cpu_ms": 1703.125,
+          "average_cores": 0.0568
+        }
+      ],
+      "samplers": 3,
+      "profile_unchanged": "TR private native phase/pause proof; original checkpoint untouched",
+      "final_cache_stats": null,
+      "evidence": {
+        "artifacts\\tr-stress-30-a-20261103-measurement\\report.json": "1a5f1899312e4dd8f5b5119c6bd69ae6aa71d3a5cca0bcea2fc029ab5cb1a53c",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-a-20261103-measurement-playing.json": "079ccb4f640d95314388f23f5b43046e9c5771debba641e2dfd87132b4ee5765",
+        "artifacts\\tr-stress-30-a-20261103-gpu-analysis-v2.json": "07924d41080b79d25908275352f6fcbcd9574f7fc70430a49b56782f26ee4aea"
+      }
+    },
+    {
+      "profile": "hc-stress-60-a-20261103",
+      "case": "native HC fixed-layout paired pause and motion measurement",
+      "outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "native_pid": 12840,
+      "stamp": "20261103-005342-337",
+      "max_fps": 60,
+      "seconds": 30,
+      "presents_mean": 33.464333333333336,
+      "presents_min": 29.56,
+      "presents_median": 33.0,
+      "gap_count": 3,
+      "gaps": [
+        {
+          "reader_elapsed": 1.72,
+          "gap_ms": 59.688,
+          "native_qpc_seconds": 295917.196114,
+          "native_elapsed": 1.5884878999786451,
+          "pace_ms": 0.0,
+          "present_ms": 0.539,
+          "prior_fence_ms": 0.184,
+          "prior_title_ms": 0.0,
+          "tid": 54236,
+          "window_tid": 54236,
+          "speed": 1,
+          "sync_ms": 10.081,
+          "signal_ms": 4.458,
+          "event_ms": 0.093,
+          "wait_ms": 5.338,
+          "batch": 14897.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 14896.0,
+          "gpu_ms": 0.032768,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.022528,
+          "long_sync_calls": []
+        },
+        {
+          "reader_elapsed": 13.688,
+          "gap_ms": 51.375,
+          "native_qpc_seconds": 295929.090893,
+          "native_elapsed": 13.48326690000249,
+          "pace_ms": 0.0,
+          "present_ms": 0.484,
+          "prior_fence_ms": 0.136,
+          "prior_title_ms": 0.0,
+          "tid": 54236,
+          "window_tid": 54236,
+          "speed": 1,
+          "sync_ms": 4.721,
+          "signal_ms": 0.229,
+          "event_ms": 0.064,
+          "wait_ms": 4.409,
+          "batch": 16292.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 16291.0,
+          "gpu_ms": 0.13312,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.01536,
+          "long_sync_calls": []
+        },
+        {
+          "reader_elapsed": 16.297,
+          "gap_ms": 50.973,
+          "native_qpc_seconds": 295931.877942,
+          "native_elapsed": 16.270315899979323,
+          "pace_ms": 0.0,
+          "present_ms": 0.56,
+          "prior_fence_ms": 0.023,
+          "prior_title_ms": 0.0,
+          "tid": 54236,
+          "window_tid": 54236,
+          "speed": 1,
+          "sync_ms": 2.092,
+          "signal_ms": 0.05,
+          "event_ms": 0.006,
+          "wait_ms": 2.033,
+          "batch": 16605.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 16604.0,
+          "gpu_ms": 1.644544,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.017408,
+          "long_sync_calls": []
+        }
+      ],
+      "gpu_cumulative": {
+        "collected": 19441,
+        "mean_ms": 0.27179,
+        "max_ms": 2.204672,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "long_sync_calls": [],
+      "cpu_top_threads": [
+        {
+          "tid": 73720,
+          "cpu_ms": 29125.0,
+          "average_cores": 0.9676
+        },
+        {
+          "tid": 82152,
+          "cpu_ms": 26828.125,
+          "average_cores": 0.8913
+        },
+        {
+          "tid": 54236,
+          "cpu_ms": 20781.25,
+          "average_cores": 0.6904
+        },
+        {
+          "tid": 45160,
+          "cpu_ms": 10078.125,
+          "average_cores": 0.3348
+        },
+        {
+          "tid": 101936,
+          "cpu_ms": 1875.0,
+          "average_cores": 0.0623
+        }
+      ],
+      "samplers": 4,
+      "profile_unchanged": true,
+      "final_cache_stats": null,
+      "evidence": {
+        "artifacts\\hc-stress-60-a-20261103-measurement\\report.json": "68194a89f49f47fdd63f7de19b30e80342e8de70e310225e0a5756c28afeabd8",
+        "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-a-20261103-measurement-playing.json": "e82c02926d9e835f76692e2562e84ea38cac4dfa27c4bab9d49f7da9bd6ee879",
+        "artifacts\\hc-stress-60-a-20261103-gpu-analysis.json": "204a76c3b041510b07d97862cb47f628289d3e91861aea7f46dd2aa056c6fdd9"
+      }
+    }
+  ],
+  "tr_gap_interpretation": "54.964ms interval: current GPU batch 0.017408ms, synchronization 6.299ms, Present 0.432ms. Render snapshots at +6.5314ms in fence wait and +36.4827ms in srv_write_ex; worker snapshots show job/interpreter/coherency execution. Sparse samples and suspends up to 11.4379ms in the overall render-thread sampling window do not prove a single cause.",
+  "hc_headroom_interpretation": "At cap60, mean33.4643/min29.56 with three >50ms intervals. Top CPU threads consume ~0.97/0.89/0.69 cores. Unwound chains identify SPU jobs/interpreter and vertex attribute fetch; counts include waits and are not CPU percentages. GPU cumulative max2.204672ms does not include arbitrary queue scheduling delay or another process.",
+  "shader_library_followup": {
+    "source_overlap": "artifacts/rtsc-observed-source-overlap-20261103.json",
+    "observed_full_source_matches": 167,
+    "observed_recipes": 200,
+    "vertex_matches": 62,
+    "fragment_matches_after_actual_backend_b1_layout": 105,
+    "snapshot_audit": "artifacts/rtsc-snapshot-bound-audit-20261103.json",
+    "fp_records_over_current_4096_bound": 13,
+    "largest_fp_bytes": 4544,
+    "applied_runtime_bound_change": false
+  },
+  "references": [
+    "https://learn.microsoft.com/en-us/windows/win32/direct3d12/timing",
+    "https://learn.microsoft.com/en-us/windows/win32/direct3d12/queries"
+  ],
+  "limitations": [
+    "All games were private hidden windowed probes; foreground player and whole-campaign acceptance remain incomplete.",
+    "Diagnostics and thread snapshots can affect timings. HC60 is a pressure/headroom test, not the normal 30fps launcher.",
+    "No Present skipping or speed change used to fabricate FPS. Known earlier 1.3s Present and 0.9s synchronization stalls remain unresolved.",
+    "No localization changes, no new visible window, no image emitted. Original saves/launchers/XLSX preserved."
+  ],
+  "next": [
+    "Inspect native FP snapshot paths and fix 13 original-library programs that exceed the current4096-byte bound, with source/key and rendering regressions.",
+    "Optimize measured CPU SPU/vertex paths under full state oracles; investigate unnecessary coherency locking only after checking ownership/lifecycle invariants.",
+    "Continue repeated cap30 tests, separate sampler overhead and investigate long Present/API waits.",
+    "Expand exact-key startup shader recipes only after complete state/key verification."
+  ]
+}

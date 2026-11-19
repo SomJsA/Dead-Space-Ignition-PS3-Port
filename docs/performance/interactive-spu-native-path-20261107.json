@@ -1,0 +1,45 @@
+{
+  "kind": "interactive CPU-path diagnosis",
+  "date": "2026-11-07",
+  "status": "provisional; no gameplay acceptance",
+  "candidate_executable": "port/ds-ignition/build-ab-nid-shufb-rz-vtxsimd-ready-20261107/DSIgnitionProbe.exe",
+  "evidence": {
+    "clean_run": {
+      "artifact": "artifacts/interactive-ball-20261107-c/summary.json",
+      "display_samples": 244,
+      "min_presents_per_second": 2.91,
+      "p10_presents_per_second": 26.0,
+      "under50_samples": 81,
+      "fifo_stalls": 0,
+      "resync": 0,
+      "dynamic_kernel_runtime_setting": "unset (effective 0)"
+    },
+    "interpreter_mode": {
+      "artifact": "artifacts/interactive-ball-20261107-spu-capture.stderr.log",
+      "spu_interp_steps_per_second": 8.5e6,
+      "top_image": 2,
+      "top_local_store_page": "0x36800",
+      "repeated_entry": "0x36E58",
+      "rsx_recording_share_percent": "2-3",
+      "outside_recording_share_percent": "97-98"
+    },
+    "native_mode": {
+      "artifact": "artifacts/interactive-ball-20261107-e.stderr.log",
+      "runtime_setting": "DSIGN_DYNAMIC_KERNEL=2",
+      "spu_interp_steps_per_second": 0.4e6,
+      "observed_display": "60 presents/s",
+      "fifo_stalls": 0,
+      "resync": 0
+    }
+  },
+  "source": {
+    "launcher": "scripts/start-interactive-ball.ps1",
+    "guarded_kernel": "port/ds-ignition/dynamic_kernel.c",
+    "manifest": "port/ds-ignition/dynamic-kernel.json",
+    "build_options": {
+      "PORT_DYNAMIC_KERNEL": true,
+      "PORT_DYNAMIC_KERNEL_HOOK": true
+    }
+  },
+  "next_step": "idle-machine native-4K 20-second per-game measurements for HardwareCrack, TraceRoute, and SystemOverride"
+}

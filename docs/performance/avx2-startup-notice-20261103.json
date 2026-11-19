@@ -1,0 +1,88 @@
+{
+  "date": "2026-11-03",
+  "scope": "AVX2 launcher compatibility notice only; no game launched, no new CPU emulation or performance test",
+  "root_commit_before": "050574e",
+  "cpu_target": "avx2",
+  "required_cpu_features": [
+    "SSE4.1",
+    "AVX2",
+    "FMA"
+  ],
+  "notice_condition": "AVX2 package and unavailable AVX-512F/VL/VBMI/VL CPU/OS support",
+  "notice": "未检测到本游戏所需的 AVX-512 支持。将使用 AVX2 兼容版，性能可能有所下降，部分小游戏更明显。",
+  "console_seconds_before_automatic_continue": 3,
+  "manual_confirmation_required": false,
+  "prepare_only_displays_notice_or_waits": false,
+  "automatically_selects_legacy_v5": false,
+  "clr_feature_exposure_checks": {
+    "kind": "CLR launcher feature-exposure integration check; no game launched and no CPU emulated",
+    "cases": [
+      {
+        "avx2_fma_exposure_available": true,
+        "exit_code": 0,
+        "expected_result_verified": true,
+        "release": "optimized-play-release-avx2-preview-v1-20261103",
+        "avx512_exposure_disabled": true
+      },
+      {
+        "avx2_fma_exposure_available": true,
+        "exit_code": 1,
+        "expected_result_verified": true,
+        "release": "optimized-play-release-shader-preview-v5-20261103",
+        "avx512_exposure_disabled": true
+      },
+      {
+        "host_avx512_supported": true,
+        "expected_result_verified": true,
+        "notice_present": false,
+        "release": "optimized-play-release-avx2-preview-v1-20261103",
+        "avx512_exposure_disabled": false
+      }
+    ]
+  },
+  "old_release_prepare_only_regressions": [
+    {
+      "renderer_defaults_verified": true,
+      "avx512_supported": true,
+      "notice_present": false,
+      "native_files_verified": 37,
+      "cpu_target": "avx512",
+      "release": "optimized-play-release-v2-20261102"
+    },
+    {
+      "renderer_defaults_verified": true,
+      "avx512_supported": true,
+      "notice_present": false,
+      "native_files_verified": 37,
+      "cpu_target": "avx512",
+      "release": "optimized-play-release-video-preview-20261102"
+    },
+    {
+      "renderer_defaults_verified": true,
+      "avx512_supported": true,
+      "notice_present": false,
+      "native_files_verified": 37,
+      "cpu_target": "avx512",
+      "release": "optimized-play-release-shader-preview-v4-20261103"
+    },
+    {
+      "renderer_defaults_verified": true,
+      "avx512_supported": true,
+      "notice_present": false,
+      "native_files_verified": 37,
+      "cpu_target": "avx512",
+      "release": "optimized-play-release-shader-preview-v5-20261103"
+    }
+  ],
+  "source_sha256": {
+    "scripts/play-optimized.ps1": "1137ad57903ecb8cc3be035656899937d0011704e82a93336461e5b9c5fb3d09",
+    "scripts/test-play-cpu-target.ps1": "0d3071c85481f7aa27f367d75288d688e20afc9156c2cb6a5f4fb61d678e8242"
+  },
+  "release_notes": "RELEASE_NOTES.md",
+  "game_binary_resources_and_save_files_modified": false,
+  "limitations": [
+    "CLR masking validates launcher conditions, not a non-AVX-512 CPU or target-PC performance.",
+    "Visible text and delay were reviewed in the launch path; validation used PrepareOnly and did not open game or warning windows.",
+    "Existing AVX2/AVX-512 performance measurements are different batches, not a controlled instruction-set-only A/B."
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x33348",
+  "end": "0x36498",
+  "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+  "code_sha256": "ef66b7d95e49a17cc2af654c05fc03c31c12dfb6dd7db8b8448efc884c08d4c4",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": [
+    "0x37DB0"
+  ],
+  "evidence": "Current image-2 softwarehack snapshot. The 0x36E58 interpreter entry repeatedly enters 0x33348; this isolated lift keeps 0x36E58 itself and the 0x37DB0 external target on the live interpreter path until an entry/return oracle passes.",
+  "code_start": "0x33348"
+}

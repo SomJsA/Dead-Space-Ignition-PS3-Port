@@ -1,0 +1,72 @@
+{
+  "scope": "Offline native TEXT layout audit and encoded non-font BC texture-page import. No player workbook, live game, game profile or release payload changed. Image/video pixels are not yet translated.",
+  "catalog_sha256": "435d86f5900537cee3976dc05db15b186914f342a8701597bc7fc2671d6291e4",
+  "scene_bindings": {
+    "counts": {
+      "resources": 35,
+      "text_entries": 1903,
+      "text_object_bindings": 994
+    },
+    "built_resources_verified": 35,
+    "text_keys_not_bound_by_initial_objects": 1055,
+    "unbound_keys_removed": false,
+    "movie_timecodes_proven": false,
+    "raw_source_companion_hashes_checked": true,
+    "evidence": "artifacts\\l10n-scene-bindings-source-guarded-20261102.json",
+    "evidence_sha256": "eb8a041671f6b79b2d1dcc6c5f6e7dfdeaad900aa23f4db8be151373f1a4b002"
+  },
+  "texture_transport": {
+    "counts": {
+      "resources_checked": 36,
+      "resources_with_pages": 32,
+      "compressed_nonfont_pages": 71,
+      "byte_identical_roundtrips": 32
+    },
+    "all_roundtrips_stream_byte_identical": true,
+    "all_71_pages_final_extent_guards_passed": true,
+    "font_page_import_blocked": true,
+    "whole_atlas_page_scope": true,
+    "dds_formats": [
+      "DXT1",
+      "DXT3",
+      "DXT5"
+    ],
+    "no_recompression_of_encoded_blocks": true,
+    "native_output_reopened": true,
+    "synthetic_edit_checks": [
+      {
+        "resource": "bgframes021_en.stz",
+        "container_type": "stz",
+        "changed_page": 1,
+        "changed_byte_offsets": [
+          4194304
+        ],
+        "ptex_relo_identical": true,
+        "all_other_texture_bytes_identical": true,
+        "report": "artifacts\\l10n-texture-roundtrip-20261102\\bgframes021_en-single-block-edit-native\\texture-import-report.json"
+      },
+      {
+        "resource": "paassets.dat",
+        "container_type": "raw",
+        "changed_page": 1,
+        "changed_byte_offsets": [
+          262144
+        ],
+        "ptex_relo_identical": true,
+        "all_other_texture_bytes_identical": true,
+        "report": "artifacts\\l10n-texture-roundtrip-20261102\\paassets-single-block-edit-native\\texture-import-report.json"
+      }
+    ],
+    "evidence": "artifacts\\l10n-texture-roundtrip-20261102\\report.json",
+    "evidence_sha256": "d6660c67d38a2af58c7171dd5d55004b2f202bfe190d72c05b42e81a6bf95384"
+  },
+  "tests": {
+    "command": ".venv/Scripts/python.exe -m unittest tools.ignition_l10n.test_texture_pages tools.ignition_l10n.test_human_reference tools.ignition_l10n.test_asset_review",
+    "passed": 14
+  },
+  "remaining": [
+    "Review and redraw baked image English; atlas neighbors must stay correct.",
+    "Import video English using proven native timing or a separately validated video pipeline. KFRM fields are not a proven cue map.",
+    "Foreground full-play and new visual verification of V2 remain pending user feedback."
+  ]
+}

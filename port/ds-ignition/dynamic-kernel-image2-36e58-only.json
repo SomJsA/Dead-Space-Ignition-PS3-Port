@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x36E58",
+  "end": "0x37F44",
+  "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+  "code_sha256": "30e72e6446fd7d912b4416f7c15c458f2d777c4bf1d6e2353f26425c32bdc82a",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": [
+    "0x32E70",
+    "0x36498"
+  ],
+  "evidence": "Private split candidate: lift only image-2 0x36E58 body. Keep 0x33348 and the channel-bearing 0x32E70 boundary interpreted so native rejoin cannot recursively select another generated body.",
+  "code_start": "0x36E58"
+}

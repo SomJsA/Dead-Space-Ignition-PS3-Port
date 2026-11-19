@@ -1,0 +1,23 @@
+{
+  "kind": "provisional hidden native later-level sample; no new manual or foreground visual acceptance",
+  "scene": "hardwarecrack/hack_1_5.crack",
+  "source_checkpoint": "first-win-verified-third-win-user-20261101-231547-022993.zip",
+  "executable_sha256": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+  "logic_speed": 1,
+  "cap": 30,
+  "geometry_mode": 180,
+  "fp_env_cache": 1,
+  "observed_seconds": 40,
+  "samples": 41,
+  "mean_presents_per_second": 29.78048780487805,
+  "median": 30.0,
+  "min": 25.0,
+  "max": 31.0,
+  "average_cpu_cores": 2.3317999999999994,
+  "all_measured_speeds_one": true,
+  "native_profile_sha256_before_and_after": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+  "new_win_observed": false,
+  "new_manual_visual_acceptance": false,
+  "evidence": "artifacts/hc-fourth-level-v2-20261102.json",
+  "own_probe_stopped": true
+}

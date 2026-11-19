@@ -1,0 +1,15 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x36498",
+  "secondary_entry": "0x33348",
+  "end": "0x36E58",
+  "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+  "code_sha256": "aac0ceddc002da02c0126985cb0d4a0cd77209848c9ad6b491974677f265247a",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": [
+    "0x37DB0"
+  ],
+  "evidence": "Current softwarehack snapshot. Combined safe-range candidate for image-2 functions 0x33348 and 0x36498; keep 0x36E58 outer body and channel-bearing 0x32E70 on the interpreter path.",
+  "code_start": "0x33348"
+}

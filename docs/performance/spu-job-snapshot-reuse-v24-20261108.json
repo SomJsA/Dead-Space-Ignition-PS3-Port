@@ -1,0 +1,26 @@
+{
+  "kind": "private SPURS job LS snapshot reuse candidate",
+  "date": "2026-11-08",
+  "executable": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-v24/DSIgnitionProbe.exe",
+  "executable_sha256": "0513f6555ab8ca18e59678c988b3b7c5c64e477abbab01e64580c8e8e9238325",
+  "pdb_sha256": "35028a963466c106d08e815193a4ba48c91d9a410e7a5bb2538cbe546cd32958",
+  "formal_v5_sha256": "3f4e9ac7679420568f357b4592fbe9b7c670a952f318049ebd736ef1edbf0153",
+  "formal_entry_untouched": true,
+  "build_flags": {
+    "PORT_SPURS_JOB_CONTEXT_REUSE": "ON",
+    "PORT_SPURS_JOB_DIRECT_STAGE": "ON",
+    "PORT_SPU_WORKLOAD_COMPARE_CACHE_FORCE": "ON"
+  },
+  "correctness": {
+    "job_stack_and_previous_snapshot": "33 passed, 0 failed",
+    "dynamic_kernel_oracle": "0 GPR/LS/control differences for reference and compiled",
+    "external_ls_discard": "PASS",
+    "gameplay_smoke": "hack_1_1.hack, 4 captures, normal exit"
+  },
+  "performance": {
+    "ab": false,
+    "three_game_real_play": false,
+    "acceptance": false,
+    "next": "idle-machine adjacent v5/v16/v22/v24 20-second gameplay A/B with frame-gap and GPU/Present telemetry"
+  }
+}

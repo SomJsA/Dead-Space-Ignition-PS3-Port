@@ -1,0 +1,118 @@
+{
+  "state": "native_batch_and_continuation_differential_passed",
+  "cpu_results": [
+    {
+      "draws": 4096,
+      "packets": 4084,
+      "vertices": 136802,
+      "components": 8755328,
+      "jobs": 80452,
+      "nofreq": false,
+      "bit_differences": 0,
+      "rejections": 24,
+      "committed_prefix_hash_checks": 24,
+      "guards_passed": true,
+      "owned_mutation_test": true,
+      "global_index_mapping": true,
+      "first_occurrence_order": true,
+      "continuation_256_chunks": true,
+      "continuation_rollback_checked": true,
+      "first_cached_value_preserved": true,
+      "performance_validated": false
+    },
+    {
+      "draws": 4096,
+      "packets": 3908,
+      "vertices": 131000,
+      "components": 8384000,
+      "jobs": 74650,
+      "nofreq": true,
+      "bit_differences": 0,
+      "rejections": 24,
+      "committed_prefix_hash_checks": 24,
+      "guards_passed": true,
+      "owned_mutation_test": true,
+      "global_index_mapping": true,
+      "first_occurrence_order": true,
+      "continuation_256_chunks": true,
+      "continuation_rollback_checked": true,
+      "first_cached_value_preserved": true,
+      "performance_validated": false
+    }
+  ],
+  "gpu_modes": [
+    {
+      "mode": "normal",
+      "packets": 511,
+      "indexed_draws": 511,
+      "references": 17527,
+      "jobs": 10296,
+      "valid_stream_words": 1121728,
+      "continuation_runs": 0,
+      "triangles_in_draw_plan": 5669
+    },
+    {
+      "mode": "nofreq",
+      "packets": 489,
+      "indexed_draws": 489,
+      "references": 16786,
+      "jobs": 9555,
+      "valid_stream_words": 1074304,
+      "continuation_runs": 0,
+      "triangles_in_draw_plan": 5430
+    },
+    {
+      "mode": "runs",
+      "packets": 12,
+      "indexed_draws": 4,
+      "references": 3072,
+      "jobs": 1024,
+      "valid_stream_words": 196608,
+      "continuation_runs": 4,
+      "triangles_in_draw_plan": 1024
+    },
+    {
+      "mode": "real",
+      "packets": 24,
+      "indexed_draws": 24,
+      "references": 4752,
+      "jobs": 2472,
+      "valid_stream_words": 304128,
+      "continuation_runs": 0,
+      "triangles_in_draw_plan": 1580
+    }
+  ],
+  "verified_hashes": 337,
+  "independent_remap_checks": true,
+  "continued_first_value_and_triangle_plan_checked": true,
+  "gpu_dispatches_verified": 20,
+  "gpu_negative_dispatches": 16,
+  "source_drift": false,
+  "research_runs": [
+    {
+      "bundle": "vertex-batch-cpu-20261113-03",
+      "label": "compile-and-check",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "vertex-batch-cpu-20261113-03",
+      "label": "require-continuation-coverage",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "gpu-vertex-batch-20261113-02",
+      "label": "compile-and-replay",
+      "host_idle_screen": "failed"
+    }
+  ],
+  "renderer_gpu_path_enabled": false,
+  "synchronization_proven": false,
+  "performance_validated": false,
+  "goal_complete": false,
+  "limitations": [
+    "Offline captures are from different game scenes/frames and are not one actual frame batch.",
+    "Real capture dataset contains fresh runs only; continuation is verified with a separate changing-source oracle.",
+    "Renderer command-list integration, existing continuation admission, fallback, and fenced resource lifetimes remain required.",
+    "Existing CPU rendering already deduplicates vertices; logical job reduction is not an A/B speedup."
+  ]
+}

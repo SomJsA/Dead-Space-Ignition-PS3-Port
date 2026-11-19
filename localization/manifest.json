@@ -1,0 +1,76 @@
+{
+  "source_root": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索",
+  "sources": {
+    "main_en": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\Untitled-project-20221215232755.ass",
+      "sha256": "b647775bd755fb167305f4b1ef53cd7a1688471dd5841756256ba06c43b06d85",
+      "cues": 800,
+      "language": "en",
+      "first_ms": 9760,
+      "last_ms": 5054410
+    },
+    "main_zh_final": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\新建文件夹\\Untitled-project-20221215232755-20230105-2127-20230105-2128.ass",
+      "sha256": "90c367b4addeecbae5a396854211f224a665349119e0012034fe73e5868a2cec",
+      "cues": 445,
+      "language": "zh",
+      "first_ms": 0,
+      "last_ms": 1627060
+    },
+    "main_zh_draft": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\新建文件夹\\新建 文本文档.txt",
+      "sha256": "d1aab37d51a9746fae20006de8c1cdf2397e5cb5734130084277f5227ff401ce",
+      "cues": 232,
+      "language": "zh",
+      "first_ms": 212100,
+      "last_ms": 1947030
+    },
+    "supplement_en": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\导火索补充\\补充无字幕\\补充无字幕_原始.srt",
+      "sha256": "091a5a985d77a44e838ab9cf1fdfc169a615505aabbfb29b3318061a57f87703",
+      "cues": 375,
+      "language": "en",
+      "first_ms": 6750,
+      "last_ms": 1142430
+    },
+    "supplement_zh_auto": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\导火索补充\\补充无字幕(2)\\补充无字幕_翻译.srt",
+      "sha256": "b41ae97a266bf1421a9fe03857742a7119c464ff11afcfded438bdea06388c2d",
+      "cues": 375,
+      "language": "zh",
+      "first_ms": 6750,
+      "last_ms": 1142430
+    },
+    "supplement_zh_final": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\导火索补充\\补充.ass",
+      "sha256": "ab0d0a0f693035bbfe3b6e6cf79da37450966443d4e447e6f32245105e50aee2",
+      "cues": 263,
+      "language": "zh",
+      "first_ms": 50930,
+      "last_ms": 1111600
+    },
+    "youtube_en": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\[English (auto-generated)] Dead Space_ Ignition Full Walkthrough - No Commentary (All Cutscenes) [DownSub.com].srt",
+      "sha256": "1e4b9db74e8001db45afb6dabd6f66b7587495acac3535b0eb32a29319ad7d54",
+      "cues": 800,
+      "language": "en",
+      "first_ms": 9760,
+      "last_ms": 5054410
+    },
+    "youtube_alt_en": {
+      "path": "Z:\\SATA\\4T\\新建文件夹\\死亡空间：导火索\\[English (auto-generated)-Chinese Simplified] Dead Space_ Ignition Full Walkthrough - No Commentary (All Cutscenes) [DownSub.com].srt",
+      "sha256": "92a5080a3db6d64cda0904b2ee3781b0d3716b7465ec42896bdbdc9b6e11884a",
+      "cues": 800,
+      "language": "en",
+      "first_ms": 9760,
+      "last_ms": 5054410
+    }
+  },
+  "paired": {
+    "supplement_auto": {
+      "source": 375,
+      "target": 375,
+      "matched": 375
+    }
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "scope": "Same build with opt-in caller cache. Hidden window cap30 at 1x. Full board inspected before measurement; begin/end checked numerically against it without adding more images to this chat. Not a new manual inspection of every measured frame.",
+  "session": {
+    "kind": "hidden-native-probe",
+    "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+    "executable_sha256": "d3d382728c6c6f5a63bce4dc678250391e70a46b0b6bca42cbfd1f3b1b0b95e1",
+    "pdb_sha256": "d37886d9b71894729324e98665126fb9b8eb5b2f5052924363bef8a8cfaf163b",
+    "build_options": {
+      "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+      "PORT_DYNAMIC_KERNEL": "True",
+      "PORT_GEOMETRY_LEAF_REGS": "True",
+      "PORT_OPTIMIZE_GUEST": "True",
+      "PORT_PROFILE_RUNTIME": "True",
+      "PORT_SPU_AVX2": "True",
+      "PORT_SPU_AVX512_RZ": "True",
+      "PORT_SPU_RUNTIME_SIMD": "False",
+      "PORT_SPU_VBMI": "True",
+      "PORT_SPU_VBMI_RUNTIME": "True"
+    },
+    "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+    "flags": {
+      "D3D12_MASK_INPUTS": "0",
+      "DSIGN_GEOMETRY_EXTRA": "0",
+      "DSIGN_GEOMETRY_LEAF": "6",
+      "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-so-cache-20261102.txt",
+      "DSIGN_GEOMETRY_CAPTURE": null,
+      "DSIGN_GEOMETRY_CAPTURE_PC": null,
+      "DSIGN_DYNAMIC_KERNEL": "0",
+      "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-so-cache-20261102.txt",
+      "SPU_INTERP_DECODE_CACHE": "0",
+      "SPU_INTERP_STATS": null,
+      "SPU_INTERP_STATS_IMAGE": null,
+      "SPU_INTERP_CAPTURE": null,
+      "SPU_INTERP_CAPTURE_IMAGE": null,
+      "SPU_INTERP_CAPTURE_OWNER": null,
+      "SPU_INTERP_CAPTURE_PCMIN": null,
+      "PS3_SAMPLE": null,
+      "PS3_SAMPLE_MAIN": null,
+      "PS3_SAMPLE_DRAIN": null
+    },
+    "launcher": 67824,
+    "pid": 69348,
+    "stamp": "20261102-073154-649",
+    "profile": "so-caller-cache-20261102",
+    "stage": "Gameplay",
+    "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-073154-649.stdout.log",
+    "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-073154-649.stderr.log",
+    "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-073154-649.txt",
+    "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-073154-649",
+    "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-073154-649.trigger",
+    "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-073154-649.txt",
+    "max_fps": 30,
+    "input": "internal PAD_FILE only",
+    "visible": false,
+    "performance_proof": false
+  },
+  "count": 20,
+  "median": 30.0,
+  "min": 30.0,
+  "max": 30.0,
+  "frame_checks": {
+    "begin": {
+      "sha256": "1ddad3dc647cddb207a6717f4883f05eab74705229bef2069c902c0c187f4062",
+      "mean_absolute_pixel_difference": 5.638167679398149,
+      "against": "Visually inspected native full System Override board immediately before measurement"
+    },
+    "end": {
+      "sha256": "8ee9812b90b73eeaa0874dec52bbe04cd95e5a0e562de09074cd19c26ebaee02",
+      "mean_absolute_pixel_difference": 4.851221788194445,
+      "against": "Visually inspected native full System Override board immediately before measurement"
+    }
+  },
+  "scene_verified_before": true,
+  "measured_end_manual_visual_review_pending": true
+}

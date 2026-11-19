@@ -1,0 +1,19 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x37DB0",
+  "end": "0x37F44",
+  "native_extra_entries": [
+    "0x37DB0"
+  ],
+  "native_fast_copy_entries": [
+    "0x37DB0"
+  ],
+  "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+  "code_sha256": "d51bbf446b55304bf90c52aeeb21a92ac287b83cc732c4307a77d7e8f93779f4",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": [],
+  "interpreted_call_targets": [],
+  "evidence": "Private direct 37DB0 fast-copy entry replay manifest; one real aligned 4KB capture is used for the fast-path oracle.",
+  "code_start": "0x37DB0"
+}

@@ -1,0 +1,34 @@
+{
+  "kind": "private combined native 4K performance preview",
+  "date": "2026-11-08",
+  "executable": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-quiet-preview/DSIgnitionProbe.exe",
+  "executable_sha256": "8ba3c19f48989f07aa53efc879a7b68dd48dee6e13f50ec7ee181d98c0679cbd",
+  "pdb_sha256": "c0095fa205e3831dbdf3a089b2d1c9dfa2283761b496a54dd22b8aa58a1b1df5",
+  "source_build": "port/ds-ignition/spu-image2-33348-36498-36e58-20261108-v27",
+  "context_reuse": "disabled after v26 real HC regression",
+  "formal_v5_sha256": "3f4e9ac7679420568f357b4592fbe9b7c670a952f318049ebd736ef1edbf0153",
+  "formal_entry_untouched": true,
+  "settings": {
+    "scale": 3,
+    "cap_fps": 60,
+    "speed": "1x",
+    "spu_float_rz": 1,
+    "spu_mfc_lookup_cache": 1,
+    "spu_dispatch_negative_cache": 1,
+    "dsign_geometry_extra": 1,
+    "dsign_geometry_leaf": 180
+  },
+  "correctness": {
+    "dynamic_kernel_oracle": "0 GPR/LS/control differences",
+    "job_context_snapshot_regression": "37 passed, 0 failed",
+    "gameplay_smoke": "hack_1_1.hack, 4 captures, normal exit",
+    "spu_signal_wake_regression": "test_spu_taskset_wake 11/0; test_spurs_signalled_atomic 2/0",
+    "external_task_regression": "5 passed, 0 failed"
+  },
+  "performance": {
+    "three_game_ab": true,
+    "summary": "artifacts/stable-ab-summary-20261109.json",
+    "acceptance": false,
+    "next": "repeat the three-game A/B on an idle host before any acceptance decision"
+  }
+}

@@ -1,0 +1,896 @@
+{
+  "kind": "Prepared scalar vertex fetch correctness and measured CPU reduction; not promoted as an FPS fix",
+  "date": "2026-11-03",
+  "sdk_commits": [
+    "89c587f",
+    "f09dcb6"
+  ],
+  "frozen_build": {
+    "kind": "Frozen prepared vertex with CPU-buffer oracle",
+    "sdk_commit": "f09dcb6e6c6efb5bbe06148c7c454bbb0dc380bf",
+    "root_before": "557fe4d5f2cf333681976b9750d951db28cfd40b",
+    "files": [
+      {
+        "sha256": "260900475307791905bfcffd73d39fc002fe94389b0cb6d60f736181c4709ca4",
+        "file": "CMakeCache.txt",
+        "bytes": 21885
+      },
+      {
+        "sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+        "file": "DSIgnitionProbe.exe",
+        "bytes": 55988736
+      },
+      {
+        "sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+        "file": "DSIgnitionProbe.pdb",
+        "bytes": 162672640
+      }
+    ],
+    "sources": [
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_vertex_fetch.c",
+        "sha256": "a378171cd18d9baf2c307e1bcb4ddb193bf0d1fdab91fac102f747f516cc7752"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_vertex_fetch.h",
+        "sha256": "c2a751d6a487a4e6b617da512d96b059075ed4dbf6074b164547801ad312aa7a"
+      },
+      {
+        "file": "tools/ps3recomp/libs/video/rsx_d3d12_backend.c",
+        "sha256": "1261077f8d8bf2d1bf9a0ae7950d205b1269df90878302f31b9843e56a7262c7"
+      },
+      {
+        "file": "port/ds-ignition/main.cpp",
+        "sha256": "c8a8dca346938c66e9ce6b3bfb711cd231d02724f203b068fd91a73f9ed86d7f"
+      }
+    ]
+  },
+  "native_cohort": {
+    "path": "artifacts\\prepared-vertex-native-cohort-20261103.json",
+    "sha256": "94a840f77a4f94ebc21bde1fcbf8f4d78a5ecdbeb2a20faab9fc47d892cb91a1",
+    "bytes": 25821
+  },
+  "native_trials": [
+    {
+      "profile": "hc-stress-30-g-20261103",
+      "wrapper": "artifacts\\hc-stress-30-g-20261103-measurement\\report.json",
+      "wrapper_sha256": "61ff268baf0506439c0562e302608e0d3c085e90ef0cc9be8ab0194c5d3f18a4",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-g-20261103-measurement-playing.json",
+      "measurement_sha256": "064ba80a521336e07aac1d71e48dc82b3016e7ef24c41e015b561ec0639bfbda",
+      "stamp": "20261103-024656-841",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": true,
+      "max_fps": 30,
+      "mean_fps": 29.683,
+      "min_bucket_fps": 28.54,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 10949,
+        "mean_ms": 0.430136,
+        "max_ms": 2.605056,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 2.881448353265552,
+      "cpu_core_ms_per_present_estimate": 97.07402733098246,
+      "render_thread_id": 102464,
+      "render_average_cores": 0.7704323905373321,
+      "render_cpu_ms_per_present_estimate": 25.955341122438167,
+      "top_cpu_threads": [
+        {
+          "tid": 62104,
+          "cpu_ms": 26406.25,
+          "average_cores": 0.8792
+        },
+        {
+          "tid": 102464,
+          "cpu_ms": 23140.625,
+          "average_cores": 0.7704
+        },
+        {
+          "tid": 101460,
+          "cpu_ms": 22328.125,
+          "average_cores": 0.7434
+        },
+        {
+          "tid": 46876,
+          "cpu_ms": 8656.25,
+          "average_cores": 0.2882
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "cumulative_vertex_counts": {
+        "draws": 6498208,
+        "vertices": 515761366,
+        "checked": 515761366,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "dcb7ad27d09be722ce60edad193ad218c953234c631e2469cdba656b319484a3"
+    },
+    {
+      "profile": "hc-stress-30-h-20261103",
+      "wrapper": "artifacts\\hc-stress-30-h-20261103-measurement\\report.json",
+      "wrapper_sha256": "7ceae420a51c91f3c68707ed5c69150e9805abe12916c01e53d0ed22a49b1c52",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-h-20261103-measurement-playing.json",
+      "measurement_sha256": "23069f90064c19248ceeeadd21c9a0d852da00cf65107a4ce20a032251e640e7",
+      "stamp": "20261103-070127-299",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": false,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 11074,
+        "mean_ms": 0.37838,
+        "max_ms": 2.128896,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 2.4049345109790807,
+      "cpu_core_ms_per_present_estimate": 80.16448369930269,
+      "render_thread_id": 53436,
+      "render_average_cores": 0.3907176516436601,
+      "render_cpu_ms_per_present_estimate": 13.023921721455338,
+      "top_cpu_threads": [
+        {
+          "tid": 53596,
+          "cpu_ms": 26484.375,
+          "average_cores": 0.8783
+        },
+        {
+          "tid": 53900,
+          "cpu_ms": 21218.75,
+          "average_cores": 0.7037
+        },
+        {
+          "tid": 53436,
+          "cpu_ms": 11781.25,
+          "average_cores": 0.3907
+        },
+        {
+          "tid": 32852,
+          "cpu_ms": 7843.75,
+          "average_cores": 0.2601
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "cumulative_vertex_counts": {
+        "draws": 5993922,
+        "vertices": 480935506,
+        "checked": 0,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "7580f6956da2ee74e216b1a5f895a93e849a1c95af75f976c2870a2417f7ee26"
+    },
+    {
+      "profile": "so-stress-30-g-20261103",
+      "wrapper": "artifacts\\so-stress-30-g-20261103-measurement\\report.json",
+      "wrapper_sha256": "40ae2f068586c277cb29330faeac2eb8cdf65aa9d863a5a8ffe05ae66b230e5c",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-g-20261103-measurement-playing.json",
+      "measurement_sha256": "f9ae70cf2e500207983e7e82b242926ac6e1ae93c6d64167c0930c91d9daa6e7",
+      "stamp": "20261103-024859-791",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": true,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 11018,
+        "mean_ms": 0.089313,
+        "max_ms": 1.348608,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 1.5865193048633186,
+      "cpu_core_ms_per_present_estimate": 52.883976828777286,
+      "render_thread_id": 62612,
+      "render_average_cores": 0.1361061093235722,
+      "render_cpu_ms_per_present_estimate": 4.536870310785741,
+      "top_cpu_threads": [
+        {
+          "tid": 6804,
+          "cpu_ms": 27093.75,
+          "average_cores": 0.9008
+        },
+        {
+          "tid": 105096,
+          "cpu_ms": 6437.5,
+          "average_cores": 0.214
+        },
+        {
+          "tid": 62420,
+          "cpu_ms": 4359.375,
+          "average_cores": 0.1449
+        },
+        {
+          "tid": 62612,
+          "cpu_ms": 4093.75,
+          "average_cores": 0.1361
+        }
+      ],
+      "native_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "cumulative_vertex_counts": {
+        "draws": 735191,
+        "vertices": 21895931,
+        "checked": 21895931,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "991cd059122d8fa1f6089587d5e1b08ce4af8dca7e6cb211f24b65205c153822"
+    },
+    {
+      "profile": "so-stress-30-h-20261103",
+      "wrapper": "artifacts\\so-stress-30-h-20261103-measurement\\report.json",
+      "wrapper_sha256": "d4be15a49b0f7bf2b9bc02eefeb029c202464699fa8711d407d5ac62aa9ba298",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-h-20261103-measurement-playing.json",
+      "measurement_sha256": "c7849eb5dbc67adea65c1a8167a41632f0658af5e1f7642a18a054f2d1bcbe87",
+      "stamp": "20261103-070332-458",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": false,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 31,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 10757,
+        "mean_ms": 0.086923,
+        "max_ms": 1.103872,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 1.4877415808652175,
+      "cpu_core_ms_per_present_estimate": 49.59138602884058,
+      "render_thread_id": 43984,
+      "render_average_cores": 0.10974294194273698,
+      "render_cpu_ms_per_present_estimate": 3.6580980647578993,
+      "top_cpu_threads": [
+        {
+          "tid": 53008,
+          "cpu_ms": 26796.875,
+          "average_cores": 0.8878
+        },
+        {
+          "tid": 22880,
+          "cpu_ms": 6171.875,
+          "average_cores": 0.2045
+        },
+        {
+          "tid": 42108,
+          "cpu_ms": 4187.5,
+          "average_cores": 0.1387
+        },
+        {
+          "tid": 43984,
+          "cpu_ms": 3312.5,
+          "average_cores": 0.1097
+        }
+      ],
+      "native_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+      "cumulative_vertex_counts": {
+        "draws": 704873,
+        "vertices": 21011500,
+        "checked": 0,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "2148d06b5f5e0718f99ae069dcb32a1f5db9e2c3d79d30c023239788787ac761"
+    },
+    {
+      "profile": "tr-stress-30-g-20261103",
+      "wrapper": "artifacts\\tr-stress-30-g-20261103-measurement\\report.json",
+      "wrapper_sha256": "8dee1bbda07a2bb4e7fa4a16ed9f53b71a656a5fe73120754e7e5dcac4c1eaf3",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-g-20261103-measurement-playing.json",
+      "measurement_sha256": "da06db8d61eec4533ba40a6bee5be915150353ed58e26e4d087b78a576066d95",
+      "stamp": "20261103-025042-081",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": true,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 9352,
+        "mean_ms": 0.171012,
+        "max_ms": 1.335296,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 2.052639130156209,
+      "cpu_core_ms_per_present_estimate": 68.4213043385403,
+      "render_thread_id": 90344,
+      "render_average_cores": 0.31703201376239704,
+      "render_cpu_ms_per_present_estimate": 10.5677337920799,
+      "top_cpu_threads": [
+        {
+          "tid": 74796,
+          "cpu_ms": 24921.875,
+          "average_cores": 0.8303
+        },
+        {
+          "tid": 54684,
+          "cpu_ms": 11937.5,
+          "average_cores": 0.3977
+        },
+        {
+          "tid": 90344,
+          "cpu_ms": 9515.625,
+          "average_cores": 0.317
+        },
+        {
+          "tid": 82300,
+          "cpu_ms": 8890.625,
+          "average_cores": 0.2962
+        }
+      ],
+      "native_outcome": "Native course interval measured; stress input and requested samplers completed",
+      "cumulative_vertex_counts": {
+        "draws": 2059934,
+        "vertices": 76951685,
+        "checked": 76951685,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": null,
+      "gpu_log_sha256": "31295d1cedf34c7f7f8ecd4ba7768f94a240a0516d43797044d4f8223350b07b"
+    },
+    {
+      "profile": "tr-stress-30-h-20261103",
+      "wrapper": "artifacts\\tr-stress-30-h-20261103-measurement\\report.json",
+      "wrapper_sha256": "180db4d1b8ca7b8c38be4592e91f4b9e572282d846e851d64a7b10fc9e8f127c",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-h-20261103-measurement-playing.json",
+      "measurement_sha256": "ebf510fa33332f3c28c90881339e49efe0f9977ded0e8a132b54d3b056498daa",
+      "stamp": "20261103-070510-216",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": false,
+      "max_fps": 30,
+      "mean_fps": 30.0,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 9172,
+        "mean_ms": 0.169484,
+        "max_ms": 1.102848,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 1.8408702734275337,
+      "cpu_core_ms_per_present_estimate": 61.36234244758445,
+      "render_thread_id": 21508,
+      "render_average_cores": 0.2468321831412693,
+      "render_cpu_ms_per_present_estimate": 8.227739438042311,
+      "top_cpu_threads": [
+        {
+          "tid": 50584,
+          "cpu_ms": 23937.5,
+          "average_cores": 0.7944
+        },
+        {
+          "tid": 53700,
+          "cpu_ms": 10281.25,
+          "average_cores": 0.3412
+        },
+        {
+          "tid": 42924,
+          "cpu_ms": 8062.5,
+          "average_cores": 0.2676
+        },
+        {
+          "tid": 21508,
+          "cpu_ms": 7437.5,
+          "average_cores": 0.2468
+        }
+      ],
+      "native_outcome": "Native course interval measured; stress input and requested samplers completed",
+      "cumulative_vertex_counts": {
+        "draws": 2010210,
+        "vertices": 76334959,
+        "checked": 0,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": null,
+      "gpu_log_sha256": "962257619e4dd8a0dfb908d7476342e9233bd91c13c08e1274d9320591b5fc94"
+    },
+    {
+      "profile": "hc-stress-60-d-20261103",
+      "wrapper": "artifacts\\hc-stress-60-d-20261103-measurement\\report.json",
+      "wrapper_sha256": "31ef92294a50a5a6c4672ad343c4ea3d5ccc83a41367ec5d4ba115bd556b4434",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-d-20261103-measurement-playing.json",
+      "measurement_sha256": "11bf75a7460020d165a2347a5851d2b650d5611287cacc9a60611eae5e136870",
+      "stamp": "20261103-025632-878",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": false,
+      "checking": false,
+      "max_fps": 60,
+      "mean_fps": 36.273,
+      "min_bucket_fps": 31.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 1,
+      "gaps": [
+        {
+          "reader_elapsed": 23.225,
+          "gap_ms": 52.233,
+          "native_qpc_seconds": 303305.882668,
+          "native_elapsed": 23.105113800032996,
+          "pace_ms": 0.001,
+          "present_ms": 0.342,
+          "prior_fence_ms": 0.118,
+          "prior_title_ms": 0.0,
+          "tid": 55024,
+          "window_tid": 55024,
+          "speed": 1,
+          "sync_ms": 7.012,
+          "signal_ms": 0.162,
+          "event_ms": 0.09,
+          "wait_ms": 6.729,
+          "batch": 17808.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 17807.0,
+          "gpu_ms": 0.447488,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": true,
+          "matching_gpu_batch_ms": 0.01536,
+          "long_sync_calls": []
+        }
+      ],
+      "cumulative_gpu": {
+        "collected": 20032,
+        "mean_ms": 0.272463,
+        "max_ms": 2.384896,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 3.1201925232677983,
+      "cpu_core_ms_per_present_estimate": 86.01969848834665,
+      "render_thread_id": 55024,
+      "render_average_cores": 0.6809574395722094,
+      "render_cpu_ms_per_present_estimate": 18.773121593808323,
+      "top_cpu_threads": [
+        {
+          "tid": 84124,
+          "cpu_ms": 29156.25,
+          "average_cores": 0.9656
+        },
+        {
+          "tid": 57044,
+          "cpu_ms": 26718.75,
+          "average_cores": 0.8848
+        },
+        {
+          "tid": 55024,
+          "cpu_ms": 20562.5,
+          "average_cores": 0.681
+        },
+        {
+          "tid": 88892,
+          "cpu_ms": 10515.625,
+          "average_cores": 0.3482
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "cumulative_vertex_counts": null,
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "e78e284dd037a1bd1df934bb4b80961811d89da6fae907c599f1c4becb93daa4"
+    },
+    {
+      "profile": "hc-stress-60-e-20261103",
+      "wrapper": "artifacts\\hc-stress-60-e-20261103-measurement\\report.json",
+      "wrapper_sha256": "7bf5d4b719326391039635a7a94346e8a4c2ae6e570352b4473798daecd6861d",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-e-20261103-measurement-playing.json",
+      "measurement_sha256": "c0bf7d55915eb2a8572148296aa912ff59df83e7cbfbdefc562c680032247a84",
+      "stamp": "20261103-025838-358",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": false,
+      "max_fps": 60,
+      "mean_fps": 36.458333333333336,
+      "min_bucket_fps": 35.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 22731,
+        "mean_ms": 0.240955,
+        "max_ms": 2.37056,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 2.995463265503831,
+      "cpu_core_ms_per_present_estimate": 82.16127813953364,
+      "render_thread_id": 38660,
+      "render_average_cores": 0.5507586544260853,
+      "render_cpu_ms_per_present_estimate": 15.106523092829766,
+      "top_cpu_threads": [
+        {
+          "tid": 88404,
+          "cpu_ms": 29187.5,
+          "average_cores": 0.9688
+        },
+        {
+          "tid": 4564,
+          "cpu_ms": 26625.0,
+          "average_cores": 0.8837
+        },
+        {
+          "tid": 38660,
+          "cpu_ms": 16593.75,
+          "average_cores": 0.5508
+        },
+        {
+          "tid": 85136,
+          "cpu_ms": 10546.875,
+          "average_cores": 0.3501
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "cumulative_vertex_counts": {
+        "draws": 7624184,
+        "vertices": 616766037,
+        "checked": 0,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "76a82035e27e5362f585b3bff15da8defa11d732b43916da907e59e598a867c7"
+    },
+    {
+      "profile": "hc-stress-60-f-20261103",
+      "wrapper": "artifacts\\hc-stress-60-f-20261103-measurement\\report.json",
+      "wrapper_sha256": "4ebbf96c796767c7d60caaf60d3075f0240608f71c2bdfffe0bf41ae33271da2",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-f-20261103-measurement-playing.json",
+      "measurement_sha256": "b98e9274822975a34e2a1531eb8425d1fff2038635cc34bb7969e0f820750bf2",
+      "stamp": "20261103-030039-665",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": true,
+      "checking": false,
+      "max_fps": 60,
+      "mean_fps": 32.283,
+      "min_bucket_fps": 30.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 1,
+      "gaps": [
+        {
+          "reader_elapsed": 0.213,
+          "gap_ms": 53.557,
+          "native_qpc_seconds": 303529.996607,
+          "native_elapsed": 0.025746500003151596,
+          "pace_ms": 0.0,
+          "present_ms": 0.374,
+          "prior_fence_ms": 0.157,
+          "prior_title_ms": 0.0,
+          "tid": 18872,
+          "window_tid": 18872,
+          "speed": 1,
+          "sync_ms": 6.756,
+          "signal_ms": 0.322,
+          "event_ms": 0.074,
+          "wait_ms": 6.334,
+          "batch": 16755.0,
+          "gpu_valid": 1.0,
+          "gpu_batch": 16754.0,
+          "gpu_ms": 0.12288,
+          "gpu_pending": 3.0,
+          "whole_interval_inside_measurement": false,
+          "matching_gpu_batch_ms": 0.014336,
+          "long_sync_calls": []
+        }
+      ],
+      "cumulative_gpu": {
+        "collected": 22977,
+        "mean_ms": 0.23612,
+        "max_ms": 2.608128,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 3.038471556590777,
+      "cpu_core_ms_per_present_estimate": 94.11986359975147,
+      "render_thread_id": 18872,
+      "render_average_cores": 0.5820786840761631,
+      "render_cpu_ms_per_present_estimate": 18.03050162860215,
+      "top_cpu_threads": [
+        {
+          "tid": 96784,
+          "cpu_ms": 29078.125,
+          "average_cores": 0.9689
+        },
+        {
+          "tid": 57980,
+          "cpu_ms": 27031.25,
+          "average_cores": 0.9007
+        },
+        {
+          "tid": 18872,
+          "cpu_ms": 17468.75,
+          "average_cores": 0.5821
+        },
+        {
+          "tid": 65400,
+          "cpu_ms": 10218.75,
+          "average_cores": 0.3405
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "cumulative_vertex_counts": {
+        "draws": 7722836,
+        "vertices": 617594641,
+        "checked": 0,
+        "mismatches": 0,
+        "fallback_draws": 0
+      },
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "b668a67c26584c10f2958edf1e471f9242e6b6e38e777f48de93aacd008d49d0"
+    },
+    {
+      "profile": "hc-stress-60-g-20261103",
+      "wrapper": "artifacts\\hc-stress-60-g-20261103-measurement\\report.json",
+      "wrapper_sha256": "28089fa37501a8d7f1a0d1b88323933d27c8aa328d225c0c24ebb0c7b146f927",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-g-20261103-measurement-playing.json",
+      "measurement_sha256": "9e728a804ed83a441cf49f81f9ad3732ab18fdb5acdeb9573c844296f298d976",
+      "stamp": "20261103-030244-321",
+      "executable_sha256": "1340d91fa1f4d15d3cdf585b0bcc52511bca6f124928bab2f034651a5721e061",
+      "pdb_sha256": "2ccac530f6ec9ca3bcd8468b8a30010d19095c6e7b569f488025f450586b93fe",
+      "prepared": false,
+      "checking": false,
+      "max_fps": 60,
+      "mean_fps": 35.659666666666666,
+      "min_bucket_fps": 32.0,
+      "buckets": 30,
+      "seconds": 30,
+      "frame_gaps_over_50ms": 0,
+      "gaps": [],
+      "cumulative_gpu": {
+        "collected": 19134,
+        "mean_ms": 0.303703,
+        "max_ms": 2.592768,
+        "invalid": 0,
+        "skipped": 0
+      },
+      "cpu_average_cores": 3.1425275371322927,
+      "cpu_core_ms_per_present_estimate": 88.12554437223079,
+      "render_thread_id": 106452,
+      "render_average_cores": 0.680351746071212,
+      "render_cpu_ms_per_present_estimate": 19.079027082078127,
+      "top_cpu_threads": [
+        {
+          "tid": 35016,
+          "cpu_ms": 28953.125,
+          "average_cores": 0.9646
+        },
+        {
+          "tid": 68592,
+          "cpu_ms": 26406.25,
+          "average_cores": 0.8797
+        },
+        {
+          "tid": 106452,
+          "cpu_ms": 20421.875,
+          "average_cores": 0.6804
+        },
+        {
+          "tid": 107300,
+          "cpu_ms": 10171.875,
+          "average_cores": 0.3389
+        }
+      ],
+      "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+      "cumulative_vertex_counts": null,
+      "private_profile_unchanged": true,
+      "gpu_log_sha256": "0970b059d6ab5efbd7ad95986a90a9e39c9e2c893eba2030dd5d0a5fc6600d1b"
+    }
+  ],
+  "oracle": {
+    "normal": {
+      "log": {
+        "path": "artifacts\\prepared-vertex-oracle-v2-20261103\\normal.log",
+        "sha256": "cac9c81fda5a57b2e2c574a3660643931ea55eb092e9a92ebcffce370d7e48ec",
+        "bytes": 353
+      },
+      "vertices": 384000,
+      "components": 24576000,
+      "benchmarks": [
+        {
+          "vertices_per_draw": 4,
+          "legacy_ms": 40.249,
+          "prepared_ms": 21.762,
+          "ratio": 1.849
+        },
+        {
+          "vertices_per_draw": 16,
+          "legacy_ms": 33.573,
+          "prepared_ms": 16.677,
+          "ratio": 2.013
+        },
+        {
+          "vertices_per_draw": 64,
+          "legacy_ms": 38.969,
+          "prepared_ms": 17.182,
+          "ratio": 2.268
+        }
+      ]
+    },
+    "nofreq": {
+      "log": {
+        "path": "artifacts\\prepared-vertex-oracle-v2-20261103\\nofreq.log",
+        "sha256": "beb02ce8f6e83590b3b0cda34625e80b164933eb4a101628a76b8fe890aad5d3",
+        "bytes": 353
+      },
+      "vertices": 384000,
+      "components": 24576000,
+      "benchmarks": [
+        {
+          "vertices_per_draw": 4,
+          "legacy_ms": 38.342,
+          "prepared_ms": 24.217,
+          "ratio": 1.583
+        },
+        {
+          "vertices_per_draw": 16,
+          "legacy_ms": 38.057,
+          "prepared_ms": 24.461,
+          "ratio": 1.556
+        },
+        {
+          "vertices_per_draw": 64,
+          "legacy_ms": 36.305,
+          "prepared_ms": 19.575,
+          "ratio": 1.855
+        }
+      ]
+    }
+  },
+  "offline_components_checked": 49152000,
+  "native_vertices_checked": 614608982,
+  "implementation": [
+    "Default-off D3D12_VERTEX_PLAN=1 prepares enabled attribute descriptors, constants, decoders and frequency rules once per indexed-triangle draw. Guest bytes and IO mapping resolution remain live per element. Other draw paths unchanged.",
+    "D3D12_VERTEX_PLAN_CHECK=1 compares every prepared vertex bitwise with existing scalar fetch and falls back to the reference on mismatch. V2 compares in ordinary CPU memory before writing D3D12 upload memory. Native cohort had zero differences or fallback draws."
+  ],
+  "headroom_abba": {
+    "off": {
+      "profiles": [
+        "hc-stress-60-d-20261103",
+        "hc-stress-60-g-20261103"
+      ],
+      "mean_fps": 35.96633333333334,
+      "cpu_average_cores": 3.1313600302000455,
+      "cpu_core_ms_per_present_estimate": 87.07262143028872,
+      "render_cpu_ms_per_present_estimate": 18.926074337943227,
+      "gaps_over_50ms": 1
+    },
+    "on": {
+      "profiles": [
+        "hc-stress-60-e-20261103",
+        "hc-stress-60-f-20261103"
+      ],
+      "mean_fps": 34.370666666666665,
+      "cpu_average_cores": 3.016967411047304,
+      "cpu_core_ms_per_present_estimate": 88.14057086964254,
+      "render_cpu_ms_per_present_estimate": 16.568512360715957,
+      "gaps_over_50ms": 1
+    }
+  },
+  "assessment": {
+    "headroom_mean_fps_change_percent": -4.436556409234582,
+    "render_cpu_ms_per_present_estimate_change_percent": -12.456687716272995,
+    "promoted": false,
+    "reason": "Cap60 ABBA mean FPS is lower for the enabled pair, with substantial run-to-run variation. Reduced render CPU cost does not establish improved total frame rate; two SPU worker threads remain near one core each. Normal cap30 h trials all report 30/30 and no >50ms gaps, but only selected stages were tested."
+  },
+  "superseded_or_failed": [
+    {
+      "profile": "hc-stress-30-e-20261103",
+      "executable_sha256": "f772d303baa1a96d5f651541a7c8059c29a551e6b167f7b30263f806d548f02f",
+      "result": "First checker read write-combined upload memory using memcmp. Native setup missed an input edge at roughly 5 FPS and failed placement. Not accepted as a gameplay/performance trial; 8160872 vertices compared with zero mismatches before failure. Fixed by CPU-buffer comparison in f09dcb6."
+    },
+    {
+      "path": "artifacts/prepared-vertex-oracle-20261103",
+      "result": "Early microbenchmark used different AVX2 compiler flags and redundant reference copying; its ratios are superseded by v2 matching SSE4.1/ffp-contract-off runtime flags."
+    }
+  ],
+  "normal_play_env_checks": [
+    {
+      "release": "optimized-play-release-v2-20261102",
+      "defaults_verified": true,
+      "caller_environment_restored": true,
+      "native_files": 37
+    },
+    {
+      "release": "optimized-play-release-video-preview-20261102",
+      "defaults_verified": true,
+      "caller_environment_restored": true,
+      "native_files": 37
+    },
+    {
+      "release": "optimized-play-release-shader-preview-v3-20261103",
+      "defaults_verified": true,
+      "caller_environment_restored": true,
+      "native_files": 37
+    }
+  ],
+  "source_files": [
+    {
+      "path": "scripts\\analyze-prepared-vertex-cohort.py",
+      "sha256": "0fa78c2becf3ecfaf0d696749a3d0a20a4f1491551d0e4a5e04c2c7bdaa0c8a5",
+      "bytes": 7156
+    },
+    {
+      "path": "scripts\\fixtures\\test-prepared-vertex-fetch.c",
+      "sha256": "fec09875e52528748b7772e778a5abe28ed8c339cfce5671ecd85928e12452c8",
+      "bytes": 5713
+    },
+    {
+      "path": "scripts\\test-prepared-vertex-fetch.ps1",
+      "sha256": "32a698e7f1a71ad1d13abf21c977dab4d6725646de0e883b442e8d79c12beb78",
+      "bytes": 2080
+    },
+    {
+      "path": "scripts\\fixtures\\gameplay-stress-cohort-20261102.ps1",
+      "sha256": "ccb1be8778f90444ea0cc93a2f109de37f0a15f10c072542ba9264088dc73ed2",
+      "bytes": 7583
+    },
+    {
+      "path": "scripts\\start-local-probe.ps1",
+      "sha256": "8f293460e9383eb530052b3efd738c424120c3507da21712277a576104f519c9",
+      "bytes": 13543
+    },
+    {
+      "path": "scripts\\play-optimized.ps1",
+      "sha256": "595fb001e5994636a0f05b2a40f81edb70ee2e06170c36497967d18fbae0bdfa",
+      "bytes": 11952
+    }
+  ],
+  "limitations": [
+    "Counts are cumulative through each process, including boot/setup, not only the measurement window.",
+    "FPS values are one-second DISPLAY buckets, not per-frame percentiles.",
+    "The CPU-per-present value divides separate wall-window CPU and DISPLAY-bucket measurements and is an estimate.",
+    "Render-thread identity is accepted only from a unique native FRAME_GAP tid equal to window_tid, otherwise it is unknown.",
+    "Only hidden native windows and selected stages were exercised. No foreground pixel or whole-game acceptance is claimed.",
+    "The TR wrapper does not record before/after profile hashes; private_profile_unchanged remains unknown for that game.",
+    "The four cap60 trials are insufficient to establish a stable FPS gain. The prepared path remains default off.",
+    "Microbenchmark speedups are not game FPS speedups.",
+    "No foreground visual/host-controller acceptance, new translated images/video files, or later TR/SO autonomous win was established by this work.",
+    "The three released executables and protected user saves were not replaced; only launcher environment sanitization changed."
+  ]
+}

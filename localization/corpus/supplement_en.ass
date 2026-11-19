@@ -1,0 +1,387 @@
+﻿[Script Info]
+Title: supplement_en
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Microsoft YaHei,60,&H00FFFFFF,&H00FFFFFF,&H00101010,&H80000000,0,0,0,0,100,100,0,0,1,3,1,2,160,160,80,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:06.750,0:00:08.820,Default,,0,0,0,,All right, then let's go for it.
+Dialogue: 0,0:00:09.210,0:00:10.350,Default,,0,0,0,,No, looking back,
+Dialogue: 0,0:00:10.360,0:00:11.470,Default,,0,0,0,,damn straight.
+Dialogue: 0,0:00:18.910,0:00:21.250,Default,,0,0,0,,Those things have come this far into the public sector.
+Dialogue: 0,0:00:21.260,0:00:24.050,Default,,0,0,0,,We're screwed, so we better get to the hospital fast.
+Dialogue: 0,0:00:24.890,0:00:29.640,Default,,0,0,0,,Maybe we should find the nearest tram station because trams have been so good for us already today.
+Dialogue: 0,0:00:29.650,0:00:30.800,Default,,0,0,0,,Forget it, franco.
+Dialogue: 0,0:00:30.920,0:00:32.970,Default,,0,0,0,,Their death traps down here.
+Dialogue: 0,0:00:33.740,0:00:37.930,Default,,0,0,0,,you knowI just realized I haven't heard any kind of announcement about this yet.
+Dialogue: 0,0:00:38.310,0:00:39.150,Default,,0,0,0,,What good would it do?
+Dialogue: 0,0:00:39.160,0:00:41.150,Default,,0,0,0,,This is the sprawl, not some frontier planet.
+Dialogue: 0,0:00:41.500,0:00:43.970,Default,,0,0,0,,It's not like most of the people here can defend themselves.
+Dialogue: 0,0:00:47.610,0:00:49.000,Default,,0,0,0,,That doesn't look good.
+Dialogue: 0,0:00:49.010,0:00:52.600,Default,,0,0,0,,It's like these things are heading straight for the densest population centers.
+Dialogue: 0,0:00:53.250,0:00:54.770,Default,,0,0,0,,Hello.
+Dialogue: 0,0:00:54.780,0:00:55.850,Default,,0,0,0,,Anybody in here?
+Dialogue: 0,0:00:55.860,0:01:00.210,Default,,0,0,0,,I don't think anyone made it out of here.
+Dialogue: 0,0:01:00.540,0:01:03.120,Default,,0,0,0,,Franco, come, look who's in there?
+Dialogue: 0,0:01:03.130,0:01:04.280,Default,,0,0,0,,Staff, patients,
+Dialogue: 0,0:01:04.290,0:01:05.480,Default,,0,0,0,,at least one doctor.
+Dialogue: 0,0:01:05.490,0:01:07.040,Default,,0,0,0,,I can't figure out what she's saying.
+Dialogue: 0,0:01:07.050,0:01:08.520,Default,,0,0,0,,She's pointing at something.
+Dialogue: 0,0:01:08.940,0:01:10.660,Default,,0,0,0,,Probably this, they set the lock,
+Dialogue: 0,0:01:10.670,0:01:11.940,Default,,0,0,0,,then ripped out the pad.
+Dialogue: 0,0:01:12.550,0:01:13.530,Default,,0,0,0,,Can you fix it?
+Dialogue: 0,0:01:13.540,0:01:15.490,Default,,0,0,0,,We should take them with us to the hospital.
+Dialogue: 0,0:01:16.110,0:01:17.980,Default,,0,0,0,,I can try, uhsarah.
+Dialogue: 0,0:01:18.210,0:01:19.560,Default,,0,0,0,,I think I know what she's pointing at.
+Dialogue: 0,0:01:20.610,0:01:22.050,Default,,0,0,0,,ohShit, open that door.
+Dialogue: 0,0:01:22.060,0:01:22.920,Default,,0,0,0,,I've got this.
+Dialogue: 0,0:01:32.980,0:01:33.550,Default,,0,0,0,,The last.
+Dialogue: 0,0:01:33.780,0:01:34.570,Default,,0,0,0,,How's it going?
+Dialogue: 0,0:01:34.580,0:01:35.610,Default,,0,0,0,,Perfect timing.
+Dialogue: 0,0:01:36.140,0:01:36.660,Default,,0,0,0,,Come on.
+Dialogue: 0,0:01:36.670,0:01:37.260,Default,,0,0,0,,It's clear.
+Dialogue: 0,0:01:37.270,0:01:40.700,Default,,0,0,0,,Is there anyone else in the clinic anywhere else people might be hiding?
+Dialogue: 0,0:01:41.090,0:01:41.520,Default,,0,0,0,,I doubt it.
+Dialogue: 0,0:01:41.530,0:01:44.440,Default,,0,0,0,,It was also sudden we brought everyone.
+Dialogue: 0,0:01:44.450,0:01:47.880,Default,,0,0,0,,We couldn't hear if anyone was left outside.
+Dialogue: 0,0:01:48.420,0:01:49.050,Default,,0,0,0,,All right.
+Dialogue: 0,0:01:49.060,0:01:50.330,Default,,0,0,0,,Don't even think about that right now.
+Dialogue: 0,0:01:50.340,0:01:51.730,Default,,0,0,0,,There was nothing you could do,
+Dialogue: 0,0:01:51.740,0:01:56.360,Default,,0,0,0,,but now we have to get you out of here where what if they're more those things?
+Dialogue: 0,0:01:56.770,0:01:58.590,Default,,0,0,0,,There are plenty more out on the streets,
+Dialogue: 0,0:01:58.600,0:02:00.190,Default,,0,0,0,,but we're heading for the sector hospital.
+Dialogue: 0,0:02:00.200,0:02:01.910,Default,,0,0,0,,They can get all of you patched up there.
+Dialogue: 0,0:02:02.230,0:02:04.340,Default,,0,0,0,,I'm not leaving if those things are still out there.
+Dialogue: 0,0:02:04.350,0:02:05.740,Default,,0,0,0,,it'sIt's not safe.
+Dialogue: 0,0:02:05.990,0:02:07.840,Default,,0,0,0,,We don't have to go through the streets.
+Dialogue: 0,0:02:07.850,0:02:10.090,Default,,0,0,0,,We have a meadow back up on the roof.
+Dialogue: 0,0:02:10.100,0:02:11.760,Default,,0,0,0,,How big big enough?
+Dialogue: 0,0:02:12.090,0:02:13.400,Default,,0,0,0,,If we all stand,
+Dialogue: 0,0:02:14.370,0:02:15.370,Default,,0,0,0,,then what are we waiting for it?
+Dialogue: 0,0:02:15.380,0:02:19.110,Default,,0,0,0,,Let's go.
+Dialogue: 0,0:02:19.120,0:02:21.870,Default,,0,0,0,,All right, clear, come on, hurry,
+Dialogue: 0,0:02:22.540,0:02:23.730,Default,,0,0,0,,go on, keep moving.
+Dialogue: 0,0:02:23.740,0:02:24.250,Default,,0,0,0,,Duck.
+Dialogue: 0,0:02:24.260,0:02:25.730,Default,,0,0,0,,You okay to drive this thing.
+Dialogue: 0,0:02:25.740,0:02:26.770,Default,,0,0,0,,I'll be fine.
+Dialogue: 0,0:02:27.370,0:02:28.720,Default,,0,0,0,,That's strange.
+Dialogue: 0,0:02:28.730,0:02:30.840,Default,,0,0,0,,Now what I wanted to hear, doc, what's wrong?
+Dialogue: 0,0:02:30.850,0:02:32.320,Default,,0,0,0,,The engines offline.
+Dialogue: 0,0:02:32.760,0:02:34.790,Default,,0,0,0,,Damn, it so much for those things,
+Dialogue: 0,0:02:34.800,0:02:35.830,Default,,0,0,0,,not being smart.
+Dialogue: 0,0:02:36.090,0:02:36.620,Default,,0,0,0,,What is it?
+Dialogue: 0,0:02:36.630,0:02:38.380,Default,,0,0,0,,Sabotage is what it is.
+Dialogue: 0,0:02:39.260,0:02:41.460,Default,,0,0,0,,andThey figured out where we are, franco.
+Dialogue: 0,0:02:42.060,0:02:44.080,Default,,0,0,0,,Everybody stay inside and don't panic.
+Dialogue: 0,0:02:44.090,0:02:48.750,Default,,0,0,0,,We'll get this thing in the air.
+Dialogue: 0,0:02:52.720,0:02:55.610,Default,,0,0,0,,Doc hit it, sarah.
+Dialogue: 0,0:02:57.330,0:02:59.270,Default,,0,0,0,,Come on, ahsarah,
+Dialogue: 0,0:03:03.300,0:03:04.820,Default,,0,0,0,,sarah, no,
+Dialogue: 0,0:03:04.830,0:03:07.840,Default,,0,0,0,,duck lift off, sarah.
+Dialogue: 0,0:03:08.080,0:03:09.290,Default,,0,0,0,,It's too late.
+Dialogue: 0,0:03:09.300,0:03:11.130,Default,,0,0,0,,We've got to go.
+Dialogue: 0,0:03:24.300,0:03:25.020,Default,,0,0,0,,What's that?
+Dialogue: 0,0:03:25.340,0:03:26.020,Default,,0,0,0,,Nothing.
+Dialogue: 0,0:03:26.400,0:03:27.350,Default,,0,0,0,,Just a reminder.
+Dialogue: 0,0:03:28.190,0:03:33.010,Default,,0,0,0,,ohWe made it.
+Dialogue: 0,0:03:33.540,0:03:34.510,Default,,0,0,0,,Thank god.
+Dialogue: 0,0:03:34.810,0:03:36.940,Default,,0,0,0,,Officer, come with me.
+Dialogue: 0,0:03:36.950,0:03:38.540,Default,,0,0,0,,We'll get you checked out.
+Dialogue: 0,0:03:39.470,0:03:40.480,Default,,0,0,0,,No, thanks, doctor.
+Dialogue: 0,0:03:40.490,0:03:41.340,Default,,0,0,0,,I'm fine.
+Dialogue: 0,0:03:59.990,0:04:00.730,Default,,0,0,0,,There you are at.
+Dialogue: 0,0:04:02.300,0:04:04.030,Default,,0,0,0,,Last feels like my whole life has been leading here.
+Dialogue: 0,0:04:04.040,0:04:07.090,Default,,0,0,0,,you KnowThe things i've had to sacrifice,
+Dialogue: 0,0:04:07.100,0:04:12.280,Default,,0,0,0,,the people have had to leave behind all for this moment.
+Dialogue: 0,0:04:13.270,0:04:14.510,Default,,0,0,0,,soLet's get you out of there.
+Dialogue: 0,0:04:32.700,0:04:34.470,Default,,0,0,0,,Hell happened while we were outside.
+Dialogue: 0,0:04:34.780,0:04:36.140,Default,,0,0,0,,I have no idea,
+Dialogue: 0,0:04:36.510,0:04:37.770,Default,,0,0,0,,but I do know this.
+Dialogue: 0,0:04:38.180,0:04:39.930,Default,,0,0,0,,I'm hanging onto this plasma cutter.
+Dialogue: 0,0:04:45.160,0:04:46.390,Default,,0,0,0,,Did you see where it came from?
+Dialogue: 0,0:04:46.400,0:04:47.270,Default,,0,0,0,,No idea.
+Dialogue: 0,0:04:47.280,0:04:49.750,Default,,0,0,0,,We just finished our shift and we're walking to the tram.
+Dialogue: 0,0:04:49.760,0:04:51.630,Default,,0,0,0,,It's like it came out of the wall, man.
+Dialogue: 0,0:04:51.770,0:04:52.440,Default,,0,0,0,,What was it?
+Dialogue: 0,0:04:52.450,0:04:55.280,Default,,0,0,0,,All they told us was it's an outbreak of some kind,
+Dialogue: 0,0:04:55.290,0:04:57.120,Default,,0,0,0,,which is a hell of an understatement.
+Dialogue: 0,0:04:57.130,0:04:59.120,Default,,0,0,0,,They probably don't want to panic people.
+Dialogue: 0,0:04:59.230,0:05:03.350,Default,,0,0,0,,Yeah, wellmaybe that wouldn't be so bad where it's gonna spread regardless.
+Dialogue: 0,0:05:05.430,0:05:09.920,Default,,0,0,0,,This is our sector stop hodgkins, this is anderson.
+Dialogue: 0,0:05:09.930,0:05:11.560,Default,,0,0,0,,I got franco with me too.
+Dialogue: 0,0:05:11.570,0:05:12.360,Default,,0,0,0,,What's a sit rap?
+Dialogue: 0,0:05:12.890,0:05:18.560,Default,,0,0,0,,Another resident gone crazy guys taking his wife and kids hostage were at resident block 61,
+Dialogue: 0,0:05:18.570,0:05:20.000,Default,,0,0,0,,apartment 825.
+Dialogue: 0,0:05:20.500,0:05:21.210,Default,,0,0,0,,Who is this guy?
+Dialogue: 0,0:05:21.220,0:05:22.170,Default,,0,0,0,,What's his belief?
+Dialogue: 0,0:05:22.450,0:05:23.800,Default,,0,0,0,,Armando creek,
+Dialogue: 0,0:05:23.810,0:05:29.320,Default,,0,0,0,,computer engineer like you franco says the government spying on his family's in on it.
+Dialogue: 0,0:05:29.330,0:05:32.520,Default,,0,0,0,,Same kind of paranoid we've seen in a few cases recently.
+Dialogue: 0,0:05:33.150,0:05:35.780,Default,,0,0,0,,How did you deal with those cases badly?
+Dialogue: 0,0:05:37.310,0:05:38.980,Default,,0,0,0,,Armando, come on.
+Dialogue: 0,0:05:38.990,0:05:40.300,Default,,0,0,0,,Now let's talk about this.
+Dialogue: 0,0:05:40.310,0:05:42.700,Default,,0,0,0,,You don't want to put your family hearts away.
+Dialogue: 0,0:05:42.710,0:05:43.060,Default,,0,0,0,,Do you?
+Dialogue: 0,0:05:43.070,0:05:45.220,Default,,0,0,0,,They get that themselves?
+Dialogue: 0,0:05:45.370,0:05:46.480,Default,,0,0,0,,Don't lie to me.
+Dialogue: 0,0:05:46.490,0:05:48.120,Default,,0,0,0,,You have to stop it,
+Dialogue: 0,0:05:48.130,0:05:49.280,Default,,0,0,0,,make it stop,
+Dialogue: 0,0:05:49.290,0:05:51.000,Default,,0,0,0,,or i'll kill you all.
+Dialogue: 0,0:05:51.010,0:05:51.880,Default,,0,0,0,,Come.
+Dialogue: 0,0:05:52.430,0:05:54.860,Default,,0,0,0,,Please make it up.
+Dialogue: 0,0:05:55.490,0:05:57.920,Default,,0,0,0,,What does he want to stop spying on him?
+Dialogue: 0,0:05:57.930,0:05:59.000,Default,,0,0,0,,Which were not,
+Dialogue: 0,0:05:59.010,0:06:01.960,Default,,0,0,0,,he doesn't want any kind of transport or escape, though,
+Dialogue: 0,0:06:01.970,0:06:04.120,Default,,0,0,0,,doesn't seem to care if he lives or not.
+Dialogue: 0,0:06:04.610,0:06:08.440,Default,,0,0,0,,soWhy not just storm the place for one his family's in there?
+Dialogue: 0,0:06:08.450,0:06:09.800,Default,,0,0,0,,And two, like I said,
+Dialogue: 0,0:06:09.810,0:06:11.240,Default,,0,0,0,,the guy's a real geek.
+Dialogue: 0,0:06:11.250,0:06:13.240,Default,,0,0,0,,He's hacked into local security,
+Dialogue: 0,0:06:13.250,0:06:14.520,Default,,0,0,0,,monitoring everything.
+Dialogue: 0,0:06:14.530,0:06:16.680,Default,,0,0,0,,We can't get close without him knowing about it.
+Dialogue: 0,0:06:17.680,0:06:20.400,Default,,0,0,0,,So you are always the brains of our outfit.
+Dialogue: 0,0:06:20.410,0:06:24.740,Default,,0,0,0,,You got any ideas actually yeah use someone else's brains.
+Dialogue: 0,0:06:25.000,0:06:25.640,Default,,0,0,0,,Franco,
+Dialogue: 0,0:06:26.390,0:06:28.100,Default,,0,0,0,,yeahI know, hack the hacker.
+Dialogue: 0,0:06:28.450,0:06:29.050,Default,,0,0,0,,Way ahead of you.
+Dialogue: 0,0:06:29.060,0:06:30.290,Default,,0,0,0,,Let's see what I can do.
+Dialogue: 0,0:06:37.230,0:06:40.910,Default,,0,0,0,,all rightHe's blind and I unlock the door too, move in,
+Dialogue: 0,0:06:40.920,0:06:45.730,Default,,0,0,0,,gogo.
+Dialogue: 0,0:06:46.210,0:06:50.230,Default,,0,0,0,,Breathe suspect is down, sir wife,
+Dialogue: 0,0:06:50.240,0:06:51.910,Default,,0,0,0,,injured children, unharmed,
+Dialogue: 0,0:06:51.920,0:06:53.350,Default,,0,0,0,,great diplomacy.
+Dialogue: 0,0:06:53.360,0:06:56.030,Default,,0,0,0,,There hodgkins, heywe tried talking him down.
+Dialogue: 0,0:06:56.040,0:06:58.590,Default,,0,0,0,,Remember, this was always the way it would end.
+Dialogue: 0,0:06:59.320,0:07:01.870,Default,,0,0,0,,We should get to higher ground, good idea.
+Dialogue: 0,0:07:01.880,0:07:04.290,Default,,0,0,0,,Let's grab an elevator.
+Dialogue: 0,0:07:10.240,0:07:10.800,Default,,0,0,0,,Got it.
+Dialogue: 0,0:07:11.580,0:07:12.100,Default,,0,0,0,,Good.
+Dialogue: 0,0:07:15.360,0:07:16.630,Default,,0,0,0,,This is worse than we thought.
+Dialogue: 0,0:07:17.020,0:07:19.450,Default,,0,0,0,,How can there be so many so quickly?
+Dialogue: 0,0:07:20.000,0:07:22.920,Default,,0,0,0,,Delilah, are you on the upper levels of 27 yet?
+Dialogue: 0,0:07:24.430,0:07:27.550,Default,,0,0,0,,yeahWe're on level 15, I think.
+Dialogue: 0,0:07:28.200,0:07:29.320,Default,,0,0,0,,Any side of the creatures.
+Dialogue: 0,0:07:29.980,0:07:30.640,Default,,0,0,0,,Not up here.
+Dialogue: 0,0:07:30.650,0:07:31.200,Default,,0,0,0,,No.
+Dialogue: 0,0:07:31.910,0:07:32.430,Default,,0,0,0,,Good.
+Dialogue: 0,0:07:32.740,0:07:35.930,Default,,0,0,0,,I want you to put a quarantine lock on 14 downwards.
+Dialogue: 0,0:07:35.940,0:07:37.210,Default,,0,0,0,,Are you insane?
+Dialogue: 0,0:07:37.220,0:07:38.810,Default,,0,0,0,,There are people down there.
+Dialogue: 0,0:07:39.200,0:07:40.990,Default,,0,0,0,,You want to trap them in with those monsters.
+Dialogue: 0,0:07:41.000,0:07:43.070,Default,,0,0,0,,Why not just sign their death warrants?
+Dialogue: 0,0:07:43.810,0:07:44.840,Default,,0,0,0,,I don't like it either,
+Dialogue: 0,0:07:44.850,0:07:46.520,Default,,0,0,0,,but the order comes from on high,
+Dialogue: 0,0:07:46.530,0:07:49.120,Default,,0,0,0,,were quarantine sectors all over the sprawl.
+Dialogue: 0,0:07:49.540,0:07:51.380,Default,,0,0,0,,No, i'm not gonna do this.
+Dialogue: 0,0:07:51.390,0:07:53.060,Default,,0,0,0,,I won't condemn all those people.
+Dialogue: 0,0:07:53.070,0:07:55.230,Default,,0,0,0,,You're not.
+Dialogue: 0,0:07:55.240,0:07:55.910,Default,,0,0,0,,Franco.
+Dialogue: 0,0:07:56.360,0:07:58.880,Default,,0,0,0,,Weaver said the order came from on high.
+Dialogue: 0,0:07:58.890,0:08:00.630,Default,,0,0,0,,It's their call their responsibility.
+Dialogue: 0,0:08:01.130,0:08:02.560,Default,,0,0,0,,Was that supposed to make me feel better?
+Dialogue: 0,0:08:03.020,0:08:04.480,Default,,0,0,0,,If this reaches the entire sprawl,
+Dialogue: 0,0:08:04.490,0:08:07.090,Default,,0,0,0,,we don't have nearly enough cops to protect everyone.
+Dialogue: 0,0:08:07.450,0:08:09.810,Default,,0,0,0,,you knowThat so we should just give up.
+Dialogue: 0,0:08:11.140,0:08:15.490,Default,,0,0,0,,Honestly, yesif it means we save 90% of the sprawl,
+Dialogue: 0,0:08:15.500,0:08:17.170,Default,,0,0,0,,then losing 10% is worth it.
+Dialogue: 0,0:08:17.180,0:08:19.070,Default,,0,0,0,,Jesus, you talk about it.
+Dialogue: 0,0:08:19.080,0:08:20.150,Default,,0,0,0,,Like this is a war game.
+Dialogue: 0,0:08:20.160,0:08:22.450,Default,,0,0,0,,And in a way, it is,
+Dialogue: 0,0:08:22.460,0:08:24.290,Default,,0,0,0,,we don't even know how they're spreading so fast.
+Dialogue: 0,0:08:24.300,0:08:27.580,Default,,0,0,0,,YeahWe have to contain them as soon as we can.
+Dialogue: 0,0:08:27.590,0:08:29.880,Default,,0,0,0,,all rightAll right,
+Dialogue: 0,0:08:30.110,0:08:40.690,Default,,0,0,0,,doing it, it's done.
+Dialogue: 0,0:08:41.630,0:08:43.350,Default,,0,0,0,,God help everyone down there.
+Dialogue: 0,0:08:43.950,0:08:45.010,Default,,0,0,0,,We should keep moving.
+Dialogue: 0,0:08:45.470,0:08:48.100,Default,,0,0,0,,According to reports, it's worse on the interim.
+Dialogue: 0,0:08:49.350,0:08:52.980,Default,,0,0,0,,so uhWe're going in the opposite direction, right?
+Dialogue: 0,0:08:52.990,0:08:57.420,Default,,0,0,0,,of courseYou thought I was going to suggest we head towards danger well with you.
+Dialogue: 0,0:08:57.430,0:08:59.920,Default,,0,0,0,,I can never tell very funny.
+Dialogue: 0,0:09:00.470,0:09:03.080,Default,,0,0,0,,Look, if we get to the outer room, who knows?
+Dialogue: 0,0:09:03.090,0:09:04.280,Default,,0,0,0,,By the time we get there,
+Dialogue: 0,0:09:04.290,0:09:06.080,Default,,0,0,0,,they might have ordered an evacuation.
+Dialogue: 0,0:09:06.530,0:09:08.130,Default,,0,0,0,,You really think things are that bad?
+Dialogue: 0,0:09:08.140,0:09:08.530,Default,,0,0,0,,Guess?
+Dialogue: 0,0:09:08.540,0:09:09.810,Default,,0,0,0,,We'll find out soon enough.
+Dialogue: 0,0:09:10.650,0:09:13.580,Default,,0,0,0,,We've hardly seen anyone for at least 15 minutes.
+Dialogue: 0,0:09:13.830,0:09:15.210,Default,,0,0,0,,Starting to freak me out,
+Dialogue: 0,0:09:15.220,0:09:16.760,Default,,0,0,0,,I know what you mean.
+Dialogue: 0,0:09:16.770,0:09:18.000,Default,,0,0,0,,It's a little worrying.
+Dialogue: 0,0:09:18.010,0:09:21.100,Default,,0,0,0,,You hear that here.
+Dialogue: 0,0:09:25.520,0:09:26.910,Default,,0,0,0,,What shit they're in?
+Dialogue: 0,0:09:26.920,0:09:27.610,Default,,0,0,0,,The bends.
+Dialogue: 0,0:09:28.750,0:09:30.630,Default,,0,0,0,,That guy on the tram said it came out of the walls.
+Dialogue: 0,0:09:30.640,0:09:31.530,Default,,0,0,0,,This is what he meant.
+Dialogue: 0,0:09:31.810,0:09:32.180,Default,,0,0,0,,Shit.
+Dialogue: 0,0:09:32.190,0:09:33.980,Default,,0,0,0,,thatThat means we can't cut them off,
+Dialogue: 0,0:09:34.510,0:09:36.990,Default,,0,0,0,,which means that quarantine lock is useless.
+Dialogue: 0,0:09:37.000,0:09:37.590,Default,,0,0,0,,Damn it.
+Dialogue: 0,0:09:40.060,0:09:42.290,Default,,0,0,0,,Something tells me we're not getting off the sprawl.
+Dialogue: 0,0:09:42.790,0:09:43.870,Default,,0,0,0,,Maybe we should add for the hospital,
+Dialogue: 0,0:09:43.880,0:09:45.150,Default,,0,0,0,,see if we can do any good there.
+Dialogue: 0,0:09:45.820,0:09:48.380,Default,,0,0,0,,Are you sure that's back toward the interim?
+Dialogue: 0,0:09:48.650,0:09:51.280,Default,,0,0,0,,It's also the first place they'll pick up evacuees.
+Dialogue: 0,0:09:51.900,0:09:54.890,Default,,0,0,0,,The lyle locator says your new air locked 25th.
+Dialogue: 0,0:09:54.900,0:09:55.730,Default,,0,0,0,,Is that correct?
+Dialogue: 0,0:09:56.280,0:09:56.790,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:09:56.800,0:09:58.190,Default,,0,0,0,,But we're heading for the main hospital.
+Dialogue: 0,0:09:58.200,0:10:02.030,Default,,0,0,0,,It's chaos out here before you do to do that to get out on the bubble.
+Dialogue: 0,0:10:02.150,0:10:04.860,Default,,0,0,0,,One of the life support power of people down in that sector,
+Dialogue: 0,0:10:04.870,0:10:06.620,Default,,0,0,0,,and you are the closest topics around god.
+Dialogue: 0,0:10:06.630,0:10:08.900,Default,,0,0,0,,We could do that,
+Dialogue: 0,0:10:08.910,0:10:11.060,Default,,0,0,0,,and then spacewalk the rest of the way to the hospital.
+Dialogue: 0,0:10:11.740,0:10:12.410,Default,,0,0,0,,Great.
+Dialogue: 0,0:10:12.780,0:10:14.480,Default,,0,0,0,,Hey, at least out there,
+Dialogue: 0,0:10:14.490,0:10:15.600,Default,,0,0,0,,we are away from the creatures.
+Dialogue: 0,0:10:15.610,0:10:17.500,Default,,0,0,0,,ohShit.
+Dialogue: 0,0:10:17.510,0:10:19.210,Default,,0,0,0,,You're right.
+Dialogue: 0,0:10:34.760,0:10:38.440,Default,,0,0,0,,Are you sure you know i've got your back whichever way you wanna go?
+Dialogue: 0,0:10:38.700,0:10:41.400,Default,,0,0,0,,I know, and i'd kill for a third choice,
+Dialogue: 0,0:10:41.410,0:10:42.680,Default,,0,0,0,,but this is it.
+Dialogue: 0,0:10:42.690,0:10:44.060,Default,,0,0,0,,So let's go.
+Dialogue: 0,0:10:47.560,0:10:50.550,Default,,0,0,0,,Crap, more bodies, no way,
+Dialogue: 0,0:10:51.770,0:10:53.650,Default,,0,0,0,,unconscious, not dead.
+Dialogue: 0,0:10:53.950,0:10:57.640,Default,,0,0,0,,Look at all that shit coming out of the vents smoke from the fires.
+Dialogue: 0,0:10:57.650,0:10:59.080,Default,,0,0,0,,Damn, it must be spreading.
+Dialogue: 0,0:10:59.920,0:11:00.300,Default,,0,0,0,,Come on.
+Dialogue: 0,0:11:00.310,0:11:01.460,Default,,0,0,0,,We'll find another way through.
+Dialogue: 0,0:11:01.930,0:11:02.770,Default,,0,0,0,,No, wait.
+Dialogue: 0,0:11:03.040,0:11:04.030,Default,,0,0,0,,This shouldn't happen.
+Dialogue: 0,0:11:04.040,0:11:06.350,Default,,0,0,0,,The 0 two scrubbers must be screwed like the lights.
+Dialogue: 0,0:11:06.690,0:11:07.920,Default,,0,0,0,,Let me see if I can fix it.
+Dialogue: 0,0:11:10.280,0:11:10.960,Default,,0,0,0,,Could do it quick.
+Dialogue: 0,0:11:10.970,0:11:13.840,Default,,0,0,0,,This whole corridor is going to be poison in a few minutes.
+Dialogue: 0,0:11:20.700,0:11:21.270,Default,,0,0,0,,It's working.
+Dialogue: 0,0:11:21.280,0:11:21.910,Default,,0,0,0,,You did it.
+Dialogue: 0,0:11:22.320,0:11:24.670,Default,,0,0,0,,What concerns me is where the smoke came from?
+Dialogue: 0,0:11:25.000,0:11:26.630,Default,,0,0,0,,Environment vents are localized,
+Dialogue: 0,0:11:26.640,0:11:28.190,Default,,0,0,0,,so the fire must be nearby.
+Dialogue: 0,0:11:28.200,0:11:30.750,Default,,0,0,0,,Then we'll just have to avoid anywhere really hot.
+Dialogue: 0,0:11:31.610,0:11:32.590,Default,,0,0,0,,And look on the bright side.
+Dialogue: 0,0:11:32.600,0:11:34.690,Default,,0,0,0,,We haven't seen any of those creatures for a while.
+Dialogue: 0,0:11:34.700,0:11:34.900,Default,,0,0,0,,Now.
+Dialogue: 0,0:11:34.910,0:11:35.950,Default,,0,0,0,,Maybe they don't like fire,
+Dialogue: 0,0:11:35.960,0:11:39.110,Default,,0,0,0,,maybe we should just set fire the whole sprawl.
+Dialogue: 0,0:11:44.260,0:11:46.450,Default,,0,0,0,,What was that nothing?
+Dialogue: 0,0:11:46.700,0:11:47.690,Default,,0,0,0,,Just a reminder,
+Dialogue: 0,0:11:48.800,0:11:52.270,Default,,0,0,0,,a reminder for what do you have an appointment you need to keep?
+Dialogue: 0,0:11:52.280,0:11:53.630,Default,,0,0,0,,Sarah, it's not.
+Dialogue: 0,0:11:54.390,0:11:57.700,Default,,0,0,0,,Wait, wowcrap this way down here.
+Dialogue: 0,0:11:57.710,0:11:58.540,Default,,0,0,0,,Where does it go?
+Dialogue: 0,0:11:58.550,0:12:00.980,Default,,0,0,0,,Who cares away from those bastards?
+Dialogue: 0,0:12:01.400,0:12:03.000,Default,,0,0,0,,Shit, his doors locked.
+Dialogue: 0,0:12:04.100,0:12:08.350,Default,,0,0,0,,That's too bad because we can't turn around now break the lock.
+Dialogue: 0,0:12:16.750,0:12:17.230,Default,,0,0,0,,How's it going?
+Dialogue: 0,0:12:17.240,0:12:17.830,Default,,0,0,0,,Franco?
+Dialogue: 0,0:12:17.840,0:12:18.630,Default,,0,0,0,,Talk to me.
+Dialogue: 0,0:12:21.140,0:12:21.690,Default,,0,0,0,,Franco.
+Dialogue: 0,0:12:22.210,0:12:22.820,Default,,0,0,0,,Sorry, sir.
+Dialogue: 0,0:12:22.830,0:12:25.120,Default,,0,0,0,,So sorry,
+Dialogue: 0,0:12:25.440,0:12:27.160,Default,,0,0,0,,franco, open the door.
+Dialogue: 0,0:12:27.170,0:12:29.550,Default,,0,0,0,,I can't take you with me.
+Dialogue: 0,0:12:29.560,0:12:30.830,Default,,0,0,0,,Please forgive me.
+Dialogue: 0,0:12:31.300,0:12:35.390,Default,,0,0,0,,And one day you'll understand in the next life.
+Dialogue: 0,0:13:12.110,0:13:16.240,Default,,0,0,0,,There you are at last feels like my whole life has been leading here.
+Dialogue: 0,0:13:16.250,0:13:19.260,Default,,0,0,0,,you KnowThe things i've had to sacrifice,
+Dialogue: 0,0:13:19.270,0:13:24.440,Default,,0,0,0,,the people have had to leave behind all for this moment.
+Dialogue: 0,0:13:25.400,0:13:26.640,Default,,0,0,0,,soLet's get you out of there.
+Dialogue: 0,0:13:44.420,0:13:48.120,Default,,0,0,0,,Are you sure you know i've got your back whichever way you wanna go?
+Dialogue: 0,0:13:48.370,0:13:51.040,Default,,0,0,0,,I know, and i'd kill for a third choice,
+Dialogue: 0,0:13:51.050,0:13:52.400,Default,,0,0,0,,but this is it.
+Dialogue: 0,0:13:52.410,0:13:54.190,Default,,0,0,0,,So let's go.
+Dialogue: 0,0:13:57.740,0:13:59.730,Default,,0,0,0,,I know, i'm gonna regret this.
+Dialogue: 0,0:13:59.740,0:14:02.250,Default,,0,0,0,,You wanna turn around, go through the sector.
+Dialogue: 0,0:14:02.260,0:14:03.450,Default,,0,0,0,,No,
+Dialogue: 0,0:14:04.010,0:14:05.920,Default,,0,0,0,,talk about a rock in a hard place.
+Dialogue: 0,0:14:05.930,0:14:08.740,Default,,0,0,0,,I won't let anything happen to you out there.
+Dialogue: 0,0:14:09.220,0:14:14.650,Default,,0,0,0,,I promise already we're going in,
+Dialogue: 0,0:14:14.940,0:14:17.680,Default,,0,0,0,,roger that standby for pressure transition,
+Dialogue: 0,0:14:20.140,0:14:21.260,Default,,0,0,0,,commence transition,
+Dialogue: 0,0:14:21.270,0:14:22.780,Default,,0,0,0,,preparing to open outer doors,
+Dialogue: 0,0:14:22.790,0:14:26.250,Default,,0,0,0,,stand by just breathe.
+Dialogue: 0,0:14:26.810,0:14:27.740,Default,,0,0,0,,It's going to be okay,
+Dialogue: 0,0:14:28.550,0:14:29.990,Default,,0,0,0,,opening out her door.
+Dialogue: 0,0:14:34.360,0:14:34.920,Default,,0,0,0,,Clear.
+Dialogue: 0,0:14:35.210,0:14:36.470,Default,,0,0,0,,Be careful out there.
+Dialogue: 0,0:14:38.550,0:14:38.670,Default,,0,0,0,,Always.
+Dialogue: 0,0:14:40.940,0:14:44.160,Default,,0,0,0,,uhI guess this power of peter isn't gonna fix itself.
+Dialogue: 0,0:14:44.170,0:14:53.740,Default,,0,0,0,,That's just there that's to do it.
+Dialogue: 0,0:14:54.000,0:15:00.720,Default,,0,0,0,,Let's get this thing closed up and oh you have got to be kidding me what she is fucking friends.
+Dialogue: 0,0:15:03.290,0:15:05.960,Default,,0,0,0,,Shit, stay right there.
+Dialogue: 0,0:15:05.970,0:15:07.520,Default,,0,0,0,,whatWhat's wrong?
+Dialogue: 0,0:15:07.530,0:15:09.320,Default,,0,0,0,,Check your o two, read out.
+Dialogue: 0,0:15:09.330,0:15:12.240,Default,,0,0,0,,Why is something shit?
+Dialogue: 0,0:15:12.410,0:15:14.480,Default,,0,0,0,,One of them want to snag you with a claw.
+Dialogue: 0,0:15:15.160,0:15:18.520,Default,,0,0,0,,Franco, ii don't think I have enough air to make it to an air lock,
+Dialogue: 0,0:15:18.530,0:15:22.580,Default,,0,0,0,,screw that and stand by duck teeth.
+Dialogue: 0,0:15:23.030,0:15:24.270,Default,,0,0,0,,That's not gonna be enough.
+Dialogue: 0,0:15:24.770,0:15:27.570,Default,,0,0,0,,yeahI know, damn it, but it's a start and i've got an idea.
+Dialogue: 0,0:15:29.080,0:15:30.820,Default,,0,0,0,,All right, that should hold for a while.
+Dialogue: 0,0:15:31.050,0:15:31.640,Default,,0,0,0,,I'll stay there.
+Dialogue: 0,0:15:31.650,0:15:34.360,Default,,0,0,0,,While I hook you up, i'm gonna reduce 02 flow.
+Dialogue: 0,0:15:34.620,0:15:36.130,Default,,0,0,0,,It's regulated already.
+Dialogue: 0,0:15:36.140,0:15:38.730,Default,,0,0,0,,It won't make any different bullshit,
+Dialogue: 0,0:15:38.740,0:15:39.810,Default,,0,0,0,,the harder you breathe,
+Dialogue: 0,0:15:39.820,0:15:41.330,Default,,0,0,0,,the faster the suit feed, 202.
+Dialogue: 0,0:15:41.340,0:15:43.010,Default,,0,0,0,,you know thatThat's what i'm gonna cap.
+Dialogue: 0,0:15:44.320,0:15:47.760,Default,,0,0,0,,Gotta tell you i'm not 100% sure it's gonna work baby.
+Dialogue: 0,0:15:47.770,0:15:50.280,Default,,0,0,0,,Any chance is better than what i've got right now.
+Dialogue: 0,0:15:50.290,0:15:51.160,Default,,0,0,0,,Go for it.
+Dialogue: 0,0:15:58.100,0:15:59.830,Default,,0,0,0,,Okay, done.
+Dialogue: 0,0:16:00.140,0:16:02.280,Default,,0,0,0,,I've limited it to 1/3 the normal rate.
+Dialogue: 0,0:16:02.290,0:16:04.100,Default,,0,0,0,,So you have to take it easy.
+Dialogue: 0,0:16:04.110,0:16:04.360,Default,,0,0,0,,Sure.
+Dialogue: 0,0:16:06.020,0:16:08.900,Default,,0,0,0,,Now let's get inside with the next damn air lock.
+Dialogue: 0,0:16:09.250,0:16:11.420,Default,,0,0,0,,Just keep moving and keep looking there.
+Dialogue: 0,0:16:13.340,0:16:14.900,Default,,0,0,0,,About 200 meters,
+Dialogue: 0,0:16:14.910,0:16:16.100,Default,,0,0,0,,you can make it.
+Dialogue: 0,0:16:16.110,0:16:22.410,Default,,0,0,0,,I'll try fuck.
+Dialogue: 0,0:16:22.870,0:16:24.700,Default,,0,0,0,,Come on weaver.
+Dialogue: 0,0:16:24.710,0:16:25.380,Default,,0,0,0,,This is franco.
+Dialogue: 0,0:16:25.390,0:16:27.340,Default,,0,0,0,,We need someone to open air lock, 87,
+Dialogue: 0,0:16:27.350,0:16:28.900,Default,,0,0,0,,the paths not responding.
+Dialogue: 0,0:16:29.000,0:16:31.590,Default,,0,0,0,,87, what the hell are you doing on that side?
+Dialogue: 0,0:16:31.600,0:16:34.630,Default,,0,0,0,,All interim air locks are shut down because of the outbreak.
+Dialogue: 0,0:16:34.640,0:16:37.230,Default,,0,0,0,,Those things can survive outside the bubble.
+Dialogue: 0,0:16:37.610,0:16:40.360,Default,,0,0,0,,We know, and one of them cut through sarah's air supply.
+Dialogue: 0,0:16:40.370,0:16:42.200,Default,,0,0,0,,She'll never make it back to the outer rim,
+Dialogue: 0,0:16:42.500,0:16:44.440,Default,,0,0,0,,sorry to lie, but you'll have to try,
+Dialogue: 0,0:16:44.450,0:16:47.710,Default,,0,0,0,,we are not authorized to reopen those locks.
+Dialogue: 0,0:16:54.960,0:16:55.560,Default,,0,0,0,,Got it.
+Dialogue: 0,0:16:55.900,0:16:56.620,Default,,0,0,0,,Hanging their baby.
+Dialogue: 0,0:16:56.630,0:16:58.300,Default,,0,0,0,,I've got you.
+Dialogue: 0,0:16:58.650,0:17:01.940,Default,,0,0,0,,Sarah, wake up, sarah, please.
+Dialogue: 0,0:17:03.550,0:17:06.840,Default,,0,0,0,,Sarah, breathe,
+Dialogue: 0,0:17:08.840,0:17:09.520,Default,,0,0,0,,ohshut up.
+Dialogue: 0,0:17:19.750,0:17:21.420,Default,,0,0,0,,Did you just open 87?
+Dialogue: 0,0:17:21.430,0:17:22.350,Default,,0,0,0,,It's showing amber.
+Dialogue: 0,0:17:22.360,0:17:23.280,Default,,0,0,0,,She's dead weaver.
+Dialogue: 0,0:17:23.290,0:17:23.590,Default,,0,0,0,,All.
+Dialogue: 0,0:17:24.160,0:17:26.980,Default,,0,0,0,,You had to do was open the lock.
+Dialogue: 0,0:17:27.460,0:17:31.850,Default,,0,0,0,,I'm sorry, franco, but we're looking at the bigger picture here at a critical situation.
+Dialogue: 0,0:17:31.860,0:17:34.810,Default,,0,0,0,,Now I needed to get back in the public sector asap.
+Dialogue: 0,0:17:34.820,0:17:37.890,Default,,0,0,0,,We got fires raging and extinguisher systems are down.
+Dialogue: 0,0:17:37.900,0:17:38.010,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:17:38.150,0:17:39.150,Default,,0,0,0,,Yeah.
+Dialogue: 0,0:17:39.380,0:17:40.660,Default,,0,0,0,,I don't think so.
+Dialogue: 0,0:17:41.360,0:17:42.630,Default,,0,0,0,,Delial, that's an order.
+Dialogue: 0,0:17:42.640,0:17:43.790,Default,,0,0,0,,Don't go soft on me.
+Dialogue: 0,0:17:43.800,0:17:47.280,Default,,0,0,0,,I need you to focus focus weaver.
+Dialogue: 0,0:17:47.290,0:17:49.240,Default,,0,0,0,,You should focus on what i'm gonna do to you.
+Dialogue: 0,0:17:50.360,0:17:52.380,Default,,0,0,0,,You're a dead man.
+Dialogue: 0,0:17:52.390,0:17:53.780,Default,,0,0,0,,You hear me weaver,
+Dialogue: 0,0:17:54.330,0:17:55.490,Default,,0,0,0,,a dead man.
+Dialogue: 0,0:17:56.380,0:17:59.810,Default,,0,0,0,,Over and out.
+Dialogue: 0,0:18:00.940,0:18:02.270,Default,,0,0,0,,I have to leave.
+Dialogue: 0,0:18:02.650,0:18:03.970,Default,,0,0,0,,They need me at the hospital.
+Dialogue: 0,0:18:05.900,0:18:07.250,Default,,0,0,0,,They'll pay for this baby.
+Dialogue: 0,0:18:07.740,0:18:11.030,Default,,0,0,0,,I promise you they'll pay.
+Dialogue: 0,0:18:47.810,0:18:51.920,Default,,0,0,0,,There you are at last feels like my whole life has been leading here,
+Dialogue: 0,0:18:51.930,0:18:55.340,Default,,0,0,0,,you knowthe things i've had to sacrifice,
+Dialogue: 0,0:18:56.170,0:18:59.970,Default,,0,0,0,,the people have had to leave behind all for this moment.
+Dialogue: 0,0:19:01.040,0:19:02.430,Default,,0,0,0,,So let's get you out of there.

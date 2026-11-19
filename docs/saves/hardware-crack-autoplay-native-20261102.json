@@ -1,0 +1,254 @@
+{
+  "kind": "native Hardware Crack clear, repeat and cold-boot checkpoint verification",
+  "date": "2026-11-02",
+  "level": "hack_1_5.crack",
+  "level_sha256": "75991ab1e9c456e6e2281c3ab3f56af61d3f8873f84242ecdb8dadcf5d52aeaf",
+  "real_native_clear_verified": true,
+  "verification_basis": [
+    "Seven reflectors placed/rotated solely through internal PAD_FILE at 1x; cursor and current angle observed after each action.",
+    "Native PROFILE.DAT write followed completion, owner-bound watcher archived a stable save with both checksums valid.",
+    "Original native flow loaded softwarehack/hack_1_4.hack; no guest writes, fake win flags or movie substitution.",
+    "Independent full-plan replay from the unchanged third-win checkpoint produced the same progression.",
+    "Replayed checkpoint restored into a fresh profile and cold-booted directly into hack_1_4.hack; restored profile SHA unchanged."
+  ],
+  "archives": [
+    {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\hc-fourth-autoplay-20261102-autosave-20261102-144354-017476.zip",
+      "zip_sha256": "9afce9ffd819fa0ca23432c24fb60e47553e28833b3e7a1d2599ffddc666cd17",
+      "profile_sha256": "d927bd5524e19a07fa9dff19c14587da3a69ad00991cc0ecb8c776c108e6b4f8",
+      "profile_bytes": 2048,
+      "version": 19,
+      "payload_bytes": 500,
+      "both_native_checksums_valid": true,
+      "native_progress_words_40_44_492": [
+        "8C1F8B44",
+        "92B38A50",
+        "8C1F8B44"
+      ]
+    },
+    {
+      "checkpoint": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\save-checkpoints\\hc-fourth-replay-20261102-autosave-20261102-145302-037854.zip",
+      "zip_sha256": "4bcd5b732e5f4aa6901f4ec896532cb06123fab50a8a333c77e7d85d99c3aa74",
+      "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "profile_bytes": 2048,
+      "version": 19,
+      "payload_bytes": 500,
+      "both_native_checksums_valid": true,
+      "native_progress_words_40_44_492": [
+        "8C1F8B44",
+        "92B38A50",
+        "8C1F8B44"
+      ]
+    }
+  ],
+  "replay": {
+    "report": "artifacts/hc-fourth-complete-replay-20261102/report.json",
+    "elapsed_input_plan_seconds": 26.605,
+    "inputs": 29,
+    "memory_reads": 46,
+    "reflectors": [
+      {
+        "part": "0x15F17900",
+        "type": 2,
+        "y": 7,
+        "x": 4,
+        "degrees": 45.00000125223908
+      },
+      {
+        "part": "0x15F19040",
+        "type": 2,
+        "y": 4,
+        "x": 2,
+        "degrees": 135.00000034162267
+      },
+      {
+        "part": "0x15F20F40",
+        "type": 2,
+        "y": 1,
+        "x": 2,
+        "degrees": 45.00000125223908
+      },
+      {
+        "part": "0x15F225C0",
+        "type": 2,
+        "y": 1,
+        "x": 4,
+        "degrees": 45.00000125223908
+      },
+      {
+        "part": "0x15F246A0",
+        "type": 2,
+        "y": 1,
+        "x": 7,
+        "degrees": 135.00000034162267
+      },
+      {
+        "part": "0x15F25DE0",
+        "type": 2,
+        "y": 2,
+        "x": 7,
+        "degrees": 135.00000034162267
+      },
+      {
+        "part": "0x15F27520",
+        "type": 2,
+        "y": 2,
+        "x": 8,
+        "degrees": 45.00000125223908
+      }
+    ],
+    "source_plan": "scripts/fixtures/hc-hack-1-5-reflector-plan.json",
+    "source_plan_sha256": "ca72caba639ecdbf46f616fead10ff855a31d30f8fbd18e4e2bfed48755e853c",
+    "watcher": "artifacts/hc-fourth-replay-saves-20261102.jsonl"
+  },
+  "cold_boot": {
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-movie-overlay-owned-profile-20261102\\DSIgnitionProbe.exe",
+      "executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "pdb_sha256": "ca652922ddbb3a1d1c892d95d9d268bc0e385b113eec5077d28a2a565eef8aaa",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_DYNAMIC_KERNEL_HOOK": "False",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PRECISE_GUEST_SLEEP": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_RSX_VERTEX_SIMD": "False",
+        "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+        "PORT_SPURS_JOB_ENV_CACHE": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "False",
+        "PORT_SPU_WIDE_REPAIR": "False",
+        "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "D3D12_MASK_INPUTS_CONTROL": null,
+        "D3D12_VERTEX_SIMD": "0",
+        "D3D12_VERTEX_SIMD_CONTROL": null,
+        "D3D12_FP_ENV_CACHE": "1",
+        "D3D12_FP_ENV_CACHE_CONTROL": null,
+        "D3D12_PACE_STATS": "1",
+        "DSIGN_MEM_TRIGGER": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-fourth-resume2-20261102.trigger",
+        "DSIGN_GEOMETRY_EXTRA": null,
+        "DSIGN_GEOMETRY_LEAF": "180",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": null,
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": null,
+        "SPU_INTERP_DECODE_CACHE": null,
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null,
+        "D3D12_DBG": "0",
+        "D3D12_IQ": null,
+        "DSIGN_MOVIE_CUE_FILE": null,
+        "DSIGN_MOVIE_CUE_ALLOW_DRAFT": null,
+        "DSIGN_MOVIE_CUE_ALLOW_SYNTHETIC": null
+      },
+      "launcher": 37416,
+      "pid": 55992,
+      "stamp": "20261102-145441-853",
+      "profile": "hc-fourth-resume2-20261102",
+      "stage": "New native HC win checkpoint cold booted to hack_1_4.hack at 1x; own probe stopped",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-145441-853.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-145441-853.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-145441-853.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-145441-853",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-145441-853.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-145441-853.txt",
+      "max_fps": 30,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "observed_gameplay_asset": "hack_1_4.hack",
+      "direct_gameplay_resume": true,
+      "boot_speed": 4,
+      "speed_reset_to_one": true,
+      "elapsed_seconds": 20.15
+    },
+    "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+    "seconds_to_direct_gameplay": 20.15,
+    "post_target_speed": 1,
+    "owned_probe_stopped": true
+  },
+  "performance": {
+    "classification": "provisional hidden native final-backbuffer scene; foreground acceptance pending",
+    "scene": "hack_1_5 with six placed reflectors, before final connection",
+    "evidence": "artifacts/hc-fourth-six-mirrors-20261102.json",
+    "sample_count": 30,
+    "cpu_window_seconds": 30.194248,
+    "mean_fps": 30.0,
+    "median_fps": 30.0,
+    "min_fps": 30.0,
+    "max_fps": 30.0,
+    "average_cpu_cores": 2.5854,
+    "guest_speed": 1,
+    "cap": 30,
+    "new_renderer_optimization_claimed": false
+  },
+  "format_inspection": {
+    "evidence": "artifacts/hardware-crack-v7-inventory-20261102.json",
+    "supported_v7_levels": 27,
+    "unsupported_preserved": [
+      {
+        "file": "D:\\DS2HLE\\host\\rpcs3-latest\\dev_hdd0\\game\\NPUB30269\\USRDIR\\hardwarecrack\\scratchpad1.crack",
+        "version": 4
+      },
+      {
+        "file": "D:\\DS2HLE\\host\\rpcs3-latest\\dev_hdd0\\game\\NPUB30269\\USRDIR\\hardwarecrack\\scratchpad2.crack",
+        "version": 4
+      },
+      {
+        "file": "D:\\DS2HLE\\host\\rpcs3-latest\\dev_hdd0\\game\\NPUB30269\\USRDIR\\hardwarecrack\\scratchpad3.crack",
+        "version": 4
+      }
+    ],
+    "header_bytes": 44,
+    "part_stride": 52,
+    "active_hack_1_5_parts": 31,
+    "ignored_hack_1_5_trailing_bytes": 1040,
+    "initial_native_occupied_coordinates_match_all_31_authored_coordinates": true,
+    "factory_pc": "0x82BDC",
+    "type2_class": "TwoSidedMirror",
+    "type10_class": "AutoReflector",
+    "authored_angle_offset": "0x24",
+    "current_angle_offset": "0x30",
+    "guest_cursor_offsets": [
+      "HC+0x450",
+      "HC+0x452"
+    ],
+    "static_inspection_is_not_a_reimplemented_simulation": true
+  },
+  "checks": {
+    "powershell_parse_errors": 0,
+    "wrong_level_sha_rejected_before_trial_creation": true,
+    "native_save_checksum_checks": 2,
+    "original_xlsx_sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+    "original_xlsx_bytes": 375873,
+    "protected_profiles": {
+      "optimized-play": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "optimized-video-preview": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0"
+    }
+  },
+  "limitations": [
+    "Manual foreground rendering and long-session stability remain pending; user unavailable.",
+    "Short 30 FPS window does not prove all boards or all branches are stable.",
+    "No new machine translation edits or new renderer performance patch in this change.",
+    "Initial Story-only cold-boot helper kept sending menu input after a direct gameplay resume; new explicit switch handles this case and was validated on a fresh restore.",
+    "Initial reflector observer read the authored angle instead of current angle; this trial failed closed, raw evidence was preserved, and the corrected current-angle complete replay passed."
+  ],
+  "goal_status": "active; independent progress made, no global blocker"
+}

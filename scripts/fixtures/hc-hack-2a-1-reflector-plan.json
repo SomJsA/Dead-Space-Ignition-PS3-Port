@@ -1,0 +1,76 @@
+{
+  "level": "hack_2a_1.crack",
+  "width": 12,
+  "height": 10,
+  "source_sha256": "50345f0610bc5cf3a86814a619fa97f2cc8422e02251540adf820c177d51812d",
+  "reflectors": [
+    {
+      "x": 2,
+      "y": 8,
+      "degrees": 135,
+      "type": 2
+    },
+    {
+      "x": 2,
+      "y": 5,
+      "degrees": 45,
+      "type": 2
+    },
+    {
+      "x": 4,
+      "y": 5,
+      "degrees": 0,
+      "type": 7
+    },
+    {
+      "x": 4,
+      "y": 2,
+      "degrees": 45,
+      "type": 2
+    },
+    {
+      "x": 7,
+      "y": 2,
+      "type": 2,
+      "degrees": 45
+    },
+    {
+      "x": 7,
+      "y": 1,
+      "type": 2,
+      "degrees": 45
+    },
+    {
+      "x": 8,
+      "y": 8,
+      "degrees": 0,
+      "type": 7
+    },
+    {
+      "x": 8,
+      "y": 6,
+      "degrees": 135,
+      "type": 2
+    },
+    {
+      "x": 6,
+      "y": 6,
+      "degrees": 135,
+      "type": 2
+    },
+    {
+      "x": 6,
+      "y": 0,
+      "degrees": 135,
+      "type": 2
+    },
+    {
+      "x": 6,
+      "y": 5,
+      "degrees": 0,
+      "type": 7
+    }
+  ],
+  "scope": "Native ray trace showed the top entry exited upward. Feed the five-mirror path from row1 instead, preserve three projectors and mix last.",
+  "verification": "Native internal PAD replay on V5: comic2a_2 and changed checksummed native save. Place yellow mixer6,5 last. This proves this selected puzzle, not the whole route."
+}

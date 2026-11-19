@@ -1,0 +1,47 @@
+{
+  "kind": "RPCS3 shader-cache reference research; independent D3D12 adapter planning",
+  "official_sources": [
+    {
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/RSX/rsx_cache.h",
+      "finding": "Raw hash-named .vp/.fp programs and per-backend/version pipeline data; boot load and compile stages with progress."
+    },
+    {
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/RSX/VK/VKProgramBuffer.h",
+      "finding": "RSX vertex/fragment decompile+compile and Vulkan pipeline traits; not our D3D12 binary format."
+    },
+    {
+      "url": "https://github.com/RPCS3/rpcs3/blob/master/rpcs3/Emu/RSX/VK/VKGSRender.cpp",
+      "finding": "Native shader loading dialog at renderer startup and interpreter fallback for unknown shaders."
+    }
+  ],
+  "local_rpcS3_raw_cache": "No shaders_cache/raw or .vp/.fp records found in searched project artifacts/tools; VM-stage folders are copied game resources, not evidence of a populated RPCS3 host shader cache.",
+  "local_game_libraries": [
+    {
+      "path": "artifacts\\vm-rpcs3-stage\\dev_hdd0\\game\\NPUB30269\\USRDIR\\shadercache\\shader_ps_5.xml",
+      "bytes": 2839,
+      "sha256": "ee1f06d8329b2a7db366f29b1a531808cce050374081413b19d1f93bfcb2c0c6"
+    },
+    {
+      "path": "artifacts\\vm-rpcs3-stage\\dev_hdd0\\game\\NPUB30269\\USRDIR\\shadercache\\shader_ps_86.rtsc",
+      "bytes": 1015152,
+      "sha256": "cbe13a5947d93c5a2f3fd9f4ce0c0b0c79e17ff21e8c880d32d093a67ee03ccf"
+    },
+    {
+      "path": "artifacts\\vm-rpcs3-stage\\dev_hdd0\\game\\NPUB30269\\USRDIR\\shadercache\\shader_ps_87.rtsc",
+      "bytes": 426576,
+      "sha256": "d1b54d2183d47f04afa1a71ec7416f4605c0ffcaaa036fa02fe7592f1396ebbd"
+    },
+    {
+      "path": "artifacts\\vm-rpcs3-stage\\dev_hdd0\\game\\NPUB30269\\USRDIR\\shadercache\\shader_vs_49.rtsc",
+      "bytes": 74096,
+      "sha256": "d7707e40c72c04d542d69168217750a518ed11a54c9431218e759926be5efad7"
+    }
+  ],
+  "next": [
+    "Investigate .rtsc container and locate raw RSX programs against native capture bytes. Filename numbers are not proven entry counts.",
+    "If a populated RPCS3 raw cache is available, decode RSX programs/required metadata and translate through our HLSL backend.",
+    "Reconstruct matching D3D12 pipeline variants from verified state; never load Vulkan/OpenGL binaries as D3D12 PSOs.",
+    "Validate imported shader outputs and complete state against native game frames before shipping."
+  ],
+  "implemented_now": "Independent startup preload of our own exact HLSL and PSO recipes, not an RPCS3 cache importer or copied RPCS3 source."
+}

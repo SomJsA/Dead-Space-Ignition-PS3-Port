@@ -1,0 +1,37 @@
+{
+  "kind": "Native launcher final verification",
+  "date": "2026-11-04",
+  "release": "optimized-play-release-audio-fixed-4k-v2-20261104",
+  "executable_sha256": "b129ccadea218ebaac1a56fc0b6dcf9219c9e30d7fb08e5dd9a9c9562422246c",
+  "settings_cases": {
+    "path": "artifacts/launcher-final-settings-cases-20261104.json",
+    "sha256": "f580677f09a9f586b40af3b94f98b720c9927ce509c32cc91abea0f5d74db791"
+  },
+  "visible_startup": {
+    "path": "artifacts/launcher-final-visible-validation-20261104.json",
+    "sha256": "d6ce231cf48884d896a928a5f925ad7ad85f881fb2e0417316b426bd00209535"
+  },
+  "preservation": {
+    "path": "artifacts/launcher-final-preservation-20261104.json",
+    "sha256": "e6a83e3e8b2aaea682a25a8d221a78e885135d434cdba4cb7288eee45e35c875"
+  },
+  "negative_release_gate": {
+    "path": "artifacts/kernel-release-negative-20261104/report.json",
+    "sha256": "a2283db22f2604b218c437d1a0231bcf92947d05dc3f5f247ac5c5f38250f626"
+  },
+  "ui_preview": "artifacts/launcher-qa-v4-20261104/launcher-0.jpg",
+  "source_commit": "e7a84da",
+  "verified": [
+    "Actual C# settings roundtrip and duplicate rejection",
+    "Six resolution/window configurations with selected mode2 and clean audio environment",
+    "Windows PowerShell5 to7 actual visible 4K Trace Route native startup in 41.27 seconds",
+    "Owner-bound final save preserved; own game and save watcher joined",
+    "Twelve complete release EXE/PDB pairs retain manifest identity; original checkpoint CRC passes",
+    "Two native full-state AVX2 kernel oracles and four audio comparisons accepted by release gate"
+  ],
+  "limitations": [
+    "C# Start button itself was not clicked; its exact PowerShell5 backend launch path was exercised.",
+    "Visible startup post-boot scene was not visually reviewed; formal gameplay performance uses separately scene-verified hidden native frames.",
+    "Experimental relative mouse-stick feel and final listening acceptance remain for the user."
+  ]
+}

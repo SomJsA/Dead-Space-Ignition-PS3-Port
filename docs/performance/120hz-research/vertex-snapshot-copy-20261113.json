@@ -1,0 +1,35 @@
+{
+  "state": "native_checked_copy_and_actual_be16_be32_index_loop_passed",
+  "result": {
+    "valid_copies": 4096,
+    "negative_checks": 10,
+    "readonly_and_unaligned": true,
+    "guard_preserved": true,
+    "reserved_stays_uncommitted": true,
+    "vectored_faults": 0,
+    "actual_index_loop_cases": 512,
+    "wide_index_rejections": 3,
+    "index16_and_32_checked": true,
+    "performance_validated": false
+  },
+  "verified_unit_files": 13,
+  "sha256": {
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\actual-index-loop.inc": "d94b07f68d5c98f439c57507f86443e2d5ae46d213c92b28a6056da5778ba9c5",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\build.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\compile-command.json": "0f94fbdb20b22abb3b3dd763192699f4ab2f801e8c7731a2fa172360b12d68ef",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\index-loop-source.json": "ef8f312fc8f15945b806d9681a669b4475fcbe78b8fe432993caae104bfc349d",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\rsx_vertex_snapshot_copy.c": "56ae5b26f8f70b66979b6d38b72fc292c352d621d3cea22d32ba7e8cf7708e1b",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\rsx_vertex_snapshot_copy.h": "9a38b431477414a6ccf372b92cb336fa79b8fd904a65565c41cd8f1c90dd05e2",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\rsx_vertex_snapshot_copy.obj": "d5585dd73214c8cb6ac64703163852c6ceed069976c535867f00d2905f8d7b0b",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\snapshot-copy-test.exe": "bce710b368120913260b331a2a174002b2b300f1796b5749aad1293e549a713d",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\snapshot-copy-test.pdb": "e563c5e7ee32806afff86509bf20beff19095def9b4d52aec135581cb15a7871",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\stderr.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\stdout.log": "f459c836ac493c58afec0ee7aa68a33ea2f9d95b50d9d3c444789ced479c9852",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\test-vertex-snapshot-copy.c": "b698f136cbfb6b3d7adde4c555b83a4fad76352f4ba90084cf0052b8e529825f",
+    "artifacts\\performance-research\\vertex-snapshot-copy-20261113-02\\oracle\\test-vertex-snapshot-copy.obj": "b1ae173575c1ac596635a6e76302dcd417848a0863231d1f6ff8a9e419c03be9"
+  },
+  "producer_sha256": "47273aba4d6455a736f943b65d113353e1a585d8d2e87286f558b57ee14d367d",
+  "game_executable_sha256": "40f217f4a4bd2817daf68fe1f85f3e69a48ab9fa213e42bdde6f37974a051e57",
+  "scope": "Exact actual renderer in-place BE16/BE32 decode loop, compared with independent forward decode; not a concurrent VM ownership test",
+  "performance_validated": false
+}

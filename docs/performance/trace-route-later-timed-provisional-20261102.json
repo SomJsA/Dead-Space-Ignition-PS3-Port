@@ -1,0 +1,377 @@
+{
+  "kind": "later native Trace Route phase-validated timed profiling and decoder-cache ABA experiment",
+  "date": "2026-11-02",
+  "level": "hack_1_4.hack",
+  "cohorts": {
+    "off_a": {
+      "cohort_report": "artifacts\\tr-hack14-timed3-cohort-20261102\\report.json",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-hack14-timed3-cohort-20261102-playing.json",
+      "profile": "tr-hack14-timed3-20261102",
+      "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "source_executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "decode_cache": null,
+      "native_course_before": 166.67476,
+      "native_course_after": 275.673,
+      "native_phase_before": 0,
+      "native_phase_after": 0,
+      "native_pause_and_resume_verified": true,
+      "item_sequence": "None",
+      "fps_samples": 20,
+      "fps_mean": 29.95,
+      "fps_min": 29.0,
+      "fps_max": 30.0,
+      "average_cpu_cores": 1.8217,
+      "top_thread_average_cores": 0.8556,
+      "timelines": [
+        {
+          "report": "artifacts/tr-hack14-timed3-cohort-20261102-thread-41156.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1936
+        },
+        {
+          "report": "artifacts/tr-hack14-timed3-cohort-20261102-thread-4860.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1936
+        },
+        {
+          "report": "artifacts/tr-hack14-timed3-cohort-20261102-thread-93504.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1937
+        }
+      ],
+      "fps_mean_definition": "Arithmetic mean of DISPLAY bucket rates; native bucket durations can stretch during a stall.",
+      "measurement_sha256": "563e4a110031d4aab434e1d92a6cddb2f889a65acba80a55e01561fa0d1305ff",
+      "begin_image_sha256": "86f62b16fc4b24756992d41f376375bacb2316d7c8c35854fffcba8e6718c04b",
+      "end_image_sha256": "5b7e6bb41f0cbb7de46086956611055b27f02b3fa98b3ad7a9c04b9f7a108e45",
+      "aligned_timeline": "artifacts/tr-hack14-timed3-alignment-20261102.json",
+      "aligned_timeline_sha256": "3d78112ba62058bd2f447752e5ea803d70b98ef4de12f7bc18f313fc9842283d",
+      "independent_cpu_counter_clock_alignment_checks": [
+        {
+          "tid": 41156,
+          "timeline_weighted_average_cores": 0.8561341400141126,
+          "independent_ProcessThread_average_cores": 0.8556,
+          "absolute_difference_cores": 0.0005341400141125607
+        },
+        {
+          "tid": 4860,
+          "timeline_weighted_average_cores": 0.3172628597212473,
+          "independent_ProcessThread_average_cores": 0.3201,
+          "absolute_difference_cores": 0.0028371402787527034
+        },
+        {
+          "tid": 93504,
+          "timeline_weighted_average_cores": 0.2607781154024609,
+          "independent_ProcessThread_average_cores": 0.262,
+          "absolute_difference_cores": 0.0012218845975391357
+        }
+      ]
+    },
+    "firewall_boost": {
+      "cohort_report": "artifacts\\tr-hack14-timed4-cohort-20261102\\report.json",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-hack14-timed4-cohort-20261102-playing.json",
+      "profile": "tr-hack14-timed4-20261102",
+      "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "source_executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "decode_cache": null,
+      "native_course_before": 164.65115,
+      "native_course_after": 289.2477,
+      "native_phase_before": 0,
+      "native_phase_after": 0,
+      "native_pause_and_resume_verified": true,
+      "item_sequence": "FirewallThenBoost",
+      "fps_samples": 20,
+      "fps_mean": 29.976499999999998,
+      "fps_min": 29.53,
+      "fps_max": 30.0,
+      "average_cpu_cores": 1.9204,
+      "top_thread_average_cores": 0.8697,
+      "timelines": [
+        {
+          "report": "artifacts/tr-hack14-timed4-cohort-20261102-thread-61144.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1940
+        },
+        {
+          "report": "artifacts/tr-hack14-timed4-cohort-20261102-thread-38216.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1941
+        },
+        {
+          "report": "artifacts/tr-hack14-timed4-cohort-20261102-thread-43896.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1940
+        }
+      ],
+      "fps_mean_definition": "Arithmetic mean of DISPLAY bucket rates; native bucket durations can stretch during a stall.",
+      "measurement_sha256": "d1bf7b816127a825296af9b02431d2c6d19d1be5c0e98594f5ea687c1faf52ba",
+      "begin_image_sha256": "871dce9748f8dbd12d3e0feda5094435573f685a8c7638677948254f651f55b0",
+      "end_image_sha256": "0f2c1eba640e8f9d2558254061c0aed6c2bddaf90cd6053ea2e80e24f3a7b067",
+      "aligned_timeline": "artifacts/tr-hack14-timed4-alignment-20261102.json",
+      "aligned_timeline_sha256": "f0ce998ccc940e8efbcce26f9d219e808b27d9840cf6f385937821bf1537971f",
+      "independent_cpu_counter_clock_alignment_checks": [
+        {
+          "tid": 61144,
+          "timeline_weighted_average_cores": 0.8694665442326768,
+          "independent_ProcessThread_average_cores": 0.8697,
+          "absolute_difference_cores": 0.00023345576732325402
+        },
+        {
+          "tid": 38216,
+          "timeline_weighted_average_cores": 0.35252140445426744,
+          "independent_ProcessThread_average_cores": 0.3525,
+          "absolute_difference_cores": 2.1404454267459627e-05
+        },
+        {
+          "tid": 43896,
+          "timeline_weighted_average_cores": 0.2912069479648129,
+          "independent_ProcessThread_average_cores": 0.292,
+          "absolute_difference_cores": 0.0007930520351870918
+        }
+      ]
+    },
+    "decode_on": {
+      "cohort_report": "artifacts\\tr-hack14-decode1-cohort-20261102\\report.json",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-hack14-decode1-cohort-20261102-playing.json",
+      "profile": "tr-hack14-decode1-20261102",
+      "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "source_executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "decode_cache": "1",
+      "native_course_before": 162.61967,
+      "native_course_after": 271.35428,
+      "native_phase_before": 0,
+      "native_phase_after": 0,
+      "native_pause_and_resume_verified": true,
+      "item_sequence": "None",
+      "fps_samples": 20,
+      "fps_mean": 30.0,
+      "fps_min": 29.0,
+      "fps_max": 31.0,
+      "average_cpu_cores": 1.712,
+      "top_thread_average_cores": 0.8028,
+      "timelines": [
+        {
+          "report": "artifacts/tr-hack14-decode1-cohort-20261102-thread-89348.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1942
+        },
+        {
+          "report": "artifacts/tr-hack14-decode1-cohort-20261102-thread-88736.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1942
+        },
+        {
+          "report": "artifacts/tr-hack14-decode1-cohort-20261102-thread-46808.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1942
+        }
+      ],
+      "fps_mean_definition": "Arithmetic mean of DISPLAY bucket rates; native bucket durations can stretch during a stall.",
+      "measurement_sha256": "ee40e08fb89e4d5b107e55d6e714e68d9ccdf395eb392cc104e0da27c561846d",
+      "begin_image_sha256": "5fbb4fec2c011946101efcb9d2371679b5947456c5858997c18babba08d292a6",
+      "end_image_sha256": "f35a8f5a0e1cab6f15b6e556603f721ac9a01287f9175b466c2ad474c4ce5f5c",
+      "aligned_timeline": "artifacts/tr-hack14-decode1-cohort-20261102-alignment.json",
+      "aligned_timeline_sha256": "36b91fc8ace2035f1353438f2774ae576c29b8a3e278d817d573f24146495487",
+      "independent_cpu_counter_clock_alignment_checks": [
+        {
+          "tid": 89348,
+          "timeline_weighted_average_cores": 0.8002444967578791,
+          "independent_ProcessThread_average_cores": 0.8028,
+          "absolute_difference_cores": 0.002555503242120838
+        },
+        {
+          "tid": 88736,
+          "timeline_weighted_average_cores": 0.29112858249976015,
+          "independent_ProcessThread_average_cores": 0.2958,
+          "absolute_difference_cores": 0.004671417500239861
+        },
+        {
+          "tid": 46808,
+          "timeline_weighted_average_cores": 0.2575547570158954,
+          "independent_ProcessThread_average_cores": 0.2616,
+          "absolute_difference_cores": 0.00404524298410458
+        }
+      ]
+    },
+    "off_b": {
+      "cohort_report": "artifacts\\tr-hack14-decode0-repeat-cohort-20261102\\report.json",
+      "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-hack14-decode0-repeat-cohort-20261102-playing.json",
+      "profile": "tr-hack14-decode0-repeat-20261102",
+      "profile_sha256": "86da5962107e892957bbebd69424d36b2373c1ca15d7cd74b03798eee5d3388f",
+      "source_executable_sha256": "a856a56a1a3491d393e50589783c020881e9f063d74335e7e19abb58daba75f8",
+      "decode_cache": "0",
+      "native_course_before": 164.10982,
+      "native_course_after": 273.3985,
+      "native_phase_before": 0,
+      "native_phase_after": 0,
+      "native_pause_and_resume_verified": true,
+      "item_sequence": "None",
+      "fps_samples": 20,
+      "fps_mean": 30.0,
+      "fps_min": 30.0,
+      "fps_max": 30.0,
+      "average_cpu_cores": 1.8216,
+      "top_thread_average_cores": 0.86,
+      "timelines": [
+        {
+          "report": "artifacts/tr-hack14-decode0-repeat-cohort-20261102-thread-55972.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1940
+        },
+        {
+          "report": "artifacts/tr-hack14-decode0-repeat-cohort-20261102-thread-8532.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1941
+        },
+        {
+          "report": "artifacts/tr-hack14-decode0-repeat-cohort-20261102-thread-104268.json",
+          "cpu_query_failures": 0,
+          "sample_count": 1940
+        }
+      ],
+      "fps_mean_definition": "Arithmetic mean of DISPLAY bucket rates; native bucket durations can stretch during a stall.",
+      "measurement_sha256": "b58caa6028f86caca656e5e8df6a8f59e8d1b4c56afbbf14ea0e29f8a5193edc",
+      "begin_image_sha256": "f364eb6890343a063c3f64d4c5e6e99b72398d8867c37c0ec75b78099a44852c",
+      "end_image_sha256": "60b3aa15f97f81f6c515465113658c311790f7c59e7a96ba9b58ca26e1f96fb8",
+      "aligned_timeline": "artifacts/tr-hack14-decode0-repeat-cohort-20261102-alignment.json",
+      "aligned_timeline_sha256": "631f032710eeac8f82086d0e50c6fdc00438be4ee78d32825ad18c36ed659482",
+      "independent_cpu_counter_clock_alignment_checks": [
+        {
+          "tid": 55972,
+          "timeline_weighted_average_cores": 0.8628399335704597,
+          "independent_ProcessThread_average_cores": 0.86,
+          "absolute_difference_cores": 0.0028399335704597517
+        },
+        {
+          "tid": 8532,
+          "timeline_weighted_average_cores": 0.31660002604324333,
+          "independent_ProcessThread_average_cores": 0.3228,
+          "absolute_difference_cores": 0.006199973956756644
+        },
+        {
+          "tid": 104268,
+          "timeline_weighted_average_cores": 0.2567328328160755,
+          "independent_ProcessThread_average_cores": 0.262,
+          "absolute_difference_cores": 0.005267167183924504
+        }
+      ]
+    }
+  },
+  "decode_cache_comparison": {
+    "method": "same frozen executable, original checkpoint, course target160, native phase0 before/after, 1x/cap30; decoder off/on/off in independent fresh profiles",
+    "off_mean_cpu_cores": 1.82165,
+    "on_cpu_cores": 1.712,
+    "observed_cpu_reduction_percent": 6.019268245821097,
+    "fps_uncapped_gain_claimed": false,
+    "adopted_in_user_launcher": false,
+    "requires_other_two_game_types_and_longer_validation": true
+  },
+  "unresolved_hitch": {
+    "measurement": "artifacts/tr-later-validated-playing-20261102.json",
+    "native_course_before": 165.03162,
+    "native_course_after": 300.44354,
+    "phases_before_after": [
+      0,
+      0
+    ],
+    "fps_mean": 25.621052631578948,
+    "fps_min": 5.16,
+    "outside_recording_outliers_seconds": [
+      1.19,
+      2.02,
+      1.0
+    ],
+    "pso_misses_in_window": 0,
+    "cause_proven": false,
+    "reproduced_in_phase_validated_timed_cohorts": false,
+    "fixed_claimed": false,
+    "fps_mean_definition": "Arithmetic bucket-rate mean, not a time-weighted whole-window frame rate.",
+    "complete_report_frames": 494,
+    "estimated_complete_report_seconds_from_rounded_native_rates": 20.1407336370175,
+    "estimated_time_weighted_fps_over_complete_native_report_intervals": 24.52740843024986,
+    "native_report_coverage_note": "Complete native report intervals include a partial measurement-edge offset; durations are inferred from rounded DISPLAY rates and matching PACE frame counts.",
+    "lowest_rate_bucket_estimated_seconds": 1.937984496124031
+  },
+  "observer": {
+    "native_root_vtable": "0x2726F8",
+    "trace_vtables": [
+      "0x2729B8",
+      "0x2728C8"
+    ],
+    "common_original_trace_base_methods": [
+      "0x9C298",
+      "0x9C5B4"
+    ],
+    "trace_table": "world+0x7AB4, ten slots",
+    "course_field": "trace+0x424",
+    "lateral_field": "trace+0x428",
+    "local_input_identity_field": "trace+0x4DC, value1",
+    "phase_field": "trace+0x4E0",
+    "inventory_reader_native_pc": "0xA688C",
+    "raw_inventory_words": "trace+0xCD8..0xD10",
+    "world_byte_71f0_is_not_a_pause_or_gameplay_acceptance_flag": true,
+    "snapshots_are_not_atomic": true
+  },
+  "profiling": {
+    "sampled_clock": "Stopwatch monotonic QPC, same frequency as frame measurement",
+    "cpu_time_source": "GetThreadTimes kernel+user cumulative 100ns units",
+    "cpu_time_reference": "https://learn.microsoft.com/en-us/windows/win32/api/processthreadsapi/nf-processthreadsapi-getthreadtimes",
+    "cpu_query_failures": 0,
+    "instruction_samples_are_not_cpu_percentages": true,
+    "normal_profile_symbols": [
+      "artifacts/tr-hack14-timed3-thread-41156-symbolized-20261102.json",
+      "artifacts/tr-hack14-timed3-thread-4860-symbolized-20261102.json",
+      "artifacts/tr-hack14-timed3-thread-93504-symbolized-20261102.json"
+    ],
+    "top_worker_hotspots": [
+      "spu_step",
+      "spu_decode1",
+      "spu_lifted_lookup",
+      "spu__fma_any",
+      "spu_lookup_memoized"
+    ],
+    "next_investigation": "dispatch lookup only caches non-null functions; do not cache unverified resident-slot misses without preserving pending byte-verification side effects"
+  },
+  "autoplay": {
+    "report": "artifacts/tr-later-center-drive-20261102/report.json",
+    "strategy": "bounded center-lane stick pulses, Square boost only if original inventory permits",
+    "elapsed_seconds": 47.891,
+    "samples": 50,
+    "last_course": 637.26044,
+    "last_native_phase": 2,
+    "profile_changed": false,
+    "native_win_verified": false
+  },
+  "rejected_pilots": [
+    {
+      "report": "artifacts/tr-hack14-timed-cohort-20261102/report.json",
+      "reason": "Started after native course638 in result phase2; not gameplay performance evidence."
+    },
+    {
+      "report": "artifacts/tr-hack14-timed2-cohort-20261102/report.json",
+      "reason": "Guard rejected valid intro course-16. Bounds corrected; no measured interval or samplers."
+    }
+  ],
+  "checks": {
+    "powershell_parse_errors": 0,
+    "timeline_analytical_tests_passed": 4,
+    "linux_real_decoder_cache_comparisons_passed": 10000000,
+    "linux_interpreter_handoff_cache_off_and_on_passed": true,
+    "linux_validation_command": "wsl.exe --cd /mnt/c/Users/somjs/Documents/ChatGPT/HLEIG -- python3 tools/ps3recomp/tools/test_spu_decode_cache.py",
+    "validation_result_source": "Executed tool process returned exit0 with PASS10M, both cache handoff modes and capture-filter checks; this report summarizes that execution, not a copied raw stdout log.",
+    "decoder_source_sha256": "2e9812cba29be62fbe9c3cebe445d01e4f4038f9a0b9cd743b805b993b05e219",
+    "decoder_fixture_sha256": "3dcb3dfe5fefa5eabba2becbca9ce4f59c1b658075cb615bcd8087aa823a8c50",
+    "user_xlsx_sha256": "5dbebe1212dcb912562044a60200486dad7281c8d91e62b4ebba81b9b307e57b",
+    "user_release_sha256": {
+      "artifacts/optimized-play-release-v2-20261102/DSIgnitionPlay.exe": "dbad03944e3c9d9057a90944f9fd6c7c6c48395e67c4616279292e648b92f7ff",
+      "artifacts/optimized-play-release-video-preview-20261102/DSIgnitionPlay.exe": "99290a08dde46bf90fbe9c457af263060cbca7c4c967ca2393a50fbcdd7c4833"
+    }
+  },
+  "limitations": [
+    "Hidden final-backbuffer/present windows; manual foreground acceptance remains pending.",
+    "Course ranges differ by a few native units and decorations/scheduling can vary; CPU reduction is provisional scene evidence.",
+    "Sampling briefly suspends selected threads and may perturb timing.",
+    "One short original hitch remains unresolved; current matched trials did not reproduce it.",
+    "No new TR win, no production binary/default change, and no new translation-table edits in this change."
+  ],
+  "goal_status": "active; concrete profiling/diagnostic progress, full requested objective remains incomplete"
+}

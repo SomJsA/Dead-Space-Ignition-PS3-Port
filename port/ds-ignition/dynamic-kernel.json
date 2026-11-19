@@ -1,0 +1,11 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x36498",
+  "end": "0x36E58",
+  "snapshot_sha256": "ef7c9822471108c5381991b353a44952f8c1564c0bbe7fa6f5019f3cc311ce0b",
+  "code_sha256": "37645dc62a1ff732b381348caa727a8f2940a7cb0c72eadef068f9d5384403e4",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": ["0x33348"],
+  "evidence": "Actual image-2 LS snapshot and current native interpreter statistics identify 0x36800 as a hot loop. 0x36498 is called at 0x372FC. The one real direct callee, 0x33348, must retain live interpreter semantics. The old snapshot filename edge-inflate-interpreted does not establish what this kernel does. No native return oracle or speed claim is implied by this manifest."
+}

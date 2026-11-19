@@ -1,0 +1,767 @@
+{
+  "date": "2026-11-03",
+  "kind": "Opt-in inline SPU interpreter missing-address rejection; provisional",
+  "sdk_implementation_commit": "0ea2025dab52ca1bffd88febdec0eb2cd1b383ea",
+  "default": "SDK compilation OFF and runtime SPU_INTERP_ADDRESS_INLINE OFF. Existing releases clear the experiment and restore the caller environment.",
+  "implementation": [
+    "When compiled and explicitly enabled, obtain a live view of the monotonic registered-address bitmap and count at interpreter entry.",
+    "At the original rejoin point, inline the existing universal-absence predicate; preserve the acquire publication load, all four pending-residency guards, unaligned/out-of-range fallback, image checks, and original stop/step-hook order.",
+    "Project-lookup-hook SDK builds return an empty view, retaining hook precedence and the full old lookup call. A runtime hook cannot be bypassed.",
+    "SPU_LOOKUP_ADDRESS_FILTER=shadow retains the original resolver and mismatch checker for inline candidates. Reject mode has no per-instruction statistics logging.",
+    "No guest memory writes, speed increase, frame skipping, swap-chain pacing changes, or shader-byte changes."
+  ],
+  "frozen_build": {
+    "kind": "Frozen experimental inline SPU interpreter address rejection; not promoted",
+    "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-inline-address-profile-20261103\\DSIgnitionProbe.exe",
+    "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+    "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+    "sdk_commit": "0ea2025dab52ca1bffd88febdec0eb2cd1b383ea",
+    "root_commit_before_harness_changes": "ef96bb3b4c1b5ade65e7d43a147d79dc5511004e",
+    "build_options": {
+      "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+      "PORT_DYNAMIC_KERNEL": "True",
+      "PORT_DYNAMIC_KERNEL_HOOK": "False",
+      "PORT_DYNAMIC_KERNEL_SNAPSHOT": "C:/Users/somjs/Documents/ChatGPT/HLEIG/port/ds-ignition/../../artifacts/edge-inflate-interpreted.ls.bin",
+      "PORT_ENABLE_SPU": "ON",
+      "PORT_EXECUTABLE_NAME": "DSIgnitionProbe",
+      "PORT_GEOMETRY_EXTRA_ENTRIES": "ON",
+      "PORT_GEOMETRY_LEAF_REGS": "True",
+      "PORT_OPTIMIZE_GUEST": "True",
+      "PORT_PRECISE_GUEST_SLEEP": "True",
+      "PORT_PROFILE_RUNTIME": "True",
+      "PORT_RSX_VERTEX_SIMD": "False",
+      "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+      "PORT_SPURS_JOB_ENV_CACHE": "True",
+      "PORT_SPU_AVX2": "True",
+      "PORT_SPU_AVX512_RZ": "True",
+      "PORT_SPU_INPUTS": "",
+      "PORT_SPU_RUNTIME_SIMD": "False",
+      "PORT_SPU_VBMI": "True",
+      "PORT_SPU_VBMI_RUNTIME": "False",
+      "PORT_SPU_WIDE_REPAIR": "False",
+      "PORT_SPU_WORKLOAD_COMPARE_CACHE": "False",
+      "PS3RECOMP_SPU_INTERP_ADDRESS_INLINE": "True"
+    },
+    "source_sha256": {
+      "tools/ps3recomp/runtime/spu/spu_address_filter.h": "5aec4d569f7927c4e99ad557800cf52e687036c8ad84be1a7abc93e083ee70f1",
+      "tools/ps3recomp/runtime/spu/spu_channels.c": "5f04a9ce083e08c01efa3c1c76ee64bef726a1cce833846432788b3e2d12ab8c",
+      "tools/ps3recomp/runtime/spu/spu_interp.c": "0c9fa1d6f8e8ebe4d65bc9725002e4b2e73988742fbf6960ac2f21d16f890562",
+      "tools/ps3recomp/CMakeLists.txt": "71d4881b664f219b3af721af0cddcef65f685bf73d60f01dbf5e994f016cf706",
+      "port/ds-ignition/main.cpp": "c8a8dca346938c66e9ce6b3bfb711cd231d02724f203b068fd91a73f9ed86d7f",
+      "scripts/build-port.ps1": "b35c18fc03dcc3a1da5e072416d8dd0b2bd2464158f00592fa4019293c537f11",
+      "scripts/build-probe.ps1": "5215aa4c542eaa549bfafbe0681c291e5fa67c0259545aa43d15b96d44099f28",
+      "scripts/start-local-probe.ps1": "4d7e147aace04143771d1da8fe7f0c6e4db6025f5f19fd60d9f1fbacad121dff",
+      "scripts/fixtures/gameplay-stress-cohort-20261102.ps1": "fa5e0d7d85b406ce2d345252fb4fefdffbcd8bc5740f70e89c4c77d6d8d310fd"
+    },
+    "offline_oracle": "artifacts/spu-inline-address-oracle-v2-20261103.json",
+    "offline_oracle_sha256": "50119ffd6ce5ed96af72463487f217af08bddbf42e068ad9eaeadffd30d2424c",
+    "runtime_requirements": [
+      "SPU_INTERP_ADDRESS_INLINE=1",
+      "SPU_LOOKUP_ADDRESS_FILTER=1, or shadow for full-resolver diagnostic"
+    ],
+    "defaults": "SDK compile flag OFF; runtime opt-in OFF; hook-enabled SDK builds refuse the inline view. Existing V5 unchanged."
+  },
+  "offline_oracle": {
+    "path": "artifacts/spu-inline-address-oracle-v2-20261103.json",
+    "sha256": "50119ffd6ce5ed96af72463487f217af08bddbf42e068ad9eaeadffd30d2424c",
+    "driver_cases": 573,
+    "registry_runs": 15,
+    "checks_per_registry_run": 393272,
+    "interpreter_handoff_cases": 558,
+    "groups": {
+      "baseline": 117,
+      "inline-nohook": 222,
+      "inline-hook": 234
+    }
+  },
+  "windows_object_audit": {
+    "path": "artifacts/spu-inline-address-assembly-20261103/check.json",
+    "spu_address_filter_absent_symbol_or_call": 0,
+    "view_api_relocations": 1,
+    "lookup_relocations": 2,
+    "object_sha256": "0816f93bec2baf71a105308129cd65d2ba464de792a4a4a12802620828d52c56"
+  },
+  "parser_checks": {
+    "path": "artifacts/spu-inline-address-parser-checks-20261103.json",
+    "accepted_valid": 3,
+    "rejected_corrupt_or_insufficient": 5
+  },
+  "release_environment_checks": [
+    {
+      "caller_restored": true,
+      "experimental_inline_removed": true,
+      "release": "optimized-play-release-v2-20261102"
+    },
+    {
+      "caller_restored": true,
+      "experimental_inline_removed": true,
+      "release": "optimized-play-release-video-preview-20261102"
+    },
+    {
+      "caller_restored": true,
+      "experimental_inline_removed": true,
+      "release": "optimized-play-release-shader-preview-v4-20261103"
+    },
+    {
+      "caller_restored": true,
+      "experimental_inline_removed": true,
+      "release": "optimized-play-release-shader-preview-v5-20261103"
+    }
+  ],
+  "three_shadow": {
+    "kind": "Experimental inline SPU missing-address checks; native provisional",
+    "trials": [
+      {
+        "profile": "hc-stress-30-p-20261103",
+        "mode": "shadow",
+        "max_fps": 30,
+        "stamp": "20261103-091408-566",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\hc-stress-30-p-20261103-measurement\\report.json",
+        "report_sha256": "9a6536acdf759015fc5f8ce8a70ac4b4389a9806796fad934c4507672f1fd7ee",
+        "stderr_sha256": "f5605c5c6c77275a285f450020758d34c923337a66c8e0f4c3ba8974c471679b",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-p-20261103-measurement-playing.json",
+        "measurement_sha256": "81ec431205ccdf74efbe1d9af665d5b260fd69320cf16cd3000fdfd36a5b5ec3",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 30.0,
+        "min_bucket_fps": 30.0,
+        "seconds": 10,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 2.6209416767686786,
+        "top_cpu_threads": [
+          {
+            "tid": 26852,
+            "cpu_ms": 9078.125,
+            "average_cores": 0.9021
+          },
+          {
+            "tid": 38828,
+            "cpu_ms": 7734.375,
+            "average_cores": 0.7686
+          },
+          {
+            "tid": 39472,
+            "cpu_ms": 4875.0,
+            "average_cores": 0.4844
+          },
+          {
+            "tid": 21348,
+            "cpu_ms": 2781.25,
+            "average_cores": 0.2764
+          }
+        ],
+        "checked_lookup_lower_bound": 2051014656,
+        "shadow_mismatches": 0,
+        "gpu_cumulative": {
+          "collected": 9593,
+          "mean_ms": 0.378169,
+          "max_ms": 2.643968,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 2051014656
+      },
+      {
+        "profile": "so-stress-30-n-20261103",
+        "mode": "shadow",
+        "max_fps": 30,
+        "stamp": "20261103-091647-446",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\so-stress-30-n-20261103-measurement\\report.json",
+        "report_sha256": "5a648d4390e06f418b38c3c79aac4fc524a52fdbd78862e80a96081de7471fad",
+        "stderr_sha256": "af4dd6261619e9e977ec871679c7ea6bde0775f8a240b807f860147bdcdfcc46",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-n-20261103-measurement-playing.json",
+        "measurement_sha256": "7c42e91ee60d83667b99cc5bea76ba8c43f0c767c9bacb5132095d19ff1e3419",
+        "native_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 30.0,
+        "min_bucket_fps": 30.0,
+        "seconds": 10,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 1.536151391890686,
+        "top_cpu_threads": [
+          {
+            "tid": 50836,
+            "cpu_ms": 9031.25,
+            "average_cores": 0.896
+          },
+          {
+            "tid": 50840,
+            "cpu_ms": 2312.5,
+            "average_cores": 0.2294
+          },
+          {
+            "tid": 20612,
+            "cpu_ms": 1312.5,
+            "average_cores": 0.1302
+          },
+          {
+            "tid": 20916,
+            "cpu_ms": 1140.625,
+            "average_cores": 0.1132
+          }
+        ],
+        "checked_lookup_lower_bound": 1304428544,
+        "shadow_mismatches": 0,
+        "gpu_cumulative": {
+          "collected": 9547,
+          "mean_ms": 0.08178,
+          "max_ms": 1.333248,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 1304428544
+      },
+      {
+        "profile": "tr-stress-30-n-20261103",
+        "mode": "shadow",
+        "max_fps": 30,
+        "stamp": "20261103-091805-822",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\tr-stress-30-n-20261103-measurement\\report.json",
+        "report_sha256": "ed509238cf923d452be5d65e2c39b9687fe6555ef8e06b6d81db47741a4df999",
+        "stderr_sha256": "71128a24209286baeb8fb437256abbadf72d29c32d5779e35caa50b9e221bdc0",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-n-20261103-measurement-playing.json",
+        "measurement_sha256": "71f8f7700a455e2e7f50d4629499907384c0b72142fd618fa1e7426f2c9c52fd",
+        "native_outcome": "Native course interval measured; stress input and requested samplers completed",
+        "private_profile_unchanged": null,
+        "mean_fps": 30.0,
+        "min_bucket_fps": 30.0,
+        "seconds": 10,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 1.7191743867157925,
+        "top_cpu_threads": [
+          {
+            "tid": 61512,
+            "cpu_ms": 8046.875,
+            "average_cores": 0.7976
+          },
+          {
+            "tid": 60544,
+            "cpu_ms": 2765.625,
+            "average_cores": 0.2741
+          },
+          {
+            "tid": 54016,
+            "cpu_ms": 2406.25,
+            "average_cores": 0.2385
+          },
+          {
+            "tid": 61796,
+            "cpu_ms": 2390.625,
+            "average_cores": 0.237
+          }
+        ],
+        "checked_lookup_lower_bound": 1672478720,
+        "shadow_mismatches": 0,
+        "gpu_cumulative": {
+          "collected": 7737,
+          "mean_ms": 0.151858,
+          "max_ms": 1.390592,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 1672478720
+      }
+    ],
+    "headroom_groups": {},
+    "inline_shadow_candidate_lower_bound": 5027921920,
+    "limitations": [
+      "Shadow counters have no thread IDs; each process contributes its maximum logged per-thread count as a conservative lower bound, including setup.",
+      "Shadow observations perform the original full resolver and logging. Their FPS is not throughput acceptance.",
+      "The existing native oracle checks original stage/motion/pause evidence and frozen EXE/PDB identity; TR private-profile hashes are checked separately.",
+      "One-second DISPLAY buckets and hidden selected-stage tests do not establish full-game foreground stability. Cap60 is isolated headroom testing; normal play remains 1x/cap30."
+    ]
+  },
+  "inline_shadow_candidate_lower_bound": 5027921920,
+  "throughput_status": "No demonstrated gameplay FPS gain: same-binary cap60 ABBA off mean39.502, on38.7065. Both off/on groups had zero >50ms gaps in these windows. Three cap30 stress cases finished (HC mean30/min29; SO/TR30/min30). Leave the experiment disabled; this small cohort does not establish a causal regression.",
+  "promoted": false,
+  "current_user_release_executable_sha256": "506961642dbb6e84de850d6d13a3f1a789a6d0cbba9a430d2d46b0c747d6b00c",
+  "source_sha256": {
+    "tools/ps3recomp/CMakeLists.txt": "71d4881b664f219b3af721af0cddcef65f685bf73d60f01dbf5e994f016cf706",
+    "tools/ps3recomp/runtime/spu/spu_address_filter.h": "5aec4d569f7927c4e99ad557800cf52e687036c8ad84be1a7abc93e083ee70f1",
+    "tools/ps3recomp/runtime/spu/spu_channels.c": "5f04a9ce083e08c01efa3c1c76ee64bef726a1cce833846432788b3e2d12ab8c",
+    "tools/ps3recomp/runtime/spu/spu_interp.c": "0c9fa1d6f8e8ebe4d65bc9725002e4b2e73988742fbf6960ac2f21d16f890562",
+    "tools/ps3recomp/runtime/spu/tests/test_spu_address_filter.c": "d25251e38b98fb972e82dd8894560fd8864569c6172e2801d9477c62f77aa874",
+    "tools/ps3recomp/tools/test_spu_address_filter.py": "71050f4a0f3d1d63316c97d63d084152cf111ba33988761e0c209777bfbb1324",
+    "scripts/build-port.ps1": "b35c18fc03dcc3a1da5e072416d8dd0b2bd2464158f00592fa4019293c537f11",
+    "scripts/build-probe.ps1": "5215aa4c542eaa549bfafbe0681c291e5fa67c0259545aa43d15b96d44099f28",
+    "scripts/start-local-probe.ps1": "4d7e147aace04143771d1da8fe7f0c6e4db6025f5f19fd60d9f1fbacad121dff",
+    "scripts/play-optimized.ps1": "c5e042066ad8266f5dd5877cca97482e9dcb38ea37e4492d4af9f2b9486778f6",
+    "scripts/fixtures/gameplay-stress-cohort-20261102.ps1": "fa5e0d7d85b406ce2d345252fb4fefdffbcd8bc5740f70e89c4c77d6d8d310fd",
+    "scripts/fixtures/spu-inline-address-cohort-20261103.ps1": "da7c079ca32fc8a967ac2fcf1fd7abd34ad5398b71476d3ef22b8a2a0e56bade",
+    "scripts/analyze-spu-inline-address.py": "b735c7047ff5b9b061ef2e0362722b906dc389b6a7655a9cc4d5ee95e508e7b2"
+  },
+  "limitations": [
+    "Per-thread shadow counters have no thread IDs. Each process contributes its maximum logged count as a conservative lower bound, including boot/setup; do not sum per-thread snapshots.",
+    "Correctness and hidden selected-stage tests do not establish full-game visible frame pacing. Existing long Present stalls remain unresolved.",
+    "TR shadow private PROFILE member was independently checked against 86da5962...; other wrappers include before/after hashes.",
+    "No control trial in this continuation established an autonomous SO or TR victory."
+  ],
+  "next": [
+    "User-requested V5 cap60/cap120 comparison is running sequentially for all three game types, frozen50696164...; normal entry remains1x/cap30.",
+    "Do not repeat the rejected inline experiment without new evidence or a concrete change. Further work should use a fresh hotspot diagnosis."
+  ],
+  "headroom": {
+    "kind": "Experimental inline SPU missing-address checks; native provisional",
+    "trials": [
+      {
+        "profile": "hc-stress-60-q-20261103",
+        "mode": "1",
+        "max_fps": 60,
+        "stamp": "20261103-091956-948",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\hc-stress-60-q-20261103-measurement\\report.json",
+        "report_sha256": "74bb7ad675537d7ff13ba0fef1ff5a59398c32525410479458908df90af7a764",
+        "stderr_sha256": "3c6c800f44bd976cff7bfb367273388c38351295a080a5b553fdfcb09f7d97e6",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-q-20261103-measurement-playing.json",
+        "measurement_sha256": "2f6e317eae2b96e7ff5051711a43c8d643b30bae6198508b47c4791e9e7c0cc2",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 39.612,
+        "min_bucket_fps": 36.42,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 3.050832246635802,
+        "top_cpu_threads": [
+          {
+            "tid": 19152,
+            "cpu_ms": 28562.5,
+            "average_cores": 0.9475
+          },
+          {
+            "tid": 52212,
+            "cpu_ms": 26312.5,
+            "average_cores": 0.8729
+          },
+          {
+            "tid": 53328,
+            "cpu_ms": 19750.0,
+            "average_cores": 0.6552
+          },
+          {
+            "tid": 15440,
+            "cpu_ms": 10562.5,
+            "average_cores": 0.3504
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 20707,
+          "mean_ms": 0.283789,
+          "max_ms": 2.171904,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "0",
+        "inline_shadow_candidate_lower_bound": 0
+      },
+      {
+        "profile": "hc-stress-60-r-20261103",
+        "mode": "1",
+        "max_fps": 60,
+        "stamp": "20261103-092158-018",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\hc-stress-60-r-20261103-measurement\\report.json",
+        "report_sha256": "203140b9d2dfd13d83e4f4c55efd3a825f1fe32b7f4c26f03b929d83b58d721b",
+        "stderr_sha256": "e15f3617c6830ecb7ae2b345ac728075d33c4b75a9441a98e365a0b984ac6123",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-r-20261103-measurement-playing.json",
+        "measurement_sha256": "5ed4554fa2596a5c53bb5fff02cdb26dd674df638833b0fab01bf42fb57e7da1",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 37.85433333333334,
+        "min_bucket_fps": 34.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 2.9816187141593224,
+        "top_cpu_threads": [
+          {
+            "tid": 52108,
+            "cpu_ms": 28296.875,
+            "average_cores": 0.9407
+          },
+          {
+            "tid": 46008,
+            "cpu_ms": 26453.125,
+            "average_cores": 0.8794
+          },
+          {
+            "tid": 61280,
+            "cpu_ms": 19281.25,
+            "average_cores": 0.641
+          },
+          {
+            "tid": 18792,
+            "cpu_ms": 9812.5,
+            "average_cores": 0.3262
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 20258,
+          "mean_ms": 0.287552,
+          "max_ms": 2.225152,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 0
+      },
+      {
+        "profile": "hc-stress-60-s-20261103",
+        "mode": "1",
+        "max_fps": 60,
+        "stamp": "20261103-092356-599",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\hc-stress-60-s-20261103-measurement\\report.json",
+        "report_sha256": "c1b1175c81b40ff79193ffbbe46a513824cf6f05783c8c7fa3c736137a0e1e84",
+        "stderr_sha256": "5643da8f5e52787d53a31e16dcdcd16b6905e2ef9b240f2689491d81a1ff8260",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-s-20261103-measurement-playing.json",
+        "measurement_sha256": "46b2a285ddaea5191f4e83d90b3aaae9f655f443406b4728263bfdb41af8b818",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 39.55866666666667,
+        "min_bucket_fps": 36.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 3.018179562133611,
+        "top_cpu_threads": [
+          {
+            "tid": 55684,
+            "cpu_ms": 28796.875,
+            "average_cores": 0.9558
+          },
+          {
+            "tid": 63556,
+            "cpu_ms": 26296.875,
+            "average_cores": 0.8728
+          },
+          {
+            "tid": 63948,
+            "cpu_ms": 19046.875,
+            "average_cores": 0.6322
+          },
+          {
+            "tid": 66100,
+            "cpu_ms": 10562.5,
+            "average_cores": 0.3506
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 20893,
+          "mean_ms": 0.264362,
+          "max_ms": 2.210816,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 0
+      },
+      {
+        "profile": "hc-stress-60-t-20261103",
+        "mode": "1",
+        "max_fps": 60,
+        "stamp": "20261103-092555-779",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\hc-stress-60-t-20261103-measurement\\report.json",
+        "report_sha256": "7bd28a1148cca6e0f66cc6f7537f5f59d19a3dd1433544476b75e0cdfa6ca499",
+        "stderr_sha256": "4f3ac0786b051fc988005f89ad79afcd416d6f328db61c861d484f19785bf1ea",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-60-t-20261103-measurement-playing.json",
+        "measurement_sha256": "a97fc647e194985aa991876eb29d87bfa13c734703a53f95aea13fb77b06ca1d",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 39.392,
+        "min_bucket_fps": 36.82,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 2.991310602320426,
+        "top_cpu_threads": [
+          {
+            "tid": 62068,
+            "cpu_ms": 28093.75,
+            "average_cores": 0.9312
+          },
+          {
+            "tid": 4088,
+            "cpu_ms": 26015.625,
+            "average_cores": 0.8623
+          },
+          {
+            "tid": 10404,
+            "cpu_ms": 19703.125,
+            "average_cores": 0.6531
+          },
+          {
+            "tid": 57800,
+            "cpu_ms": 9765.625,
+            "average_cores": 0.3237
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 20770,
+          "mean_ms": 0.281109,
+          "max_ms": 2.180096,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "0",
+        "inline_shadow_candidate_lower_bound": 0
+      }
+    ],
+    "headroom_groups": {
+      "0": {
+        "profiles": [
+          "hc-stress-60-q-20261103",
+          "hc-stress-60-t-20261103"
+        ],
+        "mean_fps": 39.502,
+        "gaps_over_50ms": 0
+      },
+      "1": {
+        "profiles": [
+          "hc-stress-60-r-20261103",
+          "hc-stress-60-s-20261103"
+        ],
+        "mean_fps": 38.706500000000005,
+        "gaps_over_50ms": 0
+      }
+    },
+    "inline_shadow_candidate_lower_bound": 0,
+    "limitations": [
+      "Shadow counters have no thread IDs; each process contributes its maximum logged per-thread count as a conservative lower bound, including setup.",
+      "Shadow observations perform the original full resolver and logging. Their FPS is not throughput acceptance.",
+      "The existing native oracle checks original stage/motion/pause evidence and frozen EXE/PDB identity; TR private-profile hashes are checked separately.",
+      "One-second DISPLAY buckets and hidden selected-stage tests do not establish full-game foreground stability. Cap60 is isolated headroom testing; normal play remains 1x/cap30."
+    ]
+  },
+  "normal_cap30": {
+    "kind": "Experimental inline SPU missing-address checks; native provisional",
+    "trials": [
+      {
+        "profile": "hc-stress-30-q-20261103",
+        "mode": "1",
+        "max_fps": 30,
+        "stamp": "20261103-092757-024",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\hc-stress-30-q-20261103-measurement\\report.json",
+        "report_sha256": "bfe1a7451385e7f434269b5547ac9d8771046ab9bca031c5c1cab2a24a165d60",
+        "stderr_sha256": "1298383bef2da259d78701f844ca783e3168a24df61617571f16733f2929e1cd",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-stress-30-q-20261103-measurement-playing.json",
+        "measurement_sha256": "4ef8a5b06b12ccd5d475ebd350b924482892dc5682319ed68700d8d1eb331260",
+        "native_outcome": "Planned native layout, running rotation and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 30.0,
+        "min_bucket_fps": 29.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 2.550468763369913,
+        "top_cpu_threads": [
+          {
+            "tid": 60796,
+            "cpu_ms": 26109.375,
+            "average_cores": 0.8701
+          },
+          {
+            "tid": 51876,
+            "cpu_ms": 21609.375,
+            "average_cores": 0.7202
+          },
+          {
+            "tid": 64608,
+            "cpu_ms": 15312.5,
+            "average_cores": 0.5103
+          },
+          {
+            "tid": 47560,
+            "cpu_ms": 7859.375,
+            "average_cores": 0.2619
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 11051,
+          "mean_ms": 0.406016,
+          "max_ms": 2.241536,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 0
+      },
+      {
+        "profile": "so-stress-30-o-20261103",
+        "mode": "1",
+        "max_fps": 30,
+        "stamp": "20261103-092956-143",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\so-stress-30-o-20261103-measurement\\report.json",
+        "report_sha256": "81eb6306985440bbe9e576106a3d5a56036fbec05fb643bded83e04c564a12c8",
+        "stderr_sha256": "2120b64a55344ccdb83b266303b89c2a6c6a64cce74f06e0100a3c17ecf916d2",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\so-stress-30-o-20261103-measurement-playing.json",
+        "measurement_sha256": "6fe21fbb509cbc96565af62e7f33964199d8f54d96dac285d8ccf2b37536ec25",
+        "native_outcome": "Native clock, active phase, unit counts and paused states verified around measured window",
+        "private_profile_unchanged": true,
+        "mean_fps": 30.0,
+        "min_bucket_fps": 30.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 1.4724836975602362,
+        "top_cpu_threads": [
+          {
+            "tid": 49624,
+            "cpu_ms": 25875.0,
+            "average_cores": 0.8622
+          },
+          {
+            "tid": 53992,
+            "cpu_ms": 6078.125,
+            "average_cores": 0.2025
+          },
+          {
+            "tid": 57396,
+            "cpu_ms": 4093.75,
+            "average_cores": 0.1364
+          },
+          {
+            "tid": 55864,
+            "cpu_ms": 3625.0,
+            "average_cores": 0.1208
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 10797,
+          "mean_ms": 0.086628,
+          "max_ms": 1.304576,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 0
+      },
+      {
+        "profile": "tr-stress-30-o-20261103",
+        "mode": "1",
+        "max_fps": 30,
+        "stamp": "20261103-093134-699",
+        "executable_sha256": "220b3cbcf7af1d35db21e3c17e44d0254170a83189adbbd035ac06bc4fddbd8d",
+        "pdb_sha256": "c7b22c1db71aedd0fe3eee34813c526a5d11225712ccc3b52a981167ae838659",
+        "report": "artifacts\\tr-stress-30-o-20261103-measurement\\report.json",
+        "report_sha256": "3920db1124f2c1b86135d19dcd596688bb5e0dc89eda2afa4ab27cfe985537d9",
+        "stderr_sha256": "b8b00dbf8e00432f6ab6147f7c88a81e2fa8b0a8f9e55fab8e44c37e808ce8ec",
+        "measurement": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\tr-stress-30-o-20261103-measurement-playing.json",
+        "measurement_sha256": "aacfa1db22f7622c301909c409942b1f1fc20c7b41b65daed66f4c25ae46fb00",
+        "native_outcome": "Native course interval measured; stress input and requested samplers completed",
+        "private_profile_unchanged": null,
+        "mean_fps": 30.0,
+        "min_bucket_fps": 30.0,
+        "seconds": 30,
+        "frame_gaps_over_50ms": 0,
+        "frame_gaps": [],
+        "cpu_average_cores": 1.6581236492937172,
+        "top_cpu_threads": [
+          {
+            "tid": 65280,
+            "cpu_ms": 18953.125,
+            "average_cores": 0.6277
+          },
+          {
+            "tid": 58980,
+            "cpu_ms": 10031.25,
+            "average_cores": 0.3322
+          },
+          {
+            "tid": 64880,
+            "cpu_ms": 7859.375,
+            "average_cores": 0.2603
+          },
+          {
+            "tid": 5828,
+            "cpu_ms": 7734.375,
+            "average_cores": 0.2562
+          }
+        ],
+        "checked_lookup_lower_bound": 0,
+        "shadow_mismatches": null,
+        "gpu_cumulative": {
+          "collected": 9108,
+          "mean_ms": 0.169544,
+          "max_ms": 1.093632,
+          "invalid": 0,
+          "skipped": 0
+        },
+        "inline_mode": "1",
+        "inline_shadow_candidate_lower_bound": 0
+      }
+    ],
+    "headroom_groups": {},
+    "inline_shadow_candidate_lower_bound": 0,
+    "limitations": [
+      "Shadow counters have no thread IDs; each process contributes its maximum logged per-thread count as a conservative lower bound, including setup.",
+      "Shadow observations perform the original full resolver and logging. Their FPS is not throughput acceptance.",
+      "The existing native oracle checks original stage/motion/pause evidence and frozen EXE/PDB identity; TR private-profile hashes are checked separately.",
+      "One-second DISPLAY buckets and hidden selected-stage tests do not establish full-game foreground stability. Cap60 is isolated headroom testing; normal play remains 1x/cap30."
+    ]
+  },
+  "headroom_mean_fps_change_percent": -2.013822084957717,
+  "present_diagnostic_reports": [
+    {
+      "path": "artifacts\\hc-stress-60-q-20261103-present-analysis.json",
+      "sha256": "acf99c809d3cf18ed2618df1f4b433ee29bea62bd15d4ff5e3f437cede28982a"
+    },
+    {
+      "path": "artifacts\\hc-stress-60-r-20261103-present-analysis.json",
+      "sha256": "fbbe8802c179442b81bab738196156544c31124c9da74d7ed2304f25d309b79c"
+    },
+    {
+      "path": "artifacts\\hc-stress-60-s-20261103-present-analysis.json",
+      "sha256": "84ee9aade76106e585de3c7b345f0513f6613358067994ffc9a41c69cb1c2d3f"
+    },
+    {
+      "path": "artifacts\\hc-stress-60-t-20261103-present-analysis.json",
+      "sha256": "c1803370f6f85990f2e34e8fc995140b92d440025117594cd77855ccd683699a"
+    },
+    {
+      "path": "artifacts\\hc-stress-30-q-20261103-present-analysis.json",
+      "sha256": "0256c6cf71c85ce7241c03d0d06dbb490e79551e2ff96570965910a7346ed584"
+    },
+    {
+      "path": "artifacts\\so-stress-30-o-20261103-present-analysis.json",
+      "sha256": "63610122350da940dc89bd603cbe03e18d788a150dd60bcfc0374090ffd69b32"
+    },
+    {
+      "path": "artifacts\\tr-stress-30-o-20261103-present-analysis.json",
+      "sha256": "aea3573246e758d198e81747b0a37b39f4cf23d978a90585edd53360ea63baaf"
+    }
+  ]
+}

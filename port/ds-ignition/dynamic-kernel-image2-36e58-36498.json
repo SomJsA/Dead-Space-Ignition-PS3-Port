@@ -1,0 +1,16 @@
+{
+  "format": 1,
+  "image": 2,
+  "entry": "0x36E58",
+  "secondary_entry": "0x36498",
+  "end": "0x37F44",
+  "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+  "code_sha256": "60eafb3866ab184f9b43593a915b85a19313a3324f31afb3cca1a640be68d46f",
+  "symbol_prefix": "dsign_dynamic_kernel_",
+  "external_call_targets": [
+    "0x32E70",
+    "0x33348"
+  ],
+  "evidence": "Private composition candidate: native outer image-2 0x36E58 and safe 0x36498; keep channel-bearing 0x33348 interpreted so MFC channel semantics stay on the live path.",
+  "code_start": "0x36498"
+}

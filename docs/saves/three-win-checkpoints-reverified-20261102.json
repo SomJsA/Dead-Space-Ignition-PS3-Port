@@ -1,0 +1,23 @@
+{
+  "scope": "Read-only verification after isolated optimization/autoplay trials. Original archives unchanged.",
+  "checkpoints": [
+    {
+      "checkpoint": "chinese-subtitles-on-first-win-user-20261101-204508-335599.zip",
+      "archive_sha256": "3ab09f75475fcb9fd49975977dcc9bd34741b134931bfdab0aa7ae35f6d90c53",
+      "profile_sha256": "272fce0e2bb227d4f500edbb89bffbf563cc65c80ba5103ac65d0b9a134709ec",
+      "native_checksum_ok": true
+    },
+    {
+      "checkpoint": "first-win-verified-second-win-user-20261101-230924-299893.zip",
+      "archive_sha256": "ab321f60e4959de8397b2221ef9ff0b9b7fa47ec4af1b077ac1e6a45c6099d50",
+      "profile_sha256": "763d85e79f03f88b657bf0317cd9ea9cc04ec7ee700a9a895f67cdbff23fc7f3",
+      "native_checksum_ok": true
+    },
+    {
+      "checkpoint": "first-win-verified-third-win-user-20261101-231547-022993.zip",
+      "archive_sha256": "fd720e1f0537735163ba4cdfcecae0dce688a807deec23a6ab873368175c49fc",
+      "profile_sha256": "648cb1e86029d96731f7cea461b4d05d5575cd205f3aaf51ba17e78be1df43b0",
+      "native_checksum_ok": true
+    }
+  ]
+}

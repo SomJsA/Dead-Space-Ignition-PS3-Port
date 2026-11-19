@@ -1,0 +1,150 @@
+{
+  "date": "2026-11-03",
+  "scope": "Artifact-only exact arithmetic prototypes; neither is a native game optimization",
+  "prototypes": [
+    {
+      "name": "lazy",
+      "manifest": {
+        "kind": "Artifact-only lazy TwoSum/FMA prototype; not compiled into any game",
+        "original_helpers_sha256": "c0b25988902264e0ae9626a0321e843bd8d1b6e34e3270811f175ef3b832fd74",
+        "prototype_helpers_sha256": "b4c3ce6ba13cf1e36c885734b4ced8b388e547f62df32dd145af235febc93be9",
+        "required_compiler_features": [
+          "AVX2",
+          "FMA"
+        ],
+        "sdk_source_modified": false
+      },
+      "oracles": [
+        {
+          "source_sha256": "7d8e3651602d154cafc5d8aa9617d5f73463787007039003f4fab2d770592da9",
+          "test": "test_spu_float_neon",
+          "helpers_sha256": "b4c3ce6ba13cf1e36c885734b4ced8b388e547f62df32dd145af235febc93be9",
+          "exit_code": 0,
+          "helper_header_override": true,
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-lazy-fma-prototype-oracles-20261103\\test_spu_float_neon-run.log",
+          "executable_sha256": "7dba79c3947606d319a63a9506da0d6f5a7c5bf5168a204ff0ffda4cc189afd6"
+        },
+        {
+          "source_sha256": "75711842078c10a62b53a6e04caf5764f18c236abcdf3dde3c6c89d8b38a4fc0",
+          "test": "test_spu_float_exact",
+          "helpers_sha256": "b4c3ce6ba13cf1e36c885734b4ced8b388e547f62df32dd145af235febc93be9",
+          "exit_code": 0,
+          "helper_header_override": true,
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-lazy-fma-prototype-oracles-20261103\\test_spu_float_exact-run.log",
+          "executable_sha256": "3b788d404d7144302d59bae368288594785e78c99b01517ab8e7295b4ca73fcb"
+        },
+        {
+          "source_sha256": "244ff5c7f08a04e070820d9702e7954dec9cdca4fa3b3c41a7c6b54fe2fca245",
+          "test": "test_spu_helpers",
+          "helpers_sha256": "b4c3ce6ba13cf1e36c885734b4ced8b388e547f62df32dd145af235febc93be9",
+          "exit_code": 0,
+          "helper_header_override": true,
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-lazy-fma-prototype-oracles-20261103\\test_spu_helpers-run.log",
+          "executable_sha256": "e7bec906def60c3abd6228698593920e0c893ae66878163eb0935a3f6fa26c24"
+        },
+        {
+          "source_sha256": "fae2723bd0791c2aaf839d04bd62735f396815d372a366e5b05969f037199649",
+          "test": "test_spu_float_est",
+          "helpers_sha256": "b4c3ce6ba13cf1e36c885734b4ced8b388e547f62df32dd145af235febc93be9",
+          "exit_code": 0,
+          "helper_header_override": true,
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-lazy-fma-prototype-oracles-20261103\\test_spu_float_est-run.log",
+          "executable_sha256": "6204edde6ac31b6508ecdb1cd20b7f6d66a90836e25c2a2d5156e378077c566a"
+        }
+      ],
+      "float_exact_lanes": 446840832,
+      "game_or_sdk_helper_modified": false,
+      "merged": false,
+      "promoted": false
+    },
+    {
+      "name": "roundtrip",
+      "manifest": {
+        "kind": "Artifact-only parallel subtraction roundtrip FMA boundary check; no game/source change",
+        "original_helpers_sha256": "c0b25988902264e0ae9626a0321e843bd8d1b6e34e3270811f175ef3b832fd74",
+        "prototype_helpers_sha256": "c7e457542a16d308c751b209a3cf9f55ed56fa39dce9771300526560c12a9d2f",
+        "sdk_source_modified": false,
+        "reason": "For finite inputs with no double overflow, TwoSum error is zero iff RN(sum-p)==z and RN(sum-z)==p. Existing per-lane range and operand checks remain."
+      },
+      "oracles": [
+        {
+          "helper_header_override": true,
+          "test": "test_spu_float_neon",
+          "helpers_sha256": "c7e457542a16d308c751b209a3cf9f55ed56fa39dce9771300526560c12a9d2f",
+          "executable_sha256": "4924952bc9a036887d08170feffe1e06040f91971eadb46f39d3278da12ff6bd",
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-roundtrip-fma-prototype-oracles-20261103\\test_spu_float_neon-run.log",
+          "source_sha256": "7d8e3651602d154cafc5d8aa9617d5f73463787007039003f4fab2d770592da9",
+          "exit_code": 0
+        },
+        {
+          "helper_header_override": true,
+          "test": "test_spu_float_exact",
+          "helpers_sha256": "c7e457542a16d308c751b209a3cf9f55ed56fa39dce9771300526560c12a9d2f",
+          "executable_sha256": "98b8fb6154672d443353020b14571d6f0865f029f8a9ea8e559aae172290768f",
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-roundtrip-fma-prototype-oracles-20261103\\test_spu_float_exact-run.log",
+          "source_sha256": "75711842078c10a62b53a6e04caf5764f18c236abcdf3dde3c6c89d8b38a4fc0",
+          "exit_code": 0
+        },
+        {
+          "helper_header_override": true,
+          "test": "test_spu_helpers",
+          "helpers_sha256": "c7e457542a16d308c751b209a3cf9f55ed56fa39dce9771300526560c12a9d2f",
+          "executable_sha256": "e0d472fa8fd060ce083a3f97eab259d2d5c498bf6f979f83e3582deef1496d15",
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-roundtrip-fma-prototype-oracles-20261103\\test_spu_helpers-run.log",
+          "source_sha256": "244ff5c7f08a04e070820d9702e7954dec9cdca4fa3b3c41a7c6b54fe2fca245",
+          "exit_code": 0
+        },
+        {
+          "helper_header_override": true,
+          "test": "test_spu_float_est",
+          "helpers_sha256": "c7e457542a16d308c751b209a3cf9f55ed56fa39dce9771300526560c12a9d2f",
+          "executable_sha256": "d307484ae5058e629130b5bde509fbf6609d017a80b0b194dcc7f9d91a79c3c1",
+          "log": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\avx2-roundtrip-fma-prototype-oracles-20261103\\test_spu_float_est-run.log",
+          "source_sha256": "fae2723bd0791c2aaf839d04bd62735f396815d372a366e5b05969f037199649",
+          "exit_code": 0
+        }
+      ],
+      "float_exact_lanes": 446840832,
+      "game_or_sdk_helper_modified": false,
+      "merged": false,
+      "promoted": false
+    }
+  ],
+  "lazy_micro_abba": [
+    {
+      "variant": "baseline",
+      "vector_ns": 5.8,
+      "scalar_ns": 21.2,
+      "accumulator": 3991314992,
+      "log_sha256": "f034f8cb8c471272538e8d7f99c37ba4ebf150254385fa47874d98c43ccd7249"
+    },
+    {
+      "variant": "lazy",
+      "vector_ns": 5.5,
+      "scalar_ns": 21.1,
+      "accumulator": 3991314992,
+      "log_sha256": "b6efb0f9e8e92288318bfcc1c567e7506e3fb04d4cd7aa71a9cd71cb48dc3915"
+    },
+    {
+      "variant": "lazy",
+      "vector_ns": 5.4,
+      "scalar_ns": 21.2,
+      "accumulator": 3991314992,
+      "log_sha256": "9cb297c1a0d0064f768fad0ff41758bc4113f3c97f33b2e36b94d911d10f0ebe"
+    },
+    {
+      "variant": "baseline",
+      "vector_ns": 5.7,
+      "scalar_ns": 21.1,
+      "accumulator": 3991314992,
+      "log_sha256": "ad604b3ca26fe5896313e271b1c3464ba30b8895602418f9f00171f4d01ffd2d"
+    }
+  ],
+  "findings": [
+    "Lazy TwoSum/FMA passes the existing float/helper/estimate oracles; ordinary fma+fm micro pairs were baseline5.8/5.7ns versus prototype5.5/5.4ns. This is not FPS or proof of improvement in the actual game.",
+    "Parallel subtraction roundtrip checking passes the same oracles; its single micro pair was5.7ns with scalar21.9ns and is not a controlled performance result.",
+    "Neither prototype changes the SDK helper source, a game executable, or a release. Small micro gains do not justify claiming60fps."
+  ],
+  "next_experiment": "Evaluate x86 scoped round-toward-zero single-precision execution using existing SPU entry/exit protection, guarded behind a default-off feature. Full precision and host-state restoration remain mandatory.",
+  "test_driver_sha256": "987c785ecef17ddd7f27100bf6f03d72c1c57a02babda2466fb67a97c506b930"
+}

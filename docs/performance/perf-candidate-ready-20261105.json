@@ -1,0 +1,30 @@
+{
+  "status": "applied-to-frozen-test-candidate; awaiting user idle-window instruction",
+  "build_identity": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\perf-candidate-wrapup-20261105\\build-identity.json",
+  "candidate_sha256": "16625b4f7a540d586d638a7df36a71c25494f02a1ced645e41fc78576486db99",
+  "standard_restore": {
+    "candidate_frozen": true,
+    "standard_text_sha256": "8b0de881d8f6a2add493bc2b8f55ecb3c48d80c1d822237488a95d98057fe4ae",
+    "formal_exe_sha256": "b7f1ddc4c24bc5260990dc50c3c66febd6f8d904a3cc90476e80c8b7e1c06c80",
+    "gameplay_tests_started": false,
+    "standard_exe_sha256": "ca861dc060e693b5dbe2e48b835246e0dd615b8ac0315311ca0eb104e76d8de5",
+    "standard_switches": "SHUFB OFF; RZ leaf guard OFF"
+  },
+  "required_gameplay_settings": {
+    "render_width": 3840,
+    "render_height": 2160,
+    "D3D12_IGNITION_SCALE": "3",
+    "cap_fps": 60,
+    "speed": 1,
+    "SPU_FLOAT_RZ": "1",
+    "SPU_MFC_LOOKUP_CACHE": "1",
+    "DSIGN_GEOMETRY_EXTRA": "1",
+    "seconds_per_gameplay_window": 20,
+    "fresh_profile_per_window": true,
+    "reference": "old v5 frozen",
+    "order": "A/B/A/B or B/A/B/A, two pairs independently per game",
+    "SPURS_JOB_SNAPSHOT_POOL": "0"
+  },
+  "gameplay_tests_started": false,
+  "preview_published": false
+}

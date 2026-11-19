@@ -1,0 +1,68 @@
+{
+  "date": "2026-11-04",
+  "kind": "Native launcher initial verification",
+  "ui_source": "launcher/IgnitionLauncher.cs",
+  "settings_cases": [
+    {
+      "scale": 1,
+      "mode": "windowed",
+      "input": "keyboard",
+      "profile": "player-trace",
+      "native_resources": 37
+    },
+    {
+      "scale": 1,
+      "mode": "borderless",
+      "input": "keyboard",
+      "profile": "player-trace",
+      "native_resources": 37
+    },
+    {
+      "scale": 2,
+      "mode": "windowed",
+      "input": "keyboard",
+      "profile": "player-trace",
+      "native_resources": 37
+    },
+    {
+      "scale": 2,
+      "mode": "borderless",
+      "input": "keyboard",
+      "profile": "player-trace",
+      "native_resources": 37
+    },
+    {
+      "scale": 3,
+      "mode": "windowed",
+      "input": "keyboard",
+      "profile": "player-trace",
+      "native_resources": 37
+    },
+    {
+      "scale": 3,
+      "mode": "borderless",
+      "input": "keyboard",
+      "profile": "player-trace",
+      "native_resources": 37
+    }
+  ],
+  "self_test": "artifacts/launcher-self-test-20261104.log",
+  "windows_powershell_bootstrap": "artifacts/launcher-legacy-shell-v2-qa-20261104.json",
+  "ui_previews": "artifacts/launcher-qa-v3-20261104",
+  "verified": [
+    "native form compiled",
+    "settings roundtrip",
+    "duplicate-key rejection in UI model and runtime entry",
+    "720/1440/2160 with windowed/borderless PrepareOnly",
+    "immutable per-session key configuration",
+    "parent environment restored",
+    "legacy default 720p30 retained",
+    "old executable rejects unsupported 4K request",
+    "hidden native borderless monitor rectangle and restoration"
+  ],
+  "limitations": [
+    "Interactive mouse feel requires user acceptance; virtual-stick mode remains experimental.",
+    "Launcher Start button has not yet completed a visible game launch in this session.",
+    "Known dense-combat audio gaps remain under investigation."
+  ]
+}

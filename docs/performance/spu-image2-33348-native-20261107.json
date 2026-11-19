@@ -1,0 +1,45 @@
+{
+  "kind": "isolated image-2 0x33348 narrow native SPU candidate",
+  "date": "2026-11-07",
+  "status": "CPU oracle passed; gameplay diagnostic passed; formal performance pending",
+  "formal_entry_changed": false,
+  "manifest": {
+    "file": "port/ds-ignition/dynamic-kernel-image2-33348.json",
+    "image": 2,
+    "entry": "0x33348",
+    "end": "0x36498",
+    "external_call_targets": ["0x37DB0"],
+    "snapshot": "artifacts/spu-image2-softwarehack-20261107.ls.bin",
+    "snapshot_sha256": "35988326adb6e2f5b1b4fccefef955c4da1c251056e48dafdfbe5d33d89e7fdc",
+    "code_sha256": "ef66b7d95e49a17cc2af654c05fc03c31c12dfb6dd7db8b8448efc884c08d4c4"
+  },
+  "candidate": {
+    "executable": "port/ds-ignition/build-spu-image2-33348-20261107/DSIgnitionProbe.exe",
+    "sha256": "007dc0be32bf1c68005237e8ad6780cef7469744475448bc83398d2ade4c2fb8",
+    "pdb_sha256": "d40e775ed3a17d00496af318e87d27c20541f5307e58981f11d4737f95d737cd",
+    "precise_guest_sleep": true
+  },
+  "oracle": {
+    "capture_prefix": "artifacts/image2-33348-oracle-20261107",
+    "entry_pc": "0x33348",
+    "return_pc": "0x365B4",
+    "replay_report": "artifacts/image2-33348-replay-20261107-v2/report.json",
+    "reference": {"register_byte_differences": 0, "local_store_byte_differences": 0, "control_field_differences": 0},
+    "compiled": {"register_byte_differences": 0, "local_store_byte_differences": 0, "control_field_differences": 0},
+    "external_channels_allowed": false
+  },
+  "gameplay_diagnostic": {
+    "log": "artifacts/probe-20261107-212221-796.stderr.log",
+    "scene": "softwarehack/hack_1_1.hack",
+    "dynamic_kernel_verified": true,
+    "dynamic_kernel_return": "0x365B4",
+    "remaining_interpreter_entry": "0x36E58",
+    "post_entry_steps_per_second_windows": ["4.4M", "6.3M", "2.9M", "1.0M"],
+    "formal_fps_proof": false
+  },
+  "next": [
+    "analyze 0x36E58/0x36800 with a bounded return oracle before any further lift",
+    "run same-state 20-second HardwareCrack, TraceRoute and SystemOverride measurements later",
+    "keep wide image-2 candidate rejected and formal entry unchanged"
+  ]
+}

@@ -1,0 +1,227 @@
+{
+  "scope": "Context-local direct job staging A/B/A; hidden presents at 1x cap30. Screenshot manual review pending due chat image budget; comparisons to prior verified board are numeric only.",
+  "default_enabled": false,
+  "sdk_commit": "33884f0",
+  "benchmark": {
+    "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+    "scene_verified": false,
+    "feature": "Geometry",
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+      "executable_sha256": "03ba54e07678b8c8526cece6e99cd418b3f5802bc7bd50058a706f383e41a918",
+      "pdb_sha256": "e3abfd00c2d01e74857009604579903cb2d0d9257eef1fb9800d585b93ae949a",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+        "PORT_SPURS_JOB_ENV_CACHE": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "True",
+        "PORT_SPU_WIDE_REPAIR": "True"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "DSIGN_GEOMETRY_EXTRA": "0",
+        "DSIGN_GEOMETRY_LEAF": "22",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-job-direct-stage-20261102.txt",
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-job-direct-stage-20261102.txt",
+        "SPU_INTERP_DECODE_CACHE": "0",
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_IMAGE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null
+      },
+      "launcher": 78696,
+      "pid": 80784,
+      "stamp": "20261102-082644-127",
+      "profile": "hc-job-direct-stage-ab-20261102",
+      "stage": "Gameplay",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-082644-127.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-082644-127.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-082644-127.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-082644-127",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-082644-127.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-082644-127.txt",
+      "max_fps": 30,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "elapsed_seconds": 50.79
+    },
+    "enabled_mode": 54,
+    "reference_mode": 22,
+    "windows": [
+      {
+        "mode": 22,
+        "measurement": "artifacts/hc-job-direct-stage-ab-20261102-reference-a.json",
+        "count": 20,
+        "mean": 23.9135,
+        "median": 24.0,
+        "min": 22.0,
+        "max": 25.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-job-direct-stage-ab-20261102-reference-a-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-job-direct-stage-ab-20261102-reference-a-end.jpg",
+        "cpu_threads": [
+          {
+            "tid": 98488,
+            "cpu_ms": 19531.25,
+            "average_cores": 0.974
+          },
+          {
+            "tid": 44584,
+            "cpu_ms": 19343.75,
+            "average_cores": 0.9647
+          },
+          {
+            "tid": 98036,
+            "cpu_ms": 17859.375,
+            "average_cores": 0.8906
+          },
+          {
+            "tid": 89828,
+            "cpu_ms": 14656.25,
+            "average_cores": 0.7309
+          },
+          {
+            "tid": 52996,
+            "cpu_ms": 1781.25,
+            "average_cores": 0.0888
+          }
+        ]
+      },
+      {
+        "mode": 54,
+        "measurement": "artifacts/hc-job-direct-stage-ab-20261102-enabled.json",
+        "count": 20,
+        "mean": 27.9,
+        "median": 28.0,
+        "min": 26.0,
+        "max": 29.53,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-job-direct-stage-ab-20261102-enabled-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-job-direct-stage-ab-20261102-enabled-end.jpg",
+        "cpu_threads": [
+          {
+            "tid": 44584,
+            "cpu_ms": 19656.25,
+            "average_cores": 0.9746
+          },
+          {
+            "tid": 98488,
+            "cpu_ms": 18828.125,
+            "average_cores": 0.9335
+          },
+          {
+            "tid": 98036,
+            "cpu_ms": 18250.0,
+            "average_cores": 0.9048
+          },
+          {
+            "tid": 89828,
+            "cpu_ms": 16640.625,
+            "average_cores": 0.825
+          },
+          {
+            "tid": 52996,
+            "cpu_ms": 1734.375,
+            "average_cores": 0.086
+          }
+        ]
+      },
+      {
+        "mode": 22,
+        "measurement": "artifacts/hc-job-direct-stage-ab-20261102-reference-b.json",
+        "count": 20,
+        "mean": 23.4275,
+        "median": 24.0,
+        "min": 19.0,
+        "max": 25.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-job-direct-stage-ab-20261102-reference-b-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-job-direct-stage-ab-20261102-reference-b-end.jpg",
+        "cpu_threads": [
+          {
+            "tid": 44584,
+            "cpu_ms": 19375.0,
+            "average_cores": 0.9613
+          },
+          {
+            "tid": 98488,
+            "cpu_ms": 19203.125,
+            "average_cores": 0.9528
+          },
+          {
+            "tid": 98036,
+            "cpu_ms": 17796.875,
+            "average_cores": 0.883
+          },
+          {
+            "tid": 89828,
+            "cpu_ms": 14531.25,
+            "average_cores": 0.721
+          },
+          {
+            "tid": 52996,
+            "cpu_ms": 1828.125,
+            "average_cores": 0.0907
+          }
+        ]
+      }
+    ],
+    "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+  },
+  "relative_percent": 17.86823261021102,
+  "frame_checks": [
+    {
+      "mode": 22,
+      "phase": "begin",
+      "sha256": "696a2dfeef06d08fd7bc3f598cac0725376e3b0fb93a0014ecf8e5bc46889dba",
+      "mean_absolute_pixel_difference_vs_verified_board": 3.2615151186342595
+    },
+    {
+      "mode": 22,
+      "phase": "end",
+      "sha256": "3855bf72f37f5db833903e0c0184f2e4155d6302e7819192a41fc92c64960525",
+      "mean_absolute_pixel_difference_vs_verified_board": 3.1278291377314815
+    },
+    {
+      "mode": 54,
+      "phase": "begin",
+      "sha256": "d775bdbbb72679e3bf99f2d572cf46c0b0e58654b4733fdec4324f959172dacc",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.7774670862268516
+    },
+    {
+      "mode": 54,
+      "phase": "end",
+      "sha256": "83d9f57b17c87e700229b3c699adcc42d09931935e0ad8f0d292563d679e032b",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.945092230902778
+    },
+    {
+      "mode": 22,
+      "phase": "begin",
+      "sha256": "9c74f9b2578e604123fcbb27d713f6d4c549af01f9caf37071e51c761736042c",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.944263237847222
+    },
+    {
+      "mode": 22,
+      "phase": "end",
+      "sha256": "827c395e105c5aa35e55282c27ad5680202d03f68e7d1a86a78f68a4380e1ebb",
+      "mean_absolute_pixel_difference_vs_verified_board": 2.8623289207175926
+    }
+  ],
+  "cpu_oracle": "docs/performance/job-direct-stage-cpu-20261102.json"
+}

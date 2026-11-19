@@ -1,0 +1,100 @@
+{
+  "state": "owned_cpu_decode_and_takeover_oracles_passed",
+  "verified_hashes": 119,
+  "cpu_results": [
+    {
+      "nofreq": false,
+      "format_cases": 657409,
+      "packets": 4084,
+      "packet_vertices": 136802,
+      "packet_components": 8755328,
+      "materialized_stream_vertices": 136802,
+      "materialized_jobs": 80452,
+      "fenv_checks": 798441,
+      "preflight_rejections": 9,
+      "recovery_runs": 8,
+      "recovery_stream_vertices": 6144,
+      "bit_differences": 0,
+      "live_vm_disabled": true,
+      "caller_fenv_preserved": true,
+      "guards_passed": true,
+      "late_failure_destinations_unchanged": true,
+      "performance_validated": false
+    },
+    {
+      "nofreq": true,
+      "format_cases": 0,
+      "packets": 3908,
+      "packet_vertices": 131000,
+      "packet_components": 8384000,
+      "materialized_stream_vertices": 131000,
+      "materialized_jobs": 74650,
+      "fenv_checks": 135049,
+      "preflight_rejections": 9,
+      "recovery_runs": 8,
+      "recovery_stream_vertices": 6144,
+      "bit_differences": 0,
+      "live_vm_disabled": true,
+      "caller_fenv_preserved": true,
+      "guards_passed": true,
+      "late_failure_destinations_unchanged": true,
+      "performance_validated": false
+    }
+  ],
+  "frozen_gpu_replay": [
+    {
+      "mode": "normal",
+      "references": 17527,
+      "jobs": 10296,
+      "draw_ranges": 511,
+      "words": 1121728
+    },
+    {
+      "mode": "nofreq",
+      "references": 16786,
+      "jobs": 9555,
+      "draw_ranges": 489,
+      "words": 1074304
+    },
+    {
+      "mode": "runs",
+      "references": 3072,
+      "jobs": 1024,
+      "draw_ranges": 4,
+      "words": 196608
+    },
+    {
+      "mode": "real",
+      "references": 4752,
+      "jobs": 2472,
+      "draw_ranges": 24,
+      "words": 304128
+    }
+  ],
+  "materialized_ranges": 1032,
+  "caller_fenv_checks": 934522,
+  "synthetic_takeover_runs": 16,
+  "live_vm_symbol_dependencies": false,
+  "research_runs": [
+    {
+      "bundle": "vertex-materialize-cpu-20261113-01",
+      "label": "compile-and-check",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "vertex-materialize-replay-20261113-02",
+      "label": "compile-and-replay",
+      "host_idle_screen": "insufficient"
+    }
+  ],
+  "renderer_gpu_path_enabled": false,
+  "renderer_takeover_connected": false,
+  "synchronization_proven": false,
+  "performance_validated": false,
+  "goal_complete": false,
+  "limitations": [
+    "CPU takeover is a standalone simulation of original cache seeding and continued fetch, not a live renderer test.",
+    "Hardware GPU results are frozen prior evidence; this phase replays them without another GPU dispatch.",
+    "Runtime command-list integration, resource/fence lifecycle, actual fallback publication and 4K A/B remain required."
+  ]
+}

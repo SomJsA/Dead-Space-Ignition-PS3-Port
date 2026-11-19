@@ -1,0 +1,40 @@
+{
+  "kind": "isolated image-2 0x36E58 split candidate",
+  "date": "2026-11-08",
+  "status": "returns safely; net SPU reduction unproven",
+  "formal_entry_changed": false,
+  "candidate": {
+    "manifest": "port/ds-ignition/dynamic-kernel-image2-36e58-only.json",
+    "executable": "port/ds-ignition/build-spu-image2-36e58-only-20261108/DSIgnitionProbe.exe",
+    "sha256": "61d20a18ca76d91695cd7c7d34f1db04f619011736c720c8290bcefc1870a094",
+    "pdb_sha256": "a25e0f5be60dc8643c38675f6b174d2a3f4f6697ed60e68dfd258894b94152f0",
+    "code_start": "0x36E58",
+    "code_end": "0x37F44",
+    "code_bytes": 4332,
+    "external_interpreter_targets": ["0x32E70", "0x36498"]
+  },
+  "reference_boundary": {
+    "capture": "artifacts/image2-wide-reference-20261108",
+    "entry": "0x36E58",
+    "return": "0x0711C",
+    "reference_mode_returned": true,
+    "offline_replay_block": "uncaptured channel write 16 at PC 0x3324C"
+  },
+  "native_gameplay_diagnostic": {
+    "log": "artifacts/probe-20261107-215308-435.stderr.log",
+    "dynamic_kernel_verified": true,
+    "dynamic_kernel_return": "0x0711C",
+    "interpreter_windows_steps_per_second": ["8.4M", "11.9M", "8.9M", "2.9M", "3.3M"],
+    "remaining_entries": ["0x36E58", "0x36498", "0x32E70"],
+    "formal_fps_proof": false
+  },
+  "decode_cache_regression": {
+    "command": "wsl.exe -d Debian -- bash -lc 'python3 tools/ps3recomp/tools/test_spu_decode_cache.py'",
+    "result": "PASS: 10M comparisons, live replacement, PC aliases, two workers, handoff/SMC/capture cases"
+  },
+  "next": [
+    "isolate a smaller loop that does not cross the channel-bearing 0x32E70 boundary",
+    "do not promote this split candidate until SPU cost falls without state regressions",
+    "keep formal entry, audio state and three-minigame acceptance gate unchanged"
+  ]
+}

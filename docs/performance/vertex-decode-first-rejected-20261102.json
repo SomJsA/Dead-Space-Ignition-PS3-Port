@@ -1,0 +1,153 @@
+{
+  "scope": "REJECTED performance experiment: variable-length small memcpy in packed decoder was slower. Default remains off. Fixed-length version passes CPU tests and is pending new native comparison. New frames saved/numeric comparison only.",
+  "benchmark": {
+    "kind": "Same-process hidden native implementation comparison; not foreground FPS proof",
+    "scene_verified": false,
+    "feature": "VertexDecode",
+    "session": {
+      "kind": "hidden-native-probe",
+      "executable": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\port\\ds-ignition\\build-release-probe\\DSIgnitionProbe.exe",
+      "executable_sha256": "cf8b3d810e135af451df90332770f3c4ac09de34b4272e25983b92006c46e7d0",
+      "pdb_sha256": "912c0562215685d6c59043489028b1ff9a2b4f4f1dae1228c28dc070925e588d",
+      "build_options": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "PORT_DYNAMIC_KERNEL": "True",
+        "PORT_GEOMETRY_LEAF_REGS": "True",
+        "PORT_OPTIMIZE_GUEST": "True",
+        "PORT_PROFILE_RUNTIME": "True",
+        "PORT_RSX_VERTEX_SIMD": "True",
+        "PORT_SPURS_JOB_DIRECT_STAGE": "True",
+        "PORT_SPURS_JOB_ENV_CACHE": "True",
+        "PORT_SPU_AVX2": "True",
+        "PORT_SPU_AVX512_RZ": "True",
+        "PORT_SPU_RUNTIME_SIMD": "False",
+        "PORT_SPU_VBMI": "True",
+        "PORT_SPU_VBMI_RUNTIME": "True",
+        "PORT_SPU_WIDE_REPAIR": "True"
+      },
+      "hdd0": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\l10n-hdd0-full-mt-ui-v5",
+      "flags": {
+        "D3D12_MASK_INPUTS": "0",
+        "D3D12_MASK_INPUTS_CONTROL": null,
+        "D3D12_VERTEX_SIMD": "0",
+        "D3D12_VERTEX_SIMD_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-vp-decode-20261102.txt",
+        "DSIGN_GEOMETRY_EXTRA": "0",
+        "DSIGN_GEOMETRY_LEAF": "54",
+        "DSIGN_GEOMETRY_LEAF_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-geometry-vertex-decode-20261102.txt",
+        "DSIGN_GEOMETRY_CAPTURE": null,
+        "DSIGN_GEOMETRY_CAPTURE_PC": null,
+        "DSIGN_DYNAMIC_KERNEL": "0",
+        "DSIGN_DYNAMIC_KERNEL_CONTROL": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-kernel-vertex-decode-20261102.txt",
+        "SPU_INTERP_DECODE_CACHE": "0",
+        "SPU_INTERP_STATS": null,
+        "SPU_INTERP_STATS_IMAGE": null,
+        "SPU_INTERP_CAPTURE": null,
+        "SPU_INTERP_CAPTURE_IMAGE": null,
+        "SPU_INTERP_CAPTURE_OWNER": null,
+        "SPU_INTERP_CAPTURE_PCMIN": null,
+        "PS3_SAMPLE": null,
+        "PS3_SAMPLE_MAIN": null,
+        "PS3_SAMPLE_DRAIN": null
+      },
+      "launcher": 68192,
+      "pid": 37204,
+      "stamp": "20261102-085129-810",
+      "profile": "hc-vertex-decode-ab-20261102",
+      "stage": "Gameplay",
+      "stdout": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-085129-810.stdout.log",
+      "stderr": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-20261102-085129-810.stderr.log",
+      "pad": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-pad-20261102-085129-810.txt",
+      "capture": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-085129-810",
+      "capture_trigger": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-capture-20261102-085129-810.trigger",
+      "speed": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\probe-speed-20261102-085129-810.txt",
+      "max_fps": 30,
+      "input": "internal PAD_FILE only",
+      "visible": false,
+      "performance_proof": false,
+      "elapsed_seconds": 52.09
+    },
+    "enabled_mode": 1,
+    "reference_mode": 0,
+    "windows": [
+      {
+        "mode": 0,
+        "measurement": "artifacts/hc-vertex-decode-ab-20261102-reference-a.json",
+        "count": 20,
+        "mean": 27.911,
+        "median": 27.59,
+        "min": 26.0,
+        "max": 30.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vertex-decode-ab-20261102-reference-a-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vertex-decode-ab-20261102-reference-a-end.jpg"
+      },
+      {
+        "mode": 1,
+        "measurement": "artifacts/hc-vertex-decode-ab-20261102-enabled.json",
+        "count": 20,
+        "mean": 21.2175,
+        "median": 21.16,
+        "min": 20.0,
+        "max": 22.0,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vertex-decode-ab-20261102-enabled-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vertex-decode-ab-20261102-enabled-end.jpg"
+      },
+      {
+        "mode": 0,
+        "measurement": "artifacts/hc-vertex-decode-ab-20261102-reference-b.json",
+        "count": 20,
+        "mean": 25.242,
+        "median": 26.365000000000002,
+        "min": 7.42,
+        "max": 29.56,
+        "begin": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vertex-decode-ab-20261102-reference-b-begin.jpg",
+        "end": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-vertex-decode-ab-20261102-reference-b-end.jpg"
+      }
+    ],
+    "verification": "Inspect every begin/end final frame; exclude menus, failures and incomplete scenes"
+  },
+  "frame_checks": [
+    {
+      "mode": 0,
+      "phase": "begin",
+      "sha256": "09f4deae0dbb4e4aac7af9f26c155290d8b04510899497bacc50802c5f898a11",
+      "mean_pixel_difference_vs_verified_board": 2.7222569444444447
+    },
+    {
+      "mode": 0,
+      "phase": "end",
+      "sha256": "43221ca32c1b6da426e080d5d35a4bb4d794689672fb90b8c511182eba03c780",
+      "mean_pixel_difference_vs_verified_board": 3.264974320023148
+    },
+    {
+      "mode": 1,
+      "phase": "begin",
+      "sha256": "e8249ac1c230059d5d3e3d47826f616a29272fd0c8f03e80f81dad83631170c9",
+      "mean_pixel_difference_vs_verified_board": 2.797543402777778
+    },
+    {
+      "mode": 1,
+      "phase": "end",
+      "sha256": "708fab4af88a58eb9cac2a6ef56fadf2eba465b7697a80d6b211d99a5a76bafe",
+      "mean_pixel_difference_vs_verified_board": 3.102034143518518
+    },
+    {
+      "mode": 0,
+      "phase": "begin",
+      "sha256": "a1090ff11a78b5a007843904e8c6783d326bd9e8ec717c9ee671ba04c9f67868",
+      "mean_pixel_difference_vs_verified_board": 2.989724030671296
+    },
+    {
+      "mode": 0,
+      "phase": "end",
+      "sha256": "71fa6cefe1c3acf33879a7b3666150ce21d0732a89b4b89a6a11c7ba86dfb5b0",
+      "mean_pixel_difference_vs_verified_board": 2.944675925925926
+    }
+  ],
+  "first_enabled_mean": 21.2175,
+  "fix": "Fixed-size 2/4/6/8/12/16-byte bounded accesses and forced inline, no read beyond supplied components.",
+  "new_cpu_logs": [
+    "artifacts/vertex-decode-simd-windows-02.log",
+    "artifacts/vertex-decode-simd-gcc-02.log"
+  ],
+  "default_enabled": false
+}

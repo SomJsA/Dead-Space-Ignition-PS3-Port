@@ -1,0 +1,218 @@
+{
+  "state": "real_draw_differential_passed_gpu_integration_pending",
+  "cases": [
+    {
+      "case": "hc",
+      "capture_window": "After native six-reflector placement, before the stress measurement",
+      "asset": "hack_1_5.crack",
+      "draws": 8,
+      "vertices": 1753,
+      "words": 112192,
+      "unique_indices_per_draw": 746,
+      "raw_bytes": 109924,
+      "distinct_descriptor_sets": 2,
+      "index16_draws": 8,
+      "bit_differences": 0,
+      "guard_differences": 0,
+      "debug_errors": 0,
+      "postcheck_changed": 0,
+      "render_dimensions": [
+        3840,
+        2160
+      ],
+      "speed_control": 1.0,
+      "executable_sha256": "2eb5229c67b0d742ac6179721f22d04ab9cab4d797a3e7b82a01bdddb437cbde",
+      "gpu_vendor": 4318,
+      "gpu_device": 9861
+    },
+    {
+      "case": "tr",
+      "capture_window": "Gameplay entry before the course-160 prefix",
+      "asset": "hack_1_4.hack",
+      "draws": 8,
+      "vertices": 2048,
+      "words": 131072,
+      "unique_indices_per_draw": 1383,
+      "raw_bytes": 88808,
+      "distinct_descriptor_sets": 1,
+      "index16_draws": 8,
+      "bit_differences": 0,
+      "guard_differences": 0,
+      "debug_errors": 0,
+      "postcheck_changed": 0,
+      "render_dimensions": [
+        3840,
+        2160
+      ],
+      "speed_control": 1.0,
+      "executable_sha256": "2eb5229c67b0d742ac6179721f22d04ab9cab4d797a3e7b82a01bdddb437cbde",
+      "gpu_vendor": 4318,
+      "gpu_device": 9861
+    },
+    {
+      "case": "so",
+      "capture_window": "After native gameplay confirmation inputs, before the stress measurement",
+      "asset": "hack_1_2.tur",
+      "draws": 8,
+      "vertices": 951,
+      "words": 60864,
+      "unique_indices_per_draw": 343,
+      "raw_bytes": 30952,
+      "distinct_descriptor_sets": 2,
+      "index16_draws": 8,
+      "bit_differences": 0,
+      "guard_differences": 0,
+      "debug_errors": 0,
+      "postcheck_changed": 0,
+      "render_dimensions": [
+        3840,
+        2160
+      ],
+      "speed_control": 1.0,
+      "executable_sha256": "2eb5229c67b0d742ac6179721f22d04ab9cab4d797a3e7b82a01bdddb437cbde",
+      "gpu_vendor": 4318,
+      "gpu_device": 9861
+    }
+  ],
+  "totals": {
+    "draws": 24,
+    "vertices": 4752,
+    "words": 304128,
+    "unique_indices_per_draw": 2472,
+    "raw_bytes": 229684
+  },
+  "verified_artifact_hashes": 669,
+  "research_runs": [
+    {
+      "bundle": "vertex-packet-capture-build-20261113-01",
+      "label": "build",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "failed"
+    },
+    {
+      "bundle": "vertex-packet-capture-unit-20261113-03",
+      "label": "compile-and-check",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "gpu-packet-capture-replay-20261113-02",
+      "label": "deliberate-source-drift",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "gpu-packet-capture-replay-20261113-02",
+      "label": "stable-index16",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-capture-20261113-01",
+      "label": "hardware-crack",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "failed"
+    },
+    {
+      "bundle": "real-draw-packet-capture-20261113-01",
+      "label": "system-override",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "failed"
+    },
+    {
+      "bundle": "real-draw-packet-capture-20261113-01",
+      "label": "trace-route",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "failed"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "hc-analysis",
+      "state": "analysis_completed",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "hc-archive",
+      "state": "analysis_completed",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "hc-full-archive",
+      "state": "analysis_completed",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "hc-gpu-replay",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "failed"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "so-analysis",
+      "state": "analysis_completed",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "so-archive",
+      "state": "analysis_completed",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "so-gpu-replay",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "failed"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "tr-analysis",
+      "state": "analysis_completed",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "tr-archive",
+      "state": "analysis_completed",
+      "host_idle_screen": "insufficient"
+    },
+    {
+      "bundle": "real-draw-packet-replay-20261113-01",
+      "label": "tr-gpu-replay",
+      "state": "correctness_passed_performance_pending",
+      "host_idle_screen": "failed"
+    }
+  ],
+  "synthetic_negative_test": {
+    "source_changed_after_snapshot": true,
+    "observed_word_differences": 1,
+    "evidence": "artifacts/performance-research/gpu-packet-capture-replay-20261113-02/drift/report.json"
+  },
+  "infrastructure_regressions": {
+    "recorder": {
+      "path": "artifacts\\continuous-recorder-regression-20261113-r4.log",
+      "sha256": "891f5d722a17b545479baa1b8fffd4d8a97bdbbc6eb62ae1bba828e010d049b2",
+      "tests": 6
+    },
+    "evaluator": {
+      "path": "artifacts\\continuous-evaluator-regression-20261113-r4.log",
+      "sha256": "350aef5185f1c4fc6aeadf12b9cc72e4134479255a664f09cb7c6495d7a78c0b",
+      "tests": 8
+    }
+  },
+  "preserved_release_and_original_save": true,
+  "renderer_gpu_path_enabled": false,
+  "synchronization_proven": false,
+  "performance_validated": false,
+  "goal_complete": false,
+  "limitations": [
+    "Only fresh indexed runs with 64..2048 indices and enabled position array are captured.",
+    "Eight packets per case are finite format/address samples, not whole-game coverage.",
+    "Stable postchecks cannot exclude ABA writes or establish a live-guest synchronization contract.",
+    "GPU replay overlapped another diagnostic game session in some runs; no A/B or FPS claim.",
+    "Diagnostic CPU reference repeats duplicate indices; existing rendering already deduplicates them."
+  ]
+}

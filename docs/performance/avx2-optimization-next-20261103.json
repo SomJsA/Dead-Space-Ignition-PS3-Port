@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-03",
+  "goal_status": "active; full original three-game performance objective remains",
+  "current_state": [
+    "CompatibilityV1 and AVX512V5 entries and protected resources remain available. No new float/runtimeSIMD candidate is promoted.",
+    "SDK5ef24ad implements default-off scoped x86 RTZ float helpers after return/halt/nested/thread, exact lane, double and full geometry validation.",
+    "One frozen AVX2 binary HC60 ABBA0/1/1/0 yields group29.1357/36.4468fps (+25.0935% provisional), but other types, normal30 and long-frame repair remain unvalidated with this mode."
+  ],
+  "next_cpu_experiment": {
+    "name": "Default-off scoped x86 single-precision round-toward-zero",
+    "existing_implementation": [
+      "tools/ps3recomp/runtime/spu/spu_x86_float_mode.h:MXCSR support check and scope/TLS API, SDK5ef24ad",
+      "tools/ps3recomp/runtime/spu/spu_channels.c:existing run entry/exit protection now optionally supports x86",
+      "tools/ps3recomp/runtime/spu/spu_helpers.h:optional native RTZ helpers and RN double wrappers",
+      "Authority: docs/performance/avx2-scoped-rz-native-provisional-20261103.json; raw frozen/math/native identities referenced there"
+    ],
+    "hypothesis": "Native packed float under explicitly scoped MXCSR has passed exact CPU tests and improved selected HC throughput in one ABBA cohort. Validate other scenes and stability before promotion.",
+    "required_invariants": [
+      "Keep experimental compile and runtime selection off by default; preserve the existing conservative AVX2 path outside the selected FP mode.",
+      "Use the existing SPU entry/exit scope and restore caller MXCSR after normal return, halt/longjmp and nested execution, including meaningful status/control preservation. Do not let PPU floating point inherit the SPU mode.",
+      "Double-precision SPU operations and frds must retain their existing round-nearest/denormal behavior and restore the SPU mode afterward. Reuse the existing ARM protection design with x86-specific validation.",
+      "Prevent compiler constant-folding or motion from substituting RN results for runtime RZ intrinsics; include constant-input directed tests and inspect real generated code.",
+      "Handle SPU zero/denormal/extended inputs exactly. IEEE RTZ overflow can saturate toFLT_MAX, so conservatively repair boundary outputs includingFLT_MAX rather than accepting a saturated normal as an extended SPU result.",
+      "Validate any required MXCSR controls on the selected host/ISA and retain a conservative fallback. Do not change global OS/driver power or scheduling settings."
+    ],
+    "verification": [
+      "Actual AVX2/FMA compiler target withoutAVX512, four existing helper/float/estimate suites under RN and selected RZ modes; all integer reference lane comparisons must match.",
+      "Directed double/denormal/frds tests plus caller-state restoration across return/halt/nesting and independently configured threads.",
+      "A captured native geometry entry/return replay onAVX2 if feasible, comparing allGPR/LS/control fields and rejecting uncaptured external IO.",
+      "One frozen game binary, explicit runtime mode0/1, original private checkpoints,1x, native motion/pause checks and same-batch HC throughput; no shader/precision/speed changes.",
+      "All three selected stress scenes at cap30 plus throughput checks before any release promotion; preserve original archives/XLSX/37resources and accurately label unresolved stalls and target-PC limits."
+    ],
+    "status": {
+      "implemented": true,
+      "default_on": false,
+      "hc_abba_complete": true,
+      "normal_three_types_complete": false,
+      "so_tr_throughput_complete": false,
+      "promoted": false
+    }
+  },
+  "remaining_frame_stability": [
+    "Use mode2 only as an observation aid when a real long interval recurs; absence of a hitch is not a repair.",
+    "Account for the BelowNormal hidden benchmark scheduling context versus actual user launches before attributing all Present elapsed time to GPU/driver waits. No global priority or driver changes."
+  ],
+  "later_scope": [
+    "Assess60/120headroom while preserving original guest1x timing/virtualVBlank.",
+    "Update release notes and concrete user preview only after correctness and relevant stability/performance gates.",
+    "No12100+2060 or universal steady30/60 claim without corresponding evidence."
+  ],
+  "next_native_actions": [
+    "scripts/fixtures/avx2-scoped-rz-cohort-20261103.ps1 -Phase Normal:HC30t/SO30w/TR30s (labels unused at checkpoint)",
+    "same fixture -Phase OtherGames:SO60y/z andTR60y/z mode0/1 (labels unused at checkpoint)",
+    "Headroom evidence already exists and is protected; inspect it instead of overwriting. All owned native coordinators are terminal at this checkpoint."
+  ]
+}

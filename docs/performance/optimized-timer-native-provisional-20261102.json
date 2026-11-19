@@ -1,0 +1,119 @@
+{
+  "scope": "Same optimized build, process and board, hidden window 1x cap30. Per-process timer policy only. No significant improvement; leave system policy. New pictures only saved/numerically compared, manual review pending.",
+  "windows": [
+    {
+      "key": "reference-a",
+      "count": 20,
+      "mean": 27.920499999999997,
+      "median": 28.0,
+      "min": 26.6,
+      "max": 29.0,
+      "frames": {
+        "begin": {
+          "sha256": "322a3102732019dc100bb0ca0760e53fcccaf3da452b9f0b76ec88cd008de066",
+          "mean_pixel_difference_vs_verified_board": 3.207179904513889,
+          "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-optimized-timer-reference-a-20261102-begin.jpg"
+        },
+        "end": {
+          "sha256": "bfb691ab43eac6c040e4a019f8a8c68d5fc028ca9d6abad6cc76dae8c2101ec2",
+          "mean_pixel_difference_vs_verified_board": 3.0707443576388886,
+          "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-optimized-timer-reference-a-20261102-end.jpg"
+        }
+      },
+      "policy": [
+        {
+          "action": "SystemTimer",
+          "utc": "2026-11-02T00:46:11.9343401Z",
+          "control_before": 0,
+          "state_before": 0,
+          "control_after": 0,
+          "state_after": 0
+        }
+      ]
+    },
+    {
+      "key": "honor",
+      "count": 20,
+      "mean": 27.7695,
+      "median": 28.0,
+      "min": 26.0,
+      "max": 29.0,
+      "frames": {
+        "begin": {
+          "sha256": "1654d4c41315286cb6e0b7bb936181d891b64e8000d99765cf2a5c6287315626",
+          "mean_pixel_difference_vs_verified_board": 2.7672099247685185,
+          "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-optimized-timer-honor-20261102-begin.jpg"
+        },
+        "end": {
+          "sha256": "f6e558923e5f6314f35d47bb5ef534d464b71613d7d012cfe6a3b7b2844eee75",
+          "mean_pixel_difference_vs_verified_board": 3.2477416087962965,
+          "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-optimized-timer-honor-20261102-end.jpg"
+        }
+      },
+      "policy": [
+        {
+          "action": "SystemTimer",
+          "utc": "2026-11-02T00:46:11.9343401Z",
+          "control_before": 0,
+          "state_before": 0,
+          "control_after": 0,
+          "state_after": 0
+        },
+        {
+          "action": "HonorTimer",
+          "utc": "2026-11-02T00:46:34.9549307Z",
+          "control_before": 0,
+          "state_before": 0,
+          "control_after": 4,
+          "state_after": 0
+        }
+      ]
+    },
+    {
+      "key": "reference-b",
+      "count": 20,
+      "mean": 27.1205,
+      "median": 27.59,
+      "min": 17.73,
+      "max": 29.0,
+      "frames": {
+        "begin": {
+          "sha256": "e2b6d10c81830b86a237cac37fca0135e1a193ad0fc1b0993ac18da257d9e150",
+          "mean_pixel_difference_vs_verified_board": 2.591340060763889,
+          "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-optimized-timer-reference-b-20261102-begin.jpg"
+        },
+        "end": {
+          "sha256": "b2fc0ecafc6b92d5f27e72229c8d46ba854606dec034324ec7599948dc4e94e8",
+          "mean_pixel_difference_vs_verified_board": 2.6702593315972223,
+          "file": "C:\\Users\\somjs\\Documents\\ChatGPT\\HLEIG\\artifacts\\hc-optimized-timer-reference-b-20261102-end.jpg"
+        }
+      },
+      "policy": [
+        {
+          "action": "SystemTimer",
+          "utc": "2026-11-02T00:46:11.9343401Z",
+          "control_before": 0,
+          "state_before": 0,
+          "control_after": 0,
+          "state_after": 0
+        },
+        {
+          "action": "HonorTimer",
+          "utc": "2026-11-02T00:46:34.9549307Z",
+          "control_before": 0,
+          "state_before": 0,
+          "control_after": 4,
+          "state_after": 0
+        },
+        {
+          "action": "SystemTimer",
+          "utc": "2026-11-02T00:46:59.0379796Z",
+          "control_before": 4,
+          "state_before": 0,
+          "control_after": 0,
+          "state_after": 0
+        }
+      ]
+    }
+  ]
+}
